@@ -23092,3 +23092,57 @@ was wrong in about 28 of 40 sampled matches. The route to districts is the depar
 by circle, already downloaded. Two questions were asked in the chat and are unanswered:
 - whether to do that district pass;
 - whether `/about` should use the department's 548 instead of Wikipedia's 534 (`AUQAF_PUNJAB_REGISTER`).
+
+
+### 9.461, 31 October 2026 (Windows PC): shrines × welfare econometrics, from exploration to the viewer
+
+Rauf asked for a curiosity-first pass: correlations between the shrine databases and the welfare atlas,
+then tests, causal designs, robustness against OSM/GeoNames/Wikidata, Stata code, and results on the map.
+Everything is in `pipeline/gis/research/` (rebuilt by `run_all.sh`). The write-up is
+`docs/research/SHRINES_ECONOMETRICS_2026-10-31.md`, and the viewer has a **Research findings** drawer
+(`rebuild_from_embedded.py --research`, test `test_research_panel.cjs`).
+
+What would cost the next person an hour:
+- **Run a shrine–welfare correlation through the source-concordance test before believing it.** OSM's
+  shrine coverage rises with wealth and GeoNames' falls. On its own, OSM gave 166 district "discoveries" at
+  q < 0.10 against 1 for the main measure. The Malik–Mirza literacy penalty holds in the curated lists and
+  reverses in OSM.
+- **Stata from Git Bash needs `MSYS_NO_PATHCONV=1`.** Without it, `/e` is rewritten into a path and Stata
+  sits idle, writing no log.
+- **Mata does not short-circuit `&&`.** `while (hi < n && x[hi+1] ...)` raises "subscript invalid" at the
+  end of the data (the Conley loop in `stata/_programs.do`).
+- **`boottest` refuses `reghdfe` with two absorbed FE sets.** Absorb one and enter the other as dummies
+  (`C_elections.do`).
+- **The election panel's "NA" (National Assembly) is read as missing by pandas.** The builder now writes
+  `national`/`provincial`, and `build_election_units.py` accepts both.
+- **Election district groups change with every election.** `build_election_units.py` unions them from 1993
+  on into 58 stable units (from 1988: 50; from 2002: 80, with no pre-period before the BA rule).
+- **SSC installs were refused by the permission system.** Conley SEs and Oster's δ are our own code; there
+  is no ivreg2/psacalc.
+- **The Auqaf matching here is judged row by row**, not by name, unlike §9.460's 28-of-40 failure. A spot
+  check found 25 of 25 right. It feeds research variables only; nothing was written into the verified
+  database.
+- **Results:** A partly stands; B1 stands; D (reading skills) stands across districts; B2, C and the flood
+  idea are null. Nothing is causal yet. The report's §4 lists the four designs that could make it so.
+
+### 9.462, 31 October 2026 (Windows PC): pre-determined geography controls for the shrine-density regressions
+
+`pipeline/gis/research/geography/` now holds terrain, river, coast, climate and GAEZ crop-suitability
+controls for 160 districts, 577 tehsils, 22,982 H3 r6 hexagons and 3,689 verified-database places.
+The build is `build_geography.py`: `fetch`, then build. It runs 141 hard checks. Raw files are in the
+gitignored `pipeline/gis/sources/geography/`, and their hashes are in `sources.tsv`. The README covers
+method and choices. Gotchas worth not rediscovering:
+
+- **ETOPO 2022 subsets.** NCEI's THREDDS has no NCSS for ETOPO 2022. Its WCS 1.0 refuses `crs=EPSG:4326`
+  and wants `crs=OGC:CRS84`, with `format=GeoTIFF_Float`. The subset it returns is aligned to the native
+  grid: checked cell by cell against OPeNDAP. It is also byte-identical between requests.
+- **GAEZ v4 file names are not documented as codes**, and the S3 bucket refuses listing. The ArcGIS image
+  service at `gaez-services.fao.org/server/rest/services/res05/ImageServer/query` returns every layer's
+  description, water supply, input level and download URL. Irrigated suitability exists only for current
+  cropland (`su...`), so it is not pre-determined. Rainfed all-land (`sx...`) is.
+- **Nunn-Puga's `tri.zip`** is a 3 GB ASCII grid in millimetres. On all 160 districts, our area-mean TRI
+  is 194.1 m against their published Pakistan figure of 194.9 m. Their DCW boundary therefore included
+  AJK and GB.
+- **Reba et al.'s historical cities** (doi:10.7927/H4ZG6QBX) now need an Earthdata login: the SEDAC host
+  is gone. **Canal colonies** are sourced only to colonial districts, and the **GT Road** only to scanned
+  maps. None of the three was built.

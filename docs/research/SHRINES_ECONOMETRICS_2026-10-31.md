@@ -1,0 +1,123 @@
+# Shrines and welfare in Pakistan: exploration, tests, robustness
+
+_31 October 2026, branch `research/shrines-econometrics`. Rauf asked for an open, curiosity-first pass over the
+shrine databases and the welfare atlas: find correlations, test the ones that hold, build econometric
+designs (diff-in-diff, IV, elections, in the spirit of Malik and Mirza and of Mehmood and Seror), check them
+against OSM, GeoNames and Wikidata, write the Stata code, and put the results on the map._
+
+**Read with:** `docs/research/SHRINE_CORRELATIONS_ROUND1.md` (the exploratory list),
+`pipeline/gis/research/findings/findings_tables.md` (every number, generated from Stata's output), and the
+viewer's **Research findings** drawer (`pipeline/gis/viewer/index.html`).
+
+## 1. Bottom line
+
+| | Finding | Verdict |
+|---|---|---|
+| A | **The local shrine premium.** Within a district, a hexagon holding a shrine has more light at night, a higher wealth index, more literate women and more private clinics. | **Correlation that survives every source; not causal.** About half of it is settlement (the OSM-mosque placebo). It is a level, not growth. Oster's δ ≈ 0.3. |
+| B1 | **Shrines and landlessness.** Districts with more Muslim shrines have fewer households owning farmland. | **The most robust pattern:** archive, DOAM, OSM, saints-only all agree; GeoNames has the same sign; Conley SEs; Oster's δ far above 1; 0 of 128 specifications significantly positive. Direction of causation unknown. |
+| D | **The partition legacy.** Punjab districts with more Hindu temples (congregations gone since 1947) have better children's reading skills and fewer early marriages. | **Reading skills stand** (81% of 32 specifications significant). Literacy becomes fragile once location, language and geography are controlled on 36 districts. A regional pattern, not a local one. |
+| B2 | Malik–Mirza: colonial gazetteer shrines and literacy today. | **Null** with the public gazetteer list and today's outcomes (within-district interval ≈ ±0.1 SD). Not a refutation: their 598-shrine database and 1931 denominators are not public. |
+| C | Shrines and votes: Barelvi/Deobandi shares, spiritual-title winners, the 2002–08 BA rule. | **Null.** The BA-rule diff-in-diff fails its pre-trend (1993 coefficient as large as 2002's); wild-bootstrap p ≈ 0.10. |
+| — | Shrines in floodplains (religion as insurance, Ager & Ciccone). | **Null locally**: shrines sit in flood-prone regions but on drier ground within them. |
+
+**The methodological finding may matter most.** The sign of a shrine–welfare correlation at district level
+depends on who counted the shrines. OSM's coverage rises with wealth and GeoNames' falls
+(`shrine_sources/district_counts/README.md`). A single wealth-biased source produced 166 district-level
+"discoveries" at q < 0.10, against 1 for the main measure. The Malik–Mirza literacy penalty appears in the
+curated lists and reverses in OSM. Any paper using one online shrine list should run the concordance test
+used here: keep a correlation only if it holds in sources whose biases run opposite ways.
+
+## 2. Data
+
+- **Exposure** (Rauf's choice, 31 Oct): **main = the archive's pinned sites + DOAM's inventory, every
+  tradition** (923 places with a point). Robustness: each source alone (archive 166, DOAM 806, OSM 1,010,
+  GeoNames 1,834, Wikidata, the verified final set) and the 142 colonial Punjab gazetteer shrines (Malik &
+  Mirza 2015, App. 1). `research/build_exposure.py`.
+- **Outcomes**: the welfare atlas (~240 indicators; census 2023, PSLM, MICS, DHS surfaces, night lights, RWI,
+  poverty maps) at district (160), tehsil (577) and H3 r6 hexagon (19,197 populated).
+- **New, built for this work:**
+  - **Elections** (`research/elections/`): NA 1970–2024 and PA 2008–18, 49,296 candidate rows from Gallup
+    Pakistan, Colin Cookman's ECP scrape, ElectionPakistani and CSSR's Form-47 compilation. Every
+    constituency is mapped to districts, with 370 flagged uncertain. Spiritual-title flags come from names.
+    `build_election_units.py` builds 58 units that stay stable over 1993–2024.
+  - **Auqaf register → places** (`research/auqaf/`): 560 register rows were judged one by one. 126 match a
+    place (140 places), and 205 rows have a district. A spot check of 25 random matches on 31 Oct found all
+    25 to be the same place. (HANDOVER §9.460's 28-of-40 failure rate is for name-only matching; this is not that.)
+  - **Geography** (`research/geography/`): elevation, ruggedness, distance to rivers (HydroRIVERS, Natural
+    Earth), coast, temperature, precipitation (WorldClim), FAO-GAEZ suitability, at district, tehsil,
+    hexagon and place.
+  - **Placebo**: 9,103 OSM mosques.
+
+## 3. Designs, and what each found
+
+Every design is a do-file in `pipeline/gis/research/stata/`, writing `results/<design>.csv`, `.dta` and `.log`.
+Shared programs (`_programs.do`): a Mata **Conley** SE (Bartlett kernel, projected metres, x-sorted window);
+**Oster δ** (first-order approximation, Rmax = 1.3 R²); a common results row.
+
+**A. Local premium** (`A_local_premium.do`; hexagons, district FE, clustered by district)
+- A1, source by source:
+  - Night lights: main +4.5 (t = 7.0), OSM t = 7.0, GeoNames t = 4.1, archive t = 5.5.
+  - Conley 50 km and 150 km SEs agree with the clustered ones.
+- A2, mosque placebo: with an OSM mosque in the same model, the main-set premium roughly halves and stays
+  significant (light +2.1, t = 4.1; RWI +0.09, t = 6.6; women literate +2.1 pp, t = 2.8). OSM's own shrine
+  coefficient vanishes, because OSM maps shrines and mosques with the same effort.
+- A3, distance gradient: light 3.6 in the shrine's own cell, 2.7 in neighbouring cells, then 1.3 and 0.7.
+  Wealth is concentrated in the own cell.
+- A4, no growth: light change 2013–23 shows nothing, and prominent shrines' cells grew less.
+- A5, Auqaf: cells with an Auqaf-administered shrine carry a larger premium than cells with other shrines
+  (private clinics: difference p = 0.016), although they lie farther from cities. This is selection: the state
+  took the larger shrines.
+- A6, Oster's δ: 0.26 for light and 0.32 for wealth.
+- Spec curve: 42 specifications per outcome; 71–81% significantly positive, none negative.
+
+**B. Land and literacy** (`B_D_district.do`)
+- B1, every source, standardised:
+  - Main −0.15 SD, −0.17 with mosques and geography (HC1 t = −2.9; Conley 100 km t = −3.2).
+  - Archive −0.13, DOAM −0.12, OSM −0.19, saints −0.15. GeoNames −0.11 (not significant). Wikidata ≈ 0.
+- B2: Punjab tehsils within district and Punjab districts both null.
+- B3: GeoNames as an instrument for OSM is reported as a diagnostic only. Their errors are not independent of
+  welfare, so it is not an estimate.
+
+**C. Elections** (`C_elections.do`)
+- C1: shrine density predicts neither Barelvi (TLP era) nor Deobandi vote shares, in any source.
+- C2/C3: event study and diff-in-diff with unit and province×year FE, size×year controls, unit-clustered SEs
+  and `boottest` (Webb, 9,999 reps). Null; the pre-trend fails.
+
+**D. Partition legacy** (`B_D_district.do`): see the table in §1. Across districts nationally, temples go with
+higher literacy, net of today's Hindu population share. Within districts the sign turns slightly negative.
+
+**Spec curves** (`spec_curve.py` → `research/robustness/`): every combination of source, transform,
+controls and fixed effects, after Simonsohn, Simmons and Nelson (2020).
+
+## 4. What is causal here
+
+Nothing yet, and the text says so wherever a number appears. The designs that could get there:
+
+1. **Urs × the Hijri calendar** (best next step). Urs dates follow the lunar calendar and drift 11 days a year
+   against the solar, agricultural calendar. Each shrine's festival therefore moves through the seasons. An
+   event study of monthly VIIRS radiance in shrine cells around each urs would separate the festival economy
+   from seasonality and from settlement. Needs EOG monthly composites (free registration) and the archive's
+   urs dates.
+2. **Partition as the shock for D.** Census of India 1931 religious shares by district (to validate temple
+   density as a measure of pre-1947 minority presence). Then 1951 refugee shares, as in Bharadwaj, Khwaja
+   and Mian (2008), to separate exodus from inflow.
+3. **Auqaf takeover dates.** The department's auction schedules by circle (already downloaded, Urdu) and
+   gazette notifications could date each takeover (1960 onward). Combined with the census 1998 → 2017 → 2023
+   tehsil panel, staggered timing would allow a real diff-in-diff, with the estimators robust to staggered
+   treatment (Callaway–Sant'Anna, Sun–Abraham).
+4. **Election lineage.** Replace name-based title flags with the Malik and Malik (2017) list of shrine
+   families, available through a library. That makes design C's treatment real and its power adequate.
+
+## 5. Reproduce
+
+```bash
+bash pipeline/gis/research/run_all.sh     # Python builders -> Stata A, B_D, C -> findings -> spec curves -> viewer payload
+python pipeline/gis/viewer/rebuild_from_embedded.py --research pipeline/gis/research/viewer/research_payload.json
+```
+
+- The Stata inputs are committed (`research/stata/data/*.csv`), so the do-files run from a clone without the
+  GeoPackage.
+- Stata from Git Bash needs `MSYS_NO_PATHCONV=1`.
+- Only reghdfe, ftools, boottest, ppmlhdfe and coefplot are installed. SSC installs (ivreg2, ivreghdfe,
+  acreg, psacalc, estout) were refused by the permission system on 31 Oct, so Conley and Oster are our own
+  code.
