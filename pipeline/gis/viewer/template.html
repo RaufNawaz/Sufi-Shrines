@@ -543,7 +543,8 @@
         outline: 2px solid var(--accent);
         outline-offset: 2px;
       }
-      #cj {
+      #cj,
+      #rs {
         position: fixed;
         top: 0;
         right: 0;
@@ -559,7 +560,8 @@
         overflow-x: hidden;
         padding: 0 16px 24px;
       }
-      #cj .cjhead {
+      #cj .cjhead,
+      #rs .cjhead {
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -571,7 +573,8 @@
         padding: 4px 4px 4px 16px;
         border-bottom: 1px solid var(--line);
       }
-      #cj h2 {
+      #cj h2,
+      #rs h2 {
         font-size: 16px;
         margin: 0;
       }
@@ -690,6 +693,128 @@
       #cjRvf {
         max-width: 100%;
         height: auto;
+      }
+      /* ---- Research findings (31 October 2026): the same drawer, reading D.research. */
+      #rs .rsf {
+        border-top: 1px solid var(--line);
+        padding: 12px 0 8px;
+      }
+      #rs .rsf h3 {
+        font-size: 15px;
+        margin: 0 0 6px;
+        overflow-wrap: anywhere;
+      }
+      #rs p {
+        margin: 6px 0;
+        overflow-wrap: anywhere;
+      }
+      #rs .rsmeta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 8px;
+        align-items: center;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .vbadge {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        border: 1px solid currentColor;
+        border-radius: 999px;
+        padding: 1px 8px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .vbadge.stands {
+        color: var(--pass);
+      }
+      .vbadge.partial {
+        color: var(--warn);
+      }
+      .vbadge.null {
+        color: var(--muted);
+      }
+      #rs details {
+        margin: 6px 0;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 0 8px;
+      }
+      #rs summary {
+        cursor: pointer;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+      }
+      #rs td.est {
+        min-width: 9em;
+        overflow-wrap: anywhere;
+      }
+      #rs td .sub {
+        display: block;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      #rs .cplot {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 6px 0 8px;
+      }
+      #rs .cplot text {
+        transform: none;
+        font-size: 10px;
+      }
+      #rs .cplot .zero {
+        stroke: var(--muted);
+        stroke-dasharray: 3 3;
+      }
+      #rs .cplot .ci {
+        stroke: var(--muted);
+        stroke-width: 1.5;
+      }
+      #rs .cplot .ci.sig {
+        stroke: var(--accent);
+      }
+      #rs .cplot .pt {
+        fill: var(--text);
+      }
+      #rs .cplot .cap {
+        fill: var(--text);
+        font-weight: 600;
+      }
+      #rs .rsrob {
+        margin: 8px 0;
+      }
+      #rs .rsrob td[data-k='outcome'] {
+        min-width: 10em;
+      }
+      #rs .cplot .axis {
+        stroke: var(--line);
+      }
+      #rs ul.files {
+        margin: 4px 0;
+        padding-left: 18px;
+        font-size: 12px;
+      }
+      #rs ul.files code {
+        overflow-wrap: anywhere;
+      }
+      #rs .cjbtns .btn {
+        text-align: left;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #rs,
+        #rs * {
+          transition: none !important;
+          animation: none !important;
+          scroll-behavior: auto !important;
+        }
       }
       @media (max-width: 820px) {
         #find {
@@ -849,6 +974,16 @@
         >
           Test a conjecture
         </button>
+        <button
+          id="rsOpen"
+          class="btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="rs"
+          hidden
+        >
+          Research findings
+        </button>
         <button id="copyLink" class="btn" type="button">Copy a link to this view</button>
         <div id="notice" role="status" aria-live="polite"></div>
       </header>
@@ -961,6 +1096,13 @@
       <div id="cjOut"></div>
       <h3>Log</h3>
       <div id="cjLog"></div>
+    </section>
+    <section id="rs" role="dialog" aria-modal="false" aria-labelledby="rsTitle" hidden>
+      <div class="cjhead">
+        <h2 id="rsTitle" tabindex="-1">Research findings</h2>
+        <button class="iconbtn" id="rsClose" type="button" aria-label="Close">×</button>
+      </div>
+      <div id="rsBody"></div>
     </section>
     <script>
       // Leaflet, h3 and pako are inlined into index.html by the build (from viewer/vendor/, checked
@@ -6834,6 +6976,225 @@
       });
       // CJ's unit follows the form; refresh the data button when it changes.
       $('cjUnits').addEventListener('click', () => cjLog());
+
+      // ---- research findings (31 October 2026) --------------------------------------------------
+      // D.research is research/viewer/research_payload.json's findings, merged by
+      // rebuild_from_embedded.py --research together with its rs_ indicators (which therefore sit in
+      // the indicator menu like any other). One card per finding: verdict, question, summary, reading,
+      // each table with a coefficient plot, and a "Show on map" button per view that sets unit, mode
+      // and indicators the way a view link does (readHash), then refresh(). tests/test_research_panel.cjs.
+      const RS = D.research && Array.isArray(D.research.findings) ? D.research : null;
+      const rsEl = $('rs');
+      const RS_VERDICT = { stands: '✓', partial: '◐', null: '○' };
+      // Coefficients and SEs to three significant figures, never in exponent form; p to three decimals.
+      function rsDigits(x) {
+        const a = Math.abs(x);
+        return a === 0 ? 0 : Math.min(8, Math.max(0, 2 - Math.floor(Math.log10(a))));
+      }
+      const rsNum = (x) => (x == null ? '—' : x.toFixed(rsDigits(x)).replace(/^-/, '−'));
+      const rsP = (p) => (p == null ? '—' : p < 0.001 ? '< 0.001' : p.toFixed(3));
+      const rsN = (n) => (n == null ? '—' : Math.round(n).toLocaleString('en-US'));
+      const RS_SE = {
+        HC1: 'robust (HC1)',
+        cluster_district: 'clustered by district',
+        cluster_unit: 'clustered by unit',
+        oster_delta: 'Oster δ (no SE)',
+      };
+      const rsSE = (t) =>
+        RS_SE[t] || (/^conley_(\d+)km$/.test(t) ? `Conley, ${t.match(/\d+/)[0]} km` : t || '');
+      // b ± 1.96·SE for each row with an SE, with a dashed zero line. Rows are numbered as in the
+      // table below the plot. A table can mix outcomes on different scales, so each outcome gets its
+      // own panel and axis, captioned when there is more than one.
+      const rsOutcome = (k) => (own(IND, k) ? IND[k].label : k);
+      function rsPlot(rows) {
+        const pts = rows
+          .map((r, i) => [i + 1, r])
+          .filter(([, r]) => r.b != null && r.se != null && r.se >= 0);
+        if (!pts.length) return '';
+        const groups = new Map();
+        for (const pt of pts) {
+          const k = pt[1].outcome || '';
+          if (!groups.has(k)) groups.set(k, []);
+          groups.get(k).push(pt);
+        }
+        const W = 440,
+          L0 = 30,
+          R0 = 12,
+          rowH = 14,
+          many = groups.size > 1;
+        let g = '',
+          y0 = 4;
+        for (const [k, gp] of groups) {
+          let lo = 0,
+            hi = 0;
+          for (const [, r] of gp) {
+            lo = Math.min(lo, r.b - 1.96 * r.se);
+            hi = Math.max(hi, r.b + 1.96 * r.se);
+          }
+          if (hi === lo) hi = lo + 1;
+          const x = (v) => (L0 + ((v - lo) / (hi - lo)) * (W - L0 - R0)).toFixed(1);
+          if (many) {
+            g += `<text class="cap" x="${L0}" y="${y0 + 9}">${esc(rsOutcome(k))}</text>`;
+            y0 += 14;
+          }
+          const top = y0 + 2,
+            yb = top + gp.length * rowH + 4;
+          g += `<g class="grp"><line class="zero" x1="${x(0)}" x2="${x(0)}" y1="${top - 2}" y2="${yb}"/>`;
+          g += `<line class="axis" x1="${L0}" x2="${W - R0}" y1="${yb}" y2="${yb}"/>`;
+          gp.forEach(([n, r], j) => {
+            const y = top + j * rowH + rowH / 2,
+              a = r.b - 1.96 * r.se,
+              b = r.b + 1.96 * r.se,
+              sig = a > 0 || b < 0;
+            g += `<text x="${L0 - 6}" y="${y + 3}" text-anchor="end">${n}</text>`;
+            g += `<line class="ci${sig ? ' sig' : ''}" x1="${x(a)}" x2="${x(b)}" y1="${y}" y2="${y}"/>`;
+            g += `<circle class="pt" cx="${x(r.b)}" cy="${y}" r="3"/>`;
+          });
+          // Tick labels at both ends, and at zero when it is not crowded by an end.
+          const ticks = [
+            [lo, 'start'],
+            [hi, 'end'],
+          ];
+          if (+x(0) - +x(lo) > 40 && +x(hi) - +x(0) > 40) ticks.push([0, 'middle']);
+          for (const [v, anc] of ticks)
+            g += `<text x="${x(v)}" y="${yb + 13}" text-anchor="${anc}">${esc(rsNum(v))}</text>`;
+          g += '</g>';
+          y0 = yb + 26;
+        }
+        return `<svg class="cplot" viewBox="0 0 ${W} ${y0 - 6}" role="img" aria-label="Coefficient plot: each numbered estimate with its 95% interval (b ± 1.96 SE), one axis per outcome; the dashed line is zero; intervals that exclude zero are drawn in the accent colour">${g}</svg>`;
+      }
+      // The specification-curve summary of a finding (robustness, robustness_note), when it has one.
+      const rsPct = (x) => (x == null ? '—' : `${(x * 100).toFixed(1)}%`);
+      function rsRobust(x) {
+        const rows = Array.isArray(x.robustness) ? x.robustness : [];
+        if (!rows.length && !x.robustness_note) return '';
+        const body = rows
+          .map(
+            (r, i) =>
+              `<tr data-rrow="${i}"><td data-k="outcome">${esc(rsOutcome(r.outcome))}</td>` +
+              `<td class="num" data-k="n_specs">${esc(rsN(r.n_specs))}</td>` +
+              `<td class="num" data-k="median_b">${esc(rsNum(r.median_b))}</td>` +
+              `<td class="num" data-k="share_positive">${esc(rsPct(r.share_positive))}</td>` +
+              `<td class="num" data-k="share_sig_positive">${esc(rsPct(r.share_sig_positive))}</td>` +
+              `<td class="num" data-k="share_sig_negative">${esc(rsPct(r.share_sig_negative))}</td>` +
+              `<td class="num" data-k="range"><span data-k="min_b">${esc(rsNum(r.min_b))}</span> to <span data-k="max_b">${esc(rsNum(r.max_b))}</span></td></tr>`,
+          )
+          .join('');
+        return (
+          '<div class="rsrob"><div class="rsmeta">Specification curve</div>' +
+          (rows.length
+            ? `<div class="scroll"><table><tr><th>Outcome</th><th class="num">Specs</th><th class="num">Median b</th><th class="num" title="Share of specifications with b above 0">b &gt; 0</th><th class="num" title="Share significantly positive (p &lt; 0.05)">Sig. +</th><th class="num" title="Share significantly negative (p &lt; 0.05)">Sig. −</th><th class="num">Range of b</th></tr>${body}</table></div>`
+            : '') +
+          (x.robustness_note ? `<div class="note">${esc(x.robustness_note)}</div>` : '') +
+          '</div>'
+        );
+      }
+      function rsTable(title, rows, fi, ti) {
+        const body = rows
+          .map(
+            (r, i) =>
+              `<tr data-row="${i}"><td class="num">${i + 1}</td><td class="est">${esc(r.label)}${r.spec ? `<span class="sub">${esc(r.spec)}</span>` : ''}</td>` +
+              `<td class="num" data-k="b">${esc(rsNum(r.b))}</td><td class="num" data-k="se">${esc(rsNum(r.se))}</td>` +
+              `<td class="num" data-k="p">${esc(rsP(r.p))}</td><td class="num" data-k="n">${esc(rsN(r.n))}</td>` +
+              `<td data-k="se_type">${esc(rsSE(r.se_type))}</td><td data-k="note">${esc(r.note || '')}</td></tr>`,
+          )
+          .join('');
+        return (
+          `<details data-f="${fi}" data-t="${ti}"><summary>${esc(title)} (${rows.length} estimate${rows.length === 1 ? '' : 's'})</summary>` +
+          rsPlot(rows) +
+          `<div class="scroll"><table><tr><th class="num">#</th><th>Estimate</th><th class="num">b</th><th class="num">SE</th><th class="num">p</th><th class="num">N</th><th>SE type</th><th>Note</th></tr>${body}</table></div></details>`
+        );
+      }
+      const rsParas = (t) =>
+        String(t || '')
+          .split(/\n\s*\n/)
+          .filter((s) => s.trim())
+          .map((s) => `<p>${esc(s.trim())}</p>`)
+          .join('');
+      function rsRender() {
+        const units = (k) => UNIT1[k] || k;
+        const cards = RS.findings.map((x, fi) => {
+          const vc = own(RS_VERDICT, x.verdict_class) ? x.verdict_class : 'null';
+          const views = (x.views || [])
+            .map(
+              (v, vi) =>
+                `<button class="btn" type="button" data-f="${fi}" data-v="${vi}">Show on map: ${esc(v.label)} (${esc(units(v.unit))}, ${v.mode === 'compare' ? 'compare two' : 'one measure'})</button>`,
+            )
+            .join('');
+          const tables = Object.entries(x.tables || {})
+            .map(([t, rows], ti) => rsTable(t, rows || [], fi, ti))
+            .join('');
+          const files = (x.files || [])
+            .map((f) => `<li><a href="../../../${esc(f)}"><code>${esc(f)}</code></a></li>`)
+            .join('');
+          return (
+            `<article class="rsf" data-f="${fi}" aria-labelledby="rsf${fi}">` +
+            `<h3 id="rsf${fi}">${esc(x.title)}</h3>` +
+            `<div class="rsmeta"><span class="vbadge ${vc}"><span aria-hidden="true">${RS_VERDICT[vc]}</span> Verdict: ${esc(x.verdict)}</span>` +
+            `<span>Design ${esc(x.design)} · by ${esc(units(x.unit))}</span></div>` +
+            `<p><b>Question.</b> ${esc(x.question)}</p>` +
+            rsParas(x.summary) +
+            (x.reading ? `<div class="note"><b>Reading.</b> ${esc(x.reading)}</div>` : '') +
+            tables +
+            rsRobust(x) +
+            (views ? `<div class="cjbtns">${views}</div>` : '') +
+            (files
+              ? `<div class="rsmeta">Files in the repository</div><ul class="files">${files}</ul>`
+              : '') +
+            '</article>'
+          );
+        });
+        $('rsBody').innerHTML =
+          `<div class="def">${esc(RS.note || '')}</div>` +
+          `<div class="rsmeta">${RS.generated ? `Generated ${esc(RS.generated)} · ` : ''}${RS.n_estimates != null ? `${esc(rsN(RS.n_estimates))} estimates in the run · ` : ''}${RS.findings.length} finding${RS.findings.length === 1 ? '' : 's'}. The plots show b ± 1.96 SE; rows without an SE (Oster) are in the tables only.</div>` +
+          cards.join('');
+        $('rsBody')
+          .querySelectorAll('button[data-v]')
+          .forEach(
+            (b) => (b.onclick = () => rsShow(RS.findings[+b.dataset.f].views[+b.dataset.v])),
+          );
+      }
+      // The same state a view link restores (readHash): unit, mode, measures; then the page's refresh().
+      function rsShow(v) {
+        RESID = null;
+        unit = v.unit;
+        mode = v.mode === 'compare' ? 'bi' : 'single';
+        sel = v.indicators.filter((k) => own(IND, k)).slice(0, mode === 'bi' ? 2 : 1);
+        clearSel();
+        notice(`Showing ${v.label}.`);
+        refresh();
+        if (window.matchMedia('(max-width: 820px)').matches) rsClose();
+      }
+      function rsOpen() {
+        if (!cjEl.hidden) cjClose();
+        if (!$('rsBody').childElementCount) rsRender();
+        rsEl.hidden = false;
+        $('rsOpen').setAttribute('aria-expanded', 'true');
+        $('rsTitle').focus();
+      }
+      function rsClose() {
+        rsEl.hidden = true;
+        $('rsOpen').setAttribute('aria-expanded', 'false');
+        $('rsOpen').focus();
+      }
+      if (RS) {
+        $('rsOpen').hidden = false;
+        $('rsOpen').onclick = () => (rsEl.hidden ? rsOpen() : rsClose());
+        $('rsClose').onclick = rsClose;
+        rsEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            e.stopPropagation();
+            rsClose();
+          }
+        });
+        // The two drawers share the right of the page: opening the conjecture drawer closes this one.
+        $('cjOpen').addEventListener('click', () => {
+          if (!rsEl.hidden && !cjEl.hidden) {
+            rsEl.hidden = true;
+            $('rsOpen').setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
 
       // ---- the table behind the map, for Stata and R (31 October 2026) --------------------------
       // The unit's whole table (unitCSV, the same file the conjecture drawer offers), its codebook,

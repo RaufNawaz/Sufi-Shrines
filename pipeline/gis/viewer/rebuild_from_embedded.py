@@ -19,6 +19,7 @@ Usage (from the repo root):
   python pipeline/gis/viewer/rebuild_from_embedded.py --places pipeline/gis/shrine_sources/district_counts/sites.csv \
       --verified pipeline/gis/shrine_sources/verified_db/shrines_verified.csv
   python pipeline/gis/viewer/rebuild_from_embedded.py --cities pipeline/gis/sources/geonames_cities/cities1000.zip
+  python pipeline/gis/viewer/rebuild_from_embedded.py --research pipeline/gis/research/viewer/research_payload.json
   python pipeline/gis/viewer/rebuild_from_embedded.py --check          # round-trip only, writes nothing
 """
 import argparse, base64, csv, gzip, hashlib, json, math, re, sys
@@ -329,6 +330,149 @@ def attach_place_counts(data, sites_csv):
     print(f"place counts: {n[0]:,} verified and {n[1]:,} one-source places on {len(dist)} districts")
 
 
+# Research results (31 October 2026): pipeline/gis/research/viewer/research_payload.json, written by the
+# research pipeline. Its indicators (every key rs_) join the menu, their values join the units' columns,
+# and its findings become data["research"], which the page's "Research findings" drawer reads. A re-run
+# first removes every rs_ indicator, property and hexagon column, so it replaces rather than adds.
+RS = "rs_"
+ALL_UNITS = ("hex", "tehsil", "district", "province")
+
+
+def _num(v):
+    """A finite number for the page (an integral float as an int, the same value in JS), or None."""
+    if v is None:
+        return None
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v):
+        raise ValueError(repr(v))
+    return int(v) if isinstance(v, float) and v.is_integer() and abs(v) < 2 ** 53 else v
+
+
+def attach_research(data, path):
+    """Merge research_payload.json into the page data. Refuses (exit non-zero) on a key without the
+    rs_ prefix or one that collides with an atlas indicator, a value for a unit or an id the page does
+    not have, a non-finite value, an indicator with no value at a unit it claims, or a view whose
+    indicators do not exist at the view's unit (RULE 4)."""
+    p = json.loads(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(p, dict) or not {"indicators", "values", "findings"} <= set(p):
+        sys.exit(f"{path}: expected an object with indicators, values and findings")
+    bad = []
+    atlas = {i["key"] for i in data["indicators"] if not i["key"].startswith(RS)}
+    new, seen = [], set()
+    for i in p["indicators"]:
+        k = i.get("key")
+        if not isinstance(k, str) or not k.startswith(RS):
+            bad.append(f"indicator {k!r}: research keys must start with {RS}")
+        elif k in atlas:
+            bad.append(f"indicator {k!r} collides with an atlas indicator")
+        elif k in seen:
+            bad.append(f"indicator {k!r} appears twice")
+        elif not i.get("units") or not set(i["units"]) <= set(ALL_UNITS):
+            bad.append(f"indicator {k!r}: units {i.get('units')!r} not among {ALL_UNITS}")
+        elif i.get("good") not in (True, False, None):
+            bad.append(f"indicator {k!r}: good must be true, false or null")
+        elif not all(isinstance(i.get(f), str) and i[f] for f in ("label", "group", "definition")):
+            bad.append(f"indicator {k!r}: label, group and definition must be non-empty text")
+        else:
+            seen.add(k)
+            # The page's indicators carry the definition as "def".
+            new.append({"key": k, "label": i["label"], "group": i["group"], "good": i["good"],
+                        "def": i["definition"], "units": [u for u in ALL_UNITS if u in i["units"]]})
+    ind = {i["key"]: i for i in new}
+
+    vals = p["values"]
+    for u, rows in vals.items():
+        if u not in ALL_UNITS:
+            bad.append(f"values: unknown unit {u!r}")
+            continue
+        for uid, kv in rows.items():
+            for k, v in kv.items():
+                if k not in ind or u not in ind[k]["units"]:
+                    bad.append(f"values {u} {uid}: {k!r} is not a research indicator at {u}")
+                else:
+                    try:
+                        kv[k] = _num(v)
+                    except ValueError:
+                        bad.append(f"values {u} {uid} {k}: {v!r} is not a finite number")
+                if len(bad) > 20:
+                    break
+    if bad:
+        sys.exit(f"{path}: refusing:\n  " + "\n  ".join(bad[:20]))
+
+    data["indicators"] = [i for i in data["indicators"] if not i["key"].startswith(RS)] + new
+    filled = {}
+    for u in ALL_UNITS:
+        cols = [i["key"] for i in new if u in i["units"]]
+        got = vals.get(u, {})
+        if u == "hex":
+            keep = [j for j, c in enumerate(data["hex"]["cols"]) if not c.startswith(RS)]
+            data["hex"]["cols"] = [data["hex"]["cols"][j] for j in keep] + cols
+            ids = set()
+            for n, r in enumerate(data["hex"]["rows"]):
+                ids.add(r[0])
+                kv = got.get(r[0], {})
+                data["hex"]["rows"][n] = [r[0]] + [r[j + 1] for j in keep] + [kv.get(k) for k in cols]
+        else:
+            ids = set()
+            for f in data[u]["features"]:
+                pr = f["properties"]
+                ids.add(pr["id"])
+                kv = got.get(pr["id"], {})
+                f["properties"] = {k: v for k, v in pr.items() if not k.startswith(RS)}
+                f["properties"].update({k: kv.get(k) for k in cols})
+        extra = sorted(set(got) - ids)
+        if extra:
+            bad.append(f"{u}: {len(extra)} ids in the payload are not on the page, e.g. {extra[:5]}")
+        for k in cols:
+            filled[(k, u)] = sum(1 for kv in got.values() if kv.get(k) is not None)
+            if not filled[(k, u)]:
+                bad.append(f"indicator {k} claims {u} but has no value there")
+
+    have = {i["key"]: set(i["units"]) for i in data["indicators"]}
+    f = p["findings"]
+    if not isinstance(f, dict) or not isinstance(f.get("findings"), list) or not f["findings"]:
+        bad.append("findings: expected an object with a non-empty findings list")
+    else:
+        for x in f["findings"]:
+            if x.get("verdict_class") not in ("stands", "partial", "null"):
+                bad.append(f"finding {x.get('id')}: verdict_class {x.get('verdict_class')!r}")
+            for t, rows in (x.get("tables") or {}).items():
+                for r in rows:
+                    for k in ("b", "se", "p", "n"):
+                        try:
+                            r[k] = _num(r.get(k))
+                        except ValueError:
+                            bad.append(f"finding {x.get('id')} table {t!r}: {k} = {r.get(k)!r}")
+            # The specification-curve summary (optional): numbers checked like the tables'.
+            rob = x.get("robustness")
+            if rob is not None and not isinstance(rob, list):
+                bad.append(f"finding {x.get('id')}: robustness must be a list")
+            for r in rob or []:
+                for k in ("n_specs", "median_b", "share_positive", "share_sig_positive",
+                          "share_sig_negative", "min_b", "max_b"):
+                    try:
+                        r[k] = _num(r.get(k))
+                    except ValueError:
+                        bad.append(f"finding {x.get('id')} robustness {r.get('outcome')!r}: {k} = {r.get(k)!r}")
+            if x.get("robustness_note") is not None and not isinstance(x["robustness_note"], str):
+                bad.append(f"finding {x.get('id')}: robustness_note must be text")
+            for v in x.get("views") or []:
+                need = {"single": 1, "compare": 2}.get(v.get("mode"))
+                ks = v.get("indicators") or []
+                if v.get("unit") not in ALL_UNITS or need is None or len(ks) != need:
+                    bad.append(f"finding {x.get('id')} view {v.get('label')!r}: unit {v.get('unit')!r}, "
+                               f"mode {v.get('mode')!r} with {len(ks)} indicators")
+                    continue
+                for k in ks:
+                    if v["unit"] not in have.get(k, ()):
+                        bad.append(f"finding {x.get('id')} view {v.get('label')!r}: {k} is not an indicator "
+                                   f"at {v['unit']}")
+    if bad:
+        sys.exit(f"{path}: refusing:\n  " + "\n  ".join(bad[:20]))
+    data["research"] = f
+    print(f"research: {len(new)} indicators, {sum(filled.values()):,} values, "
+          f"{len(f['findings'])} findings from {path}")
+
+
 def extract(html):
     found = PAYLOAD_RE.findall(html)
     if len(found) != 1:
@@ -398,6 +542,8 @@ def main():
     ap.add_argument("--check", action="store_true", help="check the round trip and write nothing")
     ap.add_argument("--precise", type=Path, metavar="ATLAS_DIR",
                     help="restore full precision at district, tehsil and province from atlas_*.csv")
+    ap.add_argument("--research", type=Path,
+                    help="research/viewer/research_payload.json: rs_ indicators, their values and the findings")
     ap.add_argument("--no-support", action="store_true",
                     help="leave the indicators' native support as embedded (atlas/native_support.tsv)")
     a = ap.parse_args()
@@ -430,6 +576,11 @@ def main():
     if a.precise:
         restore_precision(data, a.precise)
         raw, literal = serialise(data)
+    if a.research:
+        attach_research(data, a.research)
+        raw2, literal2 = serialise(data)
+        if raw2 != raw:  # the same payload again keeps the literal, as a template-only rebuild does
+            raw, literal = raw2, literal2
     if not a.no_support:
         attach_support(data)
         raw2, literal2 = serialise(data)

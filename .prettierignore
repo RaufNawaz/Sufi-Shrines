@@ -102,3 +102,8 @@ Claude outputs/
 # Vendored libraries, inlined into the GIS viewer only when their sha384 matches the template;
 # reformatting them would break that hash.
 pipeline/gis/viewer/vendor/
+
+# Shrines x welfare research (31 Oct 2026): written by pipeline/gis/research/*.py, so formatting must stay
+# byte-stable with the generators
+pipeline/gis/research/findings/
+pipeline/gis/research/viewer/

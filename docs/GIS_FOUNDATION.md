@@ -659,6 +659,31 @@ kept for any source the table does not cover.
 - the Stata and R code (neither is installed here);
 - WebKit.
 
+### Research findings (added 31 October 2026)
+
+A **Research findings** button beside "Test a conjecture" opens a drawer of the same shape (480 px on
+the right, full width on a phone, Esc or × closes it and returns focus; opening either drawer closes
+the other). It reads `D.research`, which `rebuild_from_embedded.py --research
+pipeline/gis/research/viewer/research_payload.json` merges into the page together with the payload's
+`rs_` indicators: their values become columns of the hexagon, tehsil and district tables (null where a
+unit has none), so they sit in the ordinary indicator menu under "Research: shrines and welfare" and in
+the conjecture drawer and the data download. The flag removes every `rs_` indicator, property and
+hexagon column before adding, so a re-run replaces and is byte-identical; it refuses a key without the
+`rs_` prefix or colliding with an atlas indicator, a value for an id the page lacks, a non-finite
+number, and a view whose indicators do not exist at the view's unit. Each finding is a card: title, a
+verdict badge (symbol and text, not colour alone), question, summary, reading, each table in a
+`<details>` with b, SE, p, N, SE type and note (b and SE to three significant figures, p to three
+decimals or "< 0.001") under a coefficient plot of b ± 1.96·SE with a zero line (one panel and axis per
+outcome, since a table can mix scales), then the specification-curve summary when the finding has one
+(`robustness`: specs, median b, share positive, share significant + and −, range of b; and
+`robustness_note`), then one **Show on
+map** button per view, which sets unit, mode and indicators as a view link does and calls `refresh()`
+(and closes the drawer at 820 px or narrower), and the finding's files. `tests/test_research_panel.cjs`
+(Chromium, file://, 31 Oct 2026; 40 checks): every finding shown, all 600 table numbers and every
+specification-curve row equal to the payload at the precision shown, every Show-on-map button lands on its unit, mode and indicators with
+the map drawn, no console errors, no sideways scroll at 390 px. The page is rebuilt from itself, so
+pass `--research` only when the payload has changed; a plain rebuild keeps the embedded findings.
+
 ## Welfare layers (added 16 October 2026)
 
 `pipeline/gis/welfare/`. Every source, its licence and its URL are in `sources.tsv`; every file's
