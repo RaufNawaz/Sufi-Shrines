@@ -24,8 +24,8 @@ resumed session (after a usage cut-off) picks up. Update the checklist as steps 
 | 4. Round-1 write-up: list of correlations | `docs/research/SHRINE_CORRELATIONS_ROUND1.md` | done (designs A–E listed there) |
 | 5. Hypotheses → designs, Stata do-files | `stata/{A,B_D,C}*.do` ran; results in `stata/results/`; `summarize_findings.py` → `findings/` | done (full re-run with geography, 31 Oct) |
 | 6. Robustness (sources, Conley, Oster, spec curve) | `stata/`, `spec_curve.py` → `robustness/` | done |
-| 7. Viewer "Research findings" panel | `build_viewer_research.py` → `viewer/research_payload.json`; viewer drawer + `--research` flag (subagent) | drawer built, 39 tests pass; adding spec-curve block + rebuild (subagent running) |
-| 8. Final write-up + HANDOVER §9 entry + commit | `docs/research/SHRINES_ECONOMETRICS_2026-10-31.md`, HANDOVER §9.461 | write-up done; commit after step 7 |
+| 7. Viewer "Research findings" panel | `build_viewer_research.py` → `viewer/research_payload.json`; viewer drawer + `--research` flag (subagent) | done (test_research_panel 40/40; view_link, conjecture pass) |
+| 8. Final write-up + HANDOVER §9 entry + commit | `docs/research/SHRINES_ECONOMETRICS_2026-10-31.md`, HANDOVER §9.461 (geography: §9.462) | done (commits c7500220..13e1a19f, branch research/shrines-econometrics, not pushed) |
 
 ## Notes for whoever resumes
 
