@@ -1,0 +1,142 @@
+check,ok,value
+every source is recorded in sources.tsv,True,
+every raw file matches its recorded sha256,True,
+160 districts read,True,160
+577 tehsils read,True,577
+Natural Earth rivers in window include the Indus and its five Punjab tributaries,True,"Aksu,Amu Darya,Atrek,Banas,Beas,Betwa,Bhima,Brahmani,Chambal,Chenab,Gandak,Ganges,Ghäghara,Godävari,Harirud,Helmand,Indravati,Indus,Jhelum,Krishna,Mahi,Mahäna Nadï,Maquan,Narmada,Naryn,Pamir,Panj,Parbati,Ravi,Sankh,Shiquan,Son,Sutlej,Syr Darya,Tapi,Tarim,Tel,Toxkan,Tungabhadra,Wainganga,Yamuna,Yarkant,Yurungkax,Zarafshon"
+HydroRIVERS reaches with discharge >= 100 m3/s in window,True,10390
+coastline segments in window,True,37
+district: lattice area within 5% of polygon area for every unit,True,worst 1.765%
+district: centroid_lat present for every unit,True,0 missing
+"district: centroid_lat within [23.5, 37.2]",True,"min 24.24, max 36.58"
+district: centroid_lon present for every unit,True,0 missing
+"district: centroid_lon within [60.8, 77.9]",True,"min 63.05, max 76.72"
+district: elev_mean_m present for every unit,True,0 missing
+"district: elev_mean_m within [-5, 6500]",True,"min 3.558, max 4769"
+district: elev_sd_m present for every unit,True,0 missing
+"district: elev_sd_m within [0, 2500]",True,"min 1.898, max 1211"
+district: share_elev_below_0 present for every unit,True,0 missing
+"district: share_elev_below_0 within [0, 1]",True,"min 0, max 0.06028"
+district: tri_mean_m present for every unit,True,0 missing
+"district: tri_mean_m within [0, 2500]",True,"min 3.012, max 1086"
+district: share_rugged_tri240 present for every unit,True,0 missing
+"district: share_rugged_tri240 within [0, 1]",True,"min 0, max 1"
+district: dist_river_ne_km present for every unit,True,0 missing
+"district: dist_river_ne_km within [0, 1000]",True,"min 4.119, max 455"
+district: dist_river_hr100_km present for every unit,True,0 missing
+"district: dist_river_hr100_km within [0, 1000]",True,"min 3.394, max 510.4"
+district: share_within_10km_river_ne present for every unit,True,0 missing
+"district: share_within_10km_river_ne within [0, 1]",True,"min 0, max 0.9732"
+district: share_within_10km_river_hr100 present for every unit,True,0 missing
+"district: share_within_10km_river_hr100 within [0, 1]",True,"min 0, max 0.9933"
+district: dist_coast_km present for every unit,True,0 missing
+"district: dist_coast_km within [0, 1600]",True,"min 4.597, max 1471"
+district: temp_mean_c present for every unit,True,0 missing
+"district: temp_mean_c within [-25, 32]",True,"min -6.142, max 27.51"
+district: precip_annual_mm present for every unit,True,0 missing
+"district: precip_annual_mm within [20, 2500]",True,"min 67.04, max 1217"
+district: gaez_wheat_rainfed_low present for every unit,True,0 missing
+"district: gaez_wheat_rainfed_low within [0, 10000]",True,"min 0, max 6611"
+district: gaez_wheat_rainfed_high present for every unit,True,0 missing
+"district: gaez_wheat_rainfed_high within [0, 10000]",True,"min 0, max 6284"
+district: gaez_wetrice_rainfed_low present for every unit,True,0 missing
+"district: gaez_wetrice_rainfed_low within [0, 10000]",True,"min 0, max 3784"
+district: gaez_wetrice_rainfed_high present for every unit,True,0 missing
+"district: gaez_wetrice_rainfed_high within [0, 10000]",True,"min 0, max 5045"
+tehsil: lattice area within 5% of polygon area for every unit,True,worst 3.376%
+tehsil: centroid_lat present for every unit,True,0 missing
+"tehsil: centroid_lat within [23.5, 37.2]",True,"min 23.98, max 36.6"
+tehsil: centroid_lon present for every unit,True,0 missing
+"tehsil: centroid_lon within [60.8, 77.9]",True,"min 61.78, max 76.87"
+tehsil: elev_mean_m present for every unit,True,0 missing
+"tehsil: elev_mean_m within [-5, 6500]",True,"min 0.8717, max 4997"
+tehsil: elev_sd_m present for every unit,True,0 missing
+"tehsil: elev_sd_m within [0, 2500]",True,"min 0.6531, max 1161"
+tehsil: share_elev_below_0 present for every unit,True,0 missing
+"tehsil: share_elev_below_0 within [0, 1]",True,"min 0, max 0.1137"
+tehsil: tri_mean_m present for every unit,True,0 missing
+"tehsil: tri_mean_m within [0, 2500]",True,"min 1.446, max 1219"
+tehsil: share_rugged_tri240 present for every unit,True,0 missing
+"tehsil: share_rugged_tri240 within [0, 1]",True,"min 0, max 1"
+tehsil: dist_river_ne_km present for every unit,True,0 missing
+"tehsil: dist_river_ne_km within [0, 1000]",True,"min 0.8157, max 559.1"
+tehsil: dist_river_hr100_km present for every unit,True,0 missing
+"tehsil: dist_river_hr100_km within [0, 1000]",True,"min 0.8281, max 651.1"
+tehsil: share_within_10km_river_ne present for every unit,True,0 missing
+"tehsil: share_within_10km_river_ne within [0, 1]",True,"min 0, max 1"
+tehsil: share_within_10km_river_hr100 present for every unit,True,0 missing
+"tehsil: share_within_10km_river_hr100 within [0, 1]",True,"min 0, max 1"
+tehsil: dist_coast_km present for every unit,True,0 missing
+"tehsil: dist_coast_km within [0, 1600]",True,"min 2.329, max 1474"
+tehsil: temp_mean_c present for every unit,True,0 missing
+"tehsil: temp_mean_c within [-25, 32]",True,"min -7.813, max 27.62"
+tehsil: precip_annual_mm present for every unit,True,0 missing
+"tehsil: precip_annual_mm within [20, 2500]",True,"min 48.22, max 1320"
+tehsil: gaez_wheat_rainfed_low present for every unit,True,0 missing
+"tehsil: gaez_wheat_rainfed_low within [0, 10000]",True,"min 0, max 7449"
+tehsil: gaez_wheat_rainfed_high present for every unit,True,0 missing
+"tehsil: gaez_wheat_rainfed_high within [0, 10000]",True,"min 0, max 7032"
+tehsil: gaez_wetrice_rainfed_low present for every unit,True,0 missing
+"tehsil: gaez_wetrice_rainfed_low within [0, 10000]",True,"min 0, max 3903"
+tehsil: gaez_wetrice_rainfed_high present for every unit,True,0 missing
+"tehsil: gaez_wetrice_rainfed_high within [0, 10000]",True,"min 0, max 5534"
+tehsils add back to districts: elev_mean_m (difference / cross-district SD),True,worst 0.0140 SD in PK534 (1287.68 vs 1305.11)
+tehsils add back to districts: tri_mean_m (difference / cross-district SD),True,worst 0.0076 SD in PK312 (886.84 vs 884.58)
+tehsils add back to districts: precip_annual_mm (difference / cross-district SD),True,worst 0.0121 SD in PK101 (824.17 vs 827.62)
+tehsils add back to districts: dist_coast_km (difference / cross-district SD),True,worst 0.0007 SD in PK714 (36.98 vs 37.28)
+tehsils add back to districts: dist_river_hr100_km (difference / cross-district SD),True,worst 0.0016 SD in PK721 (110.25 vs 110.42)
+Gilgit-Baltistan districts are higher than Sindh districts on average,True,"GB 3977 m, Sindh 57 m"
+Karachi districts lie within 40 km of the coast on average,True,"6 districts, max 37.3 km"
+Lahore district lies within 15 km of a Natural Earth river (the Ravi),True,13.1 km
+Tharparkar is drier than Islamabad,True,"Tharparkar 276 mm, Islamabad 1005 mm"
+national mean TRI within 10% of Nunn-Puga's published Pakistan value,True,"Nunn-Puga 194.9 m; ours 194.1 m all units, 132.1 m without AJK and GB"
+national share TRI > 240 m within 5 points of Nunn-Puga's rugged_pc,True,"Nunn-Puga 0.251; ours 0.250 all, 0.179 without AJK and GB"
+every hexagon has a row,True,"22982 rows, 3 valued at centroid"
+h3_r6: elev_mean_m present for every unit,True,0 missing
+"h3_r6: elev_mean_m within [-150, 6500]",True,"min -72.47, max 6476"
+h3_r6: elev_sd_m present for every unit,True,0 missing
+"h3_r6: elev_sd_m within [0, 2500]",True,"min 0, max 1278"
+h3_r6: share_elev_below_0 present for every unit,True,0 missing
+"h3_r6: share_elev_below_0 within [0, 1]",True,"min 0, max 1"
+h3_r6: dist_coast_km present for every unit,True,0 missing
+"h3_r6: dist_coast_km within [0, 1600]",True,"min 0.5503, max 1534"
+h3_r6: dist_river_ne_km present for every unit,True,0 missing
+"h3_r6: dist_river_ne_km within [0, 1000]",True,"min 0.8586, max 563"
+h3_r6: dist_river_hr100_km present for every unit,True,0 missing
+"h3_r6: dist_river_hr100_km within [0, 1000]",True,"min 0.7553, max 750.2"
+h3_r6: share_within_10km_river_ne present for every unit,True,0 missing
+"h3_r6: share_within_10km_river_ne within [0, 1]",True,"min 0, max 1"
+h3_r6: share_within_10km_river_hr100 present for every unit,True,0 missing
+"h3_r6: share_within_10km_river_hr100 within [0, 1]",True,"min 0, max 1"
+"h3_r6 (blank allowed where the source grid is water): tri_mean_m within [0, 2500]",True,"min 0, max 1678"
+"h3_r6 (blank allowed where the source grid is water): share_rugged_tri240 within [0, 1]",True,"min 0, max 1"
+"h3_r6 (blank allowed where the source grid is water): temp_mean_c within [-25, 32]",True,"min -16.08, max 27.91"
+"h3_r6 (blank allowed where the source grid is water): precip_annual_mm within [20, 2500]",True,"min 42, max 1429"
+"h3_r6 (blank allowed where the source grid is water): gaez_wheat_rainfed_low within [0, 10000]",True,"min 0, max 7778"
+"h3_r6 (blank allowed where the source grid is water): gaez_wheat_rainfed_high within [0, 10000]",True,"min 0, max 8522"
+"h3_r6 (blank allowed where the source grid is water): gaez_wetrice_rainfed_low within [0, 10000]",True,"min 0, max 5803"
+"h3_r6 (blank allowed where the source grid is water): gaez_wetrice_rainfed_high within [0, 10000]",True,"min 0, max 6840"
+h3_r6: tri_mean_m blank in at most 10 hexagons,True,0
+h3_r6: share_rugged_tri240 blank in at most 10 hexagons,True,0
+h3_r6: temp_mean_c blank in at most 10 hexagons,True,1
+h3_r6: precip_annual_mm blank in at most 10 hexagons,True,1
+h3_r6: gaez_wheat_rainfed_low blank in at most 10 hexagons,True,0
+h3_r6: gaez_wheat_rainfed_high blank in at most 10 hexagons,True,0
+h3_r6: gaez_wetrice_rainfed_low blank in at most 10 hexagons,True,0
+h3_r6: gaez_wetrice_rainfed_high blank in at most 10 hexagons,True,0
+places: every place with coordinates has a row (3689 of 4014),True,325 without coordinates omitted
+"places: elev_m present and within (-10, 8000)",True,"0 missing, min -6.958, max 5585"
+"places: dist_coast_km present and within (0, 1600)",True,"0 missing, min 0.01391, max 1467"
+"places: dist_river_ne_km present and within (0, 1000)",True,"0 missing, min 0.008076, max 564.2"
+"places: dist_river_hr100_km present and within (0, 1000)",True,"0 missing, min 0.003095, max 618.7"
+"places: temp_mean_c present and within (-25, 32)",True,"0 missing, min -9.896, max 27.86"
+"places: precip_annual_mm present and within (20, 2500)",True,"0 missing, min 51, max 1437"
+places: tri_m blank for at most 5 places,True,0
+places: elev_sd_5km_m blank for at most 5 places,True,1
+places: tri_mean_5km_m blank for at most 5 places,True,1
+places: gaez_wheat_rainfed_low blank for at most 5 places,True,0
+places: gaez_wheat_rainfed_high blank for at most 5 places,True,0
+places: gaez_wetrice_rainfed_low blank for at most 5 places,True,0
+places: gaez_wetrice_rainfed_high blank for at most 5 places,True,0
+every output column has a codebook entry naming its file,True,
+every codebook entry appears in the files it names,True,

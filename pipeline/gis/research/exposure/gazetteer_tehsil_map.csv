@@ -1,0 +1,143 @@
+row,colonial_district,tehsil_as_written,tehsil_code,tehsil_name,district_code,method,best_tehsil_score
+1,Gujranwala,Gujranwala,PK60901,Gujranwala,PK609,tehsil_name,1.0
+2,Gujranwala,Wazirabad,PK60904,Wazirabad,PK609,tehsil_name,1.0
+3,Gujranwala,Wazirabad,PK60904,Wazirabad,PK609,tehsil_name,1.0
+4,Jhang,Jhang,PK61202,Jhang,PK612,tehsil_name,1.0
+5,Jhang,Jhang,PK61202,Jhang,PK612,tehsil_name,1.0
+6,Jhang,Jhang,PK61202,Jhang,PK612,tehsil_name,1.0
+7,Jhang,Jhang,PK61202,Jhang,PK612,tehsil_name,1.0
+8,Jhang,Jhang,PK61202,Jhang,PK612,tehsil_name,1.0
+9,Jhang,Jhang,PK61202,Jhang,PK612,tehsil_name,1.0
+10,Jhang,Shorkot,PK61203,Shorkot,PK612,tehsil_name,1.0
+11,Jhang,Shorkot,PK61203,Shorkot,PK612,tehsil_name,1.0
+12,Jhang,Shorkot,PK61203,Shorkot,PK612,tehsil_name,1.0
+13,Attock,Attock,PK60101,Attock,PK601,tehsil_name,1.0
+14,Attock,Attock,PK60101,Attock,PK601,tehsil_name,1.0
+15,Attock,Attock,PK60101,Attock,PK601,tehsil_name,1.0
+16,Attock,Pindigheb,PK60106,Pindi Gheb,PK601,tehsil_name,1.0
+17,Rawalpindi,Rawalpindi,PK63006,Rawalpindi,PK630,tehsil_name,1.0
+18,Rawalpindi,Gujar Khan,PK63001,Gujar Khan,PK630,tehsil_name,1.0
+19,Rawalpindi,Gujar Khan,PK63001,Gujar Khan,PK630,tehsil_name,1.0
+20,Rawalpindi,Rawalpindi,PK63006,Rawalpindi,PK630,tehsil_name,1.0
+21,Rawalpindi,Kahuta,PK63002,Kahuta,PK630,tehsil_name,1.0
+22,Sialkot,Pasrur,PK63402,Pasrur,PK634,tehsil_name,1.0
+23,Sialkot,Sialkot,PK63404,Sialkot,PK634,tehsil_name,1.0
+24,Gujrat,Kharian,PK61002,Kharian,PK610,tehsil_name,1.0
+25,Gujrat,Gujrat,PK61001,Gujrat,PK610,tehsil_name,1.0
+26,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+27,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+28,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+29,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+30,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+31,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+32,Mianwali,Esa Khel,PK62101,Isakhel,PK621,tehsil_name,0.857
+33,Mianwali,Mianwali,PK62102,Mianwali,PK621,tehsil_name,1.0
+34,Mianwali,Mianwali,PK62102,Mianwali,PK621,tehsil_name,1.0
+35,Mianwali,Mianwali,PK62102,Mianwali,PK621,tehsil_name,1.0
+36,Mianwali,Mianwali,PK62102,Mianwali,PK621,tehsil_name,1.0
+37,Mianwali,Mianwali,PK62102,Mianwali,PK621,tehsil_name,1.0
+38,Mianwali,Mianwali,PK62102,Mianwali,PK621,tehsil_name,1.0
+39,Mianwali,Bhakkar,PK60401,Bhakkar,PK604,tehsil_name,1.0
+40,Mianwali,Layyah,,,PK618,colonial_district,0.545
+41,Montgomery,Montgomery,,,PK631,colonial_district,0.471
+42,Montgomery,Montgomery,,,PK631,colonial_district,0.471
+43,Montgomery,Montgomery,,,PK631,colonial_district,0.471
+44,Montgomery,Okara,PK62602,Okara,PK626,tehsil_name,1.0
+45,Montgomery,Okara,PK62602,Okara,PK626,tehsil_name,1.0
+46,Montgomery,Okara,PK62602,Okara,PK626,tehsil_name,1.0
+47,Montgomery,Dipalpur,PK62601,Depalpur,PK626,tehsil_name,0.875
+48,Montgomery,Pakpattan,PK62702,Pakpattan,PK627,tehsil_name,1.0
+49,Montgomery,Pakpattan,PK62702,Pakpattan,PK627,tehsil_name,1.0
+50,Montgomery,Pakpattan,PK62702,Pakpattan,PK627,tehsil_name,1.0
+51,Multan,Multan,,,PK622,colonial_district,0.75
+52,Multan,Multan,,,PK622,colonial_district,0.75
+53,Multan,Multan,,,PK622,colonial_district,0.75
+54,Multan,Shujabad,PK62204,Shujabad,PK622,tehsil_name,1.0
+55,Multan,Shujabad,PK62204,Shujabad,PK622,tehsil_name,1.0
+56,Multan,Lodhran,PK61903,Lodhran,PK619,tehsil_name,1.0
+57,Multan,Mailsi,PK63602,Mailsi,PK636,tehsil_name,1.0
+58,Multan,Kabirwala,PK61502,Kabirwala,PK615,tehsil_name,1.0
+59,Multan,Kabirwala,PK61502,Kabirwala,PK615,tehsil_name,1.0
+60,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+61,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+62,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+63,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+64,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+65,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+66,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+67,Muzaffargarh,Muzaffargarh,PK62304,Muzaffargarh,PK623,tehsil_name,1.0
+68,Muzaffargarh,Kot Addu,PK62303,Kot Addu,PK623,tehsil_name,1.0
+69,Muzaffargarh,Kot Addu,PK62303,Kot Addu,PK623,tehsil_name,1.0
+70,Muzaffargarh,Kot Addu,PK62303,Kot Addu,PK623,tehsil_name,1.0
+71,Muzaffargarh,Kot Addu,PK62303,Kot Addu,PK623,tehsil_name,1.0
+72,Muzaffargarh,Kot Addu,PK62303,Kot Addu,PK623,tehsil_name,1.0
+73,Muzaffargarh,Alipur,PK62301,Alipur,PK623,tehsil_name,1.0
+74,Bahawalpur,Minchinabad,PK60205,Minchinabad,PK602,tehsil_name,1.0
+75,Bahawalpur,Minchinabad,PK60205,Minchinabad,PK602,tehsil_name,1.0
+76,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+77,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+78,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+79,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+80,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+81,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+82,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+83,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+84,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+85,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+86,Bahawalpur,Khaipur,PK62801,Khanpur,PK628,tehsil_name,0.857
+87,Bahawalpur,Bahawalpur,PK60302,Bahawalpur,PK603,tehsil_name,1.0
+88,Bahawalpur,Bahawalpur,PK60302,Bahawalpur,PK603,tehsil_name,1.0
+89,Bahawalpur,Bahawalpur,PK60302,Bahawalpur,PK603,tehsil_name,1.0
+90,Bahawalpur,Bahawalpur,PK60302,Bahawalpur,PK603,tehsil_name,1.0
+91,Bahawalpur,Bahawalpur,PK60302,Bahawalpur,PK603,tehsil_name,1.0
+92,Bahawalpur,Bahawalpur,PK60302,Bahawalpur,PK603,tehsil_name,1.0
+93,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+94,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+95,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+96,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+97,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+98,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+99,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+100,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+101,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+102,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+103,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+104,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+105,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+106,Bahawalpur,Ahmadpur,,,PK603,colonial_district,0.8
+107,Bahawalpur,Khanpur,PK62801,Khanpur,PK628,tehsil_name,1.0
+108,Bahawalpur,Khanpur,PK62801,Khanpur,PK628,tehsil_name,1.0
+109,Bahawalpur,Khanpur,PK62801,Khanpur,PK628,tehsil_name,1.0
+110,Bahawalpur,Khanpur,PK62801,Khanpur,PK628,tehsil_name,1.0
+111,Bahawalpur,Khanpur,PK62801,Khanpur,PK628,tehsil_name,1.0
+112,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+113,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+114,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+115,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+116,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+117,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+118,Bahawalpur,Sadiqabad,PK62804,Sadiqabad,PK628,tehsil_name,1.0
+119,Bahawalpur,Rahim Yar Khan,PK62803,Rahim Yar Khan,PK628,tehsil_name,1.0
+120,Bahawalpur,Allahbad,,,PK628,colonial_district,0.588
+121,Bahawalpur,Allahbad,,,PK628,colonial_district,0.588
+122,Bahawalpur,Allahbad,,,PK628,colonial_district,0.588
+123,Bahawalpur,Allahbad,,,PK628,colonial_district,0.588
+124,Bahawalpur,Allahbad,,,PK628,colonial_district,0.588
+125,Shahpur,Bhera,PK63207,Bhera,PK632,tehsil_name,1.0
+126,Shahpur,Bhera,PK63207,Bhera,PK632,tehsil_name,1.0
+127,Shahpur,Bhera,PK63207,Bhera,PK632,tehsil_name,1.0
+128,Shahpur,,,,PK632,colonial_district,0.6
+129,Shahpur,Sahiwal,PK63203,Sahiwal,PK632,tehsil_name,1.0
+130,Shahpur,Bhalwal,PK63201,Bhalwal,PK632,tehsil_name,1.0
+131,Shahpur,Sargodha,PK63204,Sargodha,PK632,tehsil_name,1.0
+132,Shahpur,Sahiwal,PK63203,Sahiwal,PK632,tehsil_name,1.0
+133,Shahpur,Sahiwal,PK63203,Sahiwal,PK632,tehsil_name,1.0
+134,Shahpur,Sahiwal,PK63203,Sahiwal,PK632,tehsil_name,1.0
+135,Shahpur,Bhera,PK63207,Bhera,PK632,tehsil_name,1.0
+136,Shahpur,Khushab,PK61601,Khushab,PK616,tehsil_name,1.0
+137,Jhelum,Chakwal,PK60501,Chakwal,PK605,tehsil_name,1.0
+138,Jhelum,Chakwal,PK60501,Chakwal,PK605,tehsil_name,1.0
+139,Jhelum,Pind Dadan Khan,PK61303,Pind Dadan Khan,PK613,tehsil_name,1.0
+140,Jhelum,Tallagang,PK60504,Tala Gang,PK605,tehsil_name,0.941
+141,Jhelum,Jhelum,PK61302,Jhelum,PK613,tehsil_name,1.0
+142,Jhelum,Jhelum,PK61302,Jhelum,PK613,tehsil_name,1.0

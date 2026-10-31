@@ -1,0 +1,53 @@
+district_code,district_name,province,auqaf_rows_with_district,of_which_matched_to_place,of_which_matched_in_final,by_stated,by_matched_place,by_locality
+PK401,Islamabad,Islamabad,1,1,0,0,1,0
+PK601,Attock,Punjab,2,0,0,0,0,2
+PK603,Bahawalpur,Punjab,7,5,5,0,5,2
+PK605,Chakwal,Punjab,3,2,1,0,2,1
+PK606,Chiniot,Punjab,1,1,1,0,1,0
+PK607,Dera Ghazi Khan,Punjab,2,2,2,0,2,0
+PK608,Faisalabad,Punjab,4,2,1,0,2,2
+PK609,Gujranwala,Punjab,1,1,1,0,1,0
+PK610,Gujrat,Punjab,4,3,3,0,3,1
+PK612,Jhang,Punjab,6,5,4,0,5,1
+PK613,Jhelum,Punjab,5,5,2,0,5,0
+PK614,Kasur,Punjab,5,3,2,0,3,2
+PK615,Khanewal,Punjab,5,2,1,1,2,2
+PK617,Lahore,Punjab,31,29,22,0,29,2
+PK618,Leiah,Punjab,3,2,2,0,2,1
+PK619,Lodhran,Punjab,3,1,1,0,1,2
+PK620,Mandi Bahauddin,Punjab,1,1,0,0,1,0
+PK621,Mianwali,Punjab,2,0,0,0,0,2
+PK622,Multan,Punjab,12,10,10,0,10,2
+PK623,Muzaffargarh,Punjab,4,2,1,0,2,2
+PK624,Nankana Sahib,Punjab,1,1,1,0,1,0
+PK625,Narowal,Punjab,2,1,1,0,1,1
+PK626,Okara,Punjab,3,3,2,0,3,0
+PK627,Pakpattan,Punjab,1,1,1,0,1,0
+PK628,Rahim Yar Khan,Punjab,4,2,2,0,2,2
+PK629,Rajanpur,Punjab,1,1,1,0,1,0
+PK630,Rawalpindi,Punjab,7,1,1,0,1,6
+PK631,Sahiwal,Punjab,3,1,0,0,1,2
+PK632,Sargodha,Punjab,4,1,0,0,1,3
+PK633,Sheikhupura,Punjab,3,2,2,0,2,1
+PK634,Sialkot,Punjab,5,3,2,0,3,2
+PK635,Toba Tek Singh,Punjab,3,0,0,0,0,3
+PK636,Vehari,Punjab,3,3,3,0,3,0
+PK701,Badin,Sindh,2,1,1,2,0,0
+PK703,Dadu,Sindh,1,0,0,1,0,0
+PK706,Hyderabad,Sindh,14,2,2,0,2,12
+PK707,Jacobabad,Sindh,2,0,0,0,0,2
+PK708,Jamshoro,Sindh,2,1,1,0,1,1
+PK710,Kashmore,Sindh,1,0,0,0,0,1
+PK711,Khairpur,Sindh,2,1,1,2,0,0
+PK712,Korangi Karachi,Sindh,2,0,0,0,0,2
+PK713,Larkana,Sindh,5,1,0,0,1,4
+PK715,Matiari,Sindh,2,2,1,0,2,0
+PK716,Mirpur Khas,Sindh,2,0,0,2,0,0
+PK719,Shaheed Benazir Abad,Sindh,1,1,1,1,0,0
+PK720,Shikarpur,Sindh,2,0,0,0,0,2
+PK721,South Karachi,Sindh,9,9,2,0,9,0
+PK722,Sujawal,Sindh,2,0,0,0,0,2
+PK723,Sukkur,Sindh,4,2,1,0,2,2
+PK725,Tando Muhammad Khan,Sindh,4,2,0,4,0,0
+PK727,Thatta,Sindh,4,0,0,0,0,4
+PK729,West Karachi,Sindh,2,2,1,0,2,0

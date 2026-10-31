@@ -1,0 +1,122 @@
+file,column,description
+panel,year,election year
+panel,assembly,"NA = National Assembly, PA = Provincial Assembly"
+panel,district_group,"panel unit: atlas district_code, or '+'-joined codes where seats crossed district lines or a parent district later split (union-find within election x assembly)"
+panel,unit_type,"district (one atlas district) | district_group (several, merged) | fr_seat (a Frontier Regions seat, kept apart; its strips now lie inside the listed districts)"
+panel,n_districts,number of current districts in the unit
+panel,district_names,atlas names of the unit's districts
+panel,province_code,atlas province code
+panel,group_uncertain,1 if any seat in the unit was mapped with an uncertain method (see crosswalk)
+panel,n_seats,general-seat constituencies in the unit with a result in the source
+panel,n_seats_with_votes,of which with candidate vote counts
+panel,n_candidates,candidate rows
+panel,registered_voters,sum of seat electorates (source)
+panel,votes_cast,valid + rejected (2024: Form-47 votes polled)
+panel,valid_votes,sum of candidate votes
+panel,rejected_votes,rejected / disqualified ballots
+panel,turnout,votes_cast / registered_voters over seats having both and turnout <= 1
+panel,turnout_seats,seats entering turnout
+panel,vs_ppp,vote share of party group 'ppp' (exclusive groups; sum to 1)
+panel,vs_pda,vote share of party group 'pda' (exclusive groups; sum to 1)
+panel,vs_pmln,vote share of party group 'pmln' (exclusive groups; sum to 1)
+panel,vs_iji,vote share of party group 'iji' (exclusive groups; sum to 1)
+panel,vs_pmlq,vote share of party group 'pmlq' (exclusive groups; sum to 1)
+panel,vs_pmlf,vote share of party group 'pmlf' (exclusive groups; sum to 1)
+panel,vs_pml_other,vote share of party group 'pml_other' (exclusive groups; sum to 1)
+panel,vs_pti,vote share of party group 'pti' (exclusive groups; sum to 1)
+panel,vs_mqm,vote share of party group 'mqm' (exclusive groups; sum to 1)
+panel,vs_anp,vote share of party group 'anp' (exclusive groups; sum to 1)
+panel,vs_ji,vote share of party group 'ji' (exclusive groups; sum to 1)
+panel,vs_deobandi,vote share of party group 'deobandi' (exclusive groups; sum to 1)
+panel,vs_barelvi,vote share of party group 'barelvi' (exclusive groups; sum to 1)
+panel,vs_mma,vote share of party group 'mma' (exclusive groups; sum to 1)
+panel,vs_other_religious,vote share of party group 'other_religious' (exclusive groups; sum to 1)
+panel,vs_pna,vote share of party group 'pna' (exclusive groups; sum to 1)
+panel,vs_independent,vote share of party group 'independent' (exclusive groups; sum to 1)
+panel,vs_other,vote share of party group 'other' (exclusive groups; sum to 1)
+panel,vs_ppp_family,"vote share, ppp + pda"
+panel,vs_pmln_family,"vote share, pmln + iji"
+panel,vs_pml_all,"vote share, pmln + iji + pmlq + pmlf + pml_other"
+panel,vs_religious_total,"vote share, ji + deobandi + barelvi + mma + other_religious"
+panel,vs_barelvi_parties,"= vs_barelvi: TLP, TLI, JUP factions, MJUP, Sunni Tehreek, Sunni Ittehad Council, Nizam-e-Mustafa"
+panel,vs_deobandi_parties,"= vs_deobandi: JUI factions, JUI-S-led MDM, Rah-e-Haq"
+panel,vs_independent_incl_pti_backed,independents including 2024 PTI-backed independents
+panel,enp_votes,Laakso-Taagepera effective number of parties on unit vote totals by raw party label; each independent counted as its own party
+panel,enp_seat_mean,mean of seat-level ENP
+panel,margin_mean,mean of (winner - runner-up) / valid votes
+panel,margin_seats,seats entering margin_mean
+panel,n_seats_winner_known,seats with a winner
+panel,seats_ppp,seats won by group 'ppp'
+panel,seats_pda,seats won by group 'pda'
+panel,seats_pmln,seats won by group 'pmln'
+panel,seats_iji,seats won by group 'iji'
+panel,seats_pmlq,seats won by group 'pmlq'
+panel,seats_pmlf,seats won by group 'pmlf'
+panel,seats_pml_other,seats won by group 'pml_other'
+panel,seats_pti,seats won by group 'pti'
+panel,seats_mqm,seats won by group 'mqm'
+panel,seats_anp,seats won by group 'anp'
+panel,seats_ji,seats won by group 'ji'
+panel,seats_deobandi,seats won by group 'deobandi'
+panel,seats_barelvi,seats won by group 'barelvi'
+panel,seats_mma,seats won by group 'mma'
+panel,seats_other_religious,seats won by group 'other_religious'
+panel,seats_pna,seats won by group 'pna'
+panel,seats_independent,seats won by group 'independent'
+panel,seats_other,seats won by group 'other'
+panel,seats_ppp_family,seats won by group 'ppp_family'
+panel,seats_pmln_family,seats won by group 'pmln_family'
+panel,seats_pml_all,seats won by group 'pml_all'
+panel,seats_religious_total,seats won by group 'religious_total'
+panel,seatshare_ppp,seats_ppp / n_seats_winner_known
+panel,seatshare_pda,seats_pda / n_seats_winner_known
+panel,seatshare_pmln,seats_pmln / n_seats_winner_known
+panel,seatshare_iji,seats_iji / n_seats_winner_known
+panel,seatshare_pmlq,seats_pmlq / n_seats_winner_known
+panel,seatshare_pmlf,seats_pmlf / n_seats_winner_known
+panel,seatshare_pml_other,seats_pml_other / n_seats_winner_known
+panel,seatshare_pti,seats_pti / n_seats_winner_known
+panel,seatshare_mqm,seats_mqm / n_seats_winner_known
+panel,seatshare_anp,seats_anp / n_seats_winner_known
+panel,seatshare_ji,seats_ji / n_seats_winner_known
+panel,seatshare_deobandi,seats_deobandi / n_seats_winner_known
+panel,seatshare_barelvi,seats_barelvi / n_seats_winner_known
+panel,seatshare_mma,seats_mma / n_seats_winner_known
+panel,seatshare_other_religious,seats_other_religious / n_seats_winner_known
+panel,seatshare_pna,seats_pna / n_seats_winner_known
+panel,seatshare_independent,seats_independent / n_seats_winner_known
+panel,seatshare_other,seats_other / n_seats_winner_known
+panel,seatshare_ppp_family,seats_ppp_family / n_seats_winner_known
+panel,seatshare_pmln_family,seats_pmln_family / n_seats_winner_known
+panel,seatshare_pml_all,seats_pml_all / n_seats_winner_known
+panel,seatshare_religious_total,seats_religious_total / n_seats_winner_known
+panel,n_seats_winner_named,seats whose winner has a name in the source
+panel,seats_title_strict,winners with Pir/Makhdoom/Sahibzada/Diwan/Sajjada/Gaddi Nashin in name
+panel,seats_title_broad,"winners with any title token (strict + Pirzada, Gilani/Jilani, Qureshi, Shah, Syed, Bukhari, Khawaja)"
+panel,seatshare_title_strict,seats_title_strict / n_seats_winner_named
+panel,seatshare_title_broad,seats_title_broad / n_seats_winner_named
+panel,candshare_title_strict,share of named candidates with a strict title
+panel,candshare_title_broad,share of named candidates with any title token
+candidates,party_raw,party label as in the source
+candidates,party_group,see party_map.tsv
+candidates,party_rule,how party_group was assigned
+candidates,pti_backed,2024 only: 1 if Gallup labels this candidate IND (PTI)
+candidates,votes,candidate votes; empty if the source gives none (unopposed / withdrawn / missing)
+candidates,vote_share,votes / seat sum of candidate votes
+candidates,rank,within seat
+candidates,won,"source outcome flag where present, else top votes; lone candidate without votes = unopposed"
+candidates,title_strict,"any of tok_pir, tok_makhdoom, tok_sahibzada, tok_diwan, tok_sajjada, tok_gaddi_nashin"
+candidates,title_broad,any tok_*
+candidates,tok_pir,"name contains (whole word, case-insensitive): pir, peer"
+candidates,tok_pirzada,"name contains (whole word, case-insensitive): pirzada, peerzada, pirzado"
+candidates,tok_makhdoom,"name contains (whole word, case-insensitive): makhdoom, makhdum, makhdom, makhdoomzada, makhdumzada"
+candidates,tok_sahibzada,"name contains (whole word, case-insensitive): sahibzada, sahibzadi, sahibzadah, sahabzada, sahebzada, sahibzado"
+candidates,tok_diwan,"name contains (whole word, case-insensitive): diwan, dewan, deewan"
+candidates,tok_sajjada,"name contains (whole word, case-insensitive): sajjada, sajjadah, sajjada nashin, sajjada nasheen"
+candidates,tok_gaddi_nashin,"name contains (whole word, case-insensitive): gaddi nashin, gadi nashin, gaddi nasheen, gaddinashin"
+candidates,tok_gilani,"name contains (whole word, case-insensitive): gilani, gillani, geelani, jilani, jillani, jeelani, jellani"
+candidates,tok_qureshi,"name contains (whole word, case-insensitive): qureshi, qureshy, quraishi, qurashi, qureishi, kureshi, qureshe"
+candidates,tok_shah,"name contains (whole word, case-insensitive): shah"
+candidates,tok_syed,"name contains (whole word, case-insensitive): syed, sayed, sayyed, sayyid, syeda, sayeda, sayyida, seyyed, syyed"
+candidates,tok_bukhari,"name contains (whole word, case-insensitive): bukhari, bokhari"
+candidates,tok_khawaja,"name contains (whole word, case-insensitive): khawaja, khwaja, khuwaja, khawja, khowaja, khwajah"

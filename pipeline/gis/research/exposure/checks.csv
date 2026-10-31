@@ -1,0 +1,7 @@
+check,pass,detail
+every pinned place falls in a tehsil,True,7 outside
+db district equals point-in-polygon district,True,25 disagree of 3689
+gazetteer rows mapped to a district,True,0 unmapped of 142
+district: n_main sums to the places assigned,True,923
+tehsil: n_main sums to the places assigned,True,923
+archive pinned sites in scope ~169,True,166

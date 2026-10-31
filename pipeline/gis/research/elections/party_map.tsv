@@ -1,0 +1,428 @@
+party_raw	party_group	party_rule	years	candidates	votes	sect_or_type	note
+Pakistan Muslim League (Nawaz)	pmln	exact	1993,1997,2002,2008,2013,2018	2475	85352787.0		
+Pakistan Peoples Party Parliamentarians	ppp	exact	1993,1997,2002,2008,2013,2018	2731	66095211.0		
+Pakistan Tehreek-e-Insaf	pti	exact	1993,1997,2002,2013,2018	1704	46652492.0		
+Independents	independent	exact	1993,1997,2002,2008,2013,2018	20727	44033378.0		
+PPP	ppp	exact	1970,1977,1988,2024	740	32066645.0		
+Pakistan Muslim League (Qaid-e-Azam)	pmlq	regex	2002,2008,2013,2018	1049	26619505.0		
+Independent	pti	PTI-backed independent (Gallup IND (PTI) match)	2024	240	18018110.0		
+PML-N	pmln	exact	2024	207	14123783.0		
+IJI	iji	exact	1988,1990,2024	325	13815328.0		PML-led alliance incl. JI, 1988 and 1990
+Muttahidda Majlis-e-Amal Pakistan	mma	exact	2002,2008,2013,2018	1031	9216284.0	alliance (JUI-F, JI, JUP, MJAH, ITP; 2002 and 2018)	
+PDA	pda	exact	1990	179	7737394.0		PPP-led alliance, 1990
+Independent	independent	exact	2024	2998	7086861.0		
+Muttahida Qaumi Movement Pakistan	mqm	exact	2008,2013,2018	721	6665961.0		
+PNA	pna	exact	1977	166	6154921.0		nine-party opposition alliance incl. JI, JUI, JUP, PML, TI; 1977 only
+Muttahida Qaumi Movement	mqm	exact	2002,2008,2013	391	5963138.0		
+Awami National Party	anp	exact	1993,1997,2002,2008,2013,2018	598	5180759.0		
+Tehreek-e-Labbaik Pakistan	barelvi	exact	2018	554	4626598.0	barelvi	
+IND	independent	exact	1970,1977,1990	1225	4395945.0		
+MQM	mqm	exact	1988,2024	729	3958057.0		
+Pakistan Muslim League (Functional)	pmlf	exact	1993,1997,2002,2008,2013,2018	192	3889681.0		
+Jamiat Ulema-e Islam (Fazl)	deobandi	exact	1997,2008,2013	548	3796033.0	deobandi	
+JUI-F	deobandi	exact	1988,1990,2024	208	3252462.0	deobandi	
+TLP	barelvi	exact	2024	223	2917022.0	barelvi	
+Grand Democratic Alliance	pmlf	exact	2018	116	2753407.0		led by PML-F
+Jamaat-e-Islami	ji	exact	1997,2013,2018	526	1980225.0	jamaat-e-islami	
+PML-Coun	pml_other	regex: Muslim League variant	1970	69	1702371.0		
+PML-Q	pml_other	PML-Q before 2002 = Qayyum/other faction	1970,1977,1988	106	1429312.0		
+ANP	anp	exact	1988,1990,2024	107	1402322.0		
+National Alliance	other	default	2002	71	1395398.0		
+Pakistan Muslim League (Haqiqi)	pml_other	regex: Muslim League variant	1993,1997,2002,2013	88	1385641.0		
+JIP	ji	exact	2024	233	1363682.0	jamaat-e-islami	
+MJUP	barelvi	exact	1970	50	1322525.0	barelvi	Markazi Jamiat Ulema-e-Pakistan, 1970
+GDA	pmlf	exact	2024	31	1273596.0		Grand Democratic Alliance, led by Pir Pagaro's PML-F
+HPG	mqm	exact	1990	24	1172525.0		
+JUI-W.P	deobandi	exact	1970	90	1134346.0	deobandi	JUI (West Pakistan), 1970
+Jamiat Ulama-e-Islam (Sami)	deobandi	exact	1993,1997,2008,2013,2018	335	1003634.0	deobandi	
+MQM-P	mqm	exact	2024	26	979049.0		
+JI	ji	exact	1970	80	945324.0	jamaat-e-islami	
+Paktunkhwa Milli Awami Party	other	default	1993,1997,2002,2013,2018	170	865960.0		
+PAI	other	default	1988	88	859713.0		
+Qaumi Watan Party	other	default	2002,2008,2013,2018	227	857978.0		
+Haq Parast Group	mqm	exact	1993,1997	84	770580.0		
+Balochistan Awami Party	other	default	2018	66	766261.0		
+National Peoples Party	other	default	1993,1997,2008,2013	34	702284.0		
+Balochistan National Party	other	default	1997,2002,2008,2013,2018	109	674758.0		
+Pakistan Islamic Front	ji	exact	1993	102	650278.0	jamaat-e-islami	Jamaat-e-Islami's 1993 electoral front
+IPP	other	default	2024	28	649609.0		
+PML-Conv	pml_other	regex: Muslim League variant	1970	30	590312.0		
+Pakistan Peoples Party (Shaheed Bhutto)	other	default	1997,2002,2008,2013,2018	260	563502.0		
+Islami Jamhoori Mahaz	other_religious	exact	1993	51	480099.0	see note	religious front; sect not established here, left in other_religious
+NAP-W	anp	exact	1970	25	446513.0		National Awami Party (Wali), 1970; ANP's predecessor
+Pakistan Muslim League-J (Chataha Group)	pml_other	regex: Muslim League variant	1997	19	445020.0		
+Allah-o-Akbar Tehreek	other_religious	exact	2018	248	439843.0	see note	Ahl-e-Hadith (MML), 2018
+Sindh United Party	other	default	2008,2013,2018	89	424893.0		
+National Party	other	default	2008,2013,2018	118	401577.0		
+PDP	other	default	1970,1988,1990	38	386507.0		
+Pakistan Muslim League (Zia-ul-Haq Shaheed)	pml_other	regex: Muslim League variant	2002,2008,2013,2018	27	355847.0		
+PML-Q	pmlq	regex	2024	14	334154.0		
+Balochistan National Party (Awami)	other	default	2008,2013,2018	74	307251.0		
+Pak Sarzameen Party	other	default	2018	159	292102.0		
+Jamhoori Wattan Party	other	default	1993,1997,2002,2008,2013,2018	65	279891.0		
+PAT	other_religious	exact	1990,2024	97	248597.0	see note	Pakistan Awami Tehreek (Minhaj-ul-Quran); not counted as barelvi_parties
+Mohajir Qaumi Movement (Haqiqi)	other	default	1997,2002,2013,2018	107	244710.0		
+PNP	other	default	1988,1990,2024	42	241656.0		
+Awami Muslim League Pakistan	pml_other	regex: Muslim League variant	1970,2008,2013,2018	78	240210.0		
+Jamiat Ulama-e-Islam Nazryati Pakistan	deobandi	exact	2013,2018	104	231246.0	deobandi	
+Pakistan Democratic Party	other	default	1997,2002,2008	18	220939.0		
+JUP	barelvi	exact	1990	16	218785.0	barelvi	
+PMML	other_religious	exact	2024	152	211196.0	see note	Pakistan Markazi Muslim League, Ahl-e-Hadith, 2024; not a PML faction
+Sunni Tehreek	barelvi	exact	1997,2002,2008,2013,2018	295	209869.0	barelvi	
+Pakistan Awami Raj	other	default	2018	45	209483.0		
+Pakistan Awami Tehreek	other_religious	exact	2002	67	202845.0	see note	Minhaj-ul-Quran; not counted as barelvi_parties
+Tehreek-e-Labbaik Islam	barelvi	exact	2018	76	200678.0	barelvi	
+All Pakistan Muslim League	pml_other	regex: Muslim League variant	2013,2018	411	196533.0		
+Balochistan National Movement	other	default	1997,2002,2018	26	195055.0		
+Pakistan National Muslim League	pml_other	regex: Muslim League variant	2013,2018	25	194809.0		
+Bahawalpur National Awami Party	other	default	2013	9	173539.0		
+JWP	other	default	1990,2024	13	165682.0		
+Jamiat Ulema-e-Pakistan (Noorani)	barelvi	exact	2013,2018	163	165402.0	barelvi	
+BNP	other	default	2024	13	163672.0		
+Tehreek-e-Tahaffuze Pakistan	other	default	2013	172	157517.0		
+Majlis-e-Wahdat-e-Muslimeen Pakistan	other_religious	exact	2013,2018	108	155117.0	see note	Shia
+Pakistan Rah-e-Haq Party	deobandi	exact	2008,2013,2018	87	138352.0	deobandi	Deobandi (ASWJ-linked)
+PKMAP	other	default	2024	15	138203.0		
+Awami Jamhuri Ittehad Pakistan	other	default	2013	9	134672.0		
+PRP	deobandi	exact	2024	41	122700.0	deobandi	aiwan 2024 label; same candidates Gallup labels PRHP (Rah-e-Haq)
+PML-Z	pml_other	regex: Muslim League variant	2024	7	110175.0		
+PPIS	other	default	1988	7	105061.0		
+PNAP	other	default	2024	12	103179.0		
+PTI-P	other	default	2024	17	96815.0		
+NPP (K)	other	default	1988	11	95074.0		
+BAP	other	default	2024	9	91243.0		
+JUP (Noorani)	barelvi	exact	1990	27	85492.0	barelvi	
+Sunni Ittehad Council	barelvi	exact	2013,2018	59	82854.0	barelvi	
+Pakistan Human Party	other	default	2018	13	71768.0		
+BNA	other	default	1988	6	71058.0		
+Tehreek-e-Suba Hazara	other	default	2013,2018	28	69277.0		
+NP	other	default	2024	15	69174.0		
+MWM	other_religious	exact	2024	9	68075.0	see note	Shia
+Hazara Democratic Party	other	default	2008,2013,2018	17	66416.0		
+Awami Workers Party	other	default	2013,2018	58	65826.0		
+National Democratic Alliance	other	default	1993	8	64713.0		
+Pakistan Awami Party	other	default	1997,2002,2008	19	60208.0		
+PML-(MQ)	pml_other	regex: Muslim League variant	1988	1	55052.0		
+PKM-AP	other	default	1990	4	54398.0		
+Paktunkhwa Qaumi Party	other	default	1993,1997	3	54335.0		
+SNF	other	default	1990	7	51990.0		
+BNM	other	default	1990	7	51297.0		
+Muslim Ittehad Pakistan	other	default	1997	3	49601.0		
+Tehrik-e-Istaqlal	other	default	1993,1997,2002,2008	12	49558.0		
+PPNAP	other	default	1977	3	48145.0		
+SIC	barelvi	exact	2024	2	47678.0	barelvi	
+Balochistan National Movement (Dr. Abdul Hayee Group)	other	default	1993	5	47648.0		
+Balochistan National Movement (Mengal)	other	default	1993	6	45228.0		
+PMAI	other	default	1988	7	45139.0		
+NAP-B	other	default	1970	5	45063.0		
+Jamote Quami Movement	other	default	1997,2002,2013,2018	15	42908.0		
+Pakistan Shia Political Party	other_religious	exact	2002	1	42855.0	see note	Shia
+TNFJ	other_religious	exact	1988	15	42216.0	see note	Shia
+Mutahidda Qabil Party	other	default	2013,2018	8	39355.0		
+Peoples Muslim League Pakistan	pml_other	regex: Muslim League variant	2013	2	39079.0		
+Shaheed Bhutto Committee	other	default	1993	6	38039.0		
+Pakistan Muslim League (Qaid-e-Azam)	pml_other	PML-Q before 2002 = Qayyum/other faction	1993,1997	4	37977.0		
+Pakistan Muslim Alliance	other	default	2002,2008,2013,2018	36	37576.0		
+QWP	other	default	2024	4	36243.0		
+NDM	other	default	2024	6	36053.0		
+JUI-NI	deobandi	exact	1970	5	35990.0	deobandi	
+MJAHP	other_religious	exact	1970	2	35876.0	see note	Markazi Jamiat Ahl-e-Hadith
+Tabdeeli Pasand Party (Pakistan)	other	default	2018	20	34358.0		
+Sindh Taraqi Passand Party	other	default	2013	39	34190.0		
+JUI - D	deobandi	exact	1988	5	33695.0	deobandi	
+Pakistan Kissan Ittehad (Ch. Anwar)	other	default	2018	23	33692.0		
+Pakistan National Party	other	default	1993,1997	5	32973.0		
+SNA-HJ	other	default	1990	1	31125.0		
+SKMP PMM	other	default	1970	1	28680.0		
+MOTP	other	default	2024	9	25308.0		
+PNL	other	default	1970	2	24382.0		
+PDA`	pda	exact	1990	1	23319.0		
+United National Alliance	other	default	1997	7	22919.0		
+Pakistan Tehreek-e-lnsaf (Nazriati)	other	default	2018	34	21623.0		
+HDT	other	default	2024	2	21508.0		
+PML Q	pml_other	PML-Q before 2002 = Qayyum/other faction	1977	3	19849.0		
+PK-MAP	other	default	1990	3	19237.0		
+Pakistan Saraiki Party	other	default	1993,2002,2013,2018	26	18919.0		
+PML	pml_other	regex: Muslim League variant	1970	3	17223.0		
+PML-Council	pml_other	regex: Muslim League variant	1970	1	17064.0		
+BNP-A	other	default	2024	8	17008.0		
+PPI-SAG	other	default	1990	1	16916.0		
+Nizam-e-Mustafa Party	barelvi	exact	2002	11	16882.0	barelvi	
+NDP	other	default	1988,1990	5	16280.0		
+Haqiqi Group	other	default	1993	14	15735.0		
+Pakistan Justice and Democratic Party	other	default	2018	35	15475.0		
+JUP(F)	barelvi	exact	1990	5	15447.0	barelvi	
+Balochistan National Democratic Party	other	default	2002	6	15291.0		
+National Awami Party	other	default	2013	1	14901.0		
+Tehreek Jawanan Pakistan	other	default	2018	27	14606.0		
+Awami Tehreek (Paeejo Group)	other	default	1990	4	14307.0		
+Pakistan Kissan Ittehad	other	default	2013	12	13411.0		
+SKQM	other	default	2024	12	13397.0		
+Pakistan Falah Party	other	default	2013,2018	65	13247.0		
+QIP	other	default	1990	3	12931.0		
+ju	other	default	1990	1	11755.0		unidentified; not reclassified
+JUI	deobandi	exact	1988,1990	4	11293.0	deobandi	
+JUI-D	deobandi	exact	1988	3	11269.0	deobandi	
+Awami League	other	default	1970	5	11259.0		
+JGMD	other	default	1970	1	11151.0		
+MQM-H	other	default	2024	5	10810.0		
+HDP	other	default	2024	2	10659.0		
+SUF	other	default	1970	1	10592.0		
+JUI-N	deobandi	exact	2024	11	10498.0	deobandi	
+SKMPP MM	other	default	1970	5	10131.0		
+PTA	other	default	1990	3	9583.0		
+Awami Qiadat Party	other	default	1997,2002	13	9495.0		
+Pakistan Peoples Party (Z. A. Bhutto)	other	default	1997	8	9459.0		
+KIAP	other	default	2024	2	9266.0		
+AML	pml_other	regex: Muslim League variant	2024	2	9259.0		
+JQM	other	default	2024	2	8977.0		
+TIPM	other	default	2024	1	8319.0		
+JUP-N	barelvi	exact	2024	18	8268.0	barelvi	
+Pakistan Muslim League (Sher-e-Bangal)	pml_other	regex: Muslim League variant	2013,2018	16	8224.0		
+KS	other	default	2024	2	8187.0		
+Roshan Pakistan League	other	default	2018	7	7714.0		
+RJUI	other	default	2024	21	7557.0		
+Kakar Jamhoori Party Pakistan	other	default	1997,2002	5	7481.0		
+Pasban	other	default	2008,2018	24	7338.0		
+Mustaqbil Pakistan	other	default	2013,2018	28	7198.0		
+Christian Progressive Movement	other	default	2013	10	7136.0		
+JUI-H	deobandi	exact	1977	7	7046.0	deobandi	
+Mohib-e-Watan Nowjawan Inqilabion Ki Anjuman	other	default	2002,2013	6	6505.0		
+pim	other	default	1977	3	6494.0		
+KI	other	default	2024	2	6420.0		
+Tehreek Tabdili Nizam Pakistan	other	default	2013,2018	5	6312.0		
+Qaumi Jamhoori Party	other	default	2002	7	6224.0		
+PDQM	other	default	2024	6	6013.0		
+Awami Justice Party Pakistan	other	default	2013,2018	26	5805.0		
+Islami Tehreek Pakistan	other_religious	exact	2013	28	5681.0	see note	Shia
+Pakistan Awami Inqalab	other	default	2013,2018	4	5544.0		
+Pakistan Citizen Movement	other	default	2008,2018	2	5502.0		
+AWP	other	default	2024	2	5408.0		
+PPP-SB	other	default	2024	6	5408.0		
+Pakistan Tehreek-e-lnsaf (Gulalai)	other	default	2018	13	5385.0		
+Amun Taraqqi Party	other	default	2018	31	5365.0		
+TI	other	default	1977,2024	2	5324.0		
+Pakistan Bachao Party	other	default	2008	4	5242.0		
+JAHP	other_religious	exact	1988	4	5225.0	see note	Jamiat Ahl-e-Hadith
+Pakistan Justice Party	other	default	2013	29	5172.0		
+Qomi Awami Tehreek	other	default	2013	8	5079.0		
+PML (Q)	pml_other	PML-Q before 2002 = Qayyum/other faction	1990	4	5030.0		
+Jamat Ahle-Hadith Pakistan (Elahi Zaheer)	other_religious	exact	2008	6	4653.0	see note	Ahl-e-Hadith
+Sairkistan Qaumi Ittehad	other	default	2013	9	4545.0		
+Khaksaar Tehreek	other	default	1997	5	4438.0		
+Punjab National Party	other	default	2008,2013	15	4089.0		
+Saraiki Sooba Movement Pakistan	other	default	2002,2013	6	4073.0		
+Hazara Qaumi Mahaz	other	default	2002,2013	5	4043.0		
+Awami Himayat Tehreek Pakistan	other	default	2008,2013	6	3878.0		
+PTE	other	default	2024	8	3843.0		
+JUIP	deobandi	exact	2024	2	3709.0	deobandi	
+PMKP	other	default	1988	3	3706.0		
+Saraiki National Party	other	default	1997	3	3646.0		
+Pakistan Workers Party	other	default	2002	9	3617.0		
+TLI	barelvi	exact	2024	5	3617.0	barelvi	
+HUI-F	other	default	1990	1	3517.0		possibly a typo for JUI-F; not reclassified
+Barabri Party Pakistan	other	default	2018	13	3309.0		
+National People Party (Worker Group)	other	default	1997,2002	4	3244.0		
+PSP	other	default	1977,1990	6	3220.0		
+PAQ	other	default	2024	1	3209.0		
+All Pakistan Muslim League (Jinnah)	pml_other	regex: Muslim League variant	2018	4	2971.0		
+Pakistan Quami Yakjehti Party	other	default	2018	15	2961.0		
+Move On Pakistan	other	default	2018	6	2952.0		
+PM-KP	other	default	1988	1	2946.0		
+NPP(K)	other	default	1988	1	2916.0		
+Pakistan Freedom Movement	other	default	2018	11	2911.0		
+PTI-N	other	default	2024	10	2906.0		
+Tehreek-e-Insaniat Pakistan	other	default	2013	6	2808.0		
+TIIp	other	default	1988	2	2807.0		
+Pakistan Freedom Party	other	default	2002,2008,2013	15	2615.0		
+Awami Party Pakistan-S	other	default	2018	7	2582.0		
+BPP	other	default	2024	8	2528.0		
+HF	other	default	1988,1990	2	2492.0		
+PPI-MKH	other	default	1990	4	2489.0		
+SDP	other	default	2024	3	2470.0		
+PWP	other	default	1977,2024	4	2431.0		
+PMA	other	default	1988,2024	9	2359.0		
+Pakistan Human Rights Party	other	default	2013,2018	6	2349.0		
+Jannat Pakistan Party	other	default	2013,2018	24	2303.0		
+Pakistan Tehreek-e-Inqalab	other	default	2008,2013	5	2263.0		
+Qaumi Tahaffaz Party of Pakistan	other	default	2002,2013	3	2224.0		
+Pakistan Awami League	other	default	2018	5	2153.0		
+Tehreek-e-Difa-e-Pakistan	other	default	2018	1	2117.0		
+Pakistan Aman Tehreek	other	default	2018	2	2038.0		
+PKI-CA	other	default	2024	1	2033.0		
+SQI	other	default	1990	4	2023.0		
+Aam Log Party Pakistan	other	default	2018	12	2011.0		
+JAS	other	default	1990	1	1992.0		
+PML(Q)	pml_other	PML-Q before 2002 = Qayyum/other faction	1990	2	1950.0		
+JUI-S	deobandi	exact	2024	9	1871.0	deobandi	
+PCP	other	default	2024	9	1850.0		
+Balochistan National Congress	other	default	2002	3	1832.0		
+Pakistan Aman Party	other	default	2008,2013,2018	11	1732.0		
+PML (F)	pmlf	exact	1988	1	1713.0		
+Aam Admi Tehreek Pakistan	other	default	2018	3	1693.0		
+Karwan-i-Millat Pakistan	other	default	2013	3	1673.0		
+Tehreek-e-Islam Pakistan	other	default	1997	2	1660.0		
+Pakistan Conservative Party	other	default	2013,2018	9	1650.0		
+Azad Pakistan Party	other	default	2008,2013	4	1649.0		
+Labour Party Pakistan	other	default	2002	4	1628.0		
+Ittehad Milli Hazara	other	default	2002	1	1552.0		
+HKP	other	default	2024	2	1543.0		
+PML(J)	pml_other	regex: Muslim League variant	1990	1	1541.0		
+PAAM	other	default	2024	3	1503.0		
+Pakistan Muhafiz Party	other	default	2008	2	1480.0		
+Pakistan Mazdoor Kissan Party	other	default	2002,2013	6	1474.0		
+AL	other	default	2024	1	1401.0		
+Saraikistan Democratic Party	other	default	2018	3	1399.0		
+Khaksar The	other	default	1970	1	1381.0		
+Hazara Awami Ittehad Pakistan	other	default	2013	5	1341.0		
+Pakistan Awami Quwat Party	other	default	2013	4	1304.0		
+TJP	other	default	2024	8	1260.0		
+TTNP	other	default	2024	1	1251.0		
+Islam Public Party	other	default	1993	1	1235.0		
+Mutahida Baloch Movement Pakistan	other	default	2013	4	1116.0		
+TTP	other	default	2024	3	1095.0		
+Pakistan Patriotic Movement	other	default	2013	3	1054.0		
+PPI	other	default	1990	1	1051.0		
+Pakistan Gharib Party	other	default	2002,2008,2013	5	1039.0		
+Pakistan Milli Ittehad	other	default	1997	3	1038.0		
+ANP-A	other	default	1988	1	1018.0		
+PIRP	other	default	2024	3	1011.0		
+PQMA	other	default	1988	3	999.0		
+TJK	other	default	2024	1	988.0		
+Pakistan Muslim League (Safdar)	pml_other	regex: Muslim League variant	2013	2	969.0		
+Jamiat-e-Mashaikh Pakistan	other	default	1993,1997	6	956.0		
+HQMP	other	default	2024	3	939.0		
+Humdardan-e-Watan Pakistan	other	default	2018	3	936.0		
+Tameer-e-Pakistan Party	other	default	1993,2002	3	931.0		
+TDP	other	default	2024	3	931.0		
+Tehreek-e-Istehkaam Pakistan	other	default	2013	8	930.0		
+Aam Awam Party	other	default	2018	6	923.0		
+Mutahidda Ulema Mashaikh Council of Pakistan	other	default	2018	4	834.0		
+Markazi Jamiat Mushaikh Pakistan	other	default	2013	4	833.0		
+JAM	other	default	1977	1	808.0		
+AATP	other	default	2024	1	806.0		
+JUP-IN	other	default	2024	3	773.0		
+Hazara Front	other	default	1993	1	737.0		
+PAL	other	default	2024	4	718.0		
+Jamiat Ulama e Pakistan (Niazi)	barelvi	exact	2008,2013	4	716.0	barelvi	
+PBIP	other	default	1993	1	709.0		
+Pakistan Supreme Democratic	other	default	2018	1	708.0		
+PSDP	other	default	2024	1	686.0		
+Sindh Ittehad	other	default	1997	3	671.0		
+Qaumi Inqilab Party	other	default	1993,2002	2	670.0		
+Jinnah Muslim League	pml_other	regex: Muslim League variant	1997	1	669.0		
+Tehreek-e-Hussainia Pakistan	other	default	2002,2013	2	669.0		
+Markazi Jamiat Ulema-e-Pakistan (FK)	other	default	2008	4	662.0		
+PM-KP(FG)	other	default	1990	1	647.0		
+TAP	other	default	2024	2	642.0		
+Islamic Republican Party	other	default	2013	2	631.0		
+Islami Inqalab Party	other	default	2013	11	600.0		
+Pakistan Muslim League Organization	pml_other	regex: Muslim League variant	2018	3	597.0		
+Tehreek-e-Khalaft Pakistan	other	default	2013	3	596.0		
+K.T	other	default	1970	1	592.0		
+Wattan Party	other	default	1993,1997	4	587.0		
+Tehreek-e-Ittehad Ummat Pakistan	other	default	2013	2	583.0		
+Jamiat Ulema-e-Pakistan (Nifaz-e-Shariat)	other	default	2002	1	581.0		
+AJPP	other	default	2024	6	557.0		
+JUI (Hazarvi)	deobandi	exact	1977	2	549.0	deobandi	
+Awam League	other	default	2018	2	524.0		
+Ghareeb Awam Party	other	default	1993,2013	8	524.0		
+Pakistan Muhafiz Watan Party	other	default	2013	5	502.0		
+Markazi Jamiat Al-e-Hadith (Sajid Mir)	other	default	2013	1	499.0		
+Roshan Pakistan Muhaibban Wattan Party	other	default	2013	2	493.0		
+PTSP	other	default	2024	2	489.0		
+PML-KQK	pml_other	regex: Muslim League variant	2024	3	487.0		
+Pakistan Qaumi Party	other	default	2008,2013	4	479.0		
+Menecracy Action Party of Pakistan	other	default	2013	3	476.0		
+PMLO	other	default	2024	1	466.0		
+Awami Inqilabi Mahaz Pakistan	other	default	1997	1	462.0		
+Pakistan National Democratic Party	other	default	2013	2	460.0		
+Front National (Pakistan)	other	default	2018	2	458.0		
+Sindh Dost Ittehad Party	other	default	2013	4	442.0		
+National Peace Council Party	other	default	2018	6	437.0		
+PKI	other	default	2024	1	429.0		
+Pakistan Welfare Party	other	default	2018	2	426.0		
+Pakistan Saraiki League	other	default	1997	3	420.0		
+Istiqlal Party	other	default	2002,2013	6	419.0		
+Pakistan Muslim League (Council)	pml_other	regex: Muslim League variant	2013,2018	6	417.0		
+PFP	other	default	2024	3	412.0		
+JUP-Niazi	barelvi	exact	1990	1	412.0	barelvi	
+Pakistan Ittehad Tehreek	other	default	1993,2002,2008	3	392.0		
+Jamat Alaye Kalam Ullah Furman-e-Rasool	other	default	2013	6	388.0		
+PNDA	other	default	1988	1	388.0		
+Pakistan Green Party	other	default	2013	1	378.0		
+PPAP-A	other	default	2024	1	376.0		
+Jamiat Ulema-e-Pakistan	other	default	1997	3	358.0		
+PML-SB	pml_other	regex: Muslim League variant	2024	1	352.0		
+JASP	other	default	1988	1	351.0		
+MJAH	other	default	2024	5	347.0		
+PST-T	other	default	2024	1	347.0		
+Istehkaam-e-Pakistan Movement	other	default	2013	5	334.0		
+Mazdoor Kissan Party (Kamil Bangash Group)	other	default	1997	2	320.0		
+ATP	other	default	2024	3	309.0		
+APMM	other	default	2024	1	308.0		
+Ghareeb Qaumi Movement	other	default	1993	3	303.0		
+Pak Wattan Party	other	default	2013	5	295.0		
+Muslim Welfare Movement	other	default	1997	1	293.0		
+NML-M	other	default	1988	1	282.0		
+Markazi Jamiat Al-e-Hadith Pakistan	other	default	1997,2002	2	279.0		
+Shan-e-Pakistan Party	other	default	2002	1	276.0		
+AT	other	default	1997	1	273.0		
+Mohajir Ittehad Tehrik	other	default	2002	1	262.0		
+All Pakistan Tehreek	other	default	2018	3	260.0		
+Pakistan Islamic Republican Party	other	default	2018	3	256.0		
+Afghan Qomi Movement (Pakistan)	other	default	2013	3	253.0		
+Peoples Movement of Pakistan	other	default	2018	6	243.0		
+NPC	other	default	2024	1	229.0		
+Pakistan Muhajir League	other	default	2013	2	228.0		
+APP	other	default	2024	1	227.0		
+ALPP	other	default	2024	1	222.0		
+Communist Party of Pakistan	other	default	2013	3	220.0		
+Markazi Jamiat Ulema e Pakistan	other	default	2008	1	197.0		
+ALI	other	default	2024	2	189.0		
+WP	other	default	1988	1	184.0		
+Awami Ittehad Party	other	default	1997	1	179.0		
+Sindh Urban-Rural Alliance	other	default	2002	3	165.0		
+Pakistan Brohi Party	other	default	2013	2	149.0		
+Dehat Ittehad Party	other	default	1993	1	147.0		
+SNA-HG	other	default	1990	1	139.0		
+Pakistan Justice Party (Haqiqi)	other	default	2013	1	137.0		
+Pakistan National League	other	default	1993	1	136.0		
+Mutahida Karwan-e-Pakistan Party	other	default	2013	1	135.0		
+Bedar Pakistan	other	default	2008	1	132.0		
+PTS	other	default	2024	1	126.0		
+APML (Z)	pml_other	regex: Muslim League variant	1993	1	126.0		
+PFM	other	default	2024	1	124.0		
+Pakistan Muhammadi Party	other	default	2013	5	123.0		
+PL	other	default	2024	1	116.0		
+Islami Jamhoori Ittehad Pakistan	other	default	2018	1	114.0		
+Pakistan Muslim League (Qaid-e-Azam)  (Malik Ahmed Suja Group)	pml_other	regex: Muslim League variant	1997	1	105.0		
+Pakistan Social Democratic Party	other	default	2002	1	105.0		
+Pakistan Muslim League (Zehri Group)	pml_other	regex: Muslim League variant	2013	1	101.0		
+Pakistan Qaumi League	other	default	2008	2	101.0		
+Tehrik-e-Masawaat	other	default	2013	1	99.0		
+All Pakistan Minority Movement Pakistan	other	default	2018	1	98.0		
+Pakistan Tehreek-e-Insaniat	other	default	2018	1	98.0		
+Mazdoor Kissan Party (Fatehyab Group)	other	default	1993	1	98.0		
+Awami Tehreek-e-Inqilab Pakistan	other	default	1993,2002	2	94.0		
+All Pakistan Bayrozgar Party	other	default	2013	1	89.0		
+Tehreek-e-Ittehad Pakistan	other	default	2013	2	82.0		
+Pakistan Islami Justice Party	other	default	2013	3	75.0		
+PML-C	pml_other	regex: Muslim League variant	2024	1	74.0		
+Pakistan Motherland Party	other	default	2013	1	68.0		
+Pakistan Muslim League Humkhiyal (Like Minded)	pml_other	regex: Muslim League variant	2013	1	64.0		
+PMP-N	other	default	2024	1	59.0		
+Tehreek-e-Wafaq Pakistan	other	default	2013	2	58.0		
+Awami Falahi Tehreek Pakistan	other	default	1993	1	58.0		
+Pakistan Labour Party	other	default	1993	1	57.0		
+Pakistan Inqilabi Khidmatgar Tehreek	other	default	2013	1	56.0		
+Justice and Development Party Pakistan	other	default	2013	1	44.0		
+Social Justice Front	other	default	1993	1	42.0		
+Pakistan Welfare League	other	default	2013	1	40.0		
+Aap Janab Sarkar Party	other	default	2013	3	30.0		
+TTK	other	default	2024	1	28.0		
+Tehreek Inqilab Islami	other	default	1993	1	28.0		
+ADT	other	default	2024	1	24.0		
+Tehreek-e-Emaan Pakistan	other	default	2013	3	21.0		
+All Pakistan Youth Working Party	other	default	2013	1	14.0		
+Jamote Qaumi Movement (Haqiqi)	other	default	2013	1	9.0		

@@ -1,0 +1,11 @@
+item,status,detail
+auqaf matches,joined,140 places matched
+osm mosques (placebo),joined,9077 of 9103 in grid
+geography hex,joined,"own values for 22981 cells, tehsil fallback for the rest"
+hex.csv,written,22982 rows x 78 cols
+geography tehsil,joined,
+tehsil.csv,written,577 rows x 211 cols
+geography district,joined,
+auqaf district counts,joined,
+district.csv,written,160 rows x 422 cols
+elections.csv,written,1257 rows; key district_group

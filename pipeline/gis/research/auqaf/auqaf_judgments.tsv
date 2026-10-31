@@ -1,0 +1,583 @@
+row	place_id	verdict	district_code	district_method	locality	locality_source	note
+0	U00141	match		matched_place			"Shrine of Peer Makki" (archive, verified), Lahore; same saint, distinctive name
+1	U00009	match		matched_place			"Darbar Abul Muali Qadri" / "Shrine of Shah Abu al Mali", Lahore; Muali/Mali transliteration
+2	U00015	match		matched_place			"Tomb of Malik Ayaz Rang Mahal", Lahore; same name and locality
+3	U00525	possible					"Tomb of Masoom Shah" (OSM), Lahore; common name, and several Masoom Shah shrines lie in the zone (Nankana Sahib x3, Sheikhupura); nothing in the entry picks one
+4		no_match					no candidate; nearest is "Baba Walayat Ali Shah", Vehari, a different name
+5		no_match					"Jamil Shah Bukhari"; the Lahore candidates are Shah Jamal (a different saint, row 59) and unnamed "Shah Bukhari" tombs; not judged the same
+6		no_match					no candidate
+7		no_match					no candidate
+8		no_match					no candidate; "Tota Shah", Bhakkar, is outside the zone and a different spelling
+9	U00550	match		matched_place			"Hazrat Hassan Shah shrine" (OSM), Lahore, point at Shahdara; the department's 2025-26 auction schedule, Lahore circle 1, lists "دربار حضرت حسن شاہ ولی شاہدرہ" (Hassan Shah Wali, Shahdara), which fixes the place
+9	archive:hazrat-shah-hasan-wali-kamil	possible					the archive's "Hazrat Shah Hasan Wali Kamil" (no pin); same name, place unchecked
+10		no_match					no candidate with Mansoor; "Tomb of Baba Mansoor Ali Shah Qalander", Lahore, is a different name
+11	U00120	match		matched_place			"Shrine of Baba Shah Chiragh" (archive), Lahore, point on the Mall by the High Court, where the department's offices page puts the shrine ("Darbar Hazrat Shah Chiragh, Annexy Building, Near Lahore High Court")
+11	U03322	match		matched_place			"Shrine of Hazrat Shah Chiragh and attached mosque" (DOAM), Lahore; the same shrine, but its point lies 1.4 km from U00120 and the database did not join them
+12	U00137	match		matched_place			"Shrine of Mauj Darya Bukhari", Lahore; same saint
+13	U00304	match		matched_place			"Shrine of Shahabuddin Shah Bukhari Punj Pir" (OSM), Lahore; Shahab Din + Panj Pir both match
+14		no_match					no candidate in the zone; "Khwaja Muhammad Hussain", Muzaffargarh, is a different name and zone
+15		no_match					"Bagh Ali Shah"; candidates "Bagh-e-Shah" and "Ziarat Bagh Shah" (Sialkot) lack "Ali"; not judged the same
+16	U00951	possible					"Shrine of Bagh-e-Shah" (OSM), Lahore; Bhag/Bagh spelling, unverified
+17		no_match					no candidate
+18	U00150	match		matched_place			"Shrine of Shah Inayat Qadiri" (archive), Lahore; Anyat = Inayat
+18	U01030	possible					"Shrine of Shah Inayat Ullah Qadri Shitari" (OSM), Lahore; the same saint's name, but 2.0 km from U00150; one of the two points is another building or wrong
+19	U00944	match		matched_place			"Tomb of Sakhi Turt Murad Shah", Lahore
+20	U00957	possible					"Shrine of Bari Pir" (OSM), Lahore; Beri and Bari are different words in Punjabi, so only plausible
+21	archive:pir-hadi-rahnuma	match					the archive's "Pir Hadi Rahnuma" (no pin); Rahanmuna is a misspelling of Rahnuma; distinctive name
+22	U00952	match		matched_place			"Shrine of Shah Shams-ud-Din Qadri", Lahore
+22	archive:shah-shams-al-din-qadri-lahori	match					the archive's "Shah Shams al-Din Qadri Lahori" (no pin); same saint as U00952, not joined
+23	U03368	possible					"Tomb of Hazrat Shah Muhammad Ismail Gilani" (DOAM), Lahore; the register says Bukhari, the record says Gilani
+24	U00123	match		matched_place			"Shrine of Bibi Pak Daman", Lahore (Lahore Zone; the Multan Zone entry is row 396)
+25	archive:shaikh-ali-rangrez	match					the archive's "Shaikh Ali Rangrez" (no pin); Rangraz/Rangrez, a distinctive name; Shah/Shaikh differ
+26	U00945	match		matched_place			"Tomb of Jan Muhammad Hazoori", Lahore
+26	archive:sayyid-jan-muhammad-huzuri	match					the archive's "Sayyid Jan Muhammad Huzuri" (no pin); same saint as U00945
+27	U00946	match		matched_place			"Shrine of Shah Gada" (OSM), Lahore
+27	archive:sayyid-abu-turab-known-as-shah-gada-husaini-shattari-lahori	match					the archive's "Sayyid Abu Turab, known as Shah Gada ... Lahori" (no pin); same saint
+28	U00307	match		matched_place			"Shrine of Rasul Shahiyun" (OSM), Lahore
+29		no_match					no candidate
+30		no_match					no candidate for Musa Ahangar
+31	archive:shaikh-ghulam-murtaza-qasuri	possible					the archive's "Shaikh Ghulam Murtaza Qasuri" (no pin); Kasur is plausibly in Lahore Zone; register gives Khawaja, archive Shaikh
+32	U00140	match		matched_place			"Shrine of Miran Hussain Zanjani", Lahore
+33	U00960	possible					"Shrine of Hazuri Shah" (OSM), Lahore; Chahmiran (Chah Miran) not checked against the point
+34		no_match					no candidate; "Akram Road" not resolved to a district
+35		no_match	PK617	locality_in_name	Hall Road	analyst	no candidate; "Hall Road" is a Lahore road (analyst's knowledge; not in GeoNames or the dictionary)
+36		no_match					"Syed Abdul Qader Ghausia"; no Lahore candidate of that name ("Shah Muhammad Ghous" is row 38)
+37	U00937	match		matched_place			"Tomb of Gujja Peer" (verified), Lahore; Guja/Gujja
+38	U00229	match		matched_place			"Shrine of Shah Muhammad Ghous", Lahore
+38	archive:shah-muhammad-ghaus-gilani-qadri-lahori	match					the archive's "Shah Muhammad Ghaus Gilani Qadri Lahori" (no pin); same saint as U00229
+39	U01079	possible					"Shrine of Shershah Wali" (OSM), Lahore; the zone has a second Sher Shah Wali (row 76, Kahna), and this point is in central Lahore, not Kahna
+40	U02714	possible					"Ziarat Abdullah Shah" (GeoNames), Kasur; common name, Pir and Bukhari not confirmed
+41		no_match					no candidate in the zone
+42		no_match					no candidate in the zone; "Tomb of Shah Burhan" is Chiniot
+43	U00138	match		matched_place			"Shrine of Mian Mir", Lahore
+43	U03313	match		matched_place			"Shrine of Hazrat Mian Meer Sahib" (DOAM), Lahore; 30 m from U00138, the same shrine, not joined
+44	U00127	match		matched_place			"Shrine of Hazrat Madho Lal Hussain", Lahore
+45	U03309	match		matched_place			"Shrine of Hazrat Aishan Sahib" (DOAM), Lahore
+46	U00306	match		matched_place			"Shrine of Ghoray Shah" (web-confirmed), Lahore
+47		no_match					no Lahore candidate for Abdul Qadir Gilani
+48	U00955	match		matched_place			"Shrine of Baba Syed Mehmood Shah Wali Bukhari" (OSM), Lahore
+49	U01576	match		matched_place			"Ziarat Pir Gauhar Shah" (GeoNames), Lahore, point in the east of the city where Mahmood Booti lies
+49	archive:darbar-hazrat-shah-gohar-peer	possible					the archive's "Darbar Hazrat Shah Gohar Peer" (no pin); same name, place not checked
+50		no_match					no candidate; "Ziarat Baba Shah Karim" (Kasur) is Karim not Karam
+51		no_match					no candidate; "Muza Dhai Awan" not resolved to a district
+52	U00924	match		matched_place			"Shah Abdul Ghani" (DOAM, OSM), Lahore, point in Baghbanpura
+53	U02713	possible					"Ziarat Baba Shah Karim" (GeoNames), Kasur; common name
+54	archive:darbar-mian-qurban-ali-shah	match					the archive's "Darbar Mian Qurban Ali Shah" (no pin)
+55	U00967	match		matched_place			"Shrine of Khwaja Bihari", Lahore; Bahari/Bihari
+55	archive:khwaja-bihari-qadri-lahori	match					the archive's "Khwaja Bihari Qadri Lahori" (no pin); same saint as U00967
+56		no_match					no candidate in the zone ("Ziarat Haider Shah" is Khanewal)
+57		no_match					no candidate for Fakhr-ud-Din Miran
+58	U00961	possible					"Shrine of Shah Bilawal" (OSM), Lahore; a second Lahore point, "Allama Mirza Syed Shah Bilawal Qadri" (U01108), is 1.1 km away and may be the same saint
+59	U00151	match		matched_place			"Shrine of Shah Jamal", Lahore
+60	U00121	match		matched_place			"Shrine of Baba Shah Kamal", Lahore
+61		no_match					"Baba Akbar Shaheed"; "Mazar Pir Akbar Shah" (Sheikhupura) is a different epithet
+62		no_match					no candidate
+63		no_match					no candidate
+64	U00960	possible					"Shrine of Hazuri Shah" (OSM), Lahore; the zone has two Hazoori Shah entries (rows 33 and 64) and one candidate
+65		no_match					no candidate
+66		no_match					no candidate; the Bulleh/Bhole Shah candidates are a different name
+67		no_match					no candidate; "Muzia Mall" not resolved
+68	archive:pir-bhola-lahori	match					the archive's "Pir Bhola Lahori" (no pin); same name, Lahore
+68	U01212	possible					"Ziarat Baba Bhole Shah" (GeoNames), Lahore; Bhola/Bhole, may be the same place as the archive's
+69		no_match					no candidate
+70		no_match					no candidate
+71		no_match					no candidate
+72	U00011	possible					"Darbar Ghazi Ilm Din Shaheed", Lahore; the entry reads "Muhammad Shah Ilam Ghazi", which may or may not be Ghazi Ilm Din
+73	U00859	possible					"Darbar Hazrat BaBa Pir Naseer" (OSM), Lahore; Nasir-ud-Din vs Naseer
+74	U03325	possible					"Shrine of Hazrat Sikander Shah" (DOAM), Lahore; a second Sikandar Shah lies in Kasur (U00734); common name
+75	U03381	possible					"Tomb of Shaykh Ala al-Din" (DOAM), Lahore; Alla Din = Ala-ud-Din, but Sain/Shaykh and a common name
+76		no_match		locality_in_name	Kahna	geonames:1175453	no candidate at Kahna ("Shrine of Shershah Wali" U01079 is in central Lahore); Kahna is a GeoNames town in Lahore district
+77		no_match					"Sher Muhammad"; the obvious candidate (Mian Sher Muhammad, Sharaqpur, U00146) is the separate entry row 86, so this is another shrine
+78		no_match					no candidate in the zone
+79	U00276	match		matched_place			"Baba Qutab Shah Mazar" (OSM), Lahore, point in Gulberg beside Firdous Market
+80	U01583	possible					"Bahar Shah" (GeoNames), Lahore; common name
+81		no_match					"Data Shah Jamal"; Lahore's Shah Jamal (U00151) is the separate entry row 59
+82	U00080	match		matched_place			"Mausoleum of Waris Shah" (Jandiala Sher Khan), Sheikhupura
+83		no_match					no candidate for Massa Dewan
+84		no_match					no candidate
+85		no_match					no candidate
+86	U00146	match		matched_place	Sharaq Pur Sharif	dictionary	"Shrine of Pir Sher Muhammad / Mian Sher Muhammad", Sheikhupura; Sharaqpur (dictionary tehsil "Sharak Pur", Sheikhupura) agrees
+87	U02806	possible					"Ziarat Darghi Shah" (GeoNames), Sheikhupura; Dargahi/Darghi
+87	archive:shah-dargahi-qadri	possible					the archive's "Shah Dargahi Qadri" (no pin); same name
+88		no_match					no candidate in the zone ("Darbar Pir Ghulam Ali Shah" is Toba Tek Singh)
+89		no_match					no candidate
+90	U02345	possible					"Darbar Nur Shah Wali" (GeoNames), Lahore; exact name but a common one
+91		no_match					no candidate in the zone
+92	U02363	possible					"Ziarat Masum" (GeoNames), Sheikhupura; Ali missing
+93		no_match		locality_in_name	Sharaqpur	dictionary	no candidate; Sharaqpur = dictionary tehsil "Sharak Pur", Sheikhupura (and GeoNames "Sharqpur Sharif")
+94		no_match					no candidate
+95		no_match					no candidate
+96		no_match					no candidate; "Bagh-e-Shah" is not Baggu Shah
+97	U00081	match		matched_place			"Mazar of Bulleh Shah", Kasur
+98	archive:shaikh-abd-al-khaliq-lahori-chishti-sabri	possible					the archive's "Shaikh Abd al-Khaliq Lahori Chishti Sabri" (no pin); same given name only
+99		no_match					no candidate; the archive's bare "Taja" row is too thin to judge
+100	U00862	match		matched_place			"Darbar Baba Kamal Chishti", Kasur
+101		no_match					no candidate. Locality "Raiwind" is not assigned: Raiwind is a town of Lahore district, but the GeoNames point (1167398) falls inside the Kasur polygon of boundaries/pk_districts.gpkg, so the two disagree
+102		no_match		locality_in_name	Pattoki	dictionary	no candidate in the zone; Pattoki is a dictionary tehsil of Kasur
+103	archive:shaikh-ilm-al-din-chuniwal	possible					the archive's "Shaikh Ilm al-Din Chuniwal" (no pin); same name; the entry sits among the zone's Kasur entries, and Chunian is in Kasur
+104	U02337	possible					"Ziarat Mithu Shah" (GeoNames), Kasur; Laliani not checked ("Laliani" is not resolved: the only GeoNames hit, "Liliani", is in Sargodha)
+105	U02326	possible					"Ziarat Baba Pinne Shah" (GeoNames), Kasur; Pannay/Pinne; Bheela not checked
+106	U01520	match		matched_place	Chunian	dictionary	"Ziarat Matta Shah" (GeoNames), Kasur, point at Chunian town; Matu/Matta; Chunian is a dictionary tehsil of Kasur, which agrees
+107		no_match		locality_in_name	Kanganpur	geonames:1174984	no candidate; Kanganpur is a GeoNames town in Kasur district
+108	U03388	match		matched_place			"Tomb Shah Rehman" (DOAM, colonial gazetteer), Gujranwala district
+109		no_match					"Butey Shah Rehman"; the Shah Rehman shrines in the zone are rows 108 and 166; no candidate named Butey
+110	U01676	possible					"Ziarat Sabat Shah" (GeoNames), Hafizabad; Sabit/Sabat, common name
+111	U01904	possible					"Ziarat Pir Inayat Shah" (GeoNames), Gujrat; common name
+112		no_match					no candidate in the zone ("Ziarat Pir Jatti Shah" is Sahiwal)
+113		no_match					"Inyat Shah Bukhari"; only a generic Gujrat "Pir Inayat Shah" (already the candidate for row 111)
+114		no_match					no candidate for Pir Godri, though the department's offices page puts the Gujranwala zonal office at "Darbar Hazrat Pir Godhari Sharif, Satellite Town, Gujranwala"; the place is not in the verified db
+115		no_match					no candidate in the zone ("Darbar Ghalub" is not Gulab)
+116	U02129	possible					"Ziarat Shaied Shah" (GeoNames), Sialkot; Saddey/Shaied, weak
+117		no_match					no candidate
+118	U01062	possible					"Shrine of Shah Hussain" (OSM), Sialkot; three "Hussain Shah" places lie in the zone (Sialkot, Narowal x2) and the register has two "Hussain Shah" entries (rows 118, 127); nothing chooses
+119	U02182	possible					"Darbar Baba Karam Shah" (GeoNames), Narowal; common name, a second Karam Shah in Narowal (U02132)
+120	U00360	possible					"Darbar Nangay Shah" (OSM), Gujrat; the register also has a plain "Nangey Shah" (row 157)
+121		no_match					no candidate for Shah Fateh Rangratta
+122		no_match					no candidate
+123		no_match					no candidate in the zone (Suleman Taunsvi and Suleman Paras are other zones)
+124		no_match					no candidate
+125	U02105	possible					"Ziarat Pir Shahead" (GeoNames), Sialkot; generic; "Darbar Shahid Pir" (Narowal) equally fits
+126		no_match					no candidate in the zone
+127	U02174	possible					"Darbar Hussain Shah" (GeoNames), Narowal; see row 118, nothing chooses between the zone's Hussain Shah places
+128		no_match					no candidate for Bohala Pir
+129		no_match					no candidate
+130	U00881	possible					"Shrine of Bahlol Shah" (OSM), Sialkot; a second, "Ziarat Baba Bahlol Shah", is in Hafizabad
+131		no_match					no candidate
+132	U01063	match		matched_place			"Shrine of Imam Ali-ul-Haq Sahib" (DOAM, OSM, gazetteer), Sialkot city
+132	U00131	match		matched_place			"Shrine of Imam Ali-ul-Haq" (archive), Sialkot; the same shrine, but the archive's pin is 30 km from U01063
+133	U01393	possible					"Ziarat Gulla Shah" (GeoNames), Sialkot; Gullu/Gulla
+134		no_match					no candidate; "Mauza Randher" not resolved
+135		no_match					no candidate
+136	U00223	match		matched_place			"Shrine of Peer Muradia" (OSM), Sialkot; the entry's "Pir Muradia"
+136	U02186	possible					"Darbar Murad Ali Shah" (GeoNames), Narowal; the name, but the epithet Pir Muradia points to U00223
+137		no_match					no candidate; "Bijwat" not resolved
+138		no_match	PK634	locality_in_name	Pasroor	dictionary	no candidate; "Pasroor" is the dictionary tehsil Pasrur of Sialkot, spelled differently
+139		no_match	PK634	locality_in_name	Headmirala	analyst	no candidate; Head Marala is a headworks in Sialkot district (analyst's knowledge; not in GeoNames or the dictionary)
+140		no_match					no candidate; "Pir Lakhan Data" (Sialkot) shares one word; Richarran not resolved
+141		no_match					no candidate
+142	U03318	match		matched_place			"Shrine of Hazrat Pir Mallah Rahim Pur Kuchian" (DOAM), Sialkot
+143		no_match					no candidate
+144		no_match					no candidate in the zone
+145	U03308	match		matched_place			"Shrine of Hazrat Abdul Salam Chishti" (DOAM), Narowal
+146		no_match		locality_in_name	Shakargarh	dictionary	"Shrine of Qutab Shah Wali" (DOAM, U03332) is in Sialkot city, not Shakargarh, so not this; Shakargarh is a dictionary tehsil of Narowal
+147		no_match					no candidate; Bolay Bajwa not resolved
+148		no_match					no candidate; Marrara not resolved
+149	U02169	possible					"Darbar Hafiz Jammat Ali Shah" (GeoNames), Narowal; a second Jamat Ali Shah in Narowal (U02170)
+150	U00527	possible					"Tomb of Baba Bahar Shah" (OSM), Narowal; Bohar/Bahar; Musalmanian not checked
+151	U00822	possible					"Ziarat of Baba Fateh Shah" (OSM), Gujrat; common name
+152	U02086	possible					"Ziarat Faqir Mahammad Din" (GeoNames), Gujranwala; common name
+153	U00130	match		matched_place			"Shrine of Hazrat Shah Daula Daryai" (archive, DOAM, gazetteer), Gujrat
+153	U01042	match		matched_place			"Shahdoula Darbar" (OSM), Gujrat; 20 m from U00130, the same shrine, not joined
+154	U02132	possible					"Ziarat Sain Karam Shah" (GeoNames), Narowal; Karam Elahi vs Karam Shah
+155	U00359	match		matched_place			"Shah Jahangir Tomb and attached Mosque" (DOAM, OSM), Gujrat
+156	U00867	possible					"Shrine of Hafiz Muhammad Hayat" (DOAM, OSM), Gujrat; the register has no "Hafiz"
+157	U00360	possible					"Darbar Nangay Shah" (OSM), Gujrat; exact name, but see row 120
+158		no_match					no candidate; Kot Baluch not resolved
+159		no_match					no candidate for Nausha Ganj Bakhsh
+160	U02093	possible					"Ziarat Gahar-ul-Hassan Shah" (GeoNames), Gujranwala; Gohar/Gahar
+161		no_match					no candidate
+162		no_match					no candidate
+163		no_match					"Ali Shah"; too common to choose among the zone's candidates
+164		no_match					no candidate
+165		no_match					no candidate
+166	U03329	match		matched_place			"Shrine of Hazrat Tawakkal Shah Rehman" (DOAM), Gujrat; the entry's second name "Tawakal Shah"
+167	U02605	possible					"Ziarat Abdullah" (GeoNames), Hafizabad; generic; Chak Kala not resolved
+168	U02191	possible					"Darbar Shah Ghrib" (GeoNames), Narowal; Gharib/Ghrib
+169		no_match					no candidate; Mauza Dhulian not resolved
+170		no_match					no candidate
+171		no_match					no candidate
+172		no_match					no candidate in the zone
+173		no_match					no candidate; Sambli Sharif not resolved
+174		no_match					no candidate; Karriala not resolved
+175	U02065	possible					"Pir Ahmad Ali Shah" (GeoNames), Mandi Bahauddin; common name
+176		no_match					no candidate; Bawali Sharif not resolved
+177		no_match					no candidate; Rangpur is a common place name and not resolved
+178		no_match					no candidate
+179		no_match	PK610	locality_in_name	Mohri Shareef	analyst	no candidate; Mohri Sharif is in Kharian tehsil, Gujrat (analyst's knowledge; not in GeoNames or the dictionary)
+180	U01384	match		matched_place	Malikwal	dictionary	"Darbar Haji Sheikh Ahmed Wali" (GeoNames), Mandi Bahauddin, point at Malakwal; Malikwal = dictionary tehsil Malakwal, which agrees
+181		no_match					no candidate
+182	U00016	match		matched_place			"Darbar Sakhi Shah Chan Charagh" (archive, gazetteer), Rawalpindi
+183		no_match					no candidate
+184	U02114	possible					"Ziarat Hazrat Baba Ghulam" (GeoNames), Rawalpindi; Mauza Nathay not checked
+185		no_match	PK630	locality_in_name	Dhamial	analyst	no candidate; Dhamial is a locality of Rawalpindi (analyst's knowledge; not in GeoNames or the dictionary)
+186		no_match					"Masoom Shah"; the zone's candidates (Jhelum, Rawalpindi "Masum Badshah") are generic and the latter is row 237's name
+187		no_match					no candidate in the zone; Tirhat not resolved
+188		no_match					no candidate in the zone
+189		no_match					no candidate; Dargali not resolved
+190		no_match					no candidate; Charra Pani not resolved
+191	U03148	possible					"Baba Shah Kamal Tomb" (DOAM), Rawalpindi; the register reads "Bin Shah Kamal"
+192		no_match					no candidate
+193		no_match	PK630	locality_in_name	Pir Vidhai	analyst	no candidate; Pir Vidhai (Pirwadhai) is a locality of Rawalpindi (analyst's knowledge)
+194		no_match	PK630	locality_in_name	Pir Vidhai	analyst	no candidate; Pir Vidhai (Pirwadhai) is a locality of Rawalpindi (analyst's knowledge)
+195		no_match	PK630	locality_in_name	Chaklala	analyst	no candidate; Chaklala is a locality of Rawalpindi (analyst's knowledge)
+196		no_match					no candidate; "Chakwal Road" names a road, not the town, so no district is taken from it
+197	U00312	possible					"Darbar, Baba Shaheed R.A" (OSM), Rawalpindi, point near Mareer; but row 203 is another "Baba Shaheed" in Rawalpindi and nothing separates them
+197	U00970	possible					duplicate OSM point of U00312 (same coordinates)
+198	U02053	match		matched_place			"Ziarat Abdullah Shah Biabani" (GeoNames); Biabandi/Biabani; the point is in Islamabad Capital Territory although the register lists it under Punjab's Rawalpindi Zone
+199		no_match					no candidate in the zone; the Rawalpindi zonal office is at "Darbar Hazrat Pir Abdul Ghani, Gulistan Colony Rawalpindi" (offices page), but the verified db has no place of that name there
+200		no_match					no candidate
+201		no_match	PK630	locality_in_name	Lal Kurti	analyst	no candidate (the "Lal Kurti Temple" is a Hindu temple); Lal Kurti is a locality of Rawalpindi (analyst's knowledge)
+202	U02075	possible					"Sain Roda Ziarat" (GeoNames), Islamabad; Rodhay/Roda
+203	U00312	possible					"Darbar, Baba Shaheed R.A" (OSM), Rawalpindi; see row 197; Dhok Saidaan not checked against the point
+204		no_match					no candidate
+205		no_match					no candidate
+206		no_match					no candidate; Kalaa Saidin not resolved
+207		no_match					no candidate
+208		no_match	PK630	locality_in_name	Lal Kurti	analyst	no candidate; Lal Kurti is a locality of Rawalpindi (analyst's knowledge)
+209		no_match					no candidate; "Karor" is not resolved: the GeoNames Karor is in Leiah, outside the zone
+210		no_match					no candidate in the zone
+211		no_match					no candidate; Potha Sharif not resolved
+212		no_match		locality_in_name	Attock	dictionary	no candidate ("Attock Tomb" is unnamed); Attock is a dictionary district
+213	U02025	possible					"Kalu Baba Ziarat" (GeoNames), Attock; Kallu/Kalu; Mansar Camp not checked
+214		no_match					no candidate
+215		no_match					no candidate ("Bhalyal Tomb" is not Bala Pir)
+216		no_match					no candidate; Mithial not resolved
+217		no_match					no candidate ("Ziarat Baba Nazar Shah", Chakwal, is Shah not Dewan)
+218		no_match					no candidate
+219		no_match					"Sher Shah"; no candidate in the zone of that name
+220		no_match					no candidate; Theekarian not resolved (the hint "Mian Walli" is part of the saint's name)
+221		no_match					no candidate
+222		no_match					no candidate; Kanjkawara not resolved
+223		no_match		locality_in_name	Fateh Jang	dictionary	no candidate; Fateh Jang is a dictionary tehsil of Attock
+224		no_match					no candidate
+225	U02029	possible					"Ghumti Sharif Ziarat" (GeoNames), Chakwal; Ghumit/Ghumti
+226		no_match					"Abdullah Shah"; too common to choose
+227		no_match					no candidate
+228		no_match					no candidate; Wali Qandhari's baithak is not among the zone's Zinda Pir places
+229		no_match					no candidate
+230	U01039	match		matched_place			"Baba Paras Darbar / Shrine of Hazrat Suleman Paras" (DOAM, OSM), Jhelum
+231		no_match					no candidate
+232	U01628	possible					"Ziarat Shahab Sahib" (GeoNames), Jhelum
+233	U02052	match		matched_place			"Ziarat Shah Safir" (GeoNames), Jhelum; same uncommon name, only one in the db
+234	U00508	match		matched_place			"Shrine of Khawaja Maqbool" (OSM), Jhelum; same name, only one in the db
+235		no_match					no candidate in the zone ("Ziarat Pir Wason Shah" is Narowal)
+236	U02913	possible					"Ziarat Chariwala Sarkar" (GeoNames), Chakwal; Sehriwali/Chariwala, weak
+237	U02106	possible					"Ziarat Masum Badshah" (GeoNames), Rawalpindi; exact name, unverified
+238	U02875	possible					"Ziarat Baba Chura" (GeoNames), Attock; Choora
+239	U00627	match		matched_place			"Pir Baba Zinda Shah / Ziarat Zinda Pir" (GeoNames, OSM), Jhelum, at Pind Savikka; the department's 2025-26 auction schedule, Jhelum circle, lists "دربار حضرت زندہ پیر پنڈسویکا"
+240		no_match					no candidate (the auction schedule puts an Ahmad Ali Shah at Pind Savikka, Jhelum circle, but the db has none there)
+241	U00624	match		matched_place			"Pir Baba Ashiq Shah" (OSM), Jhelum, at Pind Savikka; the auction schedule, Jhelum circle, lists "دربار حضرت عاشق علی شاہ پنڈسویکا"
+242		no_match					no candidate
+243	U03321	match		matched_place			"Shrine of Hazrat Saidan Shah" (DOAM), Chakwal, at Choa Saidan Shah
+244		no_match		locality_in_name	Kalarkahar	dictionary	no candidate; Kalarkahar is the dictionary tehsil Kallar Kahar of Chakwal
+245		no_match					no candidate
+246		no_match					no candidate in the zone (Multan's Sakhi Zain ul Abideen is row 403)
+247		no_match					no candidate
+248		no_match					no candidate; Walana not resolved
+249	U01641	possible					"Ziarat Pir Alam Shah" (GeoNames), Chakwal; Dharabi not checked against the point
+250	U02031	match		matched_place			"Ziarat Kalianwali Sarkar" (GeoNames), Chakwal; same uncommon name
+251	U02914	possible					"Ziarat Pir Karam Shah" (GeoNames), Jhelum; common name
+252		no_match					the department's offices page puts the Faisalabad zonal office at "Darbar Hazrat Noor Shah Wali, Near Lari Adda, Faisalabad", but the db's "baba noor shah wali" (U00899) is in Toba Tek Singh, 70 km away, and "Ziarat Baba Nur Shah" (U02697) is 30 km east of the city; neither is judged this shrine
+253	U02200	possible					"Ziarat Lasuri Shah" (GeoNames), Toba Tek Singh; same uncommon name, place unchecked
+254	U02656	possible					"Ziarat Pir Nathan Shah Shirazi" (GeoNames), Faisalabad; Nathoo/Nathan, Sherazi agrees
+255		no_match					no candidate
+256		no_match					no candidate
+257	U01431	match		matched_place			"Khanqah Mamu Kanjan" (GeoNames), Faisalabad, at Mamu Kanjan town; Mamoon/Mamu
+258	U02794	possible					"Ziarat Baba Chiragh Sain" (GeoNames), Faisalabad; Munianwala not checked
+259		no_match					no candidate in the zone; Chak No. 70 not resolved
+260		no_match		locality_in_name	Tandlianwala	dictionary	"Ziarat Baba Qaim Shah" (U02675) is 50 km from Tandlianwala and named Shah not Din, so not this; Tandlianwala is a dictionary tehsil of Faisalabad
+261		no_match					no candidate in the zone
+262		no_match					no candidate
+263	U00273	match		matched_place			"Darbar Baba Jalvi" (GeoNames, OSM), Faisalabad
+264		no_match					no candidate in the zone
+265		no_match		locality_in_name	Pir Mahal	dictionary	no candidate; Pir Mahal is a dictionary tehsil of Toba Tek Singh
+266		no_match		locality_in_name	Kamalia	dictionary	no candidate; Kamalia is a dictionary tehsil of Toba Tek Singh
+267		no_match	PK635	locality_in_name	Gujra	dictionary	no candidate; "Gujra" read as the dictionary tehsil Gojra of Toba Tek Singh (variant spelling; 367 G.B is a Gojra-area chak number)
+268		no_match					no candidate; "Talanwale Toba" is not taken as Toba Tek Singh, since Toba is also a common village word
+269		no_match	PK608	locality_in_name	Tandianwala	dictionary	no candidate; "Tandianwala" read as the dictionary tehsil Tandlian Wala of Faisalabad (letter dropped)
+270	U02240	possible					"Ziarat Roshan Ali Shah" (GeoNames), Toba Tek Singh; the register has no "Ali"
+271		no_match					no candidate ("Pir Rang Ali Shah" is Khanewal, outside the zone)
+272		no_match					no candidate
+273	U00277	possible					"Darbar Baba Faryad Shah" (OSM), Faisalabad; Farid/Faryad, unverified
+274		no_match					no candidate
+275		no_match					no candidate
+276		no_match					"Pir Karam Shah"; two identical candidates in Jhang, nothing chooses
+277		no_match					no candidate in the zone
+278		no_match					no candidate
+279		no_match					"Inayat Shah"; two "Baba Inayat" places in Faisalabad, nothing chooses
+280		no_match					no candidate
+281	U01359	possible					"Ziarat Pir Abdul Qadir" (GeoNames, gazetteer), Jhang; the register adds Jilani
+282	U02272	possible					"Ziarat Mehar Ali" (GeoNames), Faisalabad; Mahir/Mehar
+283	lit:shah-jewana	match		matched_place			"Shah Jewana" (gazetteer, Malik and Mirza's political shrines), Jhang district, no point
+284		no_match					no candidate
+285		no_match					no candidate
+286		no_match		locality_in_name	Jhang Sadar	geonames:1175892	no candidate; Jhang Sadar is the GeoNames town Jhang Sadr, Jhang district
+287		no_match					no candidate; Wajhlana not resolved
+288	U03327	match		matched_place	Athara Hazari	dictionary	"Shrine of Hazrat Tajj-u-din Makhdum" (DOAM, gazetteer), Jhang, point by Athara Hazari; Athara Hazari is a dictionary tehsil of Jhang, which agrees
+289	U02562	possible					"Ziarat Amir Shah" (GeoNames), Jhang; weak, common name
+290		no_match					"Hassan Shah, Chak No. 463"; no candidate places a Hassan Shah at that chak
+291		no_match					no candidate ("Heer and Ranjha's Tomb" is not Mai Izat Bibi alias Mai Heer, as far as the record shows)
+292		no_match					no candidate; Patwana not resolved
+293	U02270	possible					"Ziarat Pir Bakhan" (GeoNames), Faisalabad; Bakha/Bakhan
+294		no_match					no candidate; the GeoNames "Bhaun" is in Chakwal, outside the zone, so no district
+295		no_match					no candidate
+296		no_match					no candidate in the zone
+297	U03317	possible					"Shrine of Hazrat Pir Abdur Rehman Qureshi" (DOAM, gazetteer), Jhang; the register has no Qureshi
+298	U03174	match		matched_place			"Ghazi Pir Tomb" (DOAM, web-confirmed), Jhang; same name, the only one in the zone
+299	U03319	match		matched_place			"Shrine of Hazrat Sadiq Nihang" (DOAM, gazetteer), Jhang
+300	U01740	match		matched_place			"Ziarat Baba Durki Shah" (GeoNames), Jhang; the entry's alias "Durki Shah"
+301	U02912	match		matched_place			"Shrine of Hazrat Abul Khair Nau Lakh Hazari" (verified), Nankana Sahib
+302		no_match					no candidate in the zone
+303		no_match					no candidate
+304		no_match					no candidate in the zone
+305		no_match					no candidate
+306		no_match					no candidate
+307		no_match					no candidate
+308		no_match					no candidate in the zone ("Ziarat Shahabal Shah" exists in Toba Tek Singh and Pakpattan)
+309	U02741	possible					"Ziarat Shah Muhammad" (GeoNames), Mianwali; common name
+310		no_match					no candidate in the zone
+311		no_match					no candidate
+312		no_match	PK632	locality_in_name	Bherra	dictionary	no candidate; "Bherra" read as the dictionary tehsil Bhera of Sargodha
+313		no_match		locality_in_name	Bhalwal	dictionary	no candidate; Bhalwal is a dictionary tehsil of Sargodha
+314	U00484	possible					"Shrine of Mitha Masoom Nangiana" (OSM), Sargodha; the register says Chak No. 50 Shumali, the record Nangiana; not checked whether they coincide
+315	U02540	possible					"Ziarat Pir Jamal Shah" (GeoNames), Mianwali; weak
+316		no_match	PK632	locality_in_name	Bherra	dictionary	no candidate; "Bherra" read as the dictionary tehsil Bhera of Sargodha
+317		no_match					no candidate; Ghangowal not resolved
+318	U00103	match		matched_place			"Shah Yousuf" (archive), Sargodha; same name, the only one in the zone
+319	U01092	match		matched_place			"Tomb of Shah Burhan" (DOAM, OSM), Chiniot
+320		no_match					no candidate in the zone
+321	U00316	possible					"Darbar Fateh Shah" (OSM), Chiniot; Bokhari not confirmed
+322	U01643	possible					"Shah Muhammad Siddique Ziarat" (GeoNames), Khushab; weak
+323	U01948	possible					"Ziarat Pir Abdul Wahab" (GeoNames), Mianwali
+324		no_match	PK621	locality_in_name	Rokharri	analyst	no candidate; Rokhri is a village of Mianwali district (analyst's knowledge; not in GeoNames or the dictionary)
+325		no_match					"Makhdoom" alone cannot be matched
+326		no_match					no candidate
+327		no_match					no candidate
+328		no_match					no candidate in the zone
+329		no_match					no candidate
+330		no_match					no candidate
+331	U01949	possible		locality_in_name	Mianwali	dictionary	"Ziarat Mari" (GeoNames), Mianwali; weak; Mianwali is a dictionary district
+332		no_match					no candidate; the entry states "Dist. Khoshan", which is not a district (probably Khushab, but not stated), so no code
+333	U00124	match		matched_place			"Shrine of Fariduddin Ganjshakar", Pakpattan
+334		no_match					no candidate
+335		no_match					no candidate in the zone
+336		no_match					no candidate
+337		no_match					no candidate; Chak No. 34 S.P not resolved
+338		no_match					no candidate (the Okara Gilani shrines carry other names)
+339		no_match					no candidate
+340	U00108	match		matched_place			"Mausoleum of Hazrat Daud Bandgi, Shergarh" (archive, DOAM, GeoNames), Okara
+341	U02516	match		matched_place			"Tomb of Hazrat Ghous Muhammad Bala Pir" (DOAM, GeoNames), Okara
+341	archive:sayyid-muhammad-ghaus-bala-pir	match					the archive's "Sayyid Muhammad Ghaus Bala Pir" (no pin); same saint as U02516 (the Lahore "Tomb of Ghous Muhammad Bala Pir Sarkar", U00930, is another place)
+342		no_match					no candidate
+343		no_match					no candidate in the zone ("Syed Nizam Uddin Chishti" is Lahore)
+344		no_match					no candidate (the Mehar/Mehr Ali Shah places carry "Ali")
+345		no_match					no candidate
+346	U02504	match		matched_place			"Darbar Ismail Sedharan" (GeoNames), Okara; Sudharan/Sedharan
+347		no_match					no candidate
+348		no_match					"Lal Shah"; four Lal Shah places in the zone and two register entries of that name (rows 348, 363), nothing chooses
+349		no_match					no candidate
+350		no_match					no candidate (Azeem is not Azam)
+351		no_match					no candidate
+352		no_match					no candidate in the zone
+353	U02419	match		matched_place			"Ziarat Pir Hafiz Daim Sahib" (GeoNames), Sahiwal
+354		no_match					no candidate
+355		no_match					"Abdullah, Chak No. 64/G.D"; generic name, chak not resolved
+356	U02408	possible					"Ziarat Muzaffar Shah" (GeoNames, web-confirmed), Sahiwal; exact name, but a common one
+357	U02728	possible		locality_in_name	Sahiwal	dictionary	"Ziarat Baba Mehe Shah" (GeoNames), Okara; weak. Sahiwal is both a district and a tehsil of Sargodha; the Pakpattan Zone fits only the district
+358	U01437	possible					"Khanqah Sultan Mahmud Langah" (GeoNames), Sahiwal; Hafiz vs Sultan
+359		no_match					no candidate
+360		no_match					no candidate in the zone
+361		no_match		locality_in_name	Chichawatni	dictionary	no candidate; Chichawatni is a dictionary tehsil of Sahiwal
+362	U02752	possible					"Ziarat Fateh Shah" (GeoNames), Pakpattan; Gillani not confirmed
+363		no_match					"Lal Shah"; see row 348
+364		no_match					no candidate (the hint "Mankera" is part of the name Mian Khera, not a locality)
+365		no_match					no candidate
+366		no_match					no candidate in the zone
+367		no_match					no candidate in the zone
+368		no_match					no candidate
+369	U03311	match		matched_place			"Shrine of Hazrat Diwan Chawali Mashaikh" (DOAM), Vehari
+370		no_match					no candidate
+371		no_match					no candidate
+372	U03139	match		matched_place			"Abu Bakar Waraq Tomb" (DOAM, gazetteer), Vehari
+373		no_match					no candidate in the zone
+374		no_match					no candidate
+375		no_match					no candidate
+376		no_match					no candidate
+377		no_match					no candidate
+378		no_match					no candidate; Kot Harro not resolved
+379	U02213	possible					"Ziarat Karim Shah" (GeoNames), Vehari; common name
+380	U03240	match		matched_place			"Makhdoom Zikrya Tomb" (DOAM), Vehari
+381		no_match					no candidate
+382		no_match					no candidate
+383		no_match					no candidate
+384	U02461	possible					"Ziarat Baba Qan Ahmad Yar" (GeoNames), Okara; the register's alias "Mian Pikhi" not found
+385	U00153	match		matched_place			"Shrine of Shah Shams-ud-Din Sabzwari", Multan
+386	U00155	match		matched_place			"Shrine of Syed Musa Pak / Tomb of Musa Pak Shaheed", Multan (the DOAM "Tomb of Hazrat Musa Pak Shaheed", U03366, is in Bahawalpur and is another place)
+387		no_match					no candidate in the zone ("Darbar Shah Behram" is Gujrat)
+388		no_match					no candidate; "Vehari Road" names a road (Multan has one), so no district is taken from it
+389	U01052	match		matched_place			"Tomb of Shah Dana Shaheed" (verified), Multan
+390		no_match					no candidate
+391		no_match					"Pir Mubarik Shah"; two candidates (Vehari, Khanewal) and a second register entry of the name (row 400, Shujabad); nothing chooses
+392		no_match					no candidate
+393	U00126	match		matched_place			"Shrine of Hafiz Muhammad Jamal Multani", Multan
+394	U00122	match		matched_place			"Shrine of Bahauddin Zakariya", Multan
+395	U00152	match		matched_place			"Shrine of Shah Rukn-e-Alam", Multan
+396	U01056	match		matched_place			"Tomb Complex of Bibi Pak Daman", Multan (the Lahore Zone entry is row 24)
+397		no_match					no candidate in the zone
+398		no_match					no candidate in the zone ("Baba Qamar Shah Tomb" is Pakpattan)
+399	U00170	possible					"Darbar Hazrat Peer Shahidi Lal Sain" (OSM), Multan; Sheedi/Shahidi
+400		no_match		locality_in_name	Shuja Abad	dictionary	no candidate; Shuja Abad is the dictionary tehsil Shujabad of Multan
+401	U03333	match		matched_place	Jalal Pur pirwala	dictionary	"Shrine of Sultan Ahmad Qattal" (DOAM, web-confirmed), Multan, point at Jalalpur Pirwala; Jalalpur Pirwala is a dictionary tehsil of Multan, which agrees
+402		no_match		locality_in_name	Jalal Pur Pirwala	dictionary	no candidate; Jalalpur Pirwala is a dictionary tehsil of Multan
+403	U00607	match		matched_place			"Shrine of Sakhi Zain ul Abideen" (GeoNames, OSM), Multan; same name, the only one in the db; "Shahkot" not checked (the GeoNames Shahkot is in Nankana Sahib, outside the zone, and is not taken)
+404		no_match					no candidate; Sultan Pur Araian not resolved
+405		no_match					no candidate; Matti Til not resolved
+406	U02970	match		matched_place			"Shrine of Hazrat Makhdoom Rashid" (DOAM, Wikidata, gazetteer), Multan
+407	U01421	match		matched_place	Mian Channu	dictionary	"Khanqah Mian Channun Sahib" (GeoNames), Khanewal; Mian Channu is a dictionary tehsil of Khanewal, which agrees
+407	U00198	match		matched_place			"Darbar Baba Mian Channu" (OSM), Khanewal; 190 m from U01421, the same shrine, not joined
+408	U03370	match		matched_place	Kabirwala	dictionary	"Tomb of Hazrat Sheikh, Kabirwala" (DOAM), Khanewal, point at Kabirwala town; Kabirwala is a dictionary tehsil of Khanewal, which agrees (the GeoNames "Ziarat Shaikh Kabirwala", U01390, lies 91 km away in Lodhran and is not this)
+409		no_match		locality_in_name	Kabriwala	dictionary	no candidate; "Kabriwala" read as the dictionary tehsil Kabirwala of Khanewal
+410		no_match	PK615	stated_in_register			no candidate; the entry itself states "Distt Khanewal"
+411		no_match					no candidate; Chak No. 126/10-R not resolved
+412	U03326	match		matched_place	Duniya Pur	dictionary	"Shrine of Hazrat Sultan Ayub Qattal" (DOAM, gazetteer), Lodhran; Duniya Pur = dictionary tehsil Dunyapur of Lodhran, which agrees
+413		no_match		locality_in_name	Lodhran	dictionary	no candidate; Lodhran is a dictionary district
+414		no_match					no candidate; "Kabir Wal" is read as part of the saint's name, and Dhonal is not resolved
+415		no_match	PK615	locality_in_name	Tulanba	analyst	no candidate; Tulamba is a town of Khanewal district (analyst's knowledge; not in GeoNames cities1000 or the dictionary)
+416		no_match		locality_in_name	Lodhran	dictionary	no candidate; Lodhran is a dictionary district
+417	U01686	possible					"Ziarat Pir Jhanian" (GeoNames), Muzaffargarh; the name's Jhanian, but no Dawood. No district: "Jhanian" is also the dictionary tehsil Jahanian of Khanewal, in the Multan Zone, while this entry is in the Dera Ghazi Khan Zone
+418	U03306	match		matched_place	Daira Din Panah	geonames:1180757	"Shrine of Abdul Wahab Bukhari" (DOAM), Muzaffargarh, 0.9 km from Daira Din Panah; GeoNames puts Daira Din Panah in Muzaffargarh, which agrees
+419		no_match		locality_in_name	Ali Pur	dictionary	no candidate; Ali Pur is the dictionary tehsil Alipur of Muzaffargarh
+420	U01484	possible					"Khangah Abdullah Shah" (GeoNames), Rajanpur; Bukhari not confirmed
+421		no_match		locality_in_name	Shehr Sultan	geonames:1165486	no candidate; Shehr Sultan is the GeoNames town Shahr Sultan, Muzaffargarh
+422		no_match					no candidate
+423	U01659	match		matched_place			"Ziarat Nur Shah Talai" (GeoNames), Muzaffargarh; the entry's "Noor Shah Talai"
+424		no_match					no candidate
+425		no_match					no candidate; "Esan Wali" not resolved (the GeoNames hint is spurious)
+426	U03193	match		matched_place	Karor	geonames:1174720	"Hazrat La'l Eisan Tomb" (DOAM, gazetteer), Leiah; GeoNames Karor is in Leiah, which agrees
+427		no_match					"Inayat Shah Bukhari"; candidates in Muzaffargarh and Leiah, nothing chooses
+428	U03251	match		matched_place			"Muhammad Rajan Shah Tomb" (DOAM), Leiah
+429		no_match	PK618	locality_in_name	Lyah	dictionary	no candidate; "Lyah" read as the dictionary district Leiah
+430		no_match					no candidate
+431	U01502	possible					"Ziarat Pir Kamal Chishtianwala" (GeoNames), Leiah
+432	U00095	match		matched_place			"Sakhi Sarwar" (archive, DOAM, OSM), Dera Ghazi Khan
+433	U03264	match		matched_place			"Pir Adil Tomb" (DOAM, web-confirmed), Dera Ghazi Khan
+434		no_match					no candidate
+435	U02006	possible					"Ziarat Zinda Pir" (GeoNames), Muzaffargarh; common name
+436		no_match					no candidate (the Abdul Wahab Bukhari shrine is row 418's)
+437		no_match					no candidate in the zone
+438	U03224	match		matched_place			"Khawaja Ghulam Farid Tomb" (DOAM, web-confirmed), point in Rajanpur. The district is recorded as found but is contested: the register's own "Major Shrines" list says "Kot Mithen, Dera Ghazi Khan", while the department's offices page says "Kot Mithan, District Rajanpur"; the point and the offices page agree on Rajanpur
+439		no_match					no candidate
+440		no_match					no candidate
+441		no_match					no candidate
+442	U02825	possible					"Ziarat Pir Mubarak Ali Shah" (GeoNames), Rajanpur; weak
+443		no_match					no candidate
+444	archive:shaikh-muhkam-al-din-sahib-al-sair-uwaisi	possible					the archive's "Shaikh Muhkam al-Din Sahib al-Sair Uwaisi" (no pin; matched to the gazetteer's "Sahib-us-Sair", Bahawalpur); "Sirani" in the register is plausibly al-Sair, but that is a reading, not a check
+445	U00340	match		matched_place			"Channan Peer Cholistan" (OSM, gazetteer), Bahawalpur
+446		no_match		locality_in_name	Khairpur Tamewali	dictionary	no candidate; Khairpur Tamewali is a dictionary tehsil of Bahawalpur
+447		no_match					no candidate
+448		no_match		locality_in_name	Khairpur Tamewali	dictionary	no candidate; Khairpur Tamewali is a dictionary tehsil of Bahawalpur
+449		no_match					no candidate; Chak No. 1/BC not resolved
+450		no_match					no candidate; Mauza Neharwali not resolved
+451	U00887	match		matched_place			"Tomb Muhammad Shah Rangeela" (verified), Bahawalpur
+452		no_match					no candidate
+453		no_match					no candidate
+454	U00135	match		matched_place			"Shrine of Makhdoom Jahaniyan Jahangasht" (Uch), Bahawalpur; the hint "Jahanian" (a Khanewal tehsil) is the saint's name here, not a locality
+455	U03171	match		matched_place			"Fazaluddin Ladla Bukhari Tomb" (DOAM, web-confirmed), Bahawalpur; Fazal Din Ladlal = Fazal-ud-Din Ladla
+456		no_match					no candidate
+457		no_match					no candidate; Dera Nawab Sahib not resolved
+458	U03331	match		matched_place			"Shrine of Pir Hassan Kabir u Din" (DOAM), Bahawalpur (Uch)
+458	U01506	match		matched_place			"Ziarat Hasan Darya" (GeoNames, gazetteer), Bahawalpur; 100 m from U03331, the same shrine (the entry's alias Hasan Darya), not joined
+459	U02231	possible					"Ziarat Taj Sarwar" (GeoNames), Bahawalnagar; same name but the register adds Baba ... Din
+460		no_match					no candidate
+461		no_match					no candidate
+462		no_match					no candidate
+463		no_match					no candidate
+464	U01405	possible					"Khanqah Gharib Shah" (GeoNames), Bahawalpur; exact but common name
+465		no_match					no candidate in the zone
+466		no_match					no candidate
+467		no_match					no candidate
+468		no_match					no candidate
+469		no_match					no candidate
+470	U01862	match		matched_place			"Ziarat Musa Nawab" (GeoNames, gazetteer), Rahim Yar Khan
+471		no_match					"Sikandar Shah"; two identical candidates in Bahawalnagar, nothing chooses
+472		no_match					no candidate
+473		no_match		locality_in_name	Khan Pur	dictionary	no candidate; Khan Pur is the dictionary tehsil Khanpur of Rahim Yar Khan (Sindh's Khanpur, in Shikarpur, is another province)
+474		no_match					no candidate
+475		no_match					no candidate
+476	U00911	match		matched_place	Khanpur	dictionary	"Darbar Jetha Butha" (OSM, gazetteer), Rahim Yar Khan, point by Khanpur; Khanpur is a dictionary tehsil of Rahim Yar Khan, which agrees
+477		no_match		locality_in_name	Khanpur	dictionary	no candidate; Khanpur is a dictionary tehsil of Rahim Yar Khan
+478		no_match					no candidate
+479	U00917	match		matched_place	Lahore	dictionary	"Data Durbar Complex" (DOAM, GeoNames, OSM, Wikidata), Lahore
+479	U00024	match		matched_place			"Data Darbar" (archive), Lahore; 240 m from U00917, the same shrine, not joined
+480	U00264	match		matched_place	Hyderabad	dictionary	"Shrine of Abdul Wahab Shah Jilani" (OSM), Hyderabad, point at Pakka Qila
+480	U00263	match		matched_place			"Tomb of Wahab Shah" (verified), Hyderabad; 230 m from U00264, the same shrine, not joined
+481	U03437	match		matched_place	Hyderabad	dictionary	"Dargah of Makki Shah at Katcha Qila" (DOAM), Hyderabad
+482		no_match		locality_in_name	Hyderabad	dictionary	no candidate in Hyderabad (the DOAM "Dargah Shah Mehmood", U03439, is in Tando Allahyar); Hyderabad is a dictionary district
+483		no_match		locality_in_name	Hyderabad	dictionary	no candidate in Hyderabad (the "Naango Shah" dargah, U01319, is in Tando Allahyar); Hyderabad is a dictionary district
+484		no_match		locality_in_name	Hyderabad	dictionary	no candidate; Hyderabad is a dictionary district
+485		no_match		locality_in_name	Hyderabad	dictionary	no candidate; Hyderabad is a dictionary district
+486	U00675	possible		locality_in_name	Hyderabad	dictionary	"Syed Murad Shah Mazaar" (OSM), Hyderabad district, but 13 km east of the city centre where Fatima Jinnah Road runs; Hyderabad is a dictionary district
+487		no_match		locality_in_name	Hyderabad	dictionary	no candidate; Hyderabad is a dictionary district
+488		no_match	PK708	locality_in_name	Kotri	dictionary	no candidate. Kotri is a dictionary tehsil of Jamshoro, used here; but the GeoNames point for Kotri (1172904) falls in the Hyderabad polygon, so the boundary file and the dictionary disagree
+489		no_match		locality_in_name	Hyderabad	dictionary	no candidate (the Kalhora tomb in the db is Ghulam Nabi Khan's, not Sarfaraz Khan's); Hyderabad is a dictionary district
+490		no_match		locality_in_name	Hyderabad	dictionary	no candidate; Hyderabad is a dictionary district
+491	U00430	possible		locality_in_name	Hyderabad	dictionary	"Shrine of Baba Gul Shah" (OSM), Hyderabad; Bukhari and Pinjrapol not checked; Hyderabad is a dictionary district
+492	U00266	possible		locality_in_name	Hyderabad	dictionary	"Shrine of Misri Shah Bukhari" (OSM), Hyderabad; Misi/Misri; Hyderabad is a dictionary district
+493	U01784	possible		locality_in_name	Hyderabad	dictionary	"Ziarat Ashraf" (GeoNames), Hyderabad, point near the railway station; Hyderabad is a dictionary district
+494	U01624	possible		locality_in_name	Hyderabad	dictionary	"Sultan Shah Mazar" (GeoNames), Hyderabad, north of the centre; Kali Mori not checked; Hyderabad is a dictionary district
+495	U00006	match		matched_place	Bhitshah	geonames:1182607	"Bhit Shah / Shrine of Shah Abdul Latif Bhittai" (verified), Matiari
+496	U00136	match		matched_place	Hala	dictionary	"Shrine of Makhdoom Nooh (Hala)" (OSM), Matiari; Hala is a dictionary tehsil of Matiari, which agrees
+497	U00020	match	PK701	stated_in_register			"Dargah of Khwaja Muhammad Zaman (Luari Sharif)" (verified), Badin; the entry states District Badin, and the place agrees
+498		no_match	PK716	stated_in_register			no candidate; heading "DISTRICT MIRPURKHAS" (the "Khipro" hint is a road name)
+499		no_match					no candidate. Not assigned: the entry reads "Detha Station Hyderabad" but sits under the heading "DISTRICT MIRPURKHAS", so the document disagrees with itself
+500		no_match	PK716	stated_in_register			no candidate; heading "DISTRICT MIRPURKHAS" and "DC Office Mirpurkhas" in the entry
+501		no_match		locality_in_name	Thatta	dictionary	no candidate (the DOAM record U03419 is a brick tomb behind Abdullah Shah Ashabi's mausoleum, not the mausoleum); Makli is at Thatta, a dictionary district
+502		no_match		locality_in_name	Thatta	dictionary	no candidate; Thatta is a dictionary district
+503		no_match		locality_in_name	Thatta	dictionary	no candidate; Thatta is a dictionary district ("Sajawal Road" is a road name and is not used)
+504		no_match		locality_in_name	Thatta	dictionary	no candidate; Thatta is a dictionary district
+505	U01096	possible		locality_in_name	Chohar Jamali	geonames:1108161	"Shrine of Shah Aqeeq Bukhari" (OSM), Sujawal, 6 km from Chohar Jamali; Yakeek/Aqeeq. District: the entry says "District Thatta", but Sujawal was split from Thatta in 2013 and GeoNames puts Chohar Jamali in the current Sujawal district, which is recorded
+506		no_match		locality_in_name	Chohar Jamali	geonames:1108161	no candidate. District: the entry says "District Thatta"; GeoNames puts Chohar Jamali in Sujawal (split from Thatta in 2013), which is recorded
+507		no_match	PK701	stated_in_register			no candidate; the entry states District Badin
+508	U00149	match	PK725	stated_in_register			"Shrine of Shah Abdul Karim Bulri" (OSM). District from the register (heading "DISTRICT TANDO MUHAMMAD KHAN"; Bulri Shah Karim is also a dictionary tehsil of Tando Muhammad Khan); the OSM point falls inside the Sujawal polygon, so the point and the document disagree
+509	U00679	match	PK725	stated_in_register			"Shrine of Shaikh Bhirkio" (OSM), Tando Muhammad Khan; the heading states the same district
+510		no_match	PK725	stated_in_register			no candidate; heading "DISTRICT TANDO MUHAMMAD KHAN"
+511		no_match	PK725	stated_in_register			no candidate; heading "DISTRICT TANDO MUHAMMAD KHAN"
+512	U00077	match		matched_place	Sehwan Sharif	dictionary	"Lal Shahbaz Qalandar" (verified), Jamshoro; Sehwan Sharif is a dictionary tehsil of Jamshoro, which agrees
+512	U01199	possible					"Mazar Lal Shahbaz" (GeoNames, web-confirmed), Jamshoro; 2.7 km from U00077, probably the same shrine mis-pinned
+513		no_match	PK703	stated_in_register			no candidate; the entry states District Dadu
+514	U00289	match		matched_place	Rohri	dictionary	"Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar" (OSM), Sukkur, point at Rohri; Rohri is a dictionary tehsil of Sukkur, which agrees
+515		no_match		locality_in_name	Sukkur	dictionary	no candidate; Sukkur is a dictionary district
+516	U03506	match		matched_place	Sukkur	dictionary	"Mir Masum's Minar and Tomb" (DOAM, web-confirmed), Sukkur; the entry's "Masoom Shah Minara"
+517		no_match		locality_in_name	Sukkur	dictionary	no candidate; Sukkur is a dictionary district
+518		no_match		locality_in_name	Larkana	dictionary	no candidate; Larkana is a dictionary district
+519	U00538	match		matched_place	Larkana	dictionary	"Tomb of Yousif Shah Jeelani" (OSM), Larkana district; same full name, but the point is 40 km from Larkana city
+520		no_match		locality_in_name	Larkana	dictionary	no candidate; Larkana is a dictionary district
+521		no_match		locality_in_name	Larkana	dictionary	no candidate; Larkana is a dictionary district
+522		no_match		locality_in_name	Larkana	dictionary	no candidate ("Shah Baharo Tomb" is a Kalhora-era noble's tomb, not Bahar Shah's dargah); Larkana is a dictionary district
+523		no_match		locality_in_name	Shikarpur	dictionary	no candidate; Shikarpur is a dictionary district
+524		no_match		locality_in_name	Kandhkot	dictionary	no candidate. District: the entry says "District Jacobabad", but Kandhkot is a dictionary tehsil of Kashmore, split from Jacobabad in 2004; the current district is recorded
+525		no_match		locality_in_name	Shikarpur	dictionary	no candidate; Shikarpur is a dictionary district
+526		no_match		locality_in_name	Jacobabad	dictionary	no candidate; Jacobabad is a dictionary district
+527		no_match		locality_in_name	Jacoabad	dictionary	no candidate; "Jacoabad" read as the dictionary district Jacobabad
+528	U03536	match	PK719	stated_in_register			"Sakhi Jam Datar Asgher Ali Shrine" (DOAM), Shaheed Benazirabad; the entry states District Nawabshah, the same district renamed
+529	U00148	match	PK711	stated_in_register			"Shrine of Sachal Sarmast" (verified), Khairpur; the entry states District Khairpur
+530		no_match	PK711	stated_in_register			no candidate (the DOAM "Jind Pir Temple" is a temple); the entry states District Khairpur
+531		no_match					no candidate; Chokindo not resolved
+532	U00994	possible					"Shrine of Peer Syed Noor Ali Shah Bukhari" (OSM), West Karachi; the point is about 6 km from Teen Hatti
+533		no_match	PK712	locality_in_name	Korangi	dictionary	no candidate; Korangi is the dictionary district Korangi Karachi
+534	U00982	match		matched_place			"Shrine of Juman Shah Bukhari" (OSM), South Karachi, point in the Garden area
+535	U00749	possible					"Shrine of Syed Baba Bachal Shah Bukhari Ghazi" (OSM), Central Karachi; about 5 km from Guru Mandir
+536		no_match	PK712	locality_in_name	Korangi	dictionary	no candidate; Korangi is the dictionary district Korangi Karachi
+537	U00145	match		matched_place			"Shrine of Pir Mangho" (verified), West Karachi; Sakhi Sultan Manghopir is Pir Mangho
+538		no_match					no candidate at Azizabad (the "Shrine of Syed Mehmood Shah Bukhari", U00984, is 8 km south, by Chanesar; see row 556). Not assigned: Azizabad lies in Central Karachi on the pre-2020 boundaries but the heading says "DISTRICT WEST KARACHI"
+539	U01038	match		matched_place			"Shrine of Syed Umed Ali Shah" (OSM), West Karachi, point at Sher Shah
+540	U00990	match		matched_place			"Shah Alam Bukhari Dargah" (OSM), South Karachi, point by the cloth market
+541	U01591	match		matched_place			"Ghayab Shah Tomb" (GeoNames), South Karachi, point at Kemari; Ghaib/Ghayab
+542		no_match					no candidate in the old city (the GeoNames "Ziarat Pir Bukhari", U01593, is in East Karachi, 10 km away)
+543	U01025	match		matched_place			"Shrine of Syed Noor Shah Ghazi" (OSM), South Karachi
+544	U01019	possible					"Shrine of Chuttan Shah Baba" (OSM), South Karachi; the register has two Chuttan Shah entries (rows 544 Boultan Market, 552 Kharadar) and the point lies between the two, nearer Kharadar
+545		no_match					no candidate
+546	U01014	match		matched_place			"Shrine of Syeda Meeran Pir" (OSM), South Karachi, point near Lea Market
+547	U01032	possible					"Shrine of Sakhi Sultan Shah Bukhari" (OSM), South Karachi; Kalapur not checked
+548	U00981	possible					"Shrine of Zinda Shah" (OSM), South Karachi; three Zinda Shah/Peer places lie in South Karachi and Akbar Road was not checked against them
+549		no_match					no candidate
+550	U00257	match		matched_place			"Dargah Ali Shah Sakhi sarmast" (OSM), South Karachi, point on the Mauripur side of the city
+551		no_match					no candidate
+552	U01019	possible					"Shrine of Chuttan Shah Baba" (OSM), South Karachi; see row 544
+553	U00252	possible					"Masoom Shah Bukhari Tomb And Mosque" (OSM), South Karachi; about 4 km from Kharadar
+554		no_match					no candidate at Kharadar ("Dargah Jamal Shah Pir Ghaibi Shah", U00791, is in Central Karachi)
+555	U00978	match					"Shrine of Yusuf Shah Ghazi" (OSM), point at Manora; the point lies outside every district polygon, so no district comes with it
+556	U00984	match		matched_place			"Shrine of Syed Mehmood Shah Bukhari" (OSM), South Karachi, point by Chanesar
+557		no_match					no candidate ("Shrine of Ghulam Ali Shah" carries "Ali")
+558	U00116	match		matched_place			"Shrine of Abdullah Shah Ghazi" (verified), South Karachi
+559	U00220	match		matched_place			"Shrine of Misri Shah Ghazi" (verified), South Karachi

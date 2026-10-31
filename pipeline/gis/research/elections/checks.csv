@@ -1,0 +1,96 @@
+check,kind,measured,reference,result,note
+Gallup 1970: one registered-voter value per seat,integrity,0 seats with >1,0,pass,
+Gallup 1977: one registered-voter value per seat,integrity,0 seats with >1,0,pass,
+1977: seat names from aiwan joined on seat number,coverage,200 of 200,all,pass,fallback: Gallup District column
+Gallup 1988: one registered-voter value per seat,integrity,0 seats with >1,0,pass,
+1988: seat names from aiwan joined on seat number,coverage,206 of 206,all,pass,fallback: Gallup District column
+Gallup 1990: one registered-voter value per seat,integrity,0 seats with >1,0,pass,
+1990: seat names from aiwan joined on seat number,coverage,206 of 206,all,pass,fallback: Gallup District column
+CSSR Form-47 2024: seats,coverage,266,266,pass,
+2024: Gallup IND (PTI) rows matched to an aiwan independent,integrity,244 of 246,all,warn,"unmatched seats: NA-255, NA-8"
+every candidate row belongs to a listed constituency,integrity,0 orphan rows,0,pass,
+one row per constituency,integrity,0 duplicates,0,pass,
+1993 national: seats absent from the primary source (their districts held out of parents),coverage,4,0,pass,NA-26 Dir; NA-34 Tribal Area; NA-60 Faisalabad; NA-72 Toba Tek Singh
+1997 national: seats absent from the primary source (their districts held out of parents),coverage,2,0,pass,NA-1 Peshawar; NA-121 Khanewal
+2002 national: seats absent from the primary source (their districts held out of parents),coverage,2,0,pass,NA-262 Killa Abdullah; NA-263 Loralai
+2008 national: seats absent from the primary source (their districts held out of parents),coverage,3,0,pass,NA-119 Lahore; NA-207 Larkana; NA-37 Tribal Area
+2013 national: seats absent from the primary source (their districts held out of parents),coverage,2,0,pass,NA-254 Karachi City; NA-83 Faisalabad
+mapped districts lie in the constituency's province,integrity,0 seats off-province,0,pass,
+every crosswalk code is an atlas district code,integrity,0 unknown,0,pass,
+1970 national: constituencies mapped,coverage,138 of 138,all mapped or listed unmapped,pass,
+1970 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1970 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+1977 national: constituencies mapped,coverage,200 of 200,all mapped or listed unmapped,pass,
+1977 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1977 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+1985 national: constituencies mapped,coverage,207 of 207,all mapped or listed unmapped,pass,
+1985 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1985 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+1988 national: constituencies mapped,coverage,206 of 206,all mapped or listed unmapped,pass,
+1988 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1988 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+1990 national: constituencies mapped,coverage,206 of 206,all mapped or listed unmapped,pass,
+1990 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1990 NA: districts covered by some seat,coverage,134 of 136,"136 (excl. AJK, GB)",warn,"not covered: Lakki Marwat, Tank"
+1993 national: constituencies mapped,coverage,202 of 202,all mapped or listed unmapped,pass,
+1993 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1993 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+1997 national: constituencies mapped,coverage,204 of 204,all mapped or listed unmapped,pass,
+1997 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+1997 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+2002 national: constituencies mapped,coverage,270 of 270,all mapped or listed unmapped,pass,
+2002 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2002 NA: districts covered by some seat,coverage,130 of 136,"136 (excl. AJK, GB)",warn,"not covered: Barkhan, Killa Abdullah, Loralai, Musakhel, Duki, Chaman"
+2008 national: constituencies mapped,coverage,268 of 268,all mapped or listed unmapped,pass,
+2008 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2008 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+2008 provincial: constituencies mapped,coverage,565 of 565,all mapped or listed unmapped,pass,
+2008 provincial: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2013 national: constituencies mapped,coverage,269 of 269,all mapped or listed unmapped,pass,
+2013 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2013 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+2013 provincial: constituencies mapped,coverage,561 of 561,all mapped or listed unmapped,pass,
+2013 provincial: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2018 national: constituencies mapped,coverage,270 of 270,all mapped or listed unmapped,pass,
+2018 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2018 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+2018 provincial: constituencies mapped,coverage,570 of 570,all mapped or listed unmapped,pass,
+2018 provincial: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2024 national: constituencies mapped,coverage,266 of 266,all mapped or listed unmapped,pass,
+2024 national: district groups partition the districts,integrity,0 codes in two groups,0,pass,
+2024 NA: districts covered by some seat,coverage,136 of 136,"136 (excl. AJK, GB)",pass,
+1990 NA: each aiwan 1990s district unit lies inside one of our groups,cross-source,88 of 89,all,warn,ours are coarser where seats cross district lines (union-find)
+1993 NA: each aiwan 1990s district unit lies inside one of our groups,cross-source,108 of 108,all,pass,ours are coarser where seats cross district lines (union-find)
+1997 NA: each aiwan 1990s district unit lies inside one of our groups,cross-source,113 of 113,all,pass,ours are coarser where seats cross district lines (union-find)
+winners per seat,integrity,"4401 seats with 1, 1 with >1, 0 with 0",1 each,pass,ties: 2013|provincial|PP-241; none: 
+seat-level turnout <= 1 in source figures,source anomaly,5 seats above 1,0,warn,"excluded from district turnout: 1990|national|NA-133, 2008|provincial|PK-63, 2008|provincial|PP-157, 2008|provincial|PP-169, 2013|provincial|PP-256"
+1993 NA: Cookman seat vote totals within 0.5% of Gallup,cross-source,200 of 202,202,pass,
+"1993 NA: winner agrees with Gallup (name similarity >= 0.6, or winning votes within 1%)",cross-source,201 of 202,202,pass,"party labels differ by compiler (e.g. Gallup 2008 'Pakistan Muslim League' = Cookman PML-Q), so names are compared"
+1997 NA: Cookman seat vote totals within 0.5% of Gallup,cross-source,202 of 204,204,pass,
+"1997 NA: winner agrees with Gallup (name similarity >= 0.6, or winning votes within 1%)",cross-source,204 of 204,204,pass,"party labels differ by compiler (e.g. Gallup 2008 'Pakistan Muslim League' = Cookman PML-Q), so names are compared"
+2002 NA: Cookman seat vote totals within 0.5% of Gallup,cross-source,270 of 270,270,pass,
+"2002 NA: winner agrees with Gallup (name similarity >= 0.6, or winning votes within 1%)",cross-source,270 of 270,270,pass,"party labels differ by compiler (e.g. Gallup 2008 'Pakistan Muslim League' = Cookman PML-Q), so names are compared"
+2008 NA: Cookman seat vote totals within 0.5% of Gallup,cross-source,265 of 268,268,pass,
+"2008 NA: winner agrees with Gallup (name similarity >= 0.6, or winning votes within 1%)",cross-source,268 of 268,268,pass,"party labels differ by compiler (e.g. Gallup 2008 'Pakistan Muslim League' = Cookman PML-Q), so names are compared"
+2013 NA: Cookman seat vote totals within 0.5% of Gallup,cross-source,248 of 269,269,pass,
+"2013 NA: winner agrees with Gallup (name similarity >= 0.6, or winning votes within 1%)",cross-source,253 of 269,269,pass,"party labels differ by compiler (e.g. Gallup 2008 'Pakistan Muslim League' = Cookman PML-Q), so names are compared"
+2018 NA: Cookman seat vote totals within 0.5% of Gallup,cross-source,214 of 270,270,warn,
+"2018 NA: winner agrees with Gallup (name similarity >= 0.6, or winning votes within 1%)",cross-source,243 of 270,270,warn,"party labels differ by compiler (e.g. Gallup 2008 'Pakistan Muslim League' = Cookman PML-Q), so names are compared"
+Cookman seats Gallup lists that Cookman lacks,coverage,1993: 4; 1997: 2; 2002: 2; 2008: 3; 2013: 2; 2018: 0,0,pass,ECP scrape lacks these seats (postponed or not reported); not filled from Gallup
+1977 NA: Gallup winner name matches aiwan/ElectionPakistani winner,cross-source,196 of 200,200,pass,"disagreements: NA-150, NA-16, NA-36, NA-8"
+1988 NA: Gallup winner name matches aiwan/ElectionPakistani winner,cross-source,205 of 206,206,pass,disagreements: NA-165
+1990 NA: Gallup winner name matches aiwan/ElectionPakistani winner,cross-source,201 of 206,206,pass,"disagreements: NA-141, NA-163, NA-179, NA-189, NA-27"
+2024 NA: winner's votes equal CSSR Form-47 winner's votes,cross-source,44 of 266,266,warn,ElectionPakistani reflects some post-Form-47 revisions; Form-47 and final results differ
+2024 NA: CSSR registered voters equal aiwan Form-47 extraction,cross-source,252 of 254,254,pass,
+2024 NA: seat vote totals within 1% of Gallup,cross-source,202 of 266,266,warn,Gallup 2024 has duplicated rows and misplaced registered-voter values; not used for votes
+1970 NA: (valid + rejected) / registered equals Gallup's turnout field,cross-source,138 of 138,all,pass,
+1977 NA: (valid + rejected) / registered equals Gallup's turnout field,cross-source,18 of 24,all,warn,
+1988 NA: (valid + rejected) / registered equals Gallup's turnout field,cross-source,200 of 206,all,pass,
+1990 NA: (valid + rejected) / registered equals Gallup's turnout field,cross-source,200 of 204,all,pass,
+Cookman: sum of candidate votes equals reported validated votes,integrity,3179 of 3179,3179,pass,seat valid votes here are the candidate sum; differences: 
+district vote shares (exclusive groups) sum to 1,integrity,"max 1.000000, min 1.000000",<= 1.0001 and >= 0.9999,pass,
+district turnout <= 1,integrity,max 0.9131,<= 1,pass,
+seat counts by group add to seats with a known winner,integrity,1193 of 1193,all,pass,
+panel seats + listed unmapped seats equal constituencies,integrity,4402 + 0 unmapped vs 4402,equal,pass,
+party labels classified other than 'other' by default with >1% of an election's votes,review,see party_map.tsv,,pass,"National Alliance (2002); Paktunkhwa Milli Awami Party (1993,1997,2002,2013,2018); PAI (1988); Qaumi Watan Party (2002,2008,2013,2018); Balochistan Awami Party (2018); National Peoples Party (1993,1997,2008,2013); Balochistan National Party (1997,2002,2008,2013,2018); IPP (2024); Pakistan Peoples Party (Shaheed Bhutto) (1997,2002,2008,2013,2018); Sindh United Party (2008,2013,2018); National Party (2008,2013,2018); PDP (1970,1988,1990)"
+build summary,info,"49296 candidate rows, 1257 panel rows",,pass,

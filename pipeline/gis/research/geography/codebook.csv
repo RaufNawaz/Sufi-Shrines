@@ -1,0 +1,40 @@
+variable,files,units,definition,source_keys
+district_code,district;tehsil,,OCHA COD-AB P-code of the district (foundation layer admin_district),
+district_name,district,,District name (admin_district),
+province_code,district;tehsil,,"Province P-code; PK1 Azad Kashmir, PK3 Gilgit Baltistan",
+tehsil_code,tehsil,,OCHA COD-AB P-code of the tehsil (admin_tehsil),
+tehsil_name,tehsil,,Tehsil name (admin_tehsil),
+area_km2,district;tehsil,km2,Polygon area as stored in the foundation (equal-area projection),
+h3_id,h3r6,,H3 resolution-6 cell id (foundation layer grid_h3_r6),
+place_id,places,,Verified-database place id (shrine_sources/verified_db/shrines_verified.csv),
+lat,places,degrees,Place latitude as in the verified database,
+lon,places,degrees,Place longitude as in the verified database,
+centroid_lat,district;tehsil;h3r6,degrees,"Latitude of the polygon centroid computed in PK_LAEA (hexagons: the foundation's cx_m, cy_m)",
+centroid_lon,district;tehsil;h3r6,degrees,Longitude of the same centroid,
+centroid_x_m,district;tehsil,m,"Centroid easting in PK_LAEA (+proj=laea +lat_0=30 +lon_0=69), for Conley errors and spatial bases",
+centroid_y_m,district;tehsil,m,Centroid northing in PK_LAEA,
+n_samples,district;tehsil;h3r6,count,Equal-area lattice points inside the unit used for every mean and share (hexagons: 0 = valued at the centroid),
+sample_spacing_m,district;tehsil,m,"Lattice spacing: 1000, or finer for units under 200 km2 so each has about 200 points",
+elev_mean_m,district;tehsil;h3r6,m,"Area-mean surface elevation, ETOPO 2022 30 arc-second (EGM2008 heights; bathymetry where the boundary polygon covers sea)",etopo2022
+elev_sd_m,district;tehsil;h3r6,m,Area-weighted standard deviation of elevation within the unit,etopo2022
+share_elev_below_0,district;tehsil;h3r6,share,Area share of the unit where ETOPO is below 0 m: sea or tidal flat inside the boundary polygon (coastal Sindh and Balochistan only),etopo2022
+tri_mean_m,district;tehsil;h3r6,m,"Area-mean Terrain Ruggedness Index (Riley et al. 1999) from Nunn and Puga's 30 arc-second grid (GTOPO30), mm/1000; their country figure is this in hundreds of metres",nunn_puga_tri
+share_rugged_tri240,district;tehsil;h3r6,share,"Area share with TRI above 240 m, Riley et al.'s 'moderately to highly rugged' (Nunn-Puga rugged_pc / 100)",nunn_puga_tri
+dist_river_ne_km,district;tehsil;h3r6;places,km,"Area-mean distance to the nearest Natural Earth 10m river or lake centreline (in Pakistan: Indus, Jhelum, Chenab, Ravi, Beas, Sutlej; the nearest may lie abroad, e.g. Helmand, Panj). In places: the value at the place's own coordinate, not an area mean",ne_rivers
+share_within_10km_river_ne,district;tehsil;h3r6,share,Area share within 10 km of a Natural Earth 10m river,ne_rivers
+dist_river_hr100_km,district;tehsil;h3r6;places,km,"Area-mean distance to the nearest HydroRIVERS v1.0 reach with long-term (1971-2000) naturalised average discharge >= 100 m3/s (WaterGAP, downscaled). In places: the value at the place's own coordinate, not an area mean",hydrorivers
+share_within_10km_river_hr100,district;tehsil;h3r6,share,Area share within 10 km of such a reach,hydrorivers
+dist_coast_km,district;tehsil;h3r6;places,km,"Area-mean distance to the Natural Earth 10m coastline south of 30N (Arabian Sea, Gulf of Oman; the Caspian excluded). In places: the value at the place's own coordinate, not an area mean",ne_coastline
+temp_mean_c,district;tehsil;h3r6;places,deg C,"Area-mean annual mean temperature, WorldClim 2.1 BIO1, 2.5 arc-minute, 1970-2000. In places: the value at the place's own coordinate, not an area mean",worldclim
+precip_annual_mm,district;tehsil;h3r6;places,mm,"Area-mean annual precipitation, WorldClim 2.1 BIO12, 2.5 arc-minute, 1970-2000. In places: the value at the place's own coordinate, not an area mean",worldclim
+gaez_wheat_rainfed_low,district;tehsil;h3r6;places,index 0-10000,"GAEZ v4 sxLr_whe: suitability index, all land in grid cell, wheat, rainfed, low input, 1981-2010 (CRU TS 3.2), 5 arc-minute. In places: the value at the place's own coordinate, not an area mean",gaez_sxLr_whe;gaez_records
+gaez_wheat_rainfed_high,district;tehsil;h3r6;places,index 0-10000,"GAEZ v4 sxHr_whe: as above, high input. In places: the value at the place's own coordinate, not an area mean",gaez_sxHr_whe;gaez_records
+gaez_wetrice_rainfed_low,district;tehsil;h3r6;places,index 0-10000,"GAEZ v4 sxLr_rcw: suitability index, all land, wetland rice, rainfed, low input, 1981-2010. In places: the value at the place's own coordinate, not an area mean",gaez_sxLr_rcw;gaez_records
+gaez_wetrice_rainfed_high,district;tehsil;h3r6;places,index 0-10000,"GAEZ v4 sxHr_rcw: as above, high input. In places: the value at the place's own coordinate, not an area mean",gaez_sxHr_rcw;gaez_records
+elev_m,places,m,ETOPO 2022 elevation of the cell holding the place,etopo2022
+tri_m,places,m,Nunn-Puga TRI of the cell holding the place,nunn_puga_tri
+within_10km_river_ne,places,0/1,1 if within 10 km of a Natural Earth 10m river,ne_rivers
+within_10km_river_hr100,places,0/1,1 if within 10 km of a HydroRIVERS reach >= 100 m3/s,hydrorivers
+elev_sd_5km_m,places,m,SD of elevation over the district lattice points within 5 km (points inside Pakistan's boundary only),etopo2022
+tri_mean_5km_m,places,m,Mean TRI over the district lattice points within 5 km,nunn_puga_tri
+n_samples_5km,places,count,Lattice points within 5 km (0: the place lies outside the boundary file; the 5 km measures are blank),

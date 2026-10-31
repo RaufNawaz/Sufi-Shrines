@@ -1,0 +1,583 @@
+register_row	province	zone_or_circle	name_as_written	candidate_place_id	candidate_name	candidate_district_code	candidate_tier	candidate_in_final	score	verdict	district_code	district_name	district_method	locality_quoted	locality_source	district_in_zone_list	evidence_note
+0	Punjab	Lahore Zone	Darbar & Masjid Hazrat Pir Makki Sahib	U00141	Shrine of Peer Makki	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Peer Makki" (archive, verified), Lahore; same saint, distinctive name
+1	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Abu-Ul-Muali	U00009	Darbar Abul Muali Qadri	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Darbar Abul Muali Qadri" / "Shrine of Shah Abu al Mali", Lahore; Muali/Mali transliteration
+2	Punjab	Lahore Zone	Darbar & Masjid Hazrat Malik Ayaz Rang Mohal	U00015	Darbar Malik Ahmad Ayaz	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Tomb of Malik Ayaz Rang Mahal", Lahore; same name and locality
+3	Punjab	Lahore Zone	Darbar Hazrat Masoom Shah	U00525	Tomb of Masoom Shah	PK617	unconfirmed	no	1.0	possible							"Tomb of Masoom Shah" (OSM), Lahore; common name, and several Masoom Shah shrines lie in the zone (Nankana Sahib x3, Sheikhupura); nothing in the entry picks one
+4	Punjab	Lahore Zone	Darbar Hazrat Baba Salamat Ali							no_match							no candidate; nearest is "Baba Walayat Ali Shah", Vehari, a different name
+5	Punjab	Lahore Zone	Darbar Hazrat Jamil Shah Bukhari							no_match							"Jamil Shah Bukhari"; the Lahore candidates are Shah Jamal (a different saint, row 59) and unnamed "Shah Bukhari" tombs; not judged the same
+6	Punjab	Lahore Zone	Darbar Hazrat Muzamil Hussain Nim Pir							no_match							no candidate
+7	Punjab	Lahore Zone	Darbar Hazrat Pir Kagazwala							no_match							no candidate
+8	Punjab	Lahore Zone	Darbar Hazrat Tout Pir							no_match							no candidate; "Tota Shah", Bhakkar, is outside the zone and a different spelling
+9	Punjab	Lahore Zone	Darbar Hazrat Hassan Shah Wali	U00550	Hazrat Hassan Shah shrine	PK617	unconfirmed	no	0.829	match	PK617	Lahore	matched_place			yes	"Hazrat Hassan Shah shrine" (OSM), Lahore, point at Shahdara; the department's 2025-26 auction schedule, Lahore circle 1, lists "دربار حضرت حسن شاہ ولی شاہدرہ" (Hassan Shah Wali, Shahdara), which fixes the place
+9	Punjab	Lahore Zone	Darbar Hazrat Hassan Shah Wali	archive:hazrat-shah-hasan-wali-kamil	Hazrat Shah Hasan Wali Kamil		unconfirmed	no	0.857	possible							the archive's "Hazrat Shah Hasan Wali Kamil" (no pin); same name, place unchecked
+10	Punjab	Lahore Zone	Darbar & Masjid Hazrat Abu Shah Mansoor							no_match							no candidate with Mansoor; "Tomb of Baba Mansoor Ali Shah Qalander", Lahore, is a different name
+11	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Charg Jamia	U00120	Shrine of Baba Shah Chiragh	PK617	unconfirmed	no	0.962	match	PK617	Lahore	matched_place			yes	"Shrine of Baba Shah Chiragh" (archive), Lahore, point on the Mall by the High Court, where the department's offices page puts the shrine ("Darbar Hazrat Shah Chiragh, Annexy Building, Near Lahore High Court")
+11	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Charg Jamia	U03322	Shrine of Hazrat Shah Chiragh and attached mosque	PK617	doam_documented	yes	0.804	match	PK617	Lahore	matched_place			yes	"Shrine of Hazrat Shah Chiragh and attached mosque" (DOAM), Lahore; the same shrine, but its point lies 1.4 km from U00120 and the database did not join them
+12	Punjab	Lahore Zone	Darbar & Masjid Hazrat Moj Darya Bukhari	U00137	Shrine of Mauj Darya Bukhari	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Mauj Darya Bukhari", Lahore; same saint
+13	Punjab	Lahore Zone	Darbar Hazrat Shahab Din Panj Pir	U00304	Shrine of Shahabuddin Shah Bukhari Punj Pir	PK617	unconfirmed	no	0.453	match	PK617	Lahore	matched_place			yes	"Shrine of Shahabuddin Shah Bukhari Punj Pir" (OSM), Lahore; Shahab Din + Panj Pir both match
+14	Punjab	Lahore Zone	Darbar Hazrat Khawaja Hassan Chishti							no_match							no candidate in the zone; "Khwaja Muhammad Hussain", Muzaffargarh, is a different name and zone
+15	Punjab	Lahore Zone	Darbar Hazrat Bagh Ali Shah							no_match							"Bagh Ali Shah"; candidates "Bagh-e-Shah" and "Ziarat Bagh Shah" (Sialkot) lack "Ali"; not judged the same
+16	Punjab	Lahore Zone	Darbar Hazrat Bhag Shah	U00951	Shrine of Bagh-e-Shah	PK617	unconfirmed	no	1.0	possible							"Shrine of Bagh-e-Shah" (OSM), Lahore; Bhag/Bagh spelling, unverified
+17	Punjab	Lahore Zone	Darbar Hazrat Dashandi & Qamar Ali Shah							no_match							no candidate
+18	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Anyat Qadri	U00150	Shrine of Shah Inayat Qadiri	PK617	archive_documented	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Shah Inayat Qadiri" (archive), Lahore; Anyat = Inayat
+18	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Anyat Qadri	U01030	Shrine of Shah Inayat Ullah Qadri Shitari	PK617	web_confirmed	yes	0.825	possible							"Shrine of Shah Inayat Ullah Qadri Shitari" (OSM), Lahore; the same saint's name, but 2.0 km from U00150; one of the two points is another building or wrong
+19	Punjab	Lahore Zone	Darbar Hazrat Sakhi Turt Murad	U00944	Tomb of Sakhi Turt Murad Shah	PK617	verified	yes	0.986	match	PK617	Lahore	matched_place			yes	"Tomb of Sakhi Turt Murad Shah", Lahore
+20	Punjab	Lahore Zone	Darbar Hazrat Beri Pir	U00957	Shrine of Bari Pir	PK617	unconfirmed	no	1.0	possible							"Shrine of Bari Pir" (OSM), Lahore; Beri and Bari are different words in Punjabi, so only plausible
+21	Punjab	Lahore Zone	Darbar & Masjid Hazrat Pir Hadi Rahanmuna	archive:pir-hadi-rahnuma	Pir Hadi Rahnuma		unconfirmed	no	0.5	match							the archive's "Pir Hadi Rahnuma" (no pin); Rahanmuna is a misspelling of Rahnuma; distinctive name
+22	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Shamas Qadri	U00952	Shrine of Shah Shams-ud-Din Qadri	PK617	verified	yes	0.955	match	PK617	Lahore	matched_place			yes	"Shrine of Shah Shams-ud-Din Qadri", Lahore
+22	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Shamas Qadri	archive:shah-shams-al-din-qadri-lahori	Shah Shams al-Din Qadri Lahori		unconfirmed	no	0.872	match							the archive's "Shah Shams al-Din Qadri Lahori" (no pin); same saint as U00952, not joined
+23	Punjab	Lahore Zone	Darbar & Masjid Hazrat Muhammad Ismail Shah Bukhari	U03368	Tomb of Hazrat Shah Ismail	PK617	doam_documented	yes	0.822	possible							"Tomb of Hazrat Shah Muhammad Ismail Gilani" (DOAM), Lahore; the register says Bukhari, the record says Gilani
+24	Punjab	Lahore Zone	Darbar & Masjid Hazrat Bibi Pak Daman	U00123	Shrine of Bibi Pak Daman	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Bibi Pak Daman", Lahore (Lahore Zone; the Multan Zone entry is row 396)
+25	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Ali Rangraz	archive:shaikh-ali-rangrez	Shaikh Ali Rangrez		unconfirmed	no	0.911	match							the archive's "Shaikh Ali Rangrez" (no pin); Rangraz/Rangrez, a distinctive name; Shah/Shaikh differ
+26	Punjab	Lahore Zone	Darbar Hazrat Jhan Muhammad Hazoori	U00945	Tomb of Jan Muhammad Hazoori	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Tomb of Jan Muhammad Hazoori", Lahore
+26	Punjab	Lahore Zone	Darbar Hazrat Jhan Muhammad Hazoori	archive:sayyid-jan-muhammad-huzuri	Sayyid Jan Muhammad Huzuri		unconfirmed	no	0.972	match							the archive's "Sayyid Jan Muhammad Huzuri" (no pin); same saint as U00945
+27	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Gada	U00946	Shrine of Shah Gada	PK617	unconfirmed	no	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Shah Gada" (OSM), Lahore
+27	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Gada	archive:sayyid-abu-turab-known-as-shah-gada-husaini-shattari-lahori	Sayyid Abu Turab, known as Shah Gada Husaini Shattari Lahori		unconfirmed	no	0.746	match							the archive's "Sayyid Abu Turab, known as Shah Gada ... Lahori" (no pin); same saint
+28	Punjab	Lahore Zone	Darbar & Masjid Hazrat Rasool Shahian	U00307	Shrine of Rasul Shahiyun	PK617	unconfirmed	no	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Rasul Shahiyun" (OSM), Lahore
+29	Punjab	Lahore Zone	Darbar & Masjid Hazrat Chour Shah Bandgi							no_match							no candidate
+30	Punjab	Lahore Zone	Darbar & Masjid Hazrat Musa Aahan Gar							no_match							no candidate for Musa Ahangar
+31	Punjab	Lahore Zone	Darbar & Masjid Hazrat Khawaja Ghulam Murtaza	archive:shaikh-ghulam-murtaza-qasuri	Shaikh Ghulam Murtaza Qasuri		unconfirmed	no	0.792	possible							the archive's "Shaikh Ghulam Murtaza Qasuri" (no pin); Kasur is plausibly in Lahore Zone; register gives Khawaja, archive Shaikh
+32	Punjab	Lahore Zone	Darbar & Masjid Hazrat Mirran Hussan Zanjani	U00140	Shrine of Miran Hussain Zanjani (Zanjani Sahib)	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Miran Hussain Zanjani", Lahore
+33	Punjab	Lahore Zone	Darbar & Masjid Hazrat Hazoori Shah Chahmiran	U00960	Shrine of Hazuri Shah	PK617	unconfirmed	no	0.614	possible							"Shrine of Hazuri Shah" (OSM), Lahore; Chahmiran (Chah Miran) not checked against the point
+34	Punjab	Lahore Zone	Darbar & Masjid Said Musa Akram Road							no_match							no candidate; "Akram Road" not resolved to a district
+35	Punjab	Lahore Zone	Darbar Hazrat Abdul Mannan Hall Road							no_match	PK617	Lahore	locality_in_name	Hall Road	analyst	yes	no candidate; "Hall Road" is a Lahore road (analyst's knowledge; not in GeoNames or the dictionary)
+36	Punjab	Lahore Zone	Darbar Syed Abdul Qader Ghausia							no_match							"Syed Abdul Qader Ghausia"; no Lahore candidate of that name ("Shah Muhammad Ghous" is row 38)
+37	Punjab	Lahore Zone	Darbar Hazrat Guja Pir Do Moria Pul	U00937	Tomb of Gujja Peer	PK617	verified	yes	0.478	match	PK617	Lahore	matched_place			yes	"Tomb of Gujja Peer" (verified), Lahore; Guja/Gujja
+38	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Muhammad Ghaus	U00229	Shrine of Shah Muhammad Ghous	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Shah Muhammad Ghous", Lahore
+38	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Muhammad Ghaus	archive:shah-muhammad-ghaus-gilani-qadri-lahori	Shah Muhammad Ghaus Gilani Qadri Lahori		unconfirmed	no	0.842	match							the archive's "Shah Muhammad Ghaus Gilani Qadri Lahori" (no pin); same saint as U00229
+39	Punjab	Lahore Zone	Darbar & Masjid Hazrat Sher Shah Wali	U01079	Shrine of Shershah Wali	PK617	unconfirmed	no	0.85	possible							"Shrine of Shershah Wali" (OSM), Lahore; the zone has a second Sher Shah Wali (row 76, Kahna), and this point is in central Lahore, not Kahna
+40	Punjab	Lahore Zone	Darbar Pir Abdullah Shah Bukhari	U02714	Ziarat Abdullah Shah	PK614	unconfirmed	no	0.792	possible							"Ziarat Abdullah Shah" (GeoNames), Kasur; common name, Pir and Bukhari not confirmed
+41	Punjab	Lahore Zone	Darbar & Masjid Hazrat Baba Ghulam Haider Sain							no_match							no candidate in the zone
+42	Punjab	Lahore Zone	Darbar Burhan Din							no_match							no candidate in the zone; "Tomb of Shah Burhan" is Chiniot
+43	Punjab	Lahore Zone	Darbar & Masjid Hazrat Mian Mir	U00138	Shrine of Mian Mir	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Mian Mir", Lahore
+43	Punjab	Lahore Zone	Darbar & Masjid Hazrat Mian Mir	U03313	Shrine of Hazrat Mian Meer Sahib	PK617	web_confirmed	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Hazrat Mian Meer Sahib" (DOAM), Lahore; 30 m from U00138, the same shrine, not joined
+44	Punjab	Lahore Zone	Darbar & Masjid Hazrat Madho Lal Hussain	U00127	Shrine of Hazrat Madho Lal Hussain (Shah Hussain Darbar)	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Hazrat Madho Lal Hussain", Lahore
+45	Punjab	Lahore Zone	Darbar & Masjid Hazrat Aishan Sahib	U03309	Shrine of Hazrat Aishan Sahib	PK617	doam_documented	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Hazrat Aishan Sahib" (DOAM), Lahore
+46	Punjab	Lahore Zone	Darbar Hazrat Ghorray Shah	U00306	Shrine of Ghoray Shah	PK617	web_confirmed	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Ghoray Shah" (web-confirmed), Lahore
+47	Punjab	Lahore Zone	Darbar Hazrat Abdul Qader Gellani							no_match							no Lahore candidate for Abdul Qadir Gilani
+48	Punjab	Lahore Zone	Darbar Hazrat Syed Mahmood Shah Wali	U00955	Shrine of Baba Syed Mehmood Shah Wali Bukhari	PK617	unconfirmed	no	0.921	match	PK617	Lahore	matched_place			yes	"Shrine of Baba Syed Mehmood Shah Wali Bukhari" (OSM), Lahore
+49	Punjab	Lahore Zone	Darbar & Masjid Hazrat Pir Ghohar Shah Mahmood Booti	U01576	Ziarat Pir Gauhar Shah	PK617	unconfirmed	no	0.632	match	PK617	Lahore	matched_place			yes	"Ziarat Pir Gauhar Shah" (GeoNames), Lahore, point in the east of the city where Mahmood Booti lies
+49	Punjab	Lahore Zone	Darbar & Masjid Hazrat Pir Ghohar Shah Mahmood Booti	archive:darbar-hazrat-shah-gohar-peer	Darbar Hazrat Shah Gohar Peer		archive_documented	yes	0.632	possible							the archive's "Darbar Hazrat Shah Gohar Peer" (no pin); same name, place not checked
+50	Punjab	Lahore Zone	Darbar Hazrat Pir Karam Shah Wali							no_match							no candidate; "Ziarat Baba Shah Karim" (Kasur) is Karim not Karam
+51	Punjab	Lahore Zone	Darbar Mahmood Shah Muza Dhai Awan							no_match							no candidate; "Muza Dhai Awan" not resolved to a district
+52	Punjab	Lahore Zone	Darbar & Masjid Hazrat Abdul Ghani Baghbanpura	U00924	Shah Abdul Ghani	PK617	verified	yes	0.692	match	PK617	Lahore	matched_place			yes	"Shah Abdul Ghani" (DOAM, OSM), Lahore, point in Baghbanpura
+53	Punjab	Lahore Zone	Darbar Hazrat Kareem Shah	U02713	Ziarat Baba Shah Karim	PK614	unconfirmed	no	0.958	possible							"Ziarat Baba Shah Karim" (GeoNames), Kasur; common name
+54	Punjab	Lahore Zone	Darbar & Masjid Hazrat Qurban Ali Shah	archive:darbar-mian-qurban-ali-shah	Darbar Mian Qurban Ali Shah		archive_documented	yes	0.96	match							the archive's "Darbar Mian Qurban Ali Shah" (no pin)
+55	Punjab	Lahore Zone	Darbar Khawaja Bahari	U00967	Shrine of Khwaja Bihari	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Khwaja Bihari", Lahore; Bahari/Bihari
+55	Punjab	Lahore Zone	Darbar Khawaja Bahari	archive:khwaja-bihari-qadri-lahori	Khwaja Bihari Qadri Lahori		unconfirmed	no	0.862	match							the archive's "Khwaja Bihari Qadri Lahori" (no pin); same saint as U00967
+56	Punjab	Lahore Zone	Darbar Hazrat Haider Shah							no_match							no candidate in the zone ("Ziarat Haider Shah" is Khanewal)
+57	Punjab	Lahore Zone	Darbar Hazrat Shah Fakhir-Ud-Din Miran							no_match							no candidate for Fakhr-ud-Din Miran
+58	Punjab	Lahore Zone	Darbar Shah Baloor Alias Shah Balawal	U00961	Shrine of Shah Bilawal	PK617	unconfirmed	no	0.653	possible							"Shrine of Shah Bilawal" (OSM), Lahore; a second Lahore point, "Allama Mirza Syed Shah Bilawal Qadri" (U01108), is 1.1 km away and may be the same saint
+59	Punjab	Lahore Zone	Darbar & Masjid Hazrat Shah Jamal	U00151	Shrine of Shah Jamal	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Shah Jamal", Lahore
+60	Punjab	Lahore Zone	Darbar & Jamia Masjid Hazrat Shah Kamal	U00121	Shrine of Baba Shah Kamal	PK617	verified	yes	1.0	match	PK617	Lahore	matched_place			yes	"Shrine of Baba Shah Kamal", Lahore
+61	Punjab	Lahore Zone	Darbar Baba Akbar Shaheed							no_match							"Baba Akbar Shaheed"; "Mazar Pir Akbar Shah" (Sheikhupura) is a different epithet
+62	Punjab	Lahore Zone	Darbar Hazrat Shah Fareed Dholanwal							no_match							no candidate
+63	Punjab	Lahore Zone	Darbar HazratShah Noor Attari Saropa							no_match							no candidate
+64	Punjab	Lahore Zone	Darbar Hazrat Hazoori Shah	U00960	Shrine of Hazuri Shah	PK617	unconfirmed	no	1.0	possible							"Shrine of Hazuri Shah" (OSM), Lahore; the zone has two Hazoori Shah entries (rows 33 and 64) and one candidate
+65	Punjab	Lahore Zone	Darbar Hazrat Mast Shahab Din							no_match							no candidate
+66	Punjab	Lahore Zone	Darbar Hazrat Shah Babal Ghazi							no_match							no candidate; the Bulleh/Bhole Shah candidates are a different name
+67	Punjab	Lahore Zone	Darbar Hazrat Baba Salar Bar Muzia Mall							no_match							no candidate; "Muzia Mall" not resolved
+68	Punjab	Lahore Zone	Darbar Hazrat Pir Bhola	archive:pir-bhola-lahori	Pir Bhola Lahori		unconfirmed	no	0.869	match							the archive's "Pir Bhola Lahori" (no pin); same name, Lahore
+68	Punjab	Lahore Zone	Darbar Hazrat Pir Bhola	U01212	Ziarat Baba Bhole Shah	PK617	unconfirmed	no	0.812	possible							"Ziarat Baba Bhole Shah" (GeoNames), Lahore; Bhola/Bhole, may be the same place as the archive's
+69	Punjab	Lahore Zone	Darbar Hazrat Shahzada pir							no_match							no candidate
+70	Punjab	Lahore Zone	Darbar Hazrat Pir Adalat Shah							no_match							no candidate
+71	Punjab	Lahore Zone	Darbar Hazrat Phiroo Shah Shaheed							no_match							no candidate
+72	Punjab	Lahore Zone	Darbar Muhammad Shah Ilam Ghazi	U00011	Darbar Ghazi Ilm Din Shaheed	PK617	verified	yes	0.765	possible							"Darbar Ghazi Ilm Din Shaheed", Lahore; the entry reads "Muhammad Shah Ilam Ghazi", which may or may not be Ghazi Ilm Din
+73	Punjab	Lahore Zone	Darbar Hazrat Pir Nasir-ud-Din Pir Madrrisa	U00859	Darbar Hazrat BaBa Pir Naseer	PK617	unconfirmed	no	0.566	possible							"Darbar Hazrat BaBa Pir Naseer" (OSM), Lahore; Nasir-ud-Din vs Naseer
+74	Punjab	Lahore Zone	Darbar Hazrat Sikandar Shah	U03325	Shrine of Hazrat Sikander Shah	PK617	doam_documented	yes	1.0	possible							"Shrine of Hazrat Sikander Shah" (DOAM), Lahore; a second Sikandar Shah lies in Kasur (U00734); common name
+75	Punjab	Lahore Zone	Darbar Sain Alla Din	U03381	Tomb of Shaykh Ala`al-Din	PK617	doam_documented	yes	0.697	possible							"Tomb of Shaykh Ala al-Din" (DOAM), Lahore; Alla Din = Ala-ud-Din, but Sain/Shaykh and a common name
+76	Punjab	Lahore Zone	Darbar Hazrat Sher Shah Wali Kahna							no_match	PK617	Lahore	locality_in_name	Kahna	geonames:1175453	yes	no candidate at Kahna ("Shrine of Shershah Wali" U01079 is in central Lahore); Kahna is a GeoNames town in Lahore district
+77	Punjab	Lahore Zone	Darbar Hazrat Sher Muhammad							no_match							"Sher Muhammad"; the obvious candidate (Mian Sher Muhammad, Sharaqpur, U00146) is the separate entry row 86, so this is another shrine
+78	Punjab	Lahore Zone	Darbar Hazrat Zahoori Shah							no_match							no candidate in the zone
+79	Punjab	Lahore Zone	Darbar Hazrat Qutab Shah Firdous Market	U00276	Baba Qutab Shah Mazar	PK617	unconfirmed	no	0.484	match	PK617	Lahore	matched_place			yes	"Baba Qutab Shah Mazar" (OSM), Lahore, point in Gulberg beside Firdous Market
+80	Punjab	Lahore Zone	Darbar Hazrat Pir Bahar Shah	U01583	Bahar Shah	PK617	unconfirmed	no	0.907	possible							"Bahar Shah" (GeoNames), Lahore; common name
+81	Punjab	Lahore Zone	Darbar & Masjid Hazrat Data Shah Jamal							no_match							"Data Shah Jamal"; Lahore's Shah Jamal (U00151) is the separate entry row 59
+82	Punjab	Lahore Zone	Darbar Hazrat Syed Waris Shah	U00080	Mausoleum of Waris Shah	PK633	verified	yes	1.0	match	PK633	Sheikhupura	matched_place			yes	"Mausoleum of Waris Shah" (Jandiala Sher Khan), Sheikhupura
+83	Punjab	Lahore Zone	Darbar & Masjid Hazrat Massa Dewan							no_match							no candidate for Massa Dewan
+84	Punjab	Lahore Zone	Darbar & Masjid Hazrat Pir Qalandar Shah							no_match							no candidate
+85	Punjab	Lahore Zone	Darbar Hazrat Miran Syed							no_match							no candidate
+86	Punjab	Lahore Zone	Darbar & Masjid Hazrat Mian Sher Muhammad Sharaq Pur Sharif	U00146	Shrine of Pir Sher Muhammad	PK633	verified	yes	0.655	match	PK633	Sheikhupura	matched_place	Sharaq Pur Sharif	dictionary	yes	"Shrine of Pir Sher Muhammad / Mian Sher Muhammad", Sheikhupura; Sharaqpur (dictionary tehsil "Sharak Pur", Sheikhupura) agrees
+87	Punjab	Lahore Zone	Darbar Hazrat Baba Dargahi Shah	U02806	Ziarat Darghi Shah	PK633	unconfirmed	no	0.68	possible							"Ziarat Darghi Shah" (GeoNames), Sheikhupura; Dargahi/Darghi
+87	Punjab	Lahore Zone	Darbar Hazrat Baba Dargahi Shah	archive:shah-dargahi-qadri	Shah Dargahi Qadri		unconfirmed	no	0.87	possible							the archive's "Shah Dargahi Qadri" (no pin); same name
+88	Punjab	Lahore Zone	Darbar Hazrat Pir Ghulam Ali Shah							no_match							no candidate in the zone ("Darbar Pir Ghulam Ali Shah" is Toba Tek Singh)
+89	Punjab	Lahore Zone	Darbar Hazrat Bahadar Hussain Dargahi Gill							no_match							no candidate
+90	Punjab	Lahore Zone	Darbar Hazrat Noor Shah Wali	U02345	Darbar Nur Shah Wali	PK617	unconfirmed	no	1.0	possible							"Darbar Nur Shah Wali" (GeoNames), Lahore; exact name but a common one
+91	Punjab	Lahore Zone	Darbar Hazrat Gulab Shah							no_match							no candidate in the zone
+92	Punjab	Lahore Zone	Darbar Hazrat Masoom Ali	U02363	Ziarat Masum	PK633	unconfirmed	no	0.87	possible							"Ziarat Masum" (GeoNames), Sheikhupura; Ali missing
+93	Punjab	Lahore Zone	Darbar Hafiz Muhammad Ishaq Sharaqpur							no_match	PK633	Sheikhupura	locality_in_name	Sharaqpur	dictionary	yes	no candidate; Sharaqpur = dictionary tehsil "Sharak Pur", Sheikhupura (and GeoNames "Sharqpur Sharif")
+94	Punjab	Lahore Zone	Darbar Hazrat Baba Zikri Shah							no_match							no candidate
+95	Punjab	Lahore Zone	Darbar Hazrat Aziz Din							no_match							no candidate
+96	Punjab	Lahore Zone	Darbar & Masjid Hazrat Seikh Baggu Shah							no_match							no candidate; "Bagh-e-Shah" is not Baggu Shah
+97	Punjab	Lahore Zone	Darbar & Masjid Hazrat Baba Bulhay Shah	U00081	Mazar of Bulleh Shah	PK614	verified	yes	0.923	match	PK614	Kasur	matched_place			yes	"Mazar of Bulleh Shah", Kasur
+98	Punjab	Lahore Zone	Darbar Hazrat Abdul Khaliq	archive:shaikh-abd-al-khaliq-lahori-chishti-sabri	Shaikh Abd al-Khaliq Lahori Chishti Sabri		unconfirmed	no	0.491	possible							the archive's "Shaikh Abd al-Khaliq Lahori Chishti Sabri" (no pin); same given name only
+99	Punjab	Lahore Zone	Darbar Hazrat Taja Bana							no_match							no candidate; the archive's bare "Taja" row is too thin to judge
+100	Punjab	Lahore Zone	Darbar & Masjid Hazrat Kamal Chishti	U00862	Darbar Baba Kamal Chishti (R.A)	PK614	verified	yes	0.975	match	PK614	Kasur	matched_place			yes	"Darbar Baba Kamal Chishti", Kasur
+101	Punjab	Lahore Zone	Darbar Hazrat Baba Rahmat Shah Raiwind							no_match							no candidate. Locality "Raiwind" is not assigned: Raiwind is a town of Lahore district, but the GeoNames point (1167398) falls inside the Kasur polygon of boundaries/pk_districts.gpkg, so the two disagree
+102	Punjab	Lahore Zone	Darbar Hazrat Pir Abas Ali Shah Pattoki							no_match	PK614	Kasur	locality_in_name	Pattoki	dictionary	yes	no candidate in the zone; Pattoki is a dictionary tehsil of Kasur
+103	Punjab	Lahore Zone	Darbar Hazrat Sheikh Ilam Din	archive:shaikh-ilm-al-din-chuniwal	Shaikh Ilm al-Din Chuniwal		unconfirmed	no	0.851	possible							the archive's "Shaikh Ilm al-Din Chuniwal" (no pin); same name; the entry sits among the zone's Kasur entries, and Chunian is in Kasur
+104	Punjab	Lahore Zone	Darbar Hazrat Baba Mithu Shah Laliani	U02337	Ziarat Mithu Shah	PK614	unconfirmed	no	0.597	possible							"Ziarat Mithu Shah" (GeoNames), Kasur; Laliani not checked ("Laliani" is not resolved: the only GeoNames hit, "Liliani", is in Sargodha)
+105	Punjab	Lahore Zone	Darbar Hazrat Baba Pannay Shah Bheela	U02326	Ziarat Baba Pinne Shah	PK614	unconfirmed	no	0.74	possible							"Ziarat Baba Pinne Shah" (GeoNames), Kasur; Pannay/Pinne; Bheela not checked
+106	Punjab	Lahore Zone	Darbar Hazrat Baba Matu Shah Chunian	U01520	Ziarat Matta Shah	PK614	unconfirmed	no	0.626	match	PK614	Kasur	matched_place	Chunian	dictionary	yes	"Ziarat Matta Shah" (GeoNames), Kasur, point at Chunian town; Matu/Matta; Chunian is a dictionary tehsil of Kasur, which agrees
+107	Punjab	Lahore Zone	Darbar Hazrat Baba Naik Mard Kanganpur							no_match	PK614	Kasur	locality_in_name	Kanganpur	geonames:1174984	yes	no candidate; Kanganpur is a GeoNames town in Kasur district
+108	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Shah Rehman	U03388	Tomb Shah Rehman	PK609	verified	yes	1.0	match	PK609	Gujranwala	matched_place			yes	"Tomb Shah Rehman" (DOAM, colonial gazetteer), Gujranwala district
+109	Punjab	Gujranwala Zone	Darbar Hazrat Butey Shah Rehman							no_match							"Butey Shah Rehman"; the Shah Rehman shrines in the zone are rows 108 and 166; no candidate named Butey
+110	Punjab	Gujranwala Zone	Darbar Hazrat Sabit Shah	U01676	Ziarat Sabat Shah	PK611	unconfirmed	no	1.0	possible							"Ziarat Sabat Shah" (GeoNames), Hafizabad; Sabit/Sabat, common name
+111	Punjab	Gujranwala Zone	Darbar Hazrat Inayat Shah	U01904	Ziarat Pir Inayat Shah	PK610	unconfirmed	no	0.959	possible							"Ziarat Pir Inayat Shah" (GeoNames), Gujrat; common name
+112	Punjab	Gujranwala Zone	Darbar Hazrat Jatti Shah Saleem							no_match							no candidate in the zone ("Ziarat Pir Jatti Shah" is Sahiwal)
+113	Punjab	Gujranwala Zone	Darbar Hazrat Inyat Shah Bukhari							no_match							"Inyat Shah Bukhari"; only a generic Gujrat "Pir Inayat Shah" (already the candidate for row 111)
+114	Punjab	Gujranwala Zone	Darbar Hazrat Pir Godri Sharif							no_match							no candidate for Pir Godri, though the department's offices page puts the Gujranwala zonal office at "Darbar Hazrat Pir Godhari Sharif, Satellite Town, Gujranwala"; the place is not in the verified db
+115	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Baba Gulab Shah							no_match							no candidate in the zone ("Darbar Ghalub" is not Gulab)
+116	Punjab	Gujranwala Zone	Darbar Hazrat Saddey Shah	U02129	Ziarat Shaied Shah	PK634	unconfirmed	no	1.0	possible							"Ziarat Shaied Shah" (GeoNames), Sialkot; Saddey/Shaied, weak
+117	Punjab	Gujranwala Zone	Darbar Hazrat Babban Bokhari							no_match							no candidate
+118	Punjab	Gujranwala Zone	Darbar Hazrat Hussain Shah	U01062	Shrine of Shah Hussain	PK634	unconfirmed	no	1.0	possible							"Shrine of Shah Hussain" (OSM), Sialkot; three "Hussain Shah" places lie in the zone (Sialkot, Narowal x2) and the register has two "Hussain Shah" entries (rows 118, 127); nothing chooses
+119	Punjab	Gujranwala Zone	Darbar Hazrat Karam Shah	U02182	Darbar Baba Karam Shah	PK625	unconfirmed	no	0.958	possible							"Darbar Baba Karam Shah" (GeoNames), Narowal; common name, a second Karam Shah in Narowal (U02132)
+120	Punjab	Gujranwala Zone	Darbar Hazrat M. Ismail Nanagey Shah	U00360	Darbar Nangay Shah	PK610	unconfirmed	no	0.687	possible							"Darbar Nangay Shah" (OSM), Gujrat; the register also has a plain "Nangey Shah" (row 157)
+121	Punjab	Gujranwala Zone	Darbar Hazrat Shah Fateh Rangratta							no_match							no candidate for Shah Fateh Rangratta
+122	Punjab	Gujranwala Zone	Darbar Hazrat Data Noor Shah Wali							no_match							no candidate
+123	Punjab	Gujranwala Zone	Darbar Shah Suleman							no_match							no candidate in the zone (Suleman Taunsvi and Suleman Paras are other zones)
+124	Punjab	Gujranwala Zone	Darbar Hazrat Mai Sahiba							no_match							no candidate
+125	Punjab	Gujranwala Zone	Darbar Hazrat Peeru Shaheed	U02105	Ziarat Pir Shahead	PK634	unconfirmed	no	1.0	possible							"Ziarat Pir Shahead" (GeoNames), Sialkot; generic; "Darbar Shahid Pir" (Narowal) equally fits
+126	Punjab	Gujranwala Zone	Darbar Hazrat Shabir Hussain							no_match							no candidate in the zone
+127	Punjab	Gujranwala Zone	Darbar Hazrat Hussain Shah	U02174	Darbar Hussain Shah	PK625	unconfirmed	no	1.0	possible							"Darbar Hussain Shah" (GeoNames), Narowal; see row 118, nothing chooses between the zone's Hussain Shah places
+128	Punjab	Gujranwala Zone	Darbar Hazrat Bohala Pir							no_match							no candidate for Bohala Pir
+129	Punjab	Gujranwala Zone	Darbar Hazrat Khair Muhammad Faiz-e-Rasool N oon.							no_match							no candidate
+130	Punjab	Gujranwala Zone	Darbar Hazrat Shah Behlol.	U00881	Shrine of Bahlol Shah	PK634	unconfirmed	no	1.0	possible							"Shrine of Bahlol Shah" (OSM), Sialkot; a second, "Ziarat Baba Bahlol Shah", is in Hafizabad
+131	Punjab	Gujranwala Zone	Darbar Molvi Muhammad Yaqoob							no_match							no candidate
+132	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Imam Ali ul-Haq	U01063	Shrine of Imam Ali-ul-Haq Sahib	PK634	verified	yes	1.0	match	PK634	Sialkot	matched_place			yes	"Shrine of Imam Ali-ul-Haq Sahib" (DOAM, OSM, gazetteer), Sialkot city
+132	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Imam Ali ul-Haq	U00131	Shrine of Imam Ali-ul-Haq	PK634	verified	yes	1.0	match	PK634	Sialkot	matched_place			yes	"Shrine of Imam Ali-ul-Haq" (archive), Sialkot; the same shrine, but the archive's pin is 30 km from U01063
+133	Punjab	Gujranwala Zone	Darbar Hazrat Baba Gullu Shah	U01393	Ziarat Gulla Shah	PK634	unconfirmed	no	0.895	possible							"Ziarat Gulla Shah" (GeoNames), Sialkot; Gullu/Gulla
+134	Punjab	Gujranwala Zone	Darbar Hazrat Baba Gulab Shah Mauza Randher							no_match							no candidate; "Mauza Randher" not resolved
+135	Punjab	Gujranwala Zone	Darbar Hazrat Pir Shola Shaheed							no_match							no candidate
+136	Punjab	Gujranwala Zone	Darbar Hazrat Pir Murad Ali Shah, Pir Muradia	U00223	Shrine of Peer Muradia	PK634	unconfirmed	no	0.839	match	PK634	Sialkot	matched_place			yes	"Shrine of Peer Muradia" (OSM), Sialkot; the entry's "Pir Muradia"
+136	Punjab	Gujranwala Zone	Darbar Hazrat Pir Murad Ali Shah, Pir Muradia	U02186	Darbar Murad Ali Shah	PK625	unconfirmed	no	0.917	possible							"Darbar Murad Ali Shah" (GeoNames), Narowal; the name, but the epithet Pir Muradia points to U00223
+137	Punjab	Gujranwala Zone	Darbar Hazrat Sarkar Fida Hussain Bijwat							no_match							no candidate; "Bijwat" not resolved
+138	Punjab	Gujranwala Zone	Darbar Hazrat Mai Allah Rakhi, Pasroor							no_match	PK634	Sialkot	locality_in_name	Pasroor	dictionary	yes	no candidate; "Pasroor" is the dictionary tehsil Pasrur of Sialkot, spelled differently
+139	Punjab	Gujranwala Zone	Darbar Hazrat Pir Sabaz Headmirala							no_match	PK634	Sialkot	locality_in_name	Headmirala	analyst	yes	no candidate; Head Marala is a headworks in Sialkot district (analyst's knowledge; not in GeoNames or the dictionary)
+140	Punjab	Gujranwala Zone	Darbar Baba Lakhan Richarran							no_match							no candidate; "Pir Lakhan Data" (Sialkot) shares one word; Richarran not resolved
+141	Punjab	Gujranwala Zone	Darbar Baba Hussain Shah, Lahori Shah							no_match							no candidate
+142	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Pir Mallah Rahimpur Khichian	U03318	Shrine of Hazrat Pir Mallah Rahim Pur Kuchian	PK634	doam_documented	yes	0.798	match	PK634	Sialkot	matched_place			yes	"Shrine of Hazrat Pir Mallah Rahim Pur Kuchian" (DOAM), Sialkot
+143	Punjab	Gujranwala Zone	Darbar Hazrat Maulvi Noor Ahmad							no_match							no candidate
+144	Punjab	Gujranwala Zone	Darbar Matlab Shah							no_match							no candidate in the zone
+145	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Abdul Sallam Chishti	U03308	Shrine of Hazrat Abdul Salam Chishti	PK625	doam_documented	yes	1.0	match	PK625	Narowal	matched_place			yes	"Shrine of Hazrat Abdul Salam Chishti" (DOAM), Narowal
+146	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Qutab Shah Shakargarh							no_match	PK625	Narowal	locality_in_name	Shakargarh	dictionary	yes	"Shrine of Qutab Shah Wali" (DOAM, U03332) is in Sialkot city, not Shakargarh, so not this; Shakargarh is a dictionary tehsil of Narowal
+147	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Karam Shah Bolay Bajwa							no_match							no candidate; Bolay Bajwa not resolved
+148	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Karam Shah Marrara							no_match							no candidate; Marrara not resolved
+149	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Pir Jamat Ali Shah	U02169	Darbar Hafiz Jammat Ali Shah	PK625	unconfirmed	no	0.811	possible							"Darbar Hafiz Jammat Ali Shah" (GeoNames), Narowal; a second Jamat Ali Shah in Narowal (U02170)
+150	Punjab	Gujranwala Zone	Darbar Baba Bohar Shah Musalmanian	U00527	Tomb of Baba Bahar Shah	PK625	unconfirmed	no	0.638	possible							"Tomb of Baba Bahar Shah" (OSM), Narowal; Bohar/Bahar; Musalmanian not checked
+151	Punjab	Gujranwala Zone	Darbar Hazrat Pir Fateh Shah	U00822	Ziarat of Baba Fateh Shah	PK610	unconfirmed	no	0.864	possible							"Ziarat of Baba Fateh Shah" (OSM), Gujrat; common name
+152	Punjab	Gujranwala Zone	Darbar Hazrat Muhammad Din	U02086	Ziarat Faqir Mahammad Din	PK609	unconfirmed	no	0.849	possible							"Ziarat Faqir Mahammad Din" (GeoNames), Gujranwala; common name
+153	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Shah Daula	U00130	Shrine of Hazrat Shah Daula Daryai	PK610	verified	yes	0.867	match	PK610	Gujrat	matched_place			yes	"Shrine of Hazrat Shah Daula Daryai" (archive, DOAM, gazetteer), Gujrat
+153	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Shah Daula	U01042	Shahdoula Darbar	PK610	web_confirmed	yes	0.756	match	PK610	Gujrat	matched_place			yes	"Shahdoula Darbar" (OSM), Gujrat; 20 m from U00130, the same shrine, not joined
+154	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Saien Karam Elahi	U02132	Ziarat Sain Karam Shah	PK625	unconfirmed	no	0.674	possible							"Ziarat Sain Karam Shah" (GeoNames), Narowal; Karam Elahi vs Karam Shah
+155	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Shah Jahangir	U00359	Shah Jahangir Tomb	PK610	verified	yes	1.0	match	PK610	Gujrat	matched_place			yes	"Shah Jahangir Tomb and attached Mosque" (DOAM, OSM), Gujrat
+156	Punjab	Gujranwala Zone	Darbar Hazrat Muhammad Hayat	U00867	حافظ محمد حیات	PK610	verified	yes	0.874	possible							"Shrine of Hafiz Muhammad Hayat" (DOAM, OSM), Gujrat; the register has no "Hafiz"
+157	Punjab	Gujranwala Zone	Darbar Hazrat Nangey Shah	U00360	Darbar Nangay Shah	PK610	unconfirmed	no	1.0	possible							"Darbar Nangay Shah" (OSM), Gujrat; exact name, but see row 120
+158	Punjab	Gujranwala Zone	Darbar Hazrat Baba Noor Shah Kot Baluch							no_match							no candidate; Kot Baluch not resolved
+159	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Nausha Gunj Bukhsh							no_match							no candidate for Nausha Ganj Bakhsh
+160	Punjab	Gujranwala Zone	Darbar Hazrat Gohar Shah	U02093	Ziarat Gahar-ul-Hassan Shah	PK609	unconfirmed	no	0.891	possible							"Ziarat Gahar-ul-Hassan Shah" (GeoNames), Gujranwala; Gohar/Gahar
+161	Punjab	Gujranwala Zone	Darbar Hazrat Hassan Alam							no_match							no candidate
+162	Punjab	Gujranwala Zone	Darbar Hazrat Tanuh							no_match							no candidate
+163	Punjab	Gujranwala Zone	Darbar Hazrat Ali Shah							no_match							"Ali Shah"; too common to choose among the zone's candidates
+164	Punjab	Gujranwala Zone	Darbar Hazrat Bagh Ali Shah / Mithey Shah							no_match							no candidate
+165	Punjab	Gujranwala Zone	Darbar Hazrat Khawaja Muhammad Ishaq							no_match							no candidate
+166	Punjab	Gujranwala Zone	Darbar & Masjid Hazrat Jatti Shah Rehman / Tawakal Shah	U03329	Shrine of Hazrat Tawakkal Shah Rehman	PK610	doam_documented	yes	0.795	match	PK610	Gujrat	matched_place			yes	"Shrine of Hazrat Tawakkal Shah Rehman" (DOAM), Gujrat; the entry's second name "Tawakal Shah"
+167	Punjab	Gujranwala Zone	Darbar Hazrat Hafiz Abdullah Chak Kala	U02605	Ziarat Abdullah	PK611	unconfirmed	no	0.529	possible							"Ziarat Abdullah" (GeoNames), Hafizabad; generic; Chak Kala not resolved
+168	Punjab	Gujranwala Zone	Darbar Hazrat GharibShah	U02191	Darbar Shah Ghrib	PK625	unconfirmed	no	0.805	possible							"Darbar Shah Ghrib" (GeoNames), Narowal; Gharib/Ghrib
+169	Punjab	Gujranwala Zone	Darbar Hazrat Shah Hussain Mauza Dhulian							no_match							no candidate; Mauza Dhulian not resolved
+170	Punjab	Gujranwala Zone	Darbar Hazrat Akbar Shah Bassan wali Sarkar							no_match							no candidate
+171	Punjab	Gujranwala Zone	Darbar Hazrat Raj Bibi							no_match							no candidate
+172	Punjab	Gujranwala Zone	Darbar Hazrat Pir Nasir Shah							no_match							no candidate in the zone
+173	Punjab	Gujranwala Zone	Darbar Hazrat Barri Pak Sambli Sharif							no_match							no candidate; Sambli Sharif not resolved
+174	Punjab	Gujranwala Zone	Darbar Hazrat Pir Sabar Shah Karriala							no_match							no candidate; Karriala not resolved
+175	Punjab	Gujranwala Zone	Darbar Hazrat Syed Ahmad Ali Shah	U02065	Pir Ahmad Ali Shah	PK620	unconfirmed	no	0.854	possible							"Pir Ahmad Ali Shah" (GeoNames), Mandi Bahauddin; common name
+176	Punjab	Gujranwala Zone	Darbar Hazrat Ghulam Muhay ud-Din Bawali Sharif							no_match							no candidate; Bawali Sharif not resolved
+177	Punjab	Gujranwala Zone	Darbar & Masjid HazratShah Hussain Rangpur							no_match							no candidate; Rangpur is a common place name and not resolved
+178	Punjab	Gujranwala Zone	Darbar Hazrat Pir Karim ShaHazrat							no_match							no candidate
+179	Punjab	Gujranwala Zone	Darbar Hazrat Khuwaja Masoom Mohri Shareef							no_match	PK610	Gujrat	locality_in_name	Mohri Shareef	analyst	yes	no candidate; Mohri Sharif is in Kharian tehsil, Gujrat (analyst's knowledge; not in GeoNames or the dictionary)
+180	Punjab	Gujranwala Zone	Darbar Haji Sheikh Ahmed Malikwal	U01384	Raaza Haji Shaikh Ahmad	PK620	unconfirmed	no	0.729	match	PK620	Mandi Bahauddin	matched_place	Malikwal	dictionary	yes	"Darbar Haji Sheikh Ahmed Wali" (GeoNames), Mandi Bahauddin, point at Malakwal; Malikwal = dictionary tehsil Malakwal, which agrees
+181	Punjab	Rawalpindi Zone	Darbar & Jamia Masjid Hazrat Shah di Talian							no_match							no candidate
+182	Punjab	Rawalpindi Zone	Darbar Hazrat Shah Chan Chiragh	U00016	Darbar Sakhi Shah Chan Charagh	PK630	verified	yes	0.972	match	PK630	Rawalpindi	matched_place			yes	"Darbar Sakhi Shah Chan Charagh" (archive, gazetteer), Rawalpindi
+183	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Dawood Shah Haqani							no_match							no candidate
+184	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Baba Ghulam Mauza Nathay	U02114	Ziarat Hazrat Baba Ghulam	PK630	unconfirmed	no	0.638	possible							"Ziarat Hazrat Baba Ghulam" (GeoNames), Rawalpindi; Mauza Nathay not checked
+185	Punjab	Rawalpindi Zone	Darbar Hazrat Sher Ali Shah Dhamial							no_match	PK630	Rawalpindi	locality_in_name	Dhamial	analyst	yes	no candidate; Dhamial is a locality of Rawalpindi (analyst's knowledge; not in GeoNames or the dictionary)
+186	Punjab	Rawalpindi Zone	Darbar Hazrat Masoom Shah							no_match							"Masoom Shah"; the zone's candidates (Jhelum, Rawalpindi "Masum Badshah") are generic and the latter is row 237's name
+187	Punjab	Rawalpindi Zone	Darbar Hazrat Budhu Shah Tirhat							no_match							no candidate in the zone; Tirhat not resolved
+188	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Baba Gohar Ali Shah							no_match							no candidate in the zone
+189	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Bagga Sher Dargali							no_match							no candidate; Dargali not resolved
+190	Punjab	Rawalpindi Zone	Darbar Hazrat Munawar Shah, Charra Pani							no_match							no candidate; Charra Pani not resolved
+191	Punjab	Rawalpindi Zone	Darbar Hazrat Bin Shah Kamal	U03148	Baba Shah Kamal Tomb	PK630	doam_documented	yes	0.68	possible							"Baba Shah Kamal Tomb" (DOAM), Rawalpindi; the register reads "Bin Shah Kamal"
+192	Punjab	Rawalpindi Zone	Darbar Hazrat Pir Bangas							no_match							no candidate
+193	Punjab	Rawalpindi Zone	Darbar Hazrat Baba Gohar Shah, Pir Vidhai							no_match	PK630	Rawalpindi	locality_in_name	Pir Vidhai	analyst	yes	no candidate; Pir Vidhai (Pirwadhai) is a locality of Rawalpindi (analyst's knowledge)
+194	Punjab	Rawalpindi Zone	Darbar Hazrat Budhu Shah Pir Vidhai							no_match	PK630	Rawalpindi	locality_in_name	Pir Vidhai	analyst	yes	no candidate; Pir Vidhai (Pirwadhai) is a locality of Rawalpindi (analyst's knowledge)
+195	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Baba Jhar, Chaklala							no_match	PK630	Rawalpindi	locality_in_name	Chaklala	analyst	yes	no candidate; Chaklala is a locality of Rawalpindi (analyst's knowledge)
+196	Punjab	Rawalpindi Zone	Darbar Hazrat Naugaza, Chakwal Road							no_match							no candidate; "Chakwal Road" names a road, not the town, so no district is taken from it
+197	Punjab	Rawalpindi Zone	Darbar Hazrat Baba Saheed, Mareer	U00312	Darbar, Baba Shaheed R.A	PK630	unconfirmed	no	0.685	possible							"Darbar, Baba Shaheed R.A" (OSM), Rawalpindi, point near Mareer; but row 203 is another "Baba Shaheed" in Rawalpindi and nothing separates them
+197	Punjab	Rawalpindi Zone	Darbar Hazrat Baba Saheed, Mareer	U00970	Darbar, Baba Shaheed R.A	PK630	unconfirmed	no	0.685	possible							duplicate OSM point of U00312 (same coordinates)
+198	Punjab	Rawalpindi Zone	Darbar Hazrat Abdullah Shah Biabandi	U02053	Ziarat Abdullah Shah Biabani	PK401	unconfirmed	no	0.828	match	PK401	Islamabad	matched_place			yes	"Ziarat Abdullah Shah Biabani" (GeoNames); Biabandi/Biabani; the point is in Islamabad Capital Territory although the register lists it under Punjab's Rawalpindi Zone
+199	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Pir Abdul Ghani							no_match							no candidate in the zone; the Rawalpindi zonal office is at "Darbar Hazrat Pir Abdul Ghani, Gulistan Colony Rawalpindi" (offices page), but the verified db has no place of that name there
+200	Punjab	Rawalpindi Zone	Darbar Hazrat Baba Khallu Khan							no_match							no candidate
+201	Punjab	Rawalpindi Zone	Darbar Hazrat Sakhi Dewan, Lal Kurti							no_match	PK630	Rawalpindi	locality_in_name	Lal Kurti	analyst	yes	no candidate (the "Lal Kurti Temple" is a Hindu temple); Lal Kurti is a locality of Rawalpindi (analyst's knowledge)
+202	Punjab	Rawalpindi Zone	Darbar Hazrat Rodhay Shah	U02075	Sain Roda Ziarat	PK401	unconfirmed	no	0.867	possible							"Sain Roda Ziarat" (GeoNames), Islamabad; Rodhay/Roda
+203	Punjab	Rawalpindi Zone	Darbar Hazrat Baba Shaheed Dhok Saidaan	U00312	Darbar, Baba Shaheed R.A	PK630	unconfirmed	no	0.415	possible							"Darbar, Baba Shaheed R.A" (OSM), Rawalpindi; see row 197; Dhok Saidaan not checked against the point
+204	Punjab	Rawalpindi Zone	Darbar Hazrat Mast Qalander							no_match							no candidate
+205	Punjab	Rawalpindi Zone	Darbar Pir Asbaba							no_match							no candidate
+206	Punjab	Rawalpindi Zone	Darbar Hazrat. Masoom Shah Kalaa Saidin							no_match							no candidate; Kalaa Saidin not resolved
+207	Punjab	Rawalpindi Zone	Darbar Sandohari Badshah							no_match							no candidate
+208	Punjab	Rawalpindi Zone	Darbar Syed Lal Kurti							no_match	PK630	Rawalpindi	locality_in_name	Lal Kurti	analyst	yes	no candidate; Lal Kurti is a locality of Rawalpindi (analyst's knowledge)
+209	Punjab	Rawalpindi Zone	Darbar Masoom Shah,Karor							no_match							no candidate; "Karor" is not resolved: the GeoNames Karor is in Leiah, outside the zone
+210	Punjab	Rawalpindi Zone	Darbar Maee Allah Rakhi							no_match							no candidate in the zone
+211	Punjab	Rawalpindi Zone	Dargah Hazrat Potha Sharif							no_match							no candidate; Potha Sharif not resolved
+212	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Jee Baba Attock							no_match	PK601	Attock	locality_in_name	Attock	dictionary	yes	no candidate ("Attock Tomb" is unnamed); Attock is a dictionary district
+213	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Baba Kallu Shah, Mansar Camp	U02025	Kalu Baba Ziarat	PK601	unconfirmed	no	0.503	possible							"Kalu Baba Ziarat" (GeoNames), Attock; Kallu/Kalu; Mansar Camp not checked
+214	Punjab	Rawalpindi Zone	Darbar Hazrat Shah Sharif Banni Baba							no_match							no candidate
+215	Punjab	Rawalpindi Zone	Darbar Hazrat Bala Pir							no_match							no candidate ("Bhalyal Tomb" is not Bala Pir)
+216	Punjab	Rawalpindi Zone	Darbar Hazrat Mian Feroz Mithial							no_match							no candidate; Mithial not resolved
+217	Punjab	Rawalpindi Zone	Darbar Hazrat Nazar Dewan							no_match							no candidate ("Ziarat Baba Nazar Shah", Chakwal, is Shah not Dewan)
+218	Punjab	Rawalpindi Zone	Darbar Hazrat Faiz Ullah							no_match							no candidate
+219	Punjab	Rawalpindi Zone	Darbar Hazrat Sher Shah							no_match							"Sher Shah"; no candidate in the zone of that name
+220	Punjab	Rawalpindi Zone	Darbar Hazrat Mian Walli Theekarian							no_match							no candidate; Theekarian not resolved (the hint "Mian Walli" is part of the saint's name)
+221	Punjab	Rawalpindi Zone	Darbar Hazrat Shahsawar Bhadiot							no_match							no candidate
+222	Punjab	Rawalpindi Zone	Darbar Hazrat Ali Akbar Kanjkawara							no_match							no candidate; Kanjkawara not resolved
+223	Punjab	Rawalpindi Zone	Darbar Hazrat Saien Hazir Hazoor Fateh Jang							no_match	PK601	Attock	locality_in_name	Fateh Jang	dictionary	yes	no candidate; Fateh Jang is a dictionary tehsil of Attock
+224	Punjab	Rawalpindi Zone	Darbar Hazrat Jholan Badshah							no_match							no candidate
+225	Punjab	Rawalpindi Zone	Darbar Ghumit Baba	U02029	Ghumti Sharif Ziarat	PK605	unconfirmed	no	0.911	possible							"Ghumti Sharif Ziarat" (GeoNames), Chakwal; Ghumit/Ghumti
+226	Punjab	Rawalpindi Zone	Darbar Abdullah Shah							no_match							"Abdullah Shah"; too common to choose
+227	Punjab	Rawalpindi Zone	Darbar Hazrat Syed Mohammad Lal ShaHazrat							no_match							no candidate
+228	Punjab	Rawalpindi Zone	Baithak Zinda Pir Wali Qandhari							no_match							no candidate; Wali Qandhari's baithak is not among the zone's Zinda Pir places
+229	Punjab	Rawalpindi Zone	Darbar Hazrat Sakhi Shah Bhaur							no_match							no candidate
+230	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Sakhi Suleman Paras	U01039	Baba Paras Darbar	PK613	verified	yes	0.936	match	PK613	Jhelum	matched_place			yes	"Baba Paras Darbar / Shrine of Hazrat Suleman Paras" (DOAM, OSM), Jhelum
+231	Punjab	Rawalpindi Zone	Darbar Hazrat Abdul Karim							no_match							no candidate
+232	Punjab	Rawalpindi Zone	Darbar Hazrat Pir Shahab	U01628	Ziarat Shahab Sahib	PK613	unconfirmed	no	0.904	possible							"Ziarat Shahab Sahib" (GeoNames), Jhelum
+233	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Shah Safeer	U02052	Ziarat Shah Safir	PK613	unconfirmed	no	1.0	match	PK613	Jhelum	matched_place			yes	"Ziarat Shah Safir" (GeoNames), Jhelum; same uncommon name, only one in the db
+234	Punjab	Rawalpindi Zone	Darbar Hazrat Khawaja Maqbool	U00508	Shrine of Khawaja Maqbool	PK613	unconfirmed	no	1.0	match	PK613	Jhelum	matched_place			yes	"Shrine of Khawaja Maqbool" (OSM), Jhelum; same name, only one in the db
+235	Punjab	Rawalpindi Zone	Darbar Hazrat Pir Wassan Shah							no_match							no candidate in the zone ("Ziarat Pir Wason Shah" is Narowal)
+236	Punjab	Rawalpindi Zone	Darbar Hazrat Sehriwali Sarkar	U02913	Ziarat Chariwala Sarkar	PK605	unconfirmed	no	0.68	possible							"Ziarat Chariwala Sarkar" (GeoNames), Chakwal; Sehriwali/Chariwala, weak
+237	Punjab	Rawalpindi Zone	Darbar Hazrat Masoom Badshah	U02106	Ziarat Masum Badshah	PK630	unconfirmed	no	1.0	possible							"Ziarat Masum Badshah" (GeoNames), Rawalpindi; exact name, unverified
+238	Punjab	Rawalpindi Zone	Darbar Hazrat Abdullah Choora Sharif	U02875	Ziarat Baba Chura	PK601	unconfirmed	no	0.654	possible							"Ziarat Baba Chura" (GeoNames), Attock; Choora
+239	Punjab	Rawalpindi Zone	Darbar Hazrat Zinda Pir	U00627	Pir Baba Zinda Shah	PK613	verified	yes	1.0	match	PK613	Jhelum	matched_place			yes	"Pir Baba Zinda Shah / Ziarat Zinda Pir" (GeoNames, OSM), Jhelum, at Pind Savikka; the department's 2025-26 auction schedule, Jhelum circle, lists "دربار حضرت زندہ پیر پنڈسویکا"
+240	Punjab	Rawalpindi Zone	Darbar Hazrat Ahmad Ali Shah							no_match							no candidate (the auction schedule puts an Ahmad Ali Shah at Pind Savikka, Jhelum circle, but the db has none there)
+241	Punjab	Rawalpindi Zone	Darbar Hazrat Ashiq Ali Shah	U00624	Pir Baba Ashiq Shah	PK613	unconfirmed	no	0.831	match	PK613	Jhelum	matched_place			yes	"Pir Baba Ashiq Shah" (OSM), Jhelum, at Pind Savikka; the auction schedule, Jhelum circle, lists "دربار حضرت عاشق علی شاہ پنڈسویکا"
+242	Punjab	Rawalpindi Zone	Darbar Hazrat Shah Jehan Chishtee							no_match							no candidate
+243	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Sakhi Saidan Shah Sherazi	U03321	Shrine of Hazrat Saidan Shah	PK605	doam_documented	yes	0.622	match	PK605	Chakwal	matched_place			yes	"Shrine of Hazrat Saidan Shah" (DOAM), Chakwal, at Choa Saidan Shah
+244	Punjab	Rawalpindi Zone	Darbar & Masjid Hazrat Sakhi Hoobahu, Kalarkahar							no_match	PK605	Chakwal	locality_in_name	Kalarkahar	dictionary	yes	no candidate; Kalarkahar is the dictionary tehsil Kallar Kahar of Chakwal
+245	Punjab	Rawalpindi Zone	Darbar Hazrat Ashaba Rasool Naugaza							no_match							no candidate
+246	Punjab	Rawalpindi Zone	Darbar Hazrat Zain ul-Abadin							no_match							no candidate in the zone (Multan's Sakhi Zain ul Abideen is row 403)
+247	Punjab	Rawalpindi Zone	Darbar Hazrat Pir Ashaba Patalian							no_match							no candidate
+248	Punjab	Rawalpindi Zone	Darbar Hazrat Sheikh Dawood Walana							no_match							no candidate; Walana not resolved
+249	Punjab	Rawalpindi Zone	Darbar Hazrat Pir Alam Shah Dharabi	U01641	Ziarat Pir Alam Shah	PK605	unconfirmed	no	0.641	possible							"Ziarat Pir Alam Shah" (GeoNames), Chakwal; Dharabi not checked against the point
+250	Punjab	Rawalpindi Zone	Darbar Hazrat Killianwali Sarkar	U02031	Ziarat Kalianwali Sarkar	PK605	unconfirmed	no	1.0	match	PK605	Chakwal	matched_place			yes	"Ziarat Kalianwali Sarkar" (GeoNames), Chakwal; same uncommon name
+251	Punjab	Rawalpindi Zone	Darbar Hazrat Pir Karam Shah	U02914	Ziarat Pir Karam Shah	PK613	unconfirmed	no	1.0	possible							"Ziarat Pir Karam Shah" (GeoNames), Jhelum; common name
+252	Punjab	Faisalabad Zone	Darbar & Masjid Hazrat Baba Noor Shah Wali							no_match							the department's offices page puts the Faisalabad zonal office at "Darbar Hazrat Noor Shah Wali, Near Lari Adda, Faisalabad", but the db's "baba noor shah wali" (U00899) is in Toba Tek Singh, 70 km away, and "Ziarat Baba Nur Shah" (U02697) is 30 km east of the city; neither is judged this shrine
+253	Punjab	Faisalabad Zone	Darbar & Masjid Hazrat Lasoori Shah	U02200	Ziarat Lasuri Shah	PK635	unconfirmed	no	1.0	possible							"Ziarat Lasuri Shah" (GeoNames), Toba Tek Singh; same uncommon name, place unchecked
+254	Punjab	Faisalabad Zone	Darbar & Masjid HazratNathoo Shah Sherazi	U02656	Ziarat Pir Nathan Shah Shirazi	PK608	unconfirmed	no	0.517	possible							"Ziarat Pir Nathan Shah Shirazi" (GeoNames), Faisalabad; Nathoo/Nathan, Sherazi agrees
+255	Punjab	Faisalabad Zone	Darbar & Masjid Pir Bukhari Shah							no_match							no candidate
+256	Punjab	Faisalabad Zone	Darbar Hazrat Sain Phatak Shah							no_match							no candidate
+257	Punjab	Faisalabad Zone	Darbar Hazrat Mamoon Kanjan	U01431	Khanqah Mamu Kanjan	PK608	unconfirmed	no	0.695	match	PK608	Faisalabad	matched_place			yes	"Khanqah Mamu Kanjan" (GeoNames), Faisalabad, at Mamu Kanjan town; Mamoon/Mamu
+258	Punjab	Faisalabad Zone	Darbar Hazrat Chargh Shah Munianwala	U02794	Ziarat Baba Chiragh Sain	PK608	unconfirmed	no	0.509	possible							"Ziarat Baba Chiragh Sain" (GeoNames), Faisalabad; Munianwala not checked
+259	Punjab	Faisalabad Zone	Darbar Hazrat Rati Rata Chak No. 70							no_match							no candidate in the zone; Chak No. 70 not resolved
+260	Punjab	Faisalabad Zone	Darbar Hazrat Qaim Din Tandlianwala							no_match	PK608	Faisalabad	locality_in_name	Tandlianwala	dictionary	yes	"Ziarat Baba Qaim Shah" (U02675) is 50 km from Tandlianwala and named Shah not Din, so not this; Tandlianwala is a dictionary tehsil of Faisalabad
+261	Punjab	Faisalabad Zone	Darbar Hazrat Zahir Shah Wali							no_match							no candidate in the zone
+262	Punjab	Faisalabad Zone	Darbar Hazrat Tali Sain							no_match							no candidate
+263	Punjab	Faisalabad Zone	Darbar Hazrat Imam Jalvi	U00273	Darbar Baba Jalvi	PK608	verified	yes	0.823	match	PK608	Faisalabad	matched_place			yes	"Darbar Baba Jalvi" (GeoNames, OSM), Faisalabad
+264	Punjab	Faisalabad Zone	Darbar Hazrat Allah Rakha							no_match							no candidate in the zone
+265	Punjab	Faisalabad Zone	Darbar Hazrat Nika Shah Pir Mahal							no_match	PK635	Toba Tek Singh	locality_in_name	Pir Mahal	dictionary	yes	no candidate; Pir Mahal is a dictionary tehsil of Toba Tek Singh
+266	Punjab	Faisalabad Zone	Darbar Hazrat Bari Sultan Kamalia							no_match	PK635	Toba Tek Singh	locality_in_name	Kamalia	dictionary	yes	no candidate; Kamalia is a dictionary tehsil of Toba Tek Singh
+267	Punjab	Faisalabad Zone	Darbar Hazrat Sharaf Shah Gujra 367 G.B							no_match	PK635	Toba Tek Singh	locality_in_name	Gujra	dictionary	yes	no candidate; "Gujra" read as the dictionary tehsil Gojra of Toba Tek Singh (variant spelling; 367 G.B is a Gojra-area chak number)
+268	Punjab	Faisalabad Zone	Darbar Hazrat Haider Shah Talanwale Toba							no_match							no candidate; "Talanwale Toba" is not taken as Toba Tek Singh, since Toba is also a common village word
+269	Punjab	Faisalabad Zone	Darbar Hazrat Syed Rustam Ali Shah Tandianwala							no_match	PK608	Faisalabad	locality_in_name	Tandianwala	dictionary	yes	no candidate; "Tandianwala" read as the dictionary tehsil Tandlian Wala of Faisalabad (letter dropped)
+270	Punjab	Faisalabad Zone	Darbar Hazrat Roshan Shah	U02240	Ziarat Roshan Ali Shah	PK635	unconfirmed	no	0.959	possible							"Ziarat Roshan Ali Shah" (GeoNames), Toba Tek Singh; the register has no "Ali"
+271	Punjab	Faisalabad Zone	Darbar & Masjid Rang Ali							no_match							no candidate ("Pir Rang Ali Shah" is Khanewal, outside the zone)
+272	Punjab	Faisalabad Zone	Darbar Abid Hussain							no_match							no candidate
+273	Punjab	Faisalabad Zone	Darbar Baba Farid	U00277	Darbar Baba Faryad Shah	PK608	unconfirmed	no	0.973	possible							"Darbar Baba Faryad Shah" (OSM), Faisalabad; Farid/Faryad, unverified
+274	Punjab	Faisalabad Zone	Darbar Bijli Shah							no_match							no candidate
+275	Punjab	Faisalabad Zone	Darbar Mai Doltay							no_match							no candidate
+276	Punjab	Faisalabad Zone	Darbar Pir Karam Shah							no_match							"Pir Karam Shah"; two identical candidates in Jhang, nothing chooses
+277	Punjab	Faisalabad Zone	Darbar Jummay Shah							no_match							no candidate in the zone
+278	Punjab	Faisalabad Zone	Darbar Khalid Zafar							no_match							no candidate
+279	Punjab	Faisalabad Zone	Darbar Inayyat Shah							no_match							"Inayat Shah"; two "Baba Inayat" places in Faisalabad, nothing chooses
+280	Punjab	Faisalabad Zone	Darbar Hhallay Shah							no_match							no candidate
+281	Punjab	Faisalabad Zone	Darbar & Masjid Hazrat Pir Abdul Qadir Jilani	U01359	Ziarat Pir Abdul Qadir	PK612	verified	yes	0.897	possible							"Ziarat Pir Abdul Qadir" (GeoNames, gazetteer), Jhang; the register adds Jilani
+282	Punjab	Faisalabad Zone	Darbar & Masjid Hazrat Pir Mahir Ali Shah	U02272	Ziarat Mehar Ali	PK608	unconfirmed	no	0.863	possible							"Ziarat Mehar Ali" (GeoNames), Faisalabad; Mahir/Mehar
+283	Punjab	Faisalabad Zone	Darbar Hazrat Pir Ludhan Imam Shah Jewana	lit:shah-jewana	Shah Jewana	PK612	verified	yes	0.578	match	PK612	Jhang	matched_place			yes	"Shah Jewana" (gazetteer, Malik and Mirza's political shrines), Jhang district, no point
+284	Punjab	Faisalabad Zone	Darbar Sultan Shaheed Baba Tallan Wala							no_match							no candidate
+285	Punjab	Faisalabad Zone	Darbar Hazrat Nusrat Ali Alias Dhaji Pir							no_match							no candidate
+286	Punjab	Faisalabad Zone	Darbar & Masjid Dhaji Road Jhang Sadar							no_match	PK612	Jhang	locality_in_name	Jhang Sadar	geonames:1175892	yes	no candidate; Jhang Sadar is the GeoNames town Jhang Sadr, Jhang district
+287	Punjab	Faisalabad Zone	Darbar Pir Fateh Ashab Muaza Wajhlana							no_match							no candidate; Wajhlana not resolved
+288	Punjab	Faisalabad Zone	Darbar Hazrat Taj Din Athara Hazari	U03327	Shrine of Hazrat Tajj-u-din Makhdum	PK612	verified	yes	0.496	match	PK612	Jhang	matched_place	Athara Hazari	dictionary	yes	"Shrine of Hazrat Tajj-u-din Makhdum" (DOAM, gazetteer), Jhang, point by Athara Hazari; Athara Hazari is a dictionary tehsil of Jhang, which agrees
+289	Punjab	Faisalabad Zone	Darbar Hafiz Ameer Shah Zanda Bukhari	U02562	Ziarat Amir Shah	PK612	unconfirmed	no	0.524	possible							"Ziarat Amir Shah" (GeoNames), Jhang; weak, common name
+290	Punjab	Faisalabad Zone	Darbar Hazrat Hassan Shah Chak No. 463							no_match							"Hassan Shah, Chak No. 463"; no candidate places a Hassan Shah at that chak
+291	Punjab	Faisalabad Zone	Darbar Mai Izat Bibi Alias Mai Heer							no_match							no candidate ("Heer and Ranjha's Tomb" is not Mai Izat Bibi alias Mai Heer, as far as the record shows)
+292	Punjab	Faisalabad Zone	Darbar Hazrat Bahram Jati Muaza Patwana							no_match							no candidate; Patwana not resolved
+293	Punjab	Faisalabad Zone	Darbar Hazrat Pir Bakha	U02270	Ziarat Pir Bakhan	PK608	unconfirmed	no	0.8	possible							"Ziarat Pir Bakhan" (GeoNames), Faisalabad; Bakha/Bakhan
+294	Punjab	Faisalabad Zone	Darbar Hazrat Lakhi Shah Bhaun							no_match							no candidate; the GeoNames "Bhaun" is in Chakwal, outside the zone, so no district
+295	Punjab	Faisalabad Zone	Darbar Sultan Shah Sukhaira							no_match							no candidate
+296	Punjab	Faisalabad Zone	Darbar Sheikh Kabeer							no_match							no candidate in the zone
+297	Punjab	Faisalabad Zone	Darbar Hazrat Pir Abdul Rahman	U03317	Shrine of Hazrat Pir Abdur Rehman Qureshi	PK612	verified	yes	0.516	possible							"Shrine of Hazrat Pir Abdur Rehman Qureshi" (DOAM, gazetteer), Jhang; the register has no Qureshi
+298	Punjab	Faisalabad Zone	Darbar Hazrat Ghazi Pir	U03174	Ghazi Pir Tomb	PK612	web_confirmed	yes	1.0	match	PK612	Jhang	matched_place			yes	"Ghazi Pir Tomb" (DOAM, web-confirmed), Jhang; same name, the only one in the zone
+299	Punjab	Faisalabad Zone	Darbar Hazrat Shah Saddiq Nihang & Masjid Kakoo Wala	U03319	Shrine of Hazrat Sadiq Nihang	PK612	verified	yes	0.698	match	PK612	Jhang	matched_place			yes	"Shrine of Hazrat Sadiq Nihang" (DOAM, gazetteer), Jhang
+300	Punjab	Faisalabad Zone	Darbar Hazrat Gamay Shah Alias Durki Shah	U01740	Ziarat Baba Durki Shah	PK612	unconfirmed	no	0.674	match	PK612	Jhang	matched_place			yes	"Ziarat Baba Durki Shah" (GeoNames), Jhang; the entry's alias "Durki Shah"
+301	Punjab	Faisalabad Zone	Darbar & Masjid HazratAbul Khair Nau Lakh Hazari	U02912	Shrine of Hazrat Abul Khair Nau Lakh Hazari	PK624	verified	yes	1.0	match	PK624	Nankana Sahib	matched_place			yes	"Shrine of Hazrat Abul Khair Nau Lakh Hazari" (verified), Nankana Sahib
+302	Punjab	Faisalabad Zone	Darbar Hazrat Chup Shah							no_match							no candidate in the zone
+303	Punjab	Faisalabad Zone	Darbar Hazrat Saleem Shah Muaza Fateh Thatta							no_match							no candidate
+304	Punjab	Faisalabad Zone	Darbar Hazrat Alif Shah Bukhari							no_match							no candidate in the zone
+305	Punjab	Faisalabad Zone	Darbar Hazrat Fateh Dewan Bara Ghar							no_match							no candidate
+306	Punjab	Faisalabad Zone	Darbar Hazrat Kuli Noor Din							no_match							no candidate
+307	Punjab	Faisalabad Zone	Darbar Hazrat Nazir Dewan							no_match							no candidate
+308	Punjab	Sargodha Zone	Darbar Hazrat Shah Shahabal							no_match							no candidate in the zone ("Ziarat Shahabal Shah" exists in Toba Tek Singh and Pakpattan)
+309	Punjab	Sargodha Zone	Darbar Hazrat Shah Muhammad Shah	U02741	Ziarat Shah Muhammad	PK621	unconfirmed	no	1.0	possible							"Ziarat Shah Muhammad" (GeoNames), Mianwali; common name
+310	Punjab	Sargodha Zone	Darbar Hazrat Shah Shamas Shirazi							no_match							no candidate in the zone
+311	Punjab	Sargodha Zone	Darbar Hazrat Udham Sultan							no_match							no candidate
+312	Punjab	Sargodha Zone	Darbar & Masjid Hazrat Miran Shah Bherra							no_match	PK632	Sargodha	locality_in_name	Bherra	dictionary	yes	no candidate; "Bherra" read as the dictionary tehsil Bhera of Sargodha
+313	Punjab	Sargodha Zone	Darbar & Masjid Hazrat Sakh Suleman old Bhalwal							no_match	PK632	Sargodha	locality_in_name	Bhalwal	dictionary	yes	no candidate; Bhalwal is a dictionary tehsil of Sargodha
+314	Punjab	Sargodha Zone	Darbar Hazrat Mitha Masoom Shah Chak No. 50 Shumali	U00484	Shrine of Mitha Masoom Nangiana	PK632	unconfirmed	no	0.567	possible							"Shrine of Mitha Masoom Nangiana" (OSM), Sargodha; the register says Chak No. 50 Shumali, the record Nangiana; not checked whether they coincide
+315	Punjab	Sargodha Zone	Darbar Hazrat Saien Jamal	U02540	Ziarat Pir Jamal Shah	PK621	unconfirmed	no	0.75	possible							"Ziarat Pir Jamal Shah" (GeoNames), Mianwali; weak
+316	Punjab	Sargodha Zone	Darabr Hazrat Pir Khaki shah, Bherra							no_match	PK632	Sargodha	locality_in_name	Bherra	dictionary	yes	no candidate; "Bherra" read as the dictionary tehsil Bhera of Sargodha
+317	Punjab	Sargodha Zone	Darbar Hazrat Pir Muhammad Ahsan Ghangowal							no_match							no candidate; Ghangowal not resolved
+318	Punjab	Sargodha Zone	Darbar Hazrat Shah Yousuf	U00103	Shah Yousuf	PK632	unconfirmed	no	1.0	match	PK632	Sargodha	matched_place			yes	"Shah Yousuf" (archive), Sargodha; same name, the only one in the zone
+319	Punjab	Sargodha Zone	Darbar Hazrat Shah Burhan	U01092	Tomb of Shah Burhan	PK606	verified	yes	1.0	match	PK606	Chiniot	matched_place			yes	"Tomb of Shah Burhan" (DOAM, OSM), Chiniot
+320	Punjab	Sargodha Zone	Darbar Hazrat Chohar Shah							no_match							no candidate in the zone
+321	Punjab	Sargodha Zone	Darbar Hazrat Fateh Shah Bokhari	U00316	Darbar Fateh Shah..	PK606	unconfirmed	no	0.865	possible							"Darbar Fateh Shah" (OSM), Chiniot; Bokhari not confirmed
+322	Punjab	Sargodha Zone	Darbar Hazrat Mohammad Sadiq Ali.	U01643	Shah Muhammad Siddique Ziarat	PK616	unconfirmed	no	0.87	possible							"Shah Muhammad Siddique Ziarat" (GeoNames), Khushab; weak
+323	Punjab	Sargodha Zone	Darbar Hazrat Sakhi Abdul Wahab	U01948	Ziarat Pir Abdul Wahab	PK621	unconfirmed	no	0.902	possible							"Ziarat Pir Abdul Wahab" (GeoNames), Mianwali
+324	Punjab	Sargodha Zone	Darbar Hazrat Umeed Ali Shah Rokharri							no_match	PK621	Mianwali	locality_in_name	Rokharri	analyst	yes	no candidate; Rokhri is a village of Mianwali district (analyst's knowledge; not in GeoNames or the dictionary)
+325	Punjab	Sargodha Zone	Darbar Hazrat Makhdoom							no_match							"Makhdoom" alone cannot be matched
+326	Punjab	Sargodha Zone	Darbar Hazrat Hafiz Muhammad Azeem							no_match							no candidate
+327	Punjab	Sargodha Zone	Darbar Hazrat Ghazi Sher Muhammad Mooch							no_match							no candidate
+328	Punjab	Sargodha Zone	Darbar Hazrat Sultan Zikria							no_match							no candidate in the zone
+329	Punjab	Sargodha Zone	Darbar Hazrat Noor Muhammad Ganjera							no_match							no candidate
+330	Punjab	Sargodha Zone	Darbar Hazrat Marri Wali Sarkar							no_match							no candidate
+331	Punjab	Sargodha Zone	Darbar Hazrat Mari Wali Sarkar Mianwali	U01949	Ziarat Mari	PK621	unconfirmed	no	0.505	possible	PK621	Mianwali	locality_in_name	Mianwali	dictionary	yes	"Ziarat Mari" (GeoNames), Mianwali; weak; Mianwali is a dictionary district
+332	Punjab	Sargodha Zone	Darbar Hazrat Abdul Waheed Dist. Khoshan							no_match							no candidate; the entry states "Dist. Khoshan", which is not a district (probably Khushab, but not stated), so no code
+333	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Baba Farid -du-Din Masood Gunj Shakar	U00124	Shrine of Fariduddin Ganjshakar	PK627	verified	yes	0.704	match	PK627	Pakpattan	matched_place			yes	"Shrine of Fariduddin Ganjshakar", Pakpattan
+334	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Badar-ud-Din Ishaq							no_match							no candidate
+335	Punjab	Pakpattan Zone	Darbar& Masjid Hazrat Khawaja Abdul Aziz Makki							no_match							no candidate in the zone
+336	Punjab	Pakpattan Zone	Darbar Hazrat Syed Akhan Shah							no_match							no candidate
+337	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Khawaja Abdul Kareem Chak No. 34 S.P							no_match							no candidate; Chak No. 34 S.P not resolved
+338	Punjab	Pakpattan Zone	Darbar Hazrat Noor Shah Gilanee							no_match							no candidate (the Okara Gilani shrines carry other names)
+339	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Labhay Shah							no_match							no candidate
+340	Punjab	Pakpattan Zone	Darbar Hazrat Dawood Bandgi Sher Garh	U00108	Shergarh	PK626	verified	yes	0.761	match	PK626	Okara	matched_place			yes	"Mausoleum of Hazrat Daud Bandgi, Shergarh" (archive, DOAM, GeoNames), Okara
+341	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Muhammad Ghaus Bala Pir	U02516	Tomb of Hazrat Ghous Muhammad Bala Pir	PK626	verified	yes	1.0	match	PK626	Okara	matched_place			yes	"Tomb of Hazrat Ghous Muhammad Bala Pir" (DOAM, GeoNames), Okara
+341	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Muhammad Ghaus Bala Pir	archive:sayyid-muhammad-ghaus-bala-pir	Sayyid Muhammad Ghaus Bala Pir		verified	yes	0.974	match							the archive's "Sayyid Muhammad Ghaus Bala Pir" (no pin); same saint as U02516 (the Lahore "Tomb of Ghous Muhammad Bala Pir Sarkar", U00930, is another place)
+342	Punjab	Pakpattan Zone	Darbar Hazrat Miran Shah Bheek							no_match							no candidate
+343	Punjab	Pakpattan Zone	Darbar Hazrat Maulvi Nazam ud Din							no_match							no candidate in the zone ("Syed Nizam Uddin Chishti" is Lahore)
+344	Punjab	Pakpattan Zone	Darbar Hazrat Mehr Shah Wali							no_match							no candidate (the Mehar/Mehr Ali Shah places carry "Ali")
+345	Punjab	Pakpattan Zone	Darbar Hazrat Baba Balouch							no_match							no candidate
+346	Punjab	Pakpattan Zone	Darbar Hazrat Ismail Sudharan	U02504	Darbar Ismail Sedharan	PK626	unconfirmed	no	1.0	match	PK626	Okara	matched_place			yes	"Darbar Ismail Sedharan" (GeoNames), Okara; Sudharan/Sedharan
+347	Punjab	Pakpattan Zone	Darbar Hazrat Miran Hussain Bukhari							no_match							no candidate
+348	Punjab	Pakpattan Zone	Darbar Hazrat Lal Shah							no_match							"Lal Shah"; four Lal Shah places in the zone and two register entries of that name (rows 348, 363), nothing chooses
+349	Punjab	Pakpattan Zone	Darbar Hazrat. Suddhy Shah							no_match							no candidate
+350	Punjab	Pakpattan Zone	Darbar Baba Azeem							no_match							no candidate (Azeem is not Azam)
+351	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Khawaja Muhammad Panah Kameer							no_match							no candidate
+352	Punjab	Pakpattan Zone	Darbar Hazrat Shah Madar							no_match							no candidate in the zone
+353	Punjab	Pakpattan Zone	Darbar Hazrat Hafiz Daim	U02419	Ziarat Pir Hafiz Daim Sahib	PK631	unconfirmed	no	0.977	match	PK631	Sahiwal	matched_place			yes	"Ziarat Pir Hafiz Daim Sahib" (GeoNames), Sahiwal
+354	Punjab	Pakpattan Zone	Darbar Hazrat Baba Mast Shah							no_match							no candidate
+355	Punjab	Pakpattan Zone	Darbar Hazrat Abdullah Chak No.64/G.D							no_match							"Abdullah, Chak No. 64/G.D"; generic name, chak not resolved
+356	Punjab	Pakpattan Zone	Darbar Hazrat Muzafar Shah	U02408	Ziarat Muzaffar Shah	PK631	web_confirmed	yes	1.0	possible							"Ziarat Muzaffar Shah" (GeoNames, web-confirmed), Sahiwal; exact name, but a common one
+357	Punjab	Pakpattan Zone	Darbar Hazrat Mahi Shah Sahiwal	U02728	Ziarat Baba Mehe Shah	PK626	unconfirmed	no	0.644	possible	PK631	Sahiwal	locality_in_name	Sahiwal	dictionary	yes	"Ziarat Baba Mehe Shah" (GeoNames), Okara; weak. Sahiwal is both a district and a tehsil of Sargodha; the Pakpattan Zone fits only the district
+358	Punjab	Pakpattan Zone	Darbar Hazrat Hafiz Mahmood Langah	U01437	Khanqah Sultan Mahmud Langah	PK631	unconfirmed	no	0.731	possible							"Khanqah Sultan Mahmud Langah" (GeoNames), Sahiwal; Hafiz vs Sultan
+359	Punjab	Pakpattan Zone	Darbar Hazrat Pir Barkat Hussain Bukhari							no_match							no candidate
+360	Punjab	Pakpattan Zone	Darbar Hazrat Khaki Shah							no_match							no candidate in the zone
+361	Punjab	Pakpattan Zone	Darbar Hazrat Baba Kamal Shah Chichawatni							no_match	PK631	Sahiwal	locality_in_name	Chichawatni	dictionary	yes	no candidate; Chichawatni is a dictionary tehsil of Sahiwal
+362	Punjab	Pakpattan Zone	Darbar Hazrat Fateh Shah Gillani	U02752	Ziarat Fateh Shah	PK627	unconfirmed	no	0.842	possible							"Ziarat Fateh Shah" (GeoNames), Pakpattan; Gillani not confirmed
+363	Punjab	Pakpattan Zone	Darbar Hazrat Lal Shah							no_match							"Lal Shah"; see row 348
+364	Punjab	Pakpattan Zone	Darbar Hazrat Mian Khera							no_match							no candidate (the hint "Mankera" is part of the name Mian Khera, not a locality)
+365	Punjab	Pakpattan Zone	Darbar Hazrat Dad Shu Ghorey Wala							no_match							no candidate
+366	Punjab	Pakpattan Zone	Darbar Hazrat Rang Shah							no_match							no candidate in the zone
+367	Punjab	Pakpattan Zone	Darbar Hazrat Ata Muhammad							no_match							no candidate in the zone
+368	Punjab	Pakpattan Zone	Darbar Hazrat Nasir Hussain Shah							no_match							no candidate
+369	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Dewan Chawli Mashaikh Chak No. 317 / E.B	U03311	Shrine of Hazrat Diwan Chawali Mashaikh	PK636	doam_documented	yes	1.0	match	PK636	Vehari	matched_place			yes	"Shrine of Hazrat Diwan Chawali Mashaikh" (DOAM), Vehari
+370	Punjab	Pakpattan Zone	Darbar Hazrat Shah Abdul Shakoor							no_match							no candidate
+371	Punjab	Pakpattan Zone	Darbar Hazrat Sultan Falak Sher							no_match							no candidate
+372	Punjab	Pakpattan Zone	Darbar Hazrat Syed Abubakar Warak	U03139	Abu Bakar Waraq Tomb	PK636	verified	yes	0.68	match	PK636	Vehari	matched_place			yes	"Abu Bakar Waraq Tomb" (DOAM, gazetteer), Vehari
+373	Punjab	Pakpattan Zone	Darbar Hazrat Anyat Shah Wali							no_match							no candidate in the zone
+374	Punjab	Pakpattan Zone	Darbar Hazrat Mahmood Shah Bukhari							no_match							no candidate
+375	Punjab	Pakpattan Zone	Darbar Hazrat Dana Ibrahim							no_match							no candidate
+376	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Fateh Shah & Bader Din							no_match							no candidate
+377	Punjab	Pakpattan Zone	Darbar Hazrat Syed Muhammad Ibrahim & Chiragh Din							no_match							no candidate
+378	Punjab	Pakpattan Zone	Darbar Hazrat Godar Imam Kot Harro							no_match							no candidate; Kot Harro not resolved
+379	Punjab	Pakpattan Zone	Darbar Hazrat Karim Shah	U02213	Ziarat Karim Shah	PK636	unconfirmed	no	1.0	possible							"Ziarat Karim Shah" (GeoNames), Vehari; common name
+380	Punjab	Pakpattan Zone	Darbar Hazrat Makhdoom Zikria Sultan	U03240	Makhdoom Zikrya Tomb	PK636	doam_documented	yes	0.884	match	PK636	Vehari	matched_place			yes	"Makhdoom Zikrya Tomb" (DOAM), Vehari
+381	Punjab	Pakpattan Zone	Darbar & Masjid Hazrat Sheikh Muhammad Fazil							no_match							no candidate
+382	Punjab	Pakpattan Zone	Darbar Hazrat Nadir Shah Wali							no_match							no candidate
+383	Punjab	Pakpattan Zone	Darbar Hazrat Sheran Sher Al-Maroof Khai Pir							no_match							no candidate
+384	Punjab	Pakpattan Zone	Darbar Hazrat Sakhi Ahmad Yar Almaroof Mian Pikhi	U02461	Ziarat Baba Qan Ahmad Yar	PK626	unconfirmed	no	0.587	possible							"Ziarat Baba Qan Ahmad Yar" (GeoNames), Okara; the register's alias "Mian Pikhi" not found
+385	Punjab	Multan Zone	Darbar & Masjid Hazrat Shah Shamas Sabazwari	U00153	Shrine of Shah Shams-ud-Din Sabzwari	PK622	verified	yes	1.0	match	PK622	Multan	matched_place			yes	"Shrine of Shah Shams-ud-Din Sabzwari", Multan
+386	Punjab	Multan Zone	Darbar & Masjid Hazrat Moosa Pak Shaheed	U00155	Shrine of Syed Musa Pak	PK622	verified	yes	1.0	match	PK622	Multan	matched_place			yes	"Shrine of Syed Musa Pak / Tomb of Musa Pak Shaheed", Multan (the DOAM "Tomb of Hazrat Musa Pak Shaheed", U03366, is in Bahawalpur and is another place)
+387	Punjab	Multan Zone	Darbar Hazrat Shah Behram							no_match							no candidate in the zone ("Darbar Shah Behram" is Gujrat)
+388	Punjab	Multan Zone	Darbar Hazrat Pir Muhammad Umar Vehari Road							no_match							no candidate; "Vehari Road" names a road (Multan has one), so no district is taken from it
+389	Punjab	Multan Zone	Darbar Hazrat Shah Dana Shaheed	U01052	Tomb of Shah Dana Shaheed	PK622	verified	yes	1.0	match	PK622	Multan	matched_place			yes	"Tomb of Shah Dana Shaheed" (verified), Multan
+390	Punjab	Multan Zone	Darbar Hazrat Muhammad Eisa alias Baba Talwar Shah							no_match							no candidate
+391	Punjab	Multan Zone	Darbar Hazrat Pir Mubarik Shah							no_match							"Pir Mubarik Shah"; two candidates (Vehari, Khanewal) and a second register entry of the name (row 400, Shujabad); nothing chooses
+392	Punjab	Multan Zone	Darbar Hazrat Baba Jalwala							no_match							no candidate
+393	Punjab	Multan Zone	Darbar Hazrat Hafiz Jamal	U00126	Shrine of Hafiz Muhammad Jamal Multani	PK622	verified	yes	1.0	match	PK622	Multan	matched_place			yes	"Shrine of Hafiz Muhammad Jamal Multani", Multan
+394	Punjab	Multan Zone	Darbar & Masjid Hazrat Ghaus Baha-ul-Haq Zakria	U00122	Shrine of Bahauddin Zakariya	PK622	verified	yes	0.628	match	PK622	Multan	matched_place			yes	"Shrine of Bahauddin Zakariya", Multan
+395	Punjab	Multan Zone	Darbar & Masjid Hazrat Shah Rukan-I-Alam	U00152	Shrine of Shah Rukn-e-Alam	PK622	verified	yes	1.0	match	PK622	Multan	matched_place			yes	"Shrine of Shah Rukn-e-Alam", Multan
+396	Punjab	Multan Zone	Dargah Hazrat Bibi Pak Daman	U01056	Tomb Complex of Bibi Pak Daman	PK622	verified	yes	1.0	match	PK622	Multan	matched_place			yes	"Tomb Complex of Bibi Pak Daman", Multan (the Lahore Zone entry is row 24)
+397	Punjab	Multan Zone	Darbar Hazrat Baba Gharib Shah							no_match							no candidate in the zone
+398	Punjab	Multan Zone	Darbar Hazrat Baba Qamar Din							no_match							no candidate in the zone ("Baba Qamar Shah Tomb" is Pakpattan)
+399	Punjab	Multan Zone	Darbar Hazrat Sheedi Lal	U00170	Darbar Hazrat Peer Shahidi Lal Sain	PK622	unconfirmed	no	0.519	possible							"Darbar Hazrat Peer Shahidi Lal Sain" (OSM), Multan; Sheedi/Shahidi
+400	Punjab	Multan Zone	Darbar Hazrat Pir Mubarak Shah Mauza Khuja Shuja Abad							no_match	PK622	Multan	locality_in_name	Shuja Abad	dictionary	yes	no candidate; Shuja Abad is the dictionary tehsil Shujabad of Multan
+401	Punjab	Multan Zone	Darbar & Masjid Hazrat Sultan Ahmad Qasttal Jalal Pur pirwala	U03333	Shrine of Sultan Ahmad Qattal	PK622	web_confirmed	yes	0.304	match	PK622	Multan	matched_place	Jalal Pur pirwala	dictionary	yes	"Shrine of Sultan Ahmad Qattal" (DOAM, web-confirmed), Multan, point at Jalalpur Pirwala; Jalalpur Pirwala is a dictionary tehsil of Multan, which agrees
+402	Punjab	Multan Zone	Darbar Hazrat Sheikh Ismail Jalal Pur Pirwala							no_match	PK622	Multan	locality_in_name	Jalal Pur Pirwala	dictionary	yes	no candidate; Jalalpur Pirwala is a dictionary tehsil of Multan
+403	Punjab	Multan Zone	Darbar & Masjid Hazrat Sakhi Zain-ul-Abadin Sarwar Shahkot	U00607	Shrine of Sakhi Zain ul Abideen	PK622	verified	yes	0.664	match	PK622	Multan	matched_place			yes	"Shrine of Sakhi Zain ul Abideen" (GeoNames, OSM), Multan; same name, the only one in the db; "Shahkot" not checked (the GeoNames Shahkot is in Nankana Sahib, outside the zone, and is not taken)
+404	Punjab	Multan Zone	Darbar & Masjid Hazrat Pir Ismail Sultan Pur Araian							no_match							no candidate; Sultan Pur Araian not resolved
+405	Punjab	Multan Zone	Darbar Hazrat Ali Faqir Shaheed Matti Til							no_match							no candidate; Matti Til not resolved
+406	Punjab	Multan Zone	Darbar & Masjid Hazrat Makhdoom Rashid Haqani	U02970	Shrine of Hazrat Makhdoom Rashid	PK622	verified	yes	0.7	match	PK622	Multan	matched_place			yes	"Shrine of Hazrat Makhdoom Rashid" (DOAM, Wikidata, gazetteer), Multan
+407	Punjab	Multan Zone	Darbar & Masjid Hazrat Mian Channu	U01421	Khanqah Mian Channun Sahib	PK615	unconfirmed	no	1.0	match	PK615	Khanewal	matched_place	Mian Channu	dictionary	yes	"Khanqah Mian Channun Sahib" (GeoNames), Khanewal; Mian Channu is a dictionary tehsil of Khanewal, which agrees
+407	Punjab	Multan Zone	Darbar & Masjid Hazrat Mian Channu	U00198	Darbar Baba Mian Channu	PK615	unconfirmed	no	0.965	match	PK615	Khanewal	matched_place			yes	"Darbar Baba Mian Channu" (OSM), Khanewal; 190 m from U01421, the same shrine, not joined
+408	Punjab	Multan Zone	Darbar Hazrat Shiekh Kabir Kabirwala	U03370	Tomb of Hazrat Sheikh, Kabirwala	PK615	doam_documented	yes	0.709	match	PK615	Khanewal	matched_place	Kabirwala	dictionary	yes	"Tomb of Hazrat Sheikh, Kabirwala" (DOAM), Khanewal, point at Kabirwala town; Kabirwala is a dictionary tehsil of Khanewal, which agrees (the GeoNames "Ziarat Shaikh Kabirwala", U01390, lies 91 km away in Lodhran and is not this)
+409	Punjab	Multan Zone	Darbar Hazrat Sakhi Said Muhammad Shah Kabriwala							no_match	PK615	Khanewal	locality_in_name	Kabriwala	dictionary	yes	no candidate; "Kabriwala" read as the dictionary tehsil Kabirwala of Khanewal
+410	Punjab	Multan Zone	Darbar & Masjid Hazrat Noor Shah Bukhari Distt Khanewal							no_match	PK615	Khanewal	stated_in_register			yes	no candidate; the entry itself states "Distt Khanewal"
+411	Punjab	Multan Zone	Darbar Hazrat Hajan Sher Chak No. 126/10-R							no_match							no candidate; Chak No. 126/10-R not resolved
+412	Punjab	Multan Zone	Darbar Hazrat Sultan Ayub Qatal Duniya Pur	U03326	Shrine of Hazrat Sultan Ayub Qattal	PK619	verified	yes	0.758	match	PK619	Lodhran	matched_place	Duniya Pur	dictionary	yes	"Shrine of Hazrat Sultan Ayub Qattal" (DOAM, gazetteer), Lodhran; Duniya Pur = dictionary tehsil Dunyapur of Lodhran, which agrees
+413	Punjab	Multan Zone	Darbar Hazrat Noori Lal Lodhran							no_match	PK619	Lodhran	locality_in_name	Lodhran	dictionary	yes	no candidate; Lodhran is a dictionary district
+414	Punjab	Multan Zone	Darbar Hazrat Shah Kabir Wal Dhonal							no_match							no candidate; "Kabir Wal" is read as part of the saint's name, and Dhonal is not resolved
+415	Punjab	Multan Zone	Darbar Hazrat Nona Sher Tulanba							no_match	PK615	Khanewal	locality_in_name	Tulanba	analyst	yes	no candidate; Tulamba is a town of Khanewal district (analyst's knowledge; not in GeoNames cities1000 or the dictionary)
+416	Punjab	Multan Zone	Darbar Hazrat Rafiq Shah Lodhran							no_match	PK619	Lodhran	locality_in_name	Lodhran	dictionary	yes	no candidate; Lodhran is a dictionary district
+417	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Dawood Jhanian	U01686	Ziarat Pir Jhanian	PK623	unconfirmed	no	0.539	possible							"Ziarat Pir Jhanian" (GeoNames), Muzaffargarh; the name's Jhanian, but no Dawood. No district: "Jhanian" is also the dictionary tehsil Jahanian of Khanewal, in the Multan Zone, while this entry is in the Dera Ghazi Khan Zone
+418	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Abdul Wahab Bukhari Daira Din Panah	U03306	Shrine of Abdul Wahab Bukhari	PK623	doam_documented	yes	0.637	match	PK623	Muzaffargarh	matched_place	Daira Din Panah	geonames:1180757	yes	"Shrine of Abdul Wahab Bukhari" (DOAM), Muzaffargarh, 0.9 km from Daira Din Panah; GeoNames puts Daira Din Panah in Muzaffargarh, which agrees
+419	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Faqir Muhib Ali Tehsil Ali Pur							no_match	PK623	Muzaffargarh	locality_in_name	Ali Pur	dictionary	yes	no candidate; Ali Pur is the dictionary tehsil Alipur of Muzaffargarh
+420	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Abdullah Shah Bukhari	U01484	Khangah Abdullah Shah	PK629	unconfirmed	no	0.858	possible							"Khangah Abdullah Shah" (GeoNames), Rajanpur; Bukhari not confirmed
+421	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Ilam Din Bukhari Shehr Sultan							no_match	PK623	Muzaffargarh	locality_in_name	Shehr Sultan	geonames:1165486	yes	no candidate; Shehr Sultan is the GeoNames town Shahr Sultan, Muzaffargarh
+422	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Ghaus Hamza							no_match							no candidate
+423	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Noor Shah Talai Qalandar	U01659	Ziarat Nur Shah Talai	PK623	unconfirmed	no	0.728	match	PK623	Muzaffargarh	matched_place			yes	"Ziarat Nur Shah Talai" (GeoNames), Muzaffargarh; the entry's "Noor Shah Talai"
+424	Punjab	Dera Ghazi Khan Zone	Darbar & Mudrassa Hazrat Muhammad Tahir Alias Bagga Sher							no_match							no candidate
+425	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Ghulam Nabi Shah Esan Wali							no_match							no candidate; "Esan Wali" not resolved (the GeoNames hint is spurious)
+426	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Lal Esan Karor	U03193	Hazrat La'l Eisan Tomb	PK618	verified	yes	0.785	match	PK618	Leiah	matched_place	Karor	geonames:1174720	yes	"Hazrat La'l Eisan Tomb" (DOAM, gazetteer), Leiah; GeoNames Karor is in Leiah, which agrees
+427	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Inyat Shah Bukhari							no_match							"Inayat Shah Bukhari"; candidates in Muzaffargarh and Leiah, nothing chooses
+428	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Muhammad Ali Rajan Shah	U03251	Muhammad Rajan Shah Tomb	PK618	doam_documented	yes	0.911	match	PK618	Leiah	matched_place			yes	"Muhammad Rajan Shah Tomb" (DOAM), Leiah
+429	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Sakhi Shah Habib Lyah							no_match	PK618	Leiah	locality_in_name	Lyah	dictionary	yes	no candidate; "Lyah" read as the dictionary district Leiah
+430	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Shamsher Shah Safri							no_match							no candidate
+431	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Kamal-ud-Din,Chishti	U01502	Ziarat Pir Kamal Chishtianwala	PK618	unconfirmed	no	0.562	possible							"Ziarat Pir Kamal Chishtianwala" (GeoNames), Leiah
+432	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Sakhi Sarwar	U00095	Sakhi Sarwar	PK607	verified	yes	1.0	match	PK607	Dera Ghazi Khan	matched_place			yes	"Sakhi Sarwar" (archive, DOAM, OSM), Dera Ghazi Khan
+433	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Pir Adil	U03264	Pir Adil Tomb	PK607	web_confirmed	yes	1.0	match	PK607	Dera Ghazi Khan	matched_place			yes	"Pir Adil Tomb" (DOAM, web-confirmed), Dera Ghazi Khan
+434	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Mullan Qaid							no_match							no candidate
+435	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Zinda Pir	U02006	Ziarat Zinda Pir	PK623	unconfirmed	no	1.0	possible							"Ziarat Zinda Pir" (GeoNames), Muzaffargarh; common name
+436	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Salahudin Abdul Wahab							no_match							no candidate (the Abdul Wahab Bukhari shrine is row 418's)
+437	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Shah Sadar Din							no_match							no candidate in the zone
+438	Punjab	Dera Ghazi Khan Zone	Darbar & Masjid Hazrat Khawaja Ghulam Farid	U03224	Khawaja Ghulam Farid Tomb	PK629	web_confirmed	yes	1.0	match	PK629	Rajanpur	matched_place			yes	"Khawaja Ghulam Farid Tomb" (DOAM, web-confirmed), point in Rajanpur. The district is recorded as found but is contested: the register's own "Major Shrines" list says "Kot Mithen, Dera Ghazi Khan", while the department's offices page says "Kot Mithan, District Rajanpur"; the point and the offices page agree on Rajanpur
+439	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Atharan Imam Bukhari							no_match							no candidate
+440	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Mir Hamza Sultan							no_match							no candidate
+441	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Saeed Ahmed Shah Alais Abrang Sultan							no_match							no candidate
+442	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Mubarak Shah	U02825	Ziarat Pir Mubarak Ali Shah	PK629	unconfirmed	no	0.924	possible							"Ziarat Pir Mubarak Ali Shah" (GeoNames), Rajanpur; weak
+443	Punjab	Dera Ghazi Khan Zone	Darbar Hazrat Sakhy Rindan Sahib							no_match							no candidate
+444	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Mohkam-Ud-Din Sirani	archive:shaikh-muhkam-al-din-sahib-al-sair-uwaisi	Shaikh Muhkam al-Din Sahib al-Sair Uwaisi		verified	yes	0.512	possible							the archive's "Shaikh Muhkam al-Din Sahib al-Sair Uwaisi" (no pin; matched to the gazetteer's "Sahib-us-Sair", Bahawalpur); "Sirani" in the register is plausibly al-Sair, but that is a reading, not a check
+445	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Channan Pir	U00340	Channan Peer Cholistan  چنن پیر چولستان	PK603	verified	yes	0.839	match	PK603	Bahawalpur	matched_place			yes	"Channan Peer Cholistan" (OSM, gazetteer), Bahawalpur
+446	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Khawaja Khuda Bakhsh Khairpur Tamewali							no_match	PK603	Bahawalpur	locality_in_name	Khairpur Tamewali	dictionary	yes	no candidate; Khairpur Tamewali is a dictionary tehsil of Bahawalpur
+447	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Baguchi Pir Adil							no_match							no candidate
+448	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Gharib Ullah Shah Khairpur Tamewali							no_match	PK603	Bahawalpur	locality_in_name	Khairpur Tamewali	dictionary	yes	no candidate; Khairpur Tamewali is a dictionary tehsil of Bahawalpur
+449	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Sakhi Sultan Ahmad Shah Chak No. 1/BC							no_match							no candidate; Chak No. 1/BC not resolved
+450	Punjab	Bahawalpur Zone	Darbar Hazrat Ali Ashab (Seven Ashab) Mauza Neharwali							no_match							no candidate; Mauza Neharwali not resolved
+451	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Muhammad Shah Rangeela	U00887	Tomb Muhammad Shah Rangeela	PK603	verified	yes	1.0	match	PK603	Bahawalpur	matched_place			yes	"Tomb Muhammad Shah Rangeela" (verified), Bahawalpur
+452	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Mahboob Subhani							no_match							no candidate
+453	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Jalal-Ud-Din							no_match							no candidate
+454	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Makhdoom Jahanian	U00135	Shrine of Makhdoom Jahaniyan Jahangasht	PK603	verified	yes	0.854	match	PK603	Bahawalpur	matched_place			yes	"Shrine of Makhdoom Jahaniyan Jahangasht" (Uch), Bahawalpur; the hint "Jahanian" (a Khanewal tehsil) is the saint's name here, not a locality
+455	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Fazal Din Ladlal	U03171	Fazaluddin Ladla Bukhari Tomb	PK603	web_confirmed	yes	0.497	match	PK603	Bahawalpur	matched_place			yes	"Fazaluddin Ladla Bukhari Tomb" (DOAM, web-confirmed), Bahawalpur; Fazal Din Ladlal = Fazal-ud-Din Ladla
+456	Punjab	Bahawalpur Zone	Darbar Hazrat Ranjan Qattal							no_match							no candidate
+457	Punjab	Bahawalpur Zone	Darbar Hazrat Azmat Sultan Dera Nawab Sahib							no_match							no candidate; Dera Nawab Sahib not resolved
+458	Punjab	Bahawalpur Zone	Darbar Hazrat Kabeer-ud-Din Almaroof Hasan Darya	U03331	Shrine of Pir Hassan Kabir u Din	PK603	web_confirmed	yes	0.756	match	PK603	Bahawalpur	matched_place			yes	"Shrine of Pir Hassan Kabir u Din" (DOAM), Bahawalpur (Uch)
+458	Punjab	Bahawalpur Zone	Darbar Hazrat Kabeer-ud-Din Almaroof Hasan Darya	U01506	Ziarat Hasan Darya	PK603	verified	yes	0.692	match	PK603	Bahawalpur	matched_place			yes	"Ziarat Hasan Darya" (GeoNames, gazetteer), Bahawalpur; 100 m from U03331, the same shrine (the entry's alias Hasan Darya), not joined
+459	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Baba Taj Din Sarwar	U02231	Ziarat Taj Sarwar	PK602	unconfirmed	no	0.881	possible							"Ziarat Taj Sarwar" (GeoNames), Bahawalnagar; same name but the register adds Baba ... Din
+460	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Sakhi Shauq Elahi							no_match							no candidate
+461	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Khawaja Noor Muhammad Moharvi							no_match							no candidate
+462	Punjab	Bahawalpur Zone	Darbar Hazrat Syed Sakhi Muhammad Atta Shah							no_match							no candidate
+463	Punjab	Bahawalpur Zone	Darbar Hazrat Fazal Hussain Shas Khachi Wala							no_match							no candidate
+464	Punjab	Bahawalpur Zone	Darbar & Masjid HazratGharib Shah	U01405	Khanqah Gharib Shah	PK603	unconfirmed	no	1.0	possible							"Khanqah Gharib Shah" (GeoNames), Bahawalpur; exact but common name
+465	Punjab	Bahawalpur Zone	Darbar Hazrat Pir Musafir Shah							no_match							no candidate in the zone
+466	Punjab	Bahawalpur Zone	Darbar Hazrat Pir Akram Shah Jilani alias Iraqi Pir							no_match							no candidate
+467	Punjab	Bahawalpur Zone	Darbar Hazrat Dilbar Shah							no_match							no candidate
+468	Punjab	Bahawalpur Zone	Darbar Hazrat Pir Wali Muhammad Sultan							no_match							no candidate
+469	Punjab	Bahawalpur Zone	Darbar Hazrat Pir Chattha Shaheed							no_match							no candidate
+470	Punjab	Bahawalpur Zone	Darbar Hazrat Pir Musa Nawab	U01862	Ziarat Musa Nawab	PK628	verified	yes	0.943	match	PK628	Rahim Yar Khan	matched_place			yes	"Ziarat Musa Nawab" (GeoNames, gazetteer), Rahim Yar Khan
+471	Punjab	Bahawalpur Zone	Darbar Hazrat Sikandar Shah							no_match							"Sikandar Shah"; two identical candidates in Bahawalnagar, nothing chooses
+472	Punjab	Bahawalpur Zone	Darbar & Masjid Hazrat Sultan Mahboob Khan Bela							no_match							no candidate
+473	Punjab	Bahawalpur Zone	Darbar Hazrat Jatti Sultan Khan Pur							no_match	PK628	Rahim Yar Khan	locality_in_name	Khan Pur	dictionary	yes	no candidate; Khan Pur is the dictionary tehsil Khanpur of Rahim Yar Khan (Sindh's Khanpur, in Shikarpur, is another province)
+474	Punjab	Bahawalpur Zone	Darbar Hazrat Shiekh Abdul Sattar							no_match							no candidate
+475	Punjab	Bahawalpur Zone	Darbar Hazrat Channan Punnan Chak							no_match							no candidate
+476	Punjab	Bahawalpur Zone	Darbar Hazrat Jetha Bhuta Khanpur	U00911	Darbar Jetha Butha	PK628	verified	yes	0.72	match	PK628	Rahim Yar Khan	matched_place	Khanpur	dictionary	yes	"Darbar Jetha Butha" (OSM, gazetteer), Rahim Yar Khan, point by Khanpur; Khanpur is a dictionary tehsil of Rahim Yar Khan, which agrees
+477	Punjab	Bahawalpur Zone	Darbar Hazrat Jandan Pir Bukhari Khanpur							no_match	PK628	Rahim Yar Khan	locality_in_name	Khanpur	dictionary	yes	no candidate; Khanpur is a dictionary tehsil of Rahim Yar Khan
+478	Punjab	Bahawalpur Zone	Darbar Hazrat Qazi Tahir Shaheed							no_match							no candidate
+479	Punjab	Data Darbar	Hazrat Data Gunj Bukhsh (RA), Lahore	U00917	Data Durbar Complex	PK617	verified	yes	0.817	match	PK617	Lahore	matched_place	Lahore	dictionary	yes	"Data Durbar Complex" (DOAM, GeoNames, OSM, Wikidata), Lahore
+479	Punjab	Data Darbar	Hazrat Data Gunj Bukhsh (RA), Lahore	U00024	Data Darbar	PK617	archive_documented	yes	0.383	match	PK617	Lahore	matched_place			yes	"Data Darbar" (archive), Lahore; 240 m from U00917, the same shrine, not joined
+480	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Sakhi Abdul Wahab Shah Jeelani, Pakka Qila, Hyderabad.	U00264	Shrine of Abdul Wahab Shah Jilani	PK706	plausible	no	0.6	match	PK706	Hyderabad	matched_place	Hyderabad	dictionary	yes	"Shrine of Abdul Wahab Shah Jilani" (OSM), Hyderabad, point at Pakka Qila
+480	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Sakhi Abdul Wahab Shah Jeelani, Pakka Qila, Hyderabad.	U00263	Tomb of Wahab Shah	PK706	verified	yes	0.456	match	PK706	Hyderabad	matched_place			yes	"Tomb of Wahab Shah" (verified), Hyderabad; 230 m from U00264, the same shrine, not joined
+481	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Muhammad Shah Makki, Katcha Qila, Hyderabad.	U03437	Dargah of Makki Shah at Katcha Qila	PK706	doam_documented	yes	0.812	match	PK706	Hyderabad	matched_place	Hyderabad	dictionary	yes	"Dargah of Makki Shah at Katcha Qila" (DOAM), Hyderabad
+482	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Mehmood Shah Bukhari Opp: Session Court, Hyderabad.							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate in Hyderabad (the DOAM "Dargah Shah Mehmood", U03439, is in Tando Allahyar); Hyderabad is a dictionary district
+483	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Nago Shah Ghari Khata, Hyderabad.							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate in Hyderabad (the "Naango Shah" dargah, U01319, is in Tando Allahyar); Hyderabad is a dictionary district
+484	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Imam Ali Shah Near Oden Cinema Hyderabad.							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate; Hyderabad is a dictionary district
+485	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Gulab Shah Hyder Chowk, Hyderabad.							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate; Hyderabad is a dictionary district
+486	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Murad Shah, Fatima Jinnah Road, Hyderabad	U00675	Syed Murad Shah Mazaar	PK706	unconfirmed	no		possible	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	"Syed Murad Shah Mazaar" (OSM), Hyderabad district, but 13 km east of the city centre where Fatima Jinnah Road runs; Hyderabad is a dictionary district
+487	Sindh	HYDERABAD (CIRCLE-I)	Dargah Hazrat Dadan Shah, Near Police Headquarter Hyderabad.							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate; Hyderabad is a dictionary district
+488	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Baba Salahuddin Kotri							no_match	PK708	Jamshoro	locality_in_name	Kotri	dictionary	yes	no candidate. Kotri is a dictionary tehsil of Jamshoro, used here; but the GeoNames point for Kotri (1172904) falls in the Hyderabad polygon, so the boundary file and the dictionary disagree
+489	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Sarfaraz Khan Kalhoro, Sarfaraz Colony, Hyderabad							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate (the Kalhora tomb in the db is Ghulam Nabi Khan's, not Sarfaraz Khan's); Hyderabad is a dictionary district
+490	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Pakha Pir, Reshim Gali, Hyderabad.							no_match	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	no candidate; Hyderabad is a dictionary district
+491	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Gul Shah Bukhari, Pinjrapol, Hyderabad	U00430	Shrine of Baba Gul Shah	PK706	unconfirmed	no	0.438	possible	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	"Shrine of Baba Gul Shah" (OSM), Hyderabad; Bukhari and Pinjrapol not checked; Hyderabad is a dictionary district
+492	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Misi Shah, Tak No. 3, Hyderabad	U00266	Shrine of Misri Shah Bukhari	PK706	unconfirmed	no		possible	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	"Shrine of Misri Shah Bukhari" (OSM), Hyderabad; Misi/Misri; Hyderabad is a dictionary district
+493	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Ashraf Shah, Station Road, Hyderabad	U01784	Ziarat Ashraf	PK706	unconfirmed	no	0.534	possible	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	"Ziarat Ashraf" (GeoNames), Hyderabad, point near the railway station; Hyderabad is a dictionary district
+494	Sindh	HYDERABAD (CIRCLE-II)	Dargah Hazrat Sultan Shah, Kali Mori, Hyderabad	U01624	Sultan Shah Mazar	PK706	unconfirmed	no	0.39	possible	PK706	Hyderabad	locality_in_name	Hyderabad	dictionary	yes	"Sultan Shah Mazar" (GeoNames), Hyderabad, north of the centre; Kali Mori not checked; Hyderabad is a dictionary district
+495	Sindh	BHITSHAH (CIRCLE)	Dargah Hazrat Shah Abdul Latif Bhitai at Bhitshah	U00006	Bhit (Bhit Shah)	PK715	verified	yes	0.782	match	PK715	Matiari	matched_place	Bhitshah	geonames:1182607	yes	"Bhit Shah / Shrine of Shah Abdul Latif Bhittai" (verified), Matiari
+496	Sindh	BHITSHAH (CIRCLE)	Dargah Hazrat Makhdoom Nooh Hala	U00136	Shrine of Makhdoom Nooh (Hala)	PK715	unconfirmed	no	1.0	match	PK715	Matiari	matched_place	Hala	dictionary	yes	"Shrine of Makhdoom Nooh (Hala)" (OSM), Matiari; Hala is a dictionary tehsil of Matiari, which agrees
+497	Sindh	DISTRICT MIRPURKHAS	Dargah Hazrat Luari Sharif District Badin.	U00020	Dargah of Khwaja Muhammad Zaman (Luari Sharif)	PK701	verified	yes	0.663	match	PK701	Badin	stated_in_register			yes	"Dargah of Khwaja Muhammad Zaman (Luari Sharif)" (verified), Badin; the entry states District Badin, and the place agrees
+498	Sindh	DISTRICT MIRPURKHAS	Dargah Hazrat Umaid Ali Shah Khipro Road Mirpurkhas							no_match	PK716	Mirpur Khas	stated_in_register			yes	no candidate; heading "DISTRICT MIRPURKHAS" (the "Khipro" hint is a road name)
+499	Sindh	DISTRICT MIRPURKHAS	Dargah Hazrat Usman Shah Detha Station Hyderabad							no_match							no candidate. Not assigned: the entry reads "Detha Station Hyderabad" but sits under the heading "DISTRICT MIRPURKHAS", so the document disagrees with itself
+500	Sindh	DISTRICT MIRPURKHAS	Dargah Hazrat Makhan Shah, DC Office Mirpurkhas							no_match	PK716	Mirpur Khas	stated_in_register			yes	no candidate; heading "DISTRICT MIRPURKHAS" and "DC Office Mirpurkhas" in the entry
+501	Sindh	THATTA (CIRCLE)	Dargah Hazrat Abdullah Shah Ashabi, Makli Thatta							no_match	PK727	Thatta	locality_in_name	Thatta	dictionary	yes	no candidate (the DOAM record U03419 is a brick tomb behind Abdullah Shah Ashabi's mausoleum, not the mausoleum); Makli is at Thatta, a dictionary district
+502	Sindh	THATTA (CIRCLE)	Dargah Hazrat Qasim Baba Makli Thatta							no_match	PK727	Thatta	locality_in_name	Thatta	dictionary	yes	no candidate; Thatta is a dictionary district
+503	Sindh	THATTA (CIRCLE)	Dargah Hazrat Baboo Shah, Sajawal Road, Thatta							no_match	PK727	Thatta	locality_in_name	Thatta	dictionary	yes	no candidate; Thatta is a dictionary district ("Sajawal Road" is a road name and is not used)
+504	Sindh	THATTA (CIRCLE)	Dargah Hazrat Lal Chutto Thatta							no_match	PK727	Thatta	locality_in_name	Thatta	dictionary	yes	no candidate; Thatta is a dictionary district
+505	Sindh	SHAH YAQEEK CIRCLE	Dargah Hazrat Shah Yakeek, Chohar Jamali District Thatta	U01096	Shrine of Shah Aqeeq Bukhari	PK722	plausible	no	0.461	possible	PK722	Sujawal	locality_in_name	Chohar Jamali	geonames:1108161	yes	"Shrine of Shah Aqeeq Bukhari" (OSM), Sujawal, 6 km from Chohar Jamali; Yakeek/Aqeeq. District: the entry says "District Thatta", but Sujawal was split from Thatta in 2013 and GeoNames puts Chohar Jamali in the current Sujawal district, which is recorded
+506	Sindh	SHAH YAQEEK CIRCLE	Dargah Hazrat Tillan Shah, Chohar Jamali, District Thatta							no_match	PK722	Sujawal	locality_in_name	Chohar Jamali	geonames:1108161	yes	no candidate. District: the entry says "District Thatta"; GeoNames puts Chohar Jamali in Sujawal (split from Thatta in 2013), which is recorded
+507	Sindh	DISTRICT TANDO MUHAMMAD KHAN	Dargah Hazrat Saman Shah Sarkar Pangrio District Badin							no_match	PK701	Badin	stated_in_register			yes	no candidate; the entry states District Badin
+508	Sindh	DISTRICT TANDO MUHAMMAD KHAN	Dargah Hazrat Shah Abdul Karim Bulari, Bulari Sharif Tando Muhammad Khan	U00149	Shrine of Shah Abdul Karim Bulri	PK722	unconfirmed	no	0.72	match	PK725	Tando Muhammad Khan	stated_in_register			yes	"Shrine of Shah Abdul Karim Bulri" (OSM). District from the register (heading "DISTRICT TANDO MUHAMMAD KHAN"; Bulri Shah Karim is also a dictionary tehsil of Tando Muhammad Khan); the OSM point falls inside the Sujawal polygon, so the point and the document disagree
+509	Sindh	DISTRICT TANDO MUHAMMAD KHAN	Dargah Hazrat Shaikh Bhirkio Achari Tando Muhammad Khan	U00679	Shrine of Shaikh Bhirkio	PK725	unconfirmed	no	0.523	match	PK725	Tando Muhammad Khan	stated_in_register			yes	"Shrine of Shaikh Bhirkio" (OSM), Tando Muhammad Khan; the heading states the same district
+510	Sindh	DISTRICT TANDO MUHAMMAD KHAN	Dargah Hazrat Jam Fakir, Tando Muhammad Khan							no_match	PK725	Tando Muhammad Khan	stated_in_register			yes	no candidate; heading "DISTRICT TANDO MUHAMMAD KHAN"
+511	Sindh	DISTRICT TANDO MUHAMMAD KHAN	Dargah Hazrat Naseer Shah, Naseerabad Colony, Tando Muhammad Khan							no_match	PK725	Tando Muhammad Khan	stated_in_register			yes	no candidate; heading "DISTRICT TANDO MUHAMMAD KHAN"
+512	Sindh	SEHWAN CIRCLE	Dargah Hazrat Qalandar Lal Shahbaz Sehwan Sharif	U00077	Lal Shahbaz Qalandar	PK708	verified	yes	0.796	match	PK708	Jamshoro	matched_place	Sehwan Sharif	dictionary	yes	"Lal Shahbaz Qalandar" (verified), Jamshoro; Sehwan Sharif is a dictionary tehsil of Jamshoro, which agrees
+512	Sindh	SEHWAN CIRCLE	Dargah Hazrat Qalandar Lal Shahbaz Sehwan Sharif	U01199	Mazar Lal Shahbaz	PK708	web_confirmed	yes	0.633	possible							"Mazar Lal Shahbaz" (GeoNames, web-confirmed), Jamshoro; 2.7 km from U00077, probably the same shrine mis-pinned
+513	Sindh	MEHAR CIRCLE	Dargah Hazrat Makhdoom Saeedi Moosani Nau Goth Mehar District Dadu							no_match	PK703	Dadu	stated_in_register			yes	no candidate; the entry states District Dadu
+514	Sindh	SUKKUR CIRCLE	Dargah Hazrat Saddaruddin Shah, Rohri at Sukkur	U00289	Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar	PK723	unconfirmed	no		match	PK723	Sukkur	matched_place	Rohri	dictionary	yes	"Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar" (OSM), Sukkur, point at Rohri; Rohri is a dictionary tehsil of Sukkur, which agrees
+515	Sindh	SUKKUR CIRCLE	Dargah Hazrat Khairuddin Shah Jeelani, Old Sukkur							no_match	PK723	Sukkur	locality_in_name	Sukkur	dictionary	yes	no candidate; Sukkur is a dictionary district
+516	Sindh	SUKKUR CIRCLE	Dargah Hazrat Masoom Shah Minara Mina Road, Sukkur	U03506	Mir Masum`s Minar and Tomb	PK723	web_confirmed	yes	0.596	match	PK723	Sukkur	matched_place	Sukkur	dictionary	yes	"Mir Masum's Minar and Tomb" (DOAM, web-confirmed), Sukkur; the entry's "Masoom Shah Minara"
+517	Sindh	SUKKUR CIRCLE	Dargah Hazrat Shaikh Sheen Badshah, Sukkur							no_match	PK723	Sukkur	locality_in_name	Sukkur	dictionary	yes	no candidate; Sukkur is a dictionary district
+518	Sindh	LARKANA CIRCLE	Dargah Hazrat Qaim Shah Bukhari Qaim Shah Road, Larkana							no_match	PK713	Larkana	locality_in_name	Larkana	dictionary	yes	no candidate; Larkana is a dictionary district
+519	Sindh	LARKANA CIRCLE	Dargah Hazrat Yousif Shah Jeelani Larkana	U00538	Tomb of Yousif Shah Jeelani	PK713	unconfirmed	no	0.705	match	PK713	Larkana	matched_place	Larkana	dictionary	yes	"Tomb of Yousif Shah Jeelani" (OSM), Larkana district; same full name, but the point is 40 km from Larkana city
+520	Sindh	LARKANA CIRCLE	Dargah Hazrat Azeem Shah Near Govt. Girls School, Larkana							no_match	PK713	Larkana	locality_in_name	Larkana	dictionary	yes	no candidate; Larkana is a dictionary district
+521	Sindh	LARKANA CIRCLE	Dargah Hazrat Muhammad Usman Shabihbazar Larkana.							no_match	PK713	Larkana	locality_in_name	Larkana	dictionary	yes	no candidate; Larkana is a dictionary district
+522	Sindh	LARKANA CIRCLE	Dargah Hazrat Bahar Shah Garebo Mukam Larkana							no_match	PK713	Larkana	locality_in_name	Larkana	dictionary	yes	no candidate ("Shah Baharo Tomb" is a Kalhora-era noble's tomb, not Bahar Shah's dargah); Larkana is a dictionary district
+523	Sindh	LARKANA CIRCLE	Dargah Hazrat Amin Shah Chishti Shikarpur							no_match	PK720	Shikarpur	locality_in_name	Shikarpur	dictionary	yes	no candidate; Shikarpur is a dictionary district
+524	Sindh	LARKANA CIRCLE	Dargah Hazrat Sakhi Sobdar Kandhkot District Jacobabad							no_match	PK710	Kashmore	locality_in_name	Kandhkot	dictionary	yes	no candidate. District: the entry says "District Jacobabad", but Kandhkot is a dictionary tehsil of Kashmore, split from Jacobabad in 2004; the current district is recorded
+525	Sindh	LARKANA CIRCLE	Dargah Hazrat Lal Peer Village Haji Khwa Sati Shikarpur							no_match	PK720	Shikarpur	locality_in_name	Shikarpur	dictionary	yes	no candidate; Shikarpur is a dictionary district
+526	Sindh	LARKANA CIRCLE	Dargah Hazrat Bachal Shah Near Mukhtiar Kar Office Jacobabad							no_match	PK707	Jacobabad	locality_in_name	Jacobabad	dictionary	yes	no candidate; Jacobabad is a dictionary district
+527	Sindh	LARKANA CIRCLE	Dargah Hazrat Pir Bukhari Tower Road Jacoabad							no_match	PK707	Jacobabad	locality_in_name	Jacoabad	dictionary	yes	no candidate; "Jacoabad" read as the dictionary district Jacobabad
+528	Sindh	NAWAB SHAH CIRCLE	Dargah Hazrat Jam Asghar Ali Jam Datar District Nawabshah	U03536	Sakhi Jam Datar Asgher Ali Shrine	PK719	doam_documented	yes	0.79	match	PK719	Shaheed Benazir Abad	stated_in_register			yes	"Sakhi Jam Datar Asgher Ali Shrine" (DOAM), Shaheed Benazirabad; the entry states District Nawabshah, the same district renamed
+529	Sindh	DARAZA CICLE	Dargah Hazrat Sachal Sarmast Daraza Sharif District Khairpur	U00148	Shrine of Sachal Sarmast	PK711	verified	yes	0.633	match	PK711	Khairpur	stated_in_register			yes	"Shrine of Sachal Sarmast" (verified), Khairpur; the entry states District Khairpur
+530	Sindh	DARAZA CICLE	Dargah Hazrat Pir Jind Wado Shah District Khairpur							no_match	PK711	Khairpur	stated_in_register			yes	no candidate (the DOAM "Jind Pir Temple" is a temple); the entry states District Khairpur
+531	Sindh	DARAZA CICLE	Dargah Ubban Shah Chokindo							no_match							no candidate; Chokindo not resolved
+532	Sindh	EAST CIRCLE KARACHI	Dargah Hazrat Noor Ali Shah Teen Hatti, Karachi.	U00994	Shrine of Peer Syed Noor Ali Shah Bukhari	PK729	unconfirmed	no		possible							"Shrine of Peer Syed Noor Ali Shah Bukhari" (OSM), West Karachi; the point is about 6 km from Teen Hatti
+533	Sindh	EAST CIRCLE KARACHI	Dargah Hazrat Yousuf Baloch Alies Kunday Shah Korangi No. 4 Karachi							no_match	PK712	Korangi Karachi	locality_in_name	Korangi	dictionary	yes	no candidate; Korangi is the dictionary district Korangi Karachi
+534	Sindh	EAST CIRCLE KARACHI	Dargah Hazrat Jumman Shah Garden Karachi	U00982	Shrine of Juman Shah Bukhari	PK721	unconfirmed	no	0.499	match	PK721	South Karachi	matched_place			yes	"Shrine of Juman Shah Bukhari" (OSM), South Karachi, point in the Garden area
+535	Sindh	EAST CIRCLE KARACHI	Dargah Hazrat Bachal Shah near Guru Mander Karachi	U00749	Shrine of Syed Baba Bachal Shah Bukhari GhaziR.a	PK702	unconfirmed	no	0.352	possible							"Shrine of Syed Baba Bachal Shah Bukhari Ghazi" (OSM), Central Karachi; about 5 km from Guru Mandir
+536	Sindh	EAST CIRCLE KARACHI	Dargah Hazrat Abdul Latif /Naney Mian Korangi, Karachi							no_match	PK712	Korangi Karachi	locality_in_name	Korangi	dictionary	yes	no candidate; Korangi is the dictionary district Korangi Karachi
+537	Sindh	DISTRICT WEST KARACHI	Dargah Hazrat Sakhi Sultan Manghopir Karachi	U00145	Shrine of Pir Mangho	PK729	verified	yes		match	PK729	West Karachi	matched_place			yes	"Shrine of Pir Mangho" (verified), West Karachi; Sakhi Sultan Manghopir is Pir Mangho
+538	Sindh	DISTRICT WEST KARACHI	Dargah Hazrat Mehmood Shah Bukhari, Azizabad, Karachi							no_match							no candidate at Azizabad (the "Shrine of Syed Mehmood Shah Bukhari", U00984, is 8 km south, by Chanesar; see row 556). Not assigned: Azizabad lies in Central Karachi on the pre-2020 boundaries but the heading says "DISTRICT WEST KARACHI"
+539	Sindh	DISTRICT WEST KARACHI	Dargah Hazrat Umaid Ali Shah Sher Shah Village Karachi	U01038	Shrine of Syed Umed Ali Shah	PK729	unconfirmed	no	0.594	match	PK729	West Karachi	matched_place			yes	"Shrine of Syed Umed Ali Shah" (OSM), West Karachi, point at Sher Shah
+540	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Alam Shah Bukhari, Jamia Cloth Market, Karachi	U00990	Shah Alam Bukhari Dargah	PK721	unconfirmed	no	0.489	match	PK721	South Karachi	matched_place			yes	"Shah Alam Bukhari Dargah" (OSM), South Karachi, point by the cloth market
+541	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Pir Ghaib Shah, Kemari, Karachi	U01591	Ghayab Shah Tomb	PK721	unconfirmed	no	0.532	match	PK721	South Karachi	matched_place			yes	"Ghayab Shah Tomb" (GeoNames), South Karachi, point at Kemari; Ghaib/Ghayab
+542	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Pir Bukhari Bhimpura, Karachi							no_match							no candidate in the old city (the GeoNames "Ziarat Pir Bukhari", U01593, is in East Karachi, 10 km away)
+543	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Noor Shah Ghazi, Karachi	U01025	Shrine of Syed Noor Shah Ghazi	PK721	unconfirmed	no	0.533	match	PK721	South Karachi	matched_place			yes	"Shrine of Syed Noor Shah Ghazi" (OSM), South Karachi
+544	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Baba Chuttan Shah, Boultan Market, Karachi	U01019	Shrine of Chuttan Shah Baba	PK721	unconfirmed	no	0.504	possible							"Shrine of Chuttan Shah Baba" (OSM), South Karachi; the register has two Chuttan Shah entries (rows 544 Boultan Market, 552 Kharadar) and the point lies between the two, nearer Kharadar
+545	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Mastan Shah M.A.Jinnah Road, Karachi							no_match							no candidate
+546	Sindh	SOUTH CIRCLE-I KARACHI	Dargah Hazrat Bibi Miran Pir, Lea Market, Karachi	U01014	Shrine of Syeda Meeran PIr	PK721	unconfirmed	no	0.485	match	PK721	South Karachi	matched_place			yes	"Shrine of Syeda Meeran Pir" (OSM), South Karachi, point near Lea Market
+547	Sindh	SOUTH CIRCLE-II KARACHI	Dargah Hazrat Sakhi Sultan Kalapur Karachi	U01032	Shrine of Sakhi Sultan Shah Bukhari	PK721	unconfirmed	no		possible							"Shrine of Sakhi Sultan Shah Bukhari" (OSM), South Karachi; Kalapur not checked
+548	Sindh	SOUTH CIRCLE-II KARACHI	Dargah Hazrat Zinda Shah, Akbar Road, Karachi	U00981	Shrine of Zinda Shah	PK721	unconfirmed	no	0.558	possible							"Shrine of Zinda Shah" (OSM), South Karachi; three Zinda Shah/Peer places lie in South Karachi and Akbar Road was not checked against them
+549	Sindh	SOUTH CIRCLE-II KARACHI	Dargah Hazrat Jalal Shah Purana Golimar, Karachi							no_match							no candidate
+550	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Ali Shah Sarmast Maripur Karachi	U00257	Dargah Ali Shah Sakhi sarmast	PK721	unconfirmed	no	0.546	match	PK721	South Karachi	matched_place			yes	"Dargah Ali Shah Sakhi sarmast" (OSM), South Karachi, point on the Mauripur side of the city
+551	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Muhammad Shah Dula Sabzwari Kharadar Karachi							no_match							no candidate
+552	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Chuttan Shah Kharadar Karachi	U01019	Shrine of Chuttan Shah Baba	PK721	unconfirmed	no	0.52	possible							"Shrine of Chuttan Shah Baba" (OSM), South Karachi; see row 544
+553	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Masoom Shah Kharadar Karachi	U00252	Masoom Shah Bukhari Tomb And Mosque	PK721	unconfirmed	no	0.368	possible							"Masoom Shah Bukhari Tomb And Mosque" (OSM), South Karachi; about 4 km from Kharadar
+554	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Jamal Shah Kharadar Karachi							no_match							no candidate at Kharadar ("Dargah Jamal Shah Pir Ghaibi Shah", U00791, is in Central Karachi)
+555	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Yousif Shah Manora Karachi	U00978	Shrine of Yusuf Shah Ghazi		unconfirmed	no	0.47	match							"Shrine of Yusuf Shah Ghazi" (OSM), point at Manora; the point lies outside every district polygon, so no district comes with it
+556	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Mehmood Shah Chenaisar Road Karachi	U00984	Shrine of Syed Mehmood Shah Bukhari	PK721	unconfirmed	no	0.344	match	PK721	South Karachi	matched_place			yes	"Shrine of Syed Mehmood Shah Bukhari" (OSM), South Karachi, point by Chanesar
+557	Sindh	SOUTH CIRCLE-III KARACHI	Dargah Hazrat Ghulam Shah Lee Market Karachi							no_match							no candidate ("Shrine of Ghulam Ali Shah" carries "Ali")
+558	Sindh	CLIFTON CIRCLE	Dargah Hazrat Abdullah Shah Ghazi, Clifton, Karachi	U00116	Shrine of Abdullah Shah Ghazi	PK721	verified	yes	0.56	match	PK721	South Karachi	matched_place			yes	"Shrine of Abdullah Shah Ghazi" (verified), South Karachi
+559	Sindh	CLIFTON CIRCLE	Dargah Hazrat Misri Shah Ghazi, Old Clifton, Karachi	U00220	Shrine of Misri Shah Ghazi	PK721	verified	yes	0.529	match	PK721	South Karachi	matched_place			yes	"Shrine of Misri Shah Ghazi" (verified), South Karachi

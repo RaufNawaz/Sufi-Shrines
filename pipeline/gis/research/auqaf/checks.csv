@@ -1,0 +1,31 @@
+check,value,expected,ok,note
+register rows,560,560,yes,
+rows judged,560,560,yes,
+Punjab: rows whose best verdict is match,101,,yes,
+Punjab: rows whose best verdict is possible,89,,yes,
+Punjab: rows whose best verdict is no_match,290,,yes,
+Punjab: rows with a district,142,,yes,
+Sindh: rows whose best verdict is match,25,,yes,
+Sindh: rows whose best verdict is possible,13,,yes,
+Sindh: rows whose best verdict is no_match,42,,yes,
+Sindh: rows with a district,63,,yes,
+rows with district by stated_in_register,13,,yes,
+rows with district by matched_place,116,,yes,
+rows with district by locality_in_name,76,,yes,
+rows with a register-stated district given a different one,0,0,yes,
+rows matched to more than one place (duplicates in the verified db),14,,yes,11;22;26;27;38;43;55;132;153;341;407;458;479;480
+places matched by more than one register row,0,,yes,
+district outside the zone/circle's analyst list,0,,yes,
+rows in the Punjab register whose district is Islamabad (a different province),1,,yes,198
+rows matched to a place but left without a district,5,,yes,21;25;54;68;555
+rows whose district rests on the analyst's knowledge of a locality,11,,yes,35;139;179;185;193;194;195;201;208;324;415
+matched places of tier archive_documented,3,,yes,
+matched places of tier doam_documented,13,,yes,
+matched places of tier plausible,1,,yes,
+matched places of tier unconfirmed,46,,yes,
+matched places of tier verified,67,,yes,
+matched places of tier web_confirmed,10,,yes,
+distinct places matched,140,,yes,
+distinct matched places with in_final == yes,93,,yes,
+register rows matched to an in_final place,87,,yes,
+sum of district counts equals rows with a district,205,205,yes,
