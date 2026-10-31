@@ -1,0 +1,249 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/A_local_premium.log
+  log type:  text
+ opened on:  31 Oct 2026, 16:47:14
+
+. 
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/A_local_premium.dta, replace
+
+. global RESULTS `h'
+
+. 
+. import delimited using data/hex.csv, clear asdouble case(preserve) stringcols
+> (1 2 3 4) encoding(utf-8)
+(79 vars, 22,982 obs)
+
+. keep if pop_kontur_2023 > 0 & !missing(pop_kontur_2023) & district_code != ""
+(3,785 observations deleted)
+
+. encode district_code, gen(dist)
+
+. encode province_code, gen(prov)
+
+. gen double lpop = ln(pop_kontur_2023)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. gen byte any_mosque = n_osm_mosque > 0
+
+. local SRC main_muslim archive_muslim_t doam_muslim_t osm_muslim_t geonames_mu
+> slim_t wikidata_muslim_t ///
+>     final_muslim_t main_hindu main_sikh main
+
+. foreach s of local SRC {
+  2.     gen byte any_`s' = n_`s' > 0
+  3. }
+
+. local Y ntl_2023_popw rwi_popw dhsms_women_literate dhsms_men_literate privat
+> e_facilities_per_100k ///
+>     gdp_pc_2023_popw ntl_change_13_23 travel_city_min_popw
+
+. summarize any_* lpop `Y'
+
+    Variable |        Obs        Mean    Std. dev.       Min        Max
+-------------+---------------------------------------------------------
+  any_mosque |     19,197    .0693338    .2540274          0          1
+any_main_m~m |     19,197    .0195343    .1383969          0          1
+any_archiv~t |     19,197    .0026567    .0514757          0          1
+any_doam_m~t |     19,197    .0184404     .134541          0          1
+any_osm_mu~t |     19,197    .0188571    .1360238          0          1
+-------------+---------------------------------------------------------
+any_geonam~t |     19,197      .03985    .1956117          0          1
+any_wikida~t |     19,197    .0010418    .0322614          0          1
+any_final_~t |     19,197    .0212533    .1442314          0          1
+any_main_h~u |     19,197    .0066677    .0813855          0          1
+any_main_s~h |     19,197    .0028129    .0529639          0          1
+-------------+---------------------------------------------------------
+    any_main |     19,197    .0266708    .1611237          0          1
+        lpop |     19,197    7.120929    2.727113          0   14.28646
+ntl_2023_p~w |     19,197    5.850971    8.797805          0         63
+    rwi_popw |     14,974   -.2609553    .3328174     -1.246      1.404
+dhsms_wome~e |     19,184    19.88854    19.04663      .0007    94.6913
+-------------+---------------------------------------------------------
+dhsms_men_~e |     19,184    58.85233    11.29834    34.4254    99.8932
+private~100k |     19,197    1.047747    15.63617          0   1470.588
+gdp_pc_202~w |     19,188    4599.297    1430.109       2365       9441
+ntl_chang~23 |     19,197     1.36319    4.014108    -28.625     56.667
+travel_cit~w |     19,197    188.6803    294.8789          0    4666.58
+
+. 
+. * ---- A1: source by source -------------------------------------------------
+> --------------------
+. foreach y of local Y {
+  2.     foreach s of local SRC {
+  3.         quietly reghdfe `y' any_`s' lpop, absorb(dist) vce(cluster dist)
+  4.         post_row A A1_premium `y' any_`s' `s' "district FE + log pop" _b[a
+> ny_`s'] _se[any_`s'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district ""
+  5.     }
+  6.     * Conley 50 km for the main measure
+.     conley_fe `y' any_main_muslim lpop, fe(dist) xc(cx_m) yc(cy_m) cutoff(50)
+  7.     matrix b = r(b)
+  8.     matrix V = r(V)
+  9.     post_row A A1_premium `y' any_main_muslim main_muslim "district FE + l
+> og pop" `=b[1,1]' ///
+>         `=sqrt(V[1,1])' . `=r(N)' . conley_50km district "Bartlett kernel"
+ 10.     conley_fe `y' any_main_muslim lpop, fe(dist) xc(cx_m) yc(cy_m) cutoff(
+> 150)
+ 11.     matrix b = r(b)
+ 12.     matrix V = r(V)
+ 13.     post_row A A1_premium `y' any_main_muslim main_muslim "district FE + l
+> og pop" `=b[1,1]' ///
+>         `=sqrt(V[1,1])' . `=r(N)' . conley_150km district "Bartlett kernel"
+ 14. }
+
+. 
+. * ---- A2: mosque placebo and horse race ------------------------------------
+> ---------------------
+. foreach y of local Y {
+  2.     quietly reghdfe `y' any_mosque lpop, absorb(dist) vce(cluster dist)
+  3.     post_row A A2_mosque_only `y' any_mosque osm_mosque "district FE + log
+>  pop" _b[any_mosque] ///
+>         _se[any_mosque] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district
+>  "placebo"
+  4.     foreach s in main_muslim osm_muslim_t geonames_muslim_t {
+  5.         quietly reghdfe `y' any_`s' any_mosque lmosq lpop, absorb(dist) vc
+> e(cluster dist)
+  6.         post_row A A2_horse_race `y' any_`s' `s' "district FE + log pop + 
+> mosques" _b[any_`s'] ///
+>             _se[any_`s'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district distric
+> t ""
+  7.         post_row A A2_horse_race `y' any_mosque `s' "district FE + log pop
+>  + mosques" _b[any_mosque] ///
+>             _se[any_mosque] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district dist
+> rict "mosque coefficient"
+  8.         quietly test any_`s' = any_mosque
+  9.         post_row A A2_shrine_minus_mosque `y' diff `s' "F test shrine = mo
+> sque" ///
+>             `=_b[any_`s'] - _b[any_mosque]' . . `=e(N)' . cluster_district di
+> strict "p = `=string(r(p), "%6.4f")'"
+ 10.     }
+ 11. }
+
+. 
+. * ---- A3: distance gradient ------------------------------------------------
+> -------------------
+. gen byte d_own = any_main_muslim
+
+. gen byte d_0_8 = !d_own & km_to_main_muslim < 8
+
+. gen byte d_8_16 = !d_own & km_to_main_muslim >= 8 & km_to_main_muslim < 16
+
+. gen byte d_16_32 = !d_own & km_to_main_muslim >= 16 & km_to_main_muslim < 32
+
+. foreach y of local Y {
+  2.     quietly reghdfe `y' d_own d_0_8 d_8_16 d_16_32 lpop lmosq, absorb(dist
+> ) vce(cluster dist)
+  3.     foreach v in d_own d_0_8 d_8_16 d_16_32 {
+  4.         post_row A A3_gradient `y' `v' main_muslim "district FE + log pop 
+> + mosques; ref >32 km" ///
+>             _b[`v'] _se[`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district dis
+> trict ""
+  5.     }
+  6. }
+
+. 
+. * ---- A5: heterogeneity ----------------------------------------------------
+> -------------------
+. gen byte any_prominent = n_prominent > 0
+
+. gen byte any_minor = any_main_muslim & !any_prominent
+
+. capture confirm variable n_auqaf
+
+. local has_auqaf = !_rc
+
+. if `has_auqaf' {
+.     gen byte any_auqaf = n_auqaf > 0
+.     gen byte any_indep = n_indep_muslim > 0 & !any_auqaf
+. }
+
+. foreach y of local Y {
+  2.     quietly reghdfe `y' any_prominent any_minor lpop lmosq, absorb(dist) v
+> ce(cluster dist)
+  3.     foreach v in any_prominent any_minor {
+  4.         post_row A A5_prominence `y' `v' main_muslim "district FE + log po
+> p + mosques" _b[`v'] ///
+>             _se[`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district ""
+  5.     }
+  6.     quietly test any_prominent = any_minor
+  7.     post_row A A5_prominent_minus_minor `y' diff main_muslim "F test" `=_b
+> [any_prominent] - _b[any_minor]' ///
+>         . . `=e(N)' . cluster_district district "p = `=string(r(p), "%6.4f")'
+> "
+  8.     if `has_auqaf' {
+  9.         quietly reghdfe `y' any_auqaf any_indep any_prominent lpop lmosq, 
+> absorb(dist) vce(cluster dist)
+ 10.         foreach v in any_auqaf any_indep {
+ 11.             post_row A A5_auqaf `y' `v' main_muslim "district FE + log pop
+>  + mosques + prominence" ///
+>                 _b[`v'] _se[`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district
+>  district ""
+ 12.         }
+ 13.         quietly test any_auqaf = any_indep
+ 14.         post_row A A5_auqaf_minus_indep `y' diff main_muslim "F test" `=_b
+> [any_auqaf] - _b[any_indep]' ///
+>             . . `=e(N)' . cluster_district district "p = `=string(r(p), "%6.4
+> f")'"
+ 15.     }
+ 16. }
+
+. 
+. * ---- A6: Oster delta ------------------------------------------------------
+> -------------------
+. local GEO ""
+
+. foreach g in elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm temp
+> _mean_c gaez_wheat_rainfed_high {
+  2.     capture confirm variable `g'
+  3.     if !_rc local GEO `GEO' `g'
+  4. }
+
+. foreach y of local Y {
+  2.     oster_delta `y' any_main_muslim, short(lpop) long(lpop lmosq share_pop
+> _flooded_2010 `GEO') absorb(dist)
+  3.     post_row A A6_oster `y' any_main_muslim main_muslim "short: lpop; long
+> : + mosques, flood 2010 `GEO'" ///
+>         `=r(b_long)' . . . `=r(r_long)' oster_delta district ///
+>         "delta=`=string(r(delta),"%6.2f")' bstar=`=string(r(bstar),"%9.4f")' 
+> b_short=`=string(r(b_short),"%9.4f")' Rmax=`=string(r(rmax),"%5.3f")'"
+  4. }
+
+. 
+. * ---- A7: drop the most populous 1% ----------------------------------------
+> -------------------
+. _pctile pop_kontur_2023, p(99)
+
+. local p99 = r(r1)
+
+. foreach y of local Y {
+  2.     quietly reghdfe `y' any_main_muslim lpop lmosq if pop_kontur_2023 < `p
+> 99', absorb(dist) vce(cluster dist)
+  3.     post_row A A7_trim_top1pct `y' any_main_muslim main_muslim "district F
+> E + log pop + mosques; pop < p99" ///
+>         _b[any_main_muslim] _se[any_main_muslim] `=e(df_r)' `=e(N)' `=e(r2)' 
+> cluster_district district ""
+  4. }
+
+. 
+. postclose `h'
+
+. use results/A_local_premium.dta, clear
+
+. export delimited using results/A_local_premium.csv, replace
+file results/A_local_premium.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/A_local_premium.log
+  log type:  text
+ closed on:  31 Oct 2026, 16:49:18
+-------------------------------------------------------------------------------

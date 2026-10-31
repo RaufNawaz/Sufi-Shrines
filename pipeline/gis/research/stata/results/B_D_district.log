@@ -1,0 +1,346 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/B_D_district.log
+  log type:  text
+ opened on:  31 Oct 2026, 16:49:19
+
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/B_D_district.dta, replace
+
+. global RESULTS `h'
+
+. 
+. * ---------------------------------------------------------------------------
+>  district
+. import delimited using data/district.csv, clear asdouble case(preserve) strin
+> gcols(1 2 3) encoding(utf-8)
+(422 vars, 160 obs)
+
+. encode province_code, gen(prov)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. local GEO ""
+
+. foreach g in elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm temp
+> _mean_c gaez_wheat_rainfed_high {
+  2.     capture confirm variable `g'
+  3.     if !_rc local GEO `GEO' `g'
+  4. }
+
+. di "geography controls: `GEO'"
+geography controls: elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm
+>  temp_mean_c gaez_wheat_rainfed_high
+
+. foreach s in main_muslim main_saint main_hindu main_sikh archive_muslim_t doa
+> m_muslim_t osm_muslim_t ///
+>     geonames_muslim_t wikidata_muslim_t final_muslim_t {
+  2.     gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. 
+. local LAND pslm_hh_own_agri_land pslm_rural_hh_own_agri_land pslm_hh_own_catt
+> le
+
+. local LIT literacy literacy_female literacy_male youth_literacy_female_15_24 
+> youth_literacy_male_15_24 ///
+>     never_attended_school mics_reading_skills
+
+. local GEN girls_15_19_ever_married women_20_24_ever_married nns_married_befor
+> e_18
+
+. 
+. capture program drop zfit
+
+. program define zfit
+  1.     * zfit test design y x "controls" spec ; standardises y and x on the e
+> stimation sample
+.     args design test y x controls spec
+  2.     tempvar zy zx s
+  3.     quietly regress `y' `x' `controls' i.prov
+  4.     gen byte `s' = e(sample)
+  5.     quietly summarize `y' if `s'
+  6.     gen double `zy' = (`y' - r(mean)) / r(sd) if `s'
+  7.     quietly summarize `x' if `s'
+  8.     gen double `zx' = (`x' - r(mean)) / r(sd) if `s'
+  9.     quietly regress `zy' `zx' `controls' i.prov, vce(robust)
+ 10.     post_row `design' `test' `y' `x' "`=subinstr("`x'","lx_","",1)'" "`spe
+> c'" _b[`zx'] _se[`zx'] ///
+>         `=e(df_r)' `=e(N)' `=e(r2)' HC1 province ""
+ 11.     conley_fe `zy' `zx' `controls' if `s', fe(prov) xc(cx_m) yc(cy_m) cuto
+> ff(100)
+ 12.     matrix b = r(b)
+ 13.     matrix V = r(V)
+ 14.     post_row `design' `test' `y' `x' "`=subinstr("`x'","lx_","",1)'" "`spe
+> c'" `=b[1,1]' ///
+>         `=sqrt(V[1,1])' . `=r(N)' . conley_100km province ""
+ 15. end
+
+. 
+. * ---- B1 land, every source ------------------------------------------------
+> ------------------
+. foreach y of local LAND {
+  2.     foreach s in main_muslim main_saint archive_muslim_t doam_muslim_t osm
+> _muslim_t geonames_muslim_t ///
+>         wikidata_muslim_t final_muslim_t {
+  3.         zfit B B1_land `y' lx_`s' "lpop larea urban_share" "province FE + 
+> lpop larea urban"
+  4.     }
+  5.     zfit B B1_land_geo `y' lx_main_muslim "lpop larea urban_share lmosq `G
+> EO'" ///
+>         "province FE + lpop larea urban mosques geography"
+  6.     oster_delta `y' lx_main_muslim, short(lpop larea) long(lpop larea urba
+> n_share lmosq `GEO') absorb(prov)
+  7.     post_row B B1_oster `y' lx_main_muslim main_muslim "short lpop larea; 
+> long + urban mosques geo" ///
+>         `=r(b_long)' . . . `=r(r_long)' oster_delta province ///
+>         "delta=`=string(r(delta),"%6.2f")' bstar=`=string(r(bstar),"%9.4f")' 
+> b_short=`=string(r(b_short),"%9.4f")'"
+  8. }
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(36 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+(31 missing values generated)
+
+. 
+. * ---- B3 errors-in-variables IV (diagnostic) -------------------------------
+> -------------------
+. foreach y of local LAND {
+  2.     quietly ivregress 2sls `y' lpop larea urban_share i.prov (lx_osm_musli
+> m_t = lx_geonames_muslim_t), vce(robust)
+  3.     post_row B B3_eiv_iv `y' lx_osm_muslim_t osm_by_geonames "2SLS, OSM in
+> strumented by GeoNames" ///
+>         _b[lx_osm_muslim_t] _se[lx_osm_muslim_t] . `=e(N)' . robust province 
+> "raw units; diagnostic only"
+  4.     quietly estat firststage
+  5.     matrix F = r(singleresults)
+  6.     post_row B B3_first_stage `y' lx_geonames_muslim_t osm_by_geonames "fi
+> rst-stage F" `=F[1,4]' . . `=e(N)' . F province ""
+  7. }
+
+. 
+. * ---- D partition legacy ---------------------------------------------------
+> ----------------
+. foreach y in `LIT' `GEN' {
+  2.     * jointly: Hindu, Sikh, Muslim sites, so each is net of the others
+.     quietly regress `y' lx_main_hindu lx_main_sikh lx_main_muslim lpop larea 
+> urban_share share_hindu_all i.prov, vce(robust)
+  3.     foreach v in lx_main_hindu lx_main_sikh lx_main_muslim {
+  4.         quietly summarize `v' if e(sample)
+  5.         local sx = r(sd)
+  6.         quietly summarize `y' if e(sample)
+  7.         local sy = r(sd)
+  8.         post_row D D_national `y' `v' "`=subinstr("`v'","lx_","",1)'" ///
+>             "joint; province FE + lpop larea urban + Hindu share today" `=_b[
+> `v']*`sx'/`sy'' ///
+>             `=_se[`v']*`sx'/`sy'' `=e(df_r)' `=e(N)' `=e(r2)' HC1 province "S
+> D units"
+  9.     }
+ 10.     quietly regress `y' lx_main_hindu lx_main_sikh lx_main_muslim lpop lar
+> ea urban_share if province_code == "PK6", vce(robust)
+ 11.     if e(N) >= 20 {
+ 12.         foreach v in lx_main_hindu lx_main_sikh lx_main_muslim {
+ 13.             quietly summarize `v' if e(sample)
+ 14.             local sx = r(sd)
+ 15.             quietly summarize `y' if e(sample)
+ 16.             local sy = r(sd)
+ 17.             post_row D D_punjab `y' `v' "`=subinstr("`v'","lx_","",1)'" "P
+> unjab districts; lpop larea urban" ///
+>                 `=_b[`v']*`sx'/`sy'' `=_se[`v']*`sx'/`sy'' `=e(df_r)' `=e(N)'
+>  `=e(r2)' HC1 none "SD units"
+ 18.         }
+ 19.     }
+ 20. }
+
+. 
+. * ---- D2 Punjab: is it the north-south divide? location, language, and sourc
+> e by source -------
+. foreach s in archive_hindu_t doam_hindu_t osm_hindu_t archive_muslim_t doam_m
+> uslim_t osm_muslim_t geonames_muslim_t {
+  2.     capture gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. foreach y in literacy literacy_female literacy_male mics_reading_skills girls
+> _15_19_ever_married ///
+>     women_20_24_ever_married never_attended_school {
+  2.     quietly regress `y' lx_main_hindu lx_main_sikh lx_main_muslim lpop lar
+> ea urban_share cx_m cy_m ///
+>         lang_saraiki lang_punjabi `GEO' if province_code == "PK6", vce(robust
+> )
+  3.     foreach v in lx_main_hindu lx_main_muslim {
+  4.         quietly summarize `v' if e(sample)
+  5.         local sx = r(sd)
+  6.         quietly summarize `y' if e(sample)
+  7.         local sy = r(sd)
+  8.         post_row D D_punjab_geo `y' `v' "`=subinstr("`v'","lx_","",1)'" //
+> /
+>             "Punjab; + easting northing Saraiki Punjabi geo" `=_b[`v']*`sx'/`
+> sy'' `=_se[`v']*`sx'/`sy'' ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' HC1 none "SD units"
+  9.     }
+ 10.     foreach src in archive doam osm {
+ 11.         local hv lx_`src'_hindu_t
+ 12.         local mv lx_`src'_muslim_t
+ 13.         quietly regress `y' `hv' `mv' lpop larea urban_share if province_c
+> ode == "PK6", vce(robust)
+ 14.         foreach v in `hv' `mv' {
+ 15.             quietly summarize `v' if e(sample)
+ 16.             local sx = r(sd)
+ 17.             quietly summarize `y' if e(sample)
+ 18.             local sy = r(sd)
+ 19.             post_row D D_punjab_src `y' `v' "`=subinstr("`v'","lx_","",1)'
+> " "Punjab; one source; lpop larea urban" ///
+>                 `=_b[`v']*`sx'/`sy'' `=_se[`v']*`sx'/`sy'' `=e(df_r)' `=e(N)'
+>  `=e(r2)' HC1 none "SD units"
+ 20.         }
+ 21.     }
+ 22. }
+
+. 
+. * ---- B2 Malik-Mirza, Punjab districts -------------------------------------
+> --------------------
+. gen double gaz_pc = n_gazetteer / pop_used * 1e5
+
+. foreach y of local LIT {
+  2.     quietly regress `y' gaz_pc lpop larea urban_share if province_code == 
+> "PK6", vce(robust)
+  3.     if e(N) >= 20 {
+  4.         quietly summarize gaz_pc if e(sample)
+  5.         local sx = r(sd)
+  6.         quietly summarize `y' if e(sample)
+  7.         local sy = r(sd)
+  8.         post_row B B2_mm_district `y' gaz_pc gazetteer "Punjab districts; 
+> lpop larea urban" ///
+>             `=_b[gaz_pc]*`sx'/`sy'' `=_se[gaz_pc]*`sx'/`sy'' `=e(df_r)' `=e(N
+> )' `=e(r2)' HC1 none ///
+>             "SD units; per 100k of 2023 pop (M-M use 1931)"
+  9.     }
+ 10. }
+
+. 
+. * ---------------------------------------------------------------------------
+>  tehsil (B2, D within district)
+. import delimited using data/tehsil.csv, clear asdouble case(preserve) stringc
+> ols(1 2 3 4) encoding(utf-8)
+(211 vars, 577 obs)
+
+. encode district_code, gen(dist)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double gaz_pc = n_gazetteer / pop_used * 1e5
+
+. gen double lgaz = ln(1 + n_gazetteer)
+
+. foreach s in main_muslim main_hindu main_sikh {
+  2.     gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. foreach y in literacy literacy_female literacy_male youth_literacy_female_15_
+> 24 literacy_gender_gap ///
+>     never_attended_school out_of_school_5_16_female {
+  2.     foreach x in gaz_pc lgaz {
+  3.         capture quietly reghdfe `y' `x' lpop larea urban_share if province
+> _code == "PK6", absorb(dist) vce(cluster dist)
+  4.         if !_rc & e(N) >= 30 {
+  5.             quietly summarize `x' if e(sample)
+  6.             local sx = r(sd)
+  7.             quietly summarize `y' if e(sample)
+  8.             local sy = r(sd)
+  9.             post_row B B2_mm_tehsil `y' `x' gazetteer "Punjab tehsils, dis
+> trict FE; lpop larea urban" ///
+>                 `=_b[`x']*`sx'/`sy'' `=_se[`x']*`sx'/`sy'' `=e(df_r)' `=e(N)'
+>  `=e(r2)' cluster_district district ///
+>                 "SD units; M-M divide by 1931 pop"
+ 10.         }
+ 11.     }
+ 12.     quietly reghdfe `y' lx_main_hindu lx_main_sikh lx_main_muslim lpop lar
+> ea urban_share, absorb(dist) vce(cluster dist)
+ 13.     foreach v in lx_main_hindu lx_main_sikh lx_main_muslim {
+ 14.         quietly summarize `v' if e(sample)
+ 15.         local sx = r(sd)
+ 16.         quietly summarize `y' if e(sample)
+ 17.         local sy = r(sd)
+ 18.         post_row D D_tehsil `y' `v' "`=subinstr("`v'","lx_","",1)'" "tehsi
+> ls, district FE; lpop larea urban" ///
+>             `=_b[`v']*`sx'/`sy'' `=_se[`v']*`sx'/`sy'' `=e(df_r)' `=e(N)' `=e
+> (r2)' cluster_district district "SD units"
+ 19.     }
+ 20. }
+
+. 
+. postclose `h'
+
+. use results/B_D_district.dta, clear
+
+. export delimited using results/B_D_district.csv, replace
+file results/B_D_district.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/B_D_district.log
+  log type:  text
+ closed on:  31 Oct 2026, 16:49:31
+-------------------------------------------------------------------------------
