@@ -154,7 +154,9 @@ restored and compared here. Two known limits, stated rather than glossed:
   is the backup, and should also count as activity (not yet verified).
 
 Waiting on: Rauf creating the Supabase project and putting its connection password in pgpass
-(never in the chat or the repo).
+(never in the chat or the repo). **The step-by-step for Rauf and for Adil** (31 October 2026) is the
+shared guide <https://claude.ai/artifact/55LhA7ocPcYNoJKkGX4xqT>, copied to
+[`guides/ADIL_DATABASE_SETUP.md`](guides/ADIL_DATABASE_SETUP.md).
 
 ## Status at the end of 30 October 2026 (on hold at Rauf's request)
 

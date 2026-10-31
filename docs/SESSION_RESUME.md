@@ -50,10 +50,37 @@ the reason the rest is credible.
 10. [x] Local Stata service (HANDOVER 9.439): the viewer sends a test to Stata on this PC and shows Stata's own output (Rauf: go ahead).
 11. [x] Hybrid worker assessed; prompt at `docs/prompts/hybrid_worker_shrine_existence.md`, input exported (HANDOVER 9.440). Rauf runs it.
 12. [x] Welfare map: place names, 570 GeoNames places, collision-aware, by zoom (HANDOVER 9.441).
-13. [ ] Overnight: verify the one-source places with the local models and build the verified shrine database, run by a separate session from `docs/prompts/overnight_verified_shrine_database.md` (Rauf, 31 October 2026). Default tiers set there: `web_confirmed` (one source + quoted web evidence) is separate from `verified` (two sources).
+13. [x] Overnight: verify the one-source places with the local models and build the verified shrine database, run by a separate session from `docs/prompts/overnight_verified_shrine_database.md` (Rauf, 31 October 2026). Default tiers set there: `web_confirmed` (one source + quoted web evidence) is separate from `verified` (two sources).
 14. [x] Overnight, 31 October 2026 (Rauf: "work overnight to expand the functionality of the tool"): the research viewer gained fixed effects and clustered SEs, the shrine-records filter as a variable, a specification curve, data downloads with Stata/R loaders, a link to the view, and map export (SVG/PNG). Plan and log: `docs/planning/VIEWER_EXPANSION_2026-10-31.md`; HANDOVER §9.444.
 
-## 30 October 2026, later still: a verified database of every shrine — the state, measured
+## 31 October 2026, evening: Stata tool, team edition live, guides for Adil (read HANDOVER §9.458 to §9.460)
+
+**State.** All committed. `1.7` = `452a5b81` and **deployed** (the public site, plus the encrypted team
+edition at `/Sufi-Shrines/team/`, live with Rauf's `TEAM_PASSPHRASE` and pinned `TEAM_SALT`). The working
+branch is one docs commit ahead of `1.7` and later ones; it was not pushed at the end of the session.
+
+- **Stata tool, protocol 2** (§9.458): the viewer sends data, the service writes the do-file; diagnostics,
+  wild cluster bootstrap (`boottest` installed), robustness panel, reproducible zip. `npm run test:stata`.
+- **Team and public builds** (§9.459, `docs/TEAM_ACCESS_PLAN.md`): `VITE_TEAM_GATE`; the public build is
+  checked free of team content in every build; the team edition is encrypted (`scripts/team/`).
+- **Guides for Adil** (§9.460): `docs/guides/ADIL_DATABASE_SETUP.md` (Supabase and the archive database)
+  and `docs/guides/ADIL_RESEARCH_SETUP.md` (research files), copies of two shared docs.
+
+**Waiting on Rauf (asked in the chat, unanswered):**
+
+1. **Supabase:** create the project and invite Adil (steps in `docs/guides/ADIL_DATABASE_SETUP.md`), then
+   say so; the agent then migrates, imports, verifies and points the backups at it (`docs/DATABASE.md`).
+2. **Auqaf register** (`pipeline/gis/shrine_sources/registers/`): do the district pass (auction schedules
+   by circle, then matching within districts, then a spot-check) so the 480-name Punjab register becomes a
+   source in the verified database? It is transcribed but counts nowhere, because names alone match wrongly.
+3. **`/about`'s denominator:** `AUQAF_PUNJAB_REGISTER = 534` (from Wikipedia) or the department's own 548
+   (its FAQ)?
+4. **Adil's laptop:** Mac or Windows, and does he need the Stata tool? The service is Windows-only and its
+   do-files say `version 19`; both are small changes.
+5. **Urdu review** of the team passphrase page (`scripts/team/shell/index.html`, `unlock.js`): an agent's
+   draft.
+
+
 
 Rauf: "finalize a database of all the shrines in Pakistan … first build one that has all the shrines that are verified and double checked." Measured from `data/shrines.csv` (489 rows) and `pipeline/gis/shrine_sources/district_counts/archive_location_check.csv`, 30 October 2026:
 

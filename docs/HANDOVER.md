@@ -23067,3 +23067,28 @@ The first deploy with Rauf's secrets failed at the encrypt step, although the sa
 with the same salt. The job log needs a GitHub sign-in, so the cause was inferred: a secret pasted with
 surrounding whitespace. Both secrets, and the typed passphrase, are now trimmed, and the second deploy
 succeeded. `/team/` is live with the pinned salt.
+
+### 9.460, 31 October 2026 (Windows PC, the hybrid-worker session): guides for Adil; the Auqaf register's state
+
+**Guides.** Rauf asked for documents to help Adil set up. Two shared docs were written, and copies of both
+are in the repository:
+- `docs/guides/ADIL_DATABASE_SETUP.md` covers the archive database (§9.420, `docs/DATABASE.md`): Rauf's
+  Supabase steps, what the agent does next, Adil's access and the editing rules, read-only access from
+  analysis tools, and the cutover. Shared doc: <https://claude.ai/artifact/55LhA7ocPcYNoJKkGX4xqT>.
+- `docs/guides/ADIL_RESEARCH_SETUP.md` covers the research files: the verified shrine database, the 77 MB
+  GeoPackage (gitignored, so Rauf sends it), the welfare viewer, the Stata service and the team edition.
+  Shared doc: <https://claude.ai/artifact/6rU5xrAjeGG7TcUmF4vPW2>. It was written first, when "the database"
+  was misread as the research layer.
+
+The shared docs are the ones people edit, so re-copy them after any change. Two limits written into the
+guides: the Stata service is Windows-only (it launches Stata with `/e`), and its do-files declare
+`version 19`.
+
+**The Auqaf register (Rauf asked whether the Punjab Auqaf list had been "inculcated").** It is transcribed
+in full: 480 names in `pipeline/gis/shrine_sources/registers/auqaf_registers.csv`, from §9.433's pass,
+against the 548 the department's FAQ states. It counts nowhere yet: not in the verified database, the
+district counts or the site. The page is organised by Auqaf zone, not district, and matching by name alone
+was wrong in about 28 of 40 sampled matches. The route to districts is the department's auction schedules
+by circle, already downloaded. Two questions were asked in the chat and are unanswered:
+- whether to do that district pass;
+- whether `/about` should use the department's 548 instead of Wikipedia's 534 (`AUQAF_PUNJAB_REGISTER`).
