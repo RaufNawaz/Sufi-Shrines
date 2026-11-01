@@ -348,9 +348,57 @@ Using the 142 gazetteer shrines Malik and Mirza published, per 100k people today
 | Female literacy - Colonial gazetteer shrines | Female literacy | Colonial gazetteer shrines | 0.055 | 0.120 | 0.647 | 36 | HC1 | SD units; per 100k of 2023 pop (M-M use 1931) |
 | Male literacy - Colonial gazetteer shrines | Male literacy | Colonial gazetteer shrines | 0.195 | 0.162 | 0.237 | 36 | HC1 | SD units; per 100k of 2023 pop (M-M use 1931) |
 
-## D. The partition legacy: Hindu temples and literacy in Punjab — reading skills stand; literacy is fragile
+## D. Hindu temples and schooling in Punjab: not a partition legacy — robust correlation, not partition
 
-Holding Muslim shrines, Sikh gurdwaras, population, area and urban share fixed, Punjab districts with more Hindu temples have higher literacy and children's reading skills and fewer early marriages, and the temple counts from the archive, DOAM and OSM agree in sign. Adding the district's location, Saraiki and Punjabi shares and geography (12 controls on 36 districts) takes literacy below significance; children's reading skills and early marriage hold. Temple density is a trace of the pre-1947 Hindu commercial towns. Within districts the sign turns slightly negative, so this is about which districts, not which tehsils. Testing it as the partition shock needs the 1931 census religious shares, which are not in the repository. Round 2: the pattern survives the district's settlement history (built-up 1975, GHS population 1975, light 1992) unchanged, so temple density is not simply old towns.
+Punjab districts with more Hindu temples (archive + DOAM) have better children's reading, higher literacy, fewer girls married by 15-19 and fewer children never schooled, holding Muslim shrines, size, urban share and settlement history (built-up 1975, light 1992) fixed. The partition design says this is not the 1947 shock. Temple counts are unrelated to the 1931 Hindu and Sikh share of the same districts (transcribed from Census of India 1931, Table XVI; r = -0.04). The 1931 share itself, the size of the exodus, predicts none of today's outcomes; it does predict the 1951 refugee share (first stage F 10.8, as Bharadwaj, Khwaja and Mian found), and the refugee share predicts nothing either. The temple correlation survives the 1931 share, settlement history and the volume of documentation (DOAM's monuments of all kinds, OSM's mosques). It rests on DOAM's temple listings: the archive's own temples lose it. Its most likely meaning is the geography of surviving pre-1947 built heritage, which is concentrated in the north of the province.
+
+**Do temples measure who left? (temples on the 1931 Hindu+Sikh share)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Temples (main set) | Temples (main set) | hindu_sikh_1931 | -0.112 | 0.238 | 0.645 | 36 | cluster_1931 | SD units; 17 clusters |
+| Temples (archive) | Temples (archive) | hindu_sikh_1931 | -0.067 | 0.164 | 0.688 | 36 | cluster_1931 | SD units; 17 clusters |
+| Temples (DOAM) | Temples (DOAM) | hindu_sikh_1931 | -0.140 | 0.246 | 0.577 | 36 | cluster_1931 | SD units; 17 clusters |
+| Temples (OSM) | Temples (OSM) | hindu_sikh_1931 | -0.360 | 0.115 | 0.006 | 36 | cluster_1931 | SD units; 17 clusters |
+
+**The exodus: 1931 non-Muslim share (clustered by 1931 district, wild bootstrap)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Literacy - non_muslim_share_193 | Literacy | non_muslim_share_193 | -0.003 | 0.199 | 0.989 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.9892 |
+| Children's reading skills (MICS) - non_muslim_share_193 | Children's reading skills (MICS) | non_muslim_share_193 | 0.119 | 0.231 | 0.614 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.6541 |
+| Girls 15-19 ever married - non_muslim_share_193 | Girls 15-19 ever married | non_muslim_share_193 | -0.225 | 0.190 | 0.253 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.3213 |
+| Never attended school - non_muslim_share_193 | Never attended school | non_muslim_share_193 | -0.006 | 0.199 | 0.975 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.9774 |
+
+**Temples net of the 1931 share and settlement history**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Literacy - lx_main_hindu | Literacy | lx_main_hindu | 0.422 | 0.089 | 0.000 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0096 |
+| Children's reading skills (MICS) - lx_main_hindu | Children's reading skills (MICS) | lx_main_hindu | 0.650 | 0.139 | 0.000 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0045 |
+| Girls 15-19 ever married - lx_main_hindu | Girls 15-19 ever married | lx_main_hindu | -0.402 | 0.109 | 0.002 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0252 |
+| Never attended school - lx_main_hindu | Never attended school | lx_main_hindu | -0.424 | 0.088 | 0.000 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0096 |
+
+**Temples net of documentation (DOAM monuments, OSM mosques) too**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Literacy - lx_main_hindu | Literacy | lx_main_hindu | 0.549 | 0.146 | 0.002 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0020 |
+| Children's reading skills (MICS) - lx_main_hindu | Children's reading skills (MICS) | lx_main_hindu | 0.810 | 0.168 | 0.000 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0007 |
+| Girls 15-19 ever married - lx_main_hindu | Girls 15-19 ever married | lx_main_hindu | -0.641 | 0.196 | 0.005 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.0029 |
+| Literacy - lx_archive_hindu_t | Literacy | lx_archive_hindu_t | 0.094 | 0.142 | 0.518 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.5247 |
+| Children's reading skills (MICS) - lx_archive_hindu_t | Children's reading skills (MICS) | lx_archive_hindu_t | 0.314 | 0.214 | 0.163 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.1715 |
+
+**The inflow: 1951 Muhajir share, and 2SLS with the 1931 share as instrument**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| first stage | Muhajir share 1951 | non_muslim_1931 | 0.642 | 0.195 | 0.005 | 36 | cluster_1931 |  |
+| Literacy - muhajir_share_1951 | Literacy | muhajir_share_1951 | -0.323 | 0.245 | 0.206 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.2407 |
+| Children's reading skills (MICS) - muhajir_share_1951 | Children's reading skills (MICS) | muhajir_share_1951 | -0.309 | 0.239 | 0.215 | 36 | cluster_1931 | 17 clusters; wild bootstrap p=0.1907 |
+| Literacy - muhajir_1951 | Literacy | muhajir_1951 | -0.004 | 0.268 | 0.987 | 36 | cluster_1931 | KP F=10.78; exclusion is an assumption |
+| Children's reading skills (MICS) - muhajir_1951 | Children's reading skills (MICS) | muhajir_1951 | 0.185 | 0.350 | 0.605 | 36 | cluster_1931 | KP F=10.78; exclusion is an assumption |
+| Girls 15-19 ever married - muhajir_1951 | Girls 15-19 ever married | muhajir_1951 | -0.351 | 0.331 | 0.305 | 36 | cluster_1931 | KP F=10.78; exclusion is an assumption |
 
 **Punjab districts, joint model (SD units)**
 

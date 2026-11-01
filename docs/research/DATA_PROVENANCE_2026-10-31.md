@@ -30,6 +30,7 @@ re-verifies each hash against the bytes on disk.
 |                          | GDP per capita (Kummu et al. 2025); travel time (Weiss et al.); PM2.5 (LGHAP)                | Scientific Data; Malaria Atlas Project; ESSD                         |
 | Geography                | Elevation, ruggedness, rivers, climate, crop suitability                                     | NOAA, Nunn and Puga, HydroSHEDS, WorldClim, FAO/IIASA                |
 | Conflict and disasters   | UCDP GED; UNOSAT flood extents; IPC                                                          | Uppsala; UNITAR; IPC working group                                   |
+| Historical census        | Census of India 1931, Table XVI (religion); Census of Pakistan 1951, Table 19-A (Muhajirs), transcribed from the scans with page references (`research/partition/`, 209 checks) | archive.org (DLI), censusindia.gov.in |
 | Votes                    | National Assembly 1970-2024, Provincial Assemblies 2008-18                                   | ECP results, through Gallup Pakistan, Cookman, aiwan-e-jamhoor, CSSR |
 |                          | 2024 Form 47: 254 scanned ECP forms; CSSR's typed compilation                                | ECP results portal; Collective for Social Science Research           |
 | Shrines                  | DOAM heritage inventory; Auqaf registers; OSM; GeoNames; Wikidata; colonial gazetteer list   | Government departments; open data; Malik and Mirza (2015)            |

@@ -1,0 +1,25 @@
+unit_as_printed,unit_type,parent_as_printed,population_total,population_muslim,muhajir_total,muhajir_north_india,muhajir_east_india,muhajir_south_india,muhajir_west_india,muhajir_central_india,muhajir_north_west_india,muhajir_other_places,unit_1931,source_id,pages,pdf_page_index,note
+Gujranwala,district,Lahore Division,1046933,987292,299145,1789,19,0,8,816,296513,0,Gujranwala,P51,"19-2; 6-2",322; 200,
+Lahore,district,Lahore Division,1895061,1794331,745078,37547,1181,326,1554,3121,701349,0,Lahore,P51,"19-2; 6-2",322; 200,
+Sheikhupura,district,Lahore Division,923081,877190,309890,1768,10,0,3,376,307733,0,Sheikhupura,P51,"19-2; 6-3",322; 201,
+Sialkot,district,Lahore Division,1474196,1382922,369467,2894,87,50,12,215,366209,0,Sialkot,P51,"19-2; 6-3",322; 201,
+Dera Ghazi Khan,district,Multan Division,627529,627458,35740,407,3,0,6,5,35319,0,Dera Ghazi Khan,P51,"19-2; 6-4",322; 202,
+Jhang,district,Multan Division,875531,874588,138649,3011,1107,2,70,1861,132598,0,Jhang,P51,"19-2; 6-4",322; 202,
+Lyallpur,district,Multan Division,2152401,2087905,986236,6040,796,7,913,324,978156,0,Lyallpur,P51,"19-2; 6-4",322; 202,
+Montgomery,district,Multan Division,1815888,1788930,713050,3195,265,40,3,810,708737,0,Montgomery,P51,"19-2; 6-5",322; 203,
+Multan,district,Multan Division,2107241,2092624,646151,7291,56,12,172,193,638427,0,Multan,P51,"19-2; 6-5",322; 203,
+Muzaffargarh,district,Multan Division,751249,751206,78559,799,4,0,0,32,77724,0,Muzaffargarh,P51,"19-2; 6-6",322; 204,
+Campbellpur,district,Rawalpindi Division,722542,721666,38121,1342,167,9,57,612,35934,0,Attock,P51,"19-2; 6-7",322; 205,"1931 Attock District; IGI 1908 p. 176: the head-quarters of the Attock tahsil will shortly be transferred to Campbellpore"
+Gujrat,district,Rawalpindi Division,1157742,1156251,135676,3312,111,153,155,502,131443,0,Gujrat,P51,"19-2; 6-7",322; 205,
+Jhelum,district,Rawalpindi Division,678900,677693,52376,2929,826,17,162,832,47610,0,Jhelum,P51,"19-2; 6-7",322; 205,
+Mianwali,district,Rawalpindi Division,549549,548901,46672,1523,103,13,42,734,44257,0,Mianwali,P51,"19-2; 6-8",322; 206,
+Rawalpindi,district,Rawalpindi Division,874971,871736,106262,21455,360,148,218,4810,79271,0,Rawalpindi,P51,"19-2; 6-8",322; 206,
+Shahpur,district,Rawalpindi Division,1161387,1152345,207256,5422,143,12,72,424,201183,0,Shahpur,P51,"19-2; 6-8",322; 206,
+Bahawalpur,district,Bahawalpur State,970302,967085,298140,3508,2,0,1391,1332,291907,0,,P51,"19-2; 6-9",322; 207,"a 1951 district of Bahawalpur State; Table 6 lists its tehsils as Bahawalpur, Bahawalnagar, Chishtian, Fort Abbas, Minchinabad"
+Rahimyarkhan,district,Bahawalpur State,852199,840671,74726,1309,326,33,566,176,72316,0,,P51,"19-2; 6-10",322; 208,"a 1951 district of Bahawalpur State; Table 6 lists its tehsils as Rahimyarkhan, Abbasia Colony, Allahabad, Ahmadpur East, Khanpur, Sadiqabad"
+Bahawalpur State,state,Punjab and Bahawalpur State,1822501,1807756,372866,4817,328,33,1957,1508,364223,0,Bahawalpur,P51,"19-2; 6-9",322; 207,check row and the unit matched to the 1931 Bahawalpur State
+Lahore Division,aggregate,Punjab,5339271,5041735,1723580,43998,1297,376,1577,4528,1671804,0,,P51,"19-2; 6-2",322; 200,check row
+Multan Division,aggregate,Punjab,8329839,8222711,2598385,20743,2231,61,1164,3225,2570961,0,,P51,"19-2; 6-4",322; 202,check row
+Rawalpindi Division,aggregate,Punjab,5145091,5128592,586363,35983,1710,352,706,7914,539698,0,,P51,"19-2; 6-7",322; 205,check row
+Punjab,aggregate,Punjab and Bahawalpur State,18814201,18393038,4908328,100724,5238,789,3447,15667,4782463,0,,P51,"19-2; 6-2",322; 200,check row
+Punjab and Bahawalpur State,aggregate,,20636702,20200794,5281194,105541,5566,822,5404,17175,5146686,0,,P51,"19-2; 6-2",322; 200,check row

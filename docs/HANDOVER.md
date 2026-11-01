@@ -23309,3 +23309,26 @@ any failed check, `export_auqaf_urs_windows.ts` projects the windows with the si
   al-Awwal vs 3-5 Rabi al-Thani, Malik Ayaz Shaban vs Dhu al-Hijjah, Madho Lal Hussain "Last Sat-Sun March" vs 9-11
   Shawwal. Not resolved; which source governs for these shrines is Rauf's call.
 - The verified database labels `U01421` (Khanqah Mian Channun Sahib) a Hindu temple; its duplicate `U00198` is used.
+
+### 9.468, 1 November 2026 (Windows PC): the 1931 census religion tables and the 1951 Muhajir table, by modern district
+
+For Finding D (the partition legacy). Everything is in `pipeline/gis/research/partition/` (`README.md`).
+`build_partition.py` rebuilds every output from hand transcriptions and exits 1 on any failed check; 209 checks, 0 fail.
+
+- **Census of India 1931, Imperial Table XVI, transcribed for all four provinces** from the archive.org DLI scans
+  (Punjab vol. XVII pt. II; NWFP vol. XV; Baluchistan vol. IV; Sind inside Bombay vol. VIII pt. II). 54 units plus 9
+  aggregate rows, every number read off page images. The religions sum exactly to the printed total in every row,
+  males + females = persons, and every division and province total equals its parts. One printed error, kept
+  verbatim: Multan Division's Sikh females are printed 183,058 on both scans, where the arithmetic gives 183,053.
+- **Mapped to modern districts through the tahsils' headquarters**: each volume's Provincial Table I gives the tahsils
+  (177), each headquarters is pinned (GeoNames, OSM, or the 1908 Imperial Gazetteer), and point-in-polygon decides
+  the district. Shares are applied to every successor and never apportioned; `one_to_many` and `many_to_one` flags
+  say where. **All 36 Punjab districts and Islamabad have a 1931 share**; 88 of 160 districts nationally.
+- **The 1951 Muhajir counts exist and are transcribed for Punjab**: Census of Pakistan 1951 vol. 5, Table 19-A, from
+  the Indian Census Digital Library (catalog 31666), with Table 6 totals as the denominator. All 36 Punjab districts
+  get a share. Bahawalpur State had become two districts by 1951, so its three modern successors carry the
+  State-level figure.
+- **Gotchas.** The DLI Punjab scan is binarised: italics blur 4 into 1 and 3 into 2. A second colour scan (IGNCA
+  31124) settled three digits. The PDF page offset of the Punjab volume changes between tables (6 at Table XVI, 4 at
+  Provincial Table I). archive.org labels the Punjab Tables volume "Pt.2 Report". The NWFP agency rows are "population
+  of posts only" and must not be used as shares.

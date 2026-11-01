@@ -1,6 +1,6 @@
 {
  "generated": "2026-10-31",
- "n_estimates": 1095,
+ "n_estimates": 1192,
  "note": "Exploratory research on the shrine archive and the welfare atlas. Correlations, with robustness checks; none is established as causal. Numbers are read from Stata's results.",
  "findings": [
   {
@@ -2980,14 +2980,323 @@
   {
    "id": "D",
    "design": "D",
-   "title": "The partition legacy: Hindu temples and literacy in Punjab",
-   "question": "Do Punjab districts with more Hindu temples (whose congregations left in 1947) read and write more today?",
+   "title": "Hindu temples and schooling in Punjab: not a partition legacy",
+   "question": "Punjab districts with more Hindu temples read better and marry girls later. Is that the 1947 exodus of Hindus and Sikhs (Census of India 1931), or the refugees who replaced them (Census of Pakistan 1951)?",
    "unit": "district",
-   "verdict": "reading skills stand; literacy is fragile",
+   "verdict": "robust correlation, not partition",
    "verdict_class": "partial",
-   "summary": "Holding Muslim shrines, Sikh gurdwaras, population, area and urban share fixed, Punjab districts with more Hindu temples have higher literacy and children's reading skills and fewer early marriages, and the temple counts from the archive, DOAM and OSM agree in sign. Adding the district's location, Saraiki and Punjabi shares and geography (12 controls on 36 districts) takes literacy below significance; children's reading skills and early marriage hold. Temple density is a trace of the pre-1947 Hindu commercial towns. Within districts the sign turns slightly negative, so this is about which districts, not which tehsils. Testing it as the partition shock needs the 1931 census religious shares, which are not in the repository. Round 2: the pattern survives the district's settlement history (built-up 1975, GHS population 1975, light 1992) unchanged, so temple density is not simply old towns.",
-   "reading": "A regional pattern worth a partition-legacy design; not identified yet.",
+   "summary": "Punjab districts with more Hindu temples (archive + DOAM) have better children's reading, higher literacy, fewer girls married by 15-19 and fewer children never schooled, holding Muslim shrines, size, urban share and settlement history (built-up 1975, light 1992) fixed. The partition design says this is not the 1947 shock. Temple counts are unrelated to the 1931 Hindu and Sikh share of the same districts (transcribed from Census of India 1931, Table XVI; r = -0.04). The 1931 share itself, the size of the exodus, predicts none of today's outcomes; it does predict the 1951 refugee share (first stage F 10.8, as Bharadwaj, Khwaja and Mian found), and the refugee share predicts nothing either. The temple correlation survives the 1931 share, settlement history and the volume of documentation (DOAM's monuments of all kinds, OSM's mosques). It rests on DOAM's temple listings: the archive's own temples lose it. Its most likely meaning is the geography of surviving pre-1947 built heritage, which is concentrated in the north of the province.",
+   "reading": "Robust, but not the partition: what DOAM's temple listings stand for is open.",
    "tables": {
+    "Do temples measure who left? (temples on the 1931 Hindu+Sikh share)": [
+     {
+      "label": "Temples (main set)",
+      "outcome": "Temples (main set)",
+      "source": "hindu_sikh_1931",
+      "b": -0.1116179160772862,
+      "se": 0.2375347123292978,
+      "p": 0.6447661560902896,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples on the 1931 Hindu+Sikh share; size, urba",
+      "note": "SD units; 17 clusters",
+      "test": "P1_validation"
+     },
+     {
+      "label": "Temples (archive)",
+      "outcome": "Temples (archive)",
+      "source": "hindu_sikh_1931",
+      "b": -0.0673028083927546,
+      "se": 0.1643992381181423,
+      "p": 0.6876843052581435,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples on the 1931 Hindu+Sikh share; size, urba",
+      "note": "SD units; 17 clusters",
+      "test": "P1_validation"
+     },
+     {
+      "label": "Temples (DOAM)",
+      "outcome": "Temples (DOAM)",
+      "source": "hindu_sikh_1931",
+      "b": -0.1401607125996603,
+      "se": 0.2463393603740808,
+      "p": 0.5772741207100747,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples on the 1931 Hindu+Sikh share; size, urba",
+      "note": "SD units; 17 clusters",
+      "test": "P1_validation"
+     },
+     {
+      "label": "Temples (OSM)",
+      "outcome": "Temples (OSM)",
+      "source": "hindu_sikh_1931",
+      "b": -0.3602805963455569,
+      "se": 0.1146799969842578,
+      "p": 0.0063051269269937,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples on the 1931 Hindu+Sikh share; size, urba",
+      "note": "SD units; 17 clusters",
+      "test": "P1_validation"
+     }
+    ],
+    "The exodus: 1931 non-Muslim share (clustered by 1931 district, wild bootstrap)": [
+     {
+      "label": "Literacy - non_muslim_share_193",
+      "outcome": "Literacy",
+      "source": "non_muslim_share_193",
+      "b": -0.0027981024491017,
+      "se": 0.1985956361603075,
+      "p": 0.9889328129201373,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "+ settlement history",
+      "note": "17 clusters; wild bootstrap p=0.9892",
+      "test": "P2_exodus_hist"
+     },
+     {
+      "label": "Children's reading skills (MICS) - non_muslim_share_193",
+      "outcome": "Children's reading skills (MICS)",
+      "source": "non_muslim_share_193",
+      "b": 0.1186097300928229,
+      "se": 0.2308402514815574,
+      "p": 0.6144024432383655,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "+ settlement history",
+      "note": "17 clusters; wild bootstrap p=0.6541",
+      "test": "P2_exodus_hist"
+     },
+     {
+      "label": "Girls 15-19 ever married - non_muslim_share_193",
+      "outcome": "Girls 15-19 ever married",
+      "source": "non_muslim_share_193",
+      "b": -0.2250832766269761,
+      "se": 0.1896743791082944,
+      "p": 0.2526747231531634,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "+ settlement history",
+      "note": "17 clusters; wild bootstrap p=0.3213",
+      "test": "P2_exodus_hist"
+     },
+     {
+      "label": "Never attended school - non_muslim_share_193",
+      "outcome": "Never attended school",
+      "source": "non_muslim_share_193",
+      "b": -0.0063158679617965,
+      "se": 0.1986283461813099,
+      "p": 0.9750268875852122,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "+ settlement history",
+      "note": "17 clusters; wild bootstrap p=0.9774",
+      "test": "P2_exodus_hist"
+     }
+    ],
+    "Temples net of the 1931 share and settlement history": [
+     {
+      "label": "Literacy - lx_main_hindu",
+      "outcome": "Literacy",
+      "source": "lx_main_hindu",
+      "b": 0.4215939423085177,
+      "se": 0.0886083648631986,
+      "p": 0.0002139212513604,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples, net of the 1931 share + history",
+      "note": "17 clusters; wild bootstrap p=0.0096",
+      "test": "P3_temples"
+     },
+     {
+      "label": "Children's reading skills (MICS) - lx_main_hindu",
+      "outcome": "Children's reading skills (MICS)",
+      "source": "lx_main_hindu",
+      "b": 0.6500927062734279,
+      "se": 0.1391599158114577,
+      "p": 0.0002553163302498,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples, net of the 1931 share + history",
+      "note": "17 clusters; wild bootstrap p=0.0045",
+      "test": "P3_temples"
+     },
+     {
+      "label": "Girls 15-19 ever married - lx_main_hindu",
+      "outcome": "Girls 15-19 ever married",
+      "source": "lx_main_hindu",
+      "b": -0.4022917656411607,
+      "se": 0.1092910750634097,
+      "p": 0.0020222326196979,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples, net of the 1931 share + history",
+      "note": "17 clusters; wild bootstrap p=0.0252",
+      "test": "P3_temples"
+     },
+     {
+      "label": "Never attended school - lx_main_hindu",
+      "outcome": "Never attended school",
+      "source": "lx_main_hindu",
+      "b": -0.4241639379421838,
+      "se": 0.0875329588287042,
+      "p": 0.000178858085188,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples, net of the 1931 share + history",
+      "note": "17 clusters; wild bootstrap p=0.0096",
+      "test": "P3_temples"
+     }
+    ],
+    "Temples net of documentation (DOAM monuments, OSM mosques) too": [
+     {
+      "label": "Literacy - lx_main_hindu",
+      "outcome": "Literacy",
+      "source": "lx_main_hindu",
+      "b": 0.5490919974146832,
+      "se": 0.1457838208893603,
+      "p": 0.0016880047450179,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples net of 1931 share, DOAM monuments, OSM m",
+      "note": "17 clusters; wild bootstrap p=0.0020",
+      "test": "P5_temples_doc"
+     },
+     {
+      "label": "Children's reading skills (MICS) - lx_main_hindu",
+      "outcome": "Children's reading skills (MICS)",
+      "source": "lx_main_hindu",
+      "b": 0.8104966461008984,
+      "se": 0.1677641736221012,
+      "p": 0.0001842495910309,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples net of 1931 share, DOAM monuments, OSM m",
+      "note": "17 clusters; wild bootstrap p=0.0007",
+      "test": "P5_temples_doc"
+     },
+     {
+      "label": "Girls 15-19 ever married - lx_main_hindu",
+      "outcome": "Girls 15-19 ever married",
+      "source": "lx_main_hindu",
+      "b": -0.6412834274908356,
+      "se": 0.1957649690321724,
+      "p": 0.0047557865851072,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "temples net of 1931 share, DOAM monuments, OSM m",
+      "note": "17 clusters; wild bootstrap p=0.0029",
+      "test": "P5_temples_doc"
+     },
+     {
+      "label": "Literacy - lx_archive_hindu_t",
+      "outcome": "Literacy",
+      "source": "lx_archive_hindu_t",
+      "b": 0.0938883442400358,
+      "se": 0.1420543599557507,
+      "p": 0.5180599469934863,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "archive temples only, same controls",
+      "note": "17 clusters; wild bootstrap p=0.5247",
+      "test": "P5_temples_doc_arch"
+     },
+     {
+      "label": "Children's reading skills (MICS) - lx_archive_hindu_t",
+      "outcome": "Children's reading skills (MICS)",
+      "source": "lx_archive_hindu_t",
+      "b": 0.3136297538714907,
+      "se": 0.2142306012793107,
+      "p": 0.1625690010506231,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "archive temples only, same controls",
+      "note": "17 clusters; wild bootstrap p=0.1715",
+      "test": "P5_temples_doc_arch"
+     }
+    ],
+    "The inflow: 1951 Muhajir share, and 2SLS with the 1931 share as instrument": [
+     {
+      "label": "first stage",
+      "outcome": "Muhajir share 1951",
+      "source": "non_muslim_1931",
+      "b": 0.6417478012378375,
+      "se": 0.1954991020910145,
+      "p": 0.0046878771847173,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "first stage: Muhajir 1951 on 1931 share",
+      "note": "",
+      "test": "P4_first"
+     },
+     {
+      "label": "Literacy - muhajir_share_1951",
+      "outcome": "Literacy",
+      "source": "muhajir_share_1951",
+      "b": -0.3225825285507545,
+      "se": 0.244520510046723,
+      "p": 0.2056559481130984,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "1951 Muhajir share; size, urban, history",
+      "note": "17 clusters; wild bootstrap p=0.2407",
+      "test": "P4_inflow"
+     },
+     {
+      "label": "Children's reading skills (MICS) - muhajir_share_1951",
+      "outcome": "Children's reading skills (MICS)",
+      "source": "muhajir_share_1951",
+      "b": -0.3088397283216398,
+      "se": 0.2389950430251923,
+      "p": 0.2146256251371564,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "1951 Muhajir share; size, urban, history",
+      "note": "17 clusters; wild bootstrap p=0.1907",
+      "test": "P4_inflow"
+     },
+     {
+      "label": "Literacy - muhajir_1951",
+      "outcome": "Literacy",
+      "source": "muhajir_1951",
+      "b": -0.0043601278353525,
+      "se": 0.267831876934248,
+      "p": 0.9872128080518436,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "2SLS: Muhajir share instrumented by 1931 share",
+      "note": "KP F=10.78; exclusion is an assumption",
+      "test": "P4_iv"
+     },
+     {
+      "label": "Children's reading skills (MICS) - muhajir_1951",
+      "outcome": "Children's reading skills (MICS)",
+      "source": "muhajir_1951",
+      "b": 0.1848229629460827,
+      "se": 0.3503633686009129,
+      "p": 0.6050726453752457,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "2SLS: Muhajir share instrumented by 1931 share",
+      "note": "KP F=10.78; exclusion is an assumption",
+      "test": "P4_iv"
+     },
+     {
+      "label": "Girls 15-19 ever married - muhajir_1951",
+      "outcome": "Girls 15-19 ever married",
+      "source": "muhajir_1951",
+      "b": -0.3507347842701179,
+      "se": 0.3310338674225364,
+      "p": 0.3050995572227637,
+      "n": 36.0,
+      "se_type": "cluster_1931",
+      "spec": "2SLS: Muhajir share instrumented by 1931 share",
+      "note": "KP F=10.78; exclusion is an assumption",
+      "test": "P4_iv"
+     }
+    ],
     "Punjab districts, joint model (SD units)": [
      {
       "label": "Literacy - Hindu temples",
@@ -3507,6 +3816,8 @@
     }
    ],
    "files": [
+    "pipeline/gis/research/stata/P_partition.do",
+    "pipeline/gis/research/partition/README.md",
     "pipeline/gis/research/stata/B_D_district.do"
    ],
    "strict_note": "Strict = kinds from the source records only (not the LLM existence check), Auqaf matches with exact names, election units with no hand-coded or uncertain seat, and Form 47 from CSSR's compilation alone. build_strict_inputs.py; S_strict.do."

@@ -1,0 +1,8 @@
+province,unit_as_printed,modern_district_code,basis,evidence,check_lat_min,check_lat_max,check_lon_min,check_lon_max
+Punjab,Rawalpindi,PK401,documented separation; tahsil bounding box,"IGI 1908 vol. II p. 169: 'Rawalpindi Tahsil.-North-western tahsil of Rawalpindi District, Punjab, lying between 33 19' and 33 50' N. and 72 34' and 73 23' E.' Wikipedia (Islamabad Capital Territory): the area was separated from Rawalpindi District in the 1960s. Both as quoted in pipeline/gis/research/exposure/colonial_mapping_evidence.csv (Rawalpindi/Rawalpindi row). The build checks that Islamabad's representative point lies inside the 1908 box.",33.3167,33.8333,72.5667,73.3833
+Sind,Khairpur,PK711,unit name = modern district name,"The 1931 volume lists Khairpur as a single State (Imperial Table XVI row 71; Provincial Table I does not divide the States). Mapped by name only; the extent of the State and of the modern district were not compared.",,,,
+Baluchistan,Las-Bela,PK217,unit name = modern district name,"The 1931 volume lists Las-Bela as a State with no tahsils (Provincial Table I p. 126). Mapped by name only; the extents were not compared.",,,,
+NWFP,Khyber,PK513,unit name = modern district name,"1931 Agency, population of posts only (Table XVI). Mapped by name only.",,,,
+NWFP,Kurram,PK518,unit name = modern district name,"1931 Agency, population of posts only (Table XVI). Mapped by name only.",,,,
+NWFP,North Waziristan,PK525,unit name = modern district name,"1931 Agency, population of posts only (Table XVI). Mapped by name only.",,,,
+NWFP,South Waziristan,PK530,unit name = modern district name,"1931 Agency, population of posts only (Table XVI). Mapped by name only.",,,,

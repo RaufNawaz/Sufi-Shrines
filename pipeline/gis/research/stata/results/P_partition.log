@@ -1,0 +1,1299 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/P_partition.log
+  log type:  text
+ opened on:  31 Oct 2026, 23:45:23
+
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/P_partition.dta, replace
+
+. global RESULTS `h'
+
+. 
+. import delimited using ../partition/modern_district_partition.csv, clear asdo
+> uble case(preserve) ///
+>     stringcols(1 2 3 5 6 7 8 9 16) encoding(utf-8)
+(19 vars, 160 obs)
+
+. keep district_code primary_1931 non_muslim_share_1931 hindu_sikh_share_1931 h
+> indu_share_1931 sikh_share_1931 ///
+>     muhajir_share_1951 share_usable
+
+. tempfile part
+
+. save `part'
+file C:\Users\g16\AppData\Local\Temp\ST_2abc_000001.tmp saved as .dta format
+
+. import delimited using data/district_history.csv, clear asdouble case(preserv
+> e) stringcols(1) encoding(utf-8)
+(5 vars, 160 obs)
+
+. tempfile dh
+
+. save `dh'
+file C:\Users\g16\AppData\Local\Temp\ST_2abc_000002.tmp saved as .dta format
+
+. import delimited using data/district.csv, clear asdouble case(preserve) strin
+> gcols(1 2 3) encoding(utf-8)
+(422 vars, 160 obs)
+
+. merge 1:1 district_code using `dh', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               160  
+    -----------------------------------------
+
+. merge 1:1 district_code using `part', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               160  
+    -----------------------------------------
+
+. keep if province_code == "PK6"
+(124 observations deleted)
+
+. encode primary_1931, gen(u31)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double b75 = asinh(built_1975)
+
+. gen double lp75 = ln(popghs_1975)
+
+. gen double d92 = asinh(dn_1992)
+
+. foreach s in main_hindu main_sikh main_muslim archive_hindu_t doam_hindu_t os
+> m_hindu_t {
+  2.     capture gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. * standardise on the Punjab sample
+. foreach v in non_muslim_share_1931 hindu_sikh_share_1931 muhajir_share_1951 l
+> x_main_hindu lx_archive_hindu_t ///
+>     lx_doam_hindu_t lx_osm_hindu_t literacy literacy_female literacy_male mic
+> s_reading_skills ///
+>     girls_15_19_ever_married never_attended_school {
+  2.     quietly summarize `v'
+  3.     gen double z_`v' = (`v' - r(mean)) / r(sd)
+  4. }
+
+. count
+  36
+
+. summarize non_muslim_share_1931 muhajir_share_1951 lx_main_hindu
+
+    Variable |        Obs        Mean    Std. dev.       Min        Max
+-------------+---------------------------------------------------------
+non_mus~1931 |         36    .2251711    .1010803    .089333    .408213
+muhajir~1951 |         36    .2276286    .1260193     .05276    .458203
+lx_main_hi~u |         36     .705601     .950267          0   2.944439
+
+. local C lpop larea urban_share
+
+. local H b75 lp75 d92
+
+. local Y literacy literacy_female literacy_male mics_reading_skills girls_15_1
+> 9_ever_married never_attended_school
+
+. 
+. capture program drop fit2
+
+. program define fit2
+  1.     * fit2 test y x "controls" spec : HC1, cluster by 1931 unit, wild boot
+> strap
+.     args test y x controls spec
+  2.     quietly regress z_`y' `x' `controls', vce(robust)
+  3.     post_row P `test' `y' `x' "`=subinstr("`x'","z_","",1)'" "`spec'" _b[`
+> x'] _se[`x'] `=e(df_r)' `=e(N)' ///
+>         `=e(r2)' HC1 none "SD units"
+  4.     quietly regress z_`y' `x' `controls', vce(cluster u31)
+  5.     local b = _b[`x']
+  6.     local s = _se[`x']
+  7.     local G = e(N_clust)
+  8.     local N = e(N)
+  9.     capture boottest `x', reps(9999) weight(webb) seed(20261101) nograph
+ 10.     local pb = cond(_rc, ., r(p))
+ 11.     post_row P `test' `y' `x' "`=subinstr("`x'","z_","",1)'" "`spec'" `b' 
+> `s' `=`G'-1' `N' . cluster_1931 ///
+>         none "`G' clusters; wild bootstrap p=`=string(`pb',"%6.4f")'"
+ 12. end
+
+. 
+. * ---- P1: do temples measure who left? -------------------------------------
+> -----------------------------
+. foreach t in lx_main_hindu lx_archive_hindu_t lx_doam_hindu_t lx_osm_hindu_t 
+> {
+  2.     quietly regress z_`t' z_hindu_sikh_share_1931 `C', vce(cluster u31)
+  3.     post_row P P1_validation `t' z_hindu_sikh_share_1931 hindu_sikh_1931 "
+> temples on the 1931 Hindu+Sikh share; size, urban" ///
+>         _b[z_hindu_sikh_share_1931] _se[z_hindu_sikh_share_1931] `=e(N_clust)
+> -1' `=e(N)' `=e(r2)' cluster_1931 none ///
+>         "SD units; `=e(N_clust)' clusters"
+  4. }
+
+. quietly correlate lx_main_hindu hindu_sikh_share_1931
+
+. post_row P P1_corr lx_main_hindu hindu_sikh_share_1931 hindu_sikh_1931 "raw c
+> orrelation" `=r(rho)' . . `=r(N)' . corr none ""
+
+. 
+. * ---- P2 reduced form; P3 horse race; P4 the inflow ------------------------
+> -------------------------------
+. foreach y of local Y {
+  2.     fit2 P2_exodus `y' z_non_muslim_share_1931 "`C'" "1931 non-Muslim shar
+> e; size, urban"
+  3.     fit2 P2_exodus_hist `y' z_non_muslim_share_1931 "`C' `H'" "+ settlemen
+> t history"
+  4.     fit2 P3_temples `y' z_lx_main_hindu "z_non_muslim_share_1931 `C' `H'" 
+> "temples, net of the 1931 share + history"
+  5.     fit2 P3_share `y' z_non_muslim_share_1931 "z_lx_main_hindu `C' `H'" "1
+> 931 share, net of temples + history"
+  6.     fit2 P4_inflow `y' z_muhajir_share_1951 "`C' `H'" "1951 Muhajir share;
+>  size, urban, history"
+  7. }
+
+. quietly regress z_muhajir_share_1951 z_non_muslim_share_1931 `C' `H', vce(clu
+> ster u31)
+
+. post_row P P4_first z_muhajir_share_1951 z_non_muslim_share_1931 non_muslim_1
+> 931 "first stage: Muhajir 1951 on 1931 share" ///
+>     _b[z_non_muslim_share_1931] _se[z_non_muslim_share_1931] `=e(N_clust)-1' 
+> `=e(N)' `=e(r2)' cluster_1931 none ""
+
+. foreach y of local Y {
+  2.     capture quietly ivreghdfe z_`y' `C' `H' (z_muhajir_share_1951 = z_non_
+> muslim_share_1931), noabsorb cluster(u31)
+  3.     if !_rc {
+  4.         post_row P P4_iv `y' z_muhajir_share_1951 muhajir_1951 "2SLS: Muha
+> jir share instrumented by 1931 share" ///
+>             _b[z_muhajir_share_1951] _se[z_muhajir_share_1951] `=e(N_clust)-1
+> ' `=e(N)' . cluster_1931 none ///
+>             "KP F=`=string(e(widstat),"%6.2f")'; exclusion is an assumption"
+  5.     }
+  6. }
+
+. 
+. * ---- P5: is the temple correlation documentation? -------------------------
+> ----------------------------
+. * P1-P3: temple counts do not track the 1931 Hindu+Sikh share, and the 1931 s
+> hare predicts nothing today. If temples
+. * are counted where heritage gets documented, and documentation follows liter
+> acy, causation runs backwards. Hold
+. * documentation effort fixed: DOAM's monuments of every kind (it lists Muslim
+>  tombs, mosques, forts alike) and
+. * OSM's mapped places of worship (mosques, the mapping-effort placebo).
+. gen double ldoam_all = ln(1 + n_doam)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. foreach y of local Y {
+  2.     fit2 P5_temples_doc `y' z_lx_main_hindu "z_non_muslim_share_1931 ldoam
+> _all lmosq `C' `H'" ///
+>         "temples net of 1931 share, DOAM monuments, OSM mosques, history"
+  3.     fit2 P5_temples_doc_arch `y' z_lx_archive_hindu_t "z_non_muslim_share_
+> 1931 ldoam_all lmosq `C' `H'" ///
+>         "archive temples only, same controls"
+  4. }
+
+. quietly regress ldoam_all literacy `C', vce(robust)
+
+. post_row P P5_doam_literacy ldoam_all literacy doam_all "DOAM monuments (all 
+> kinds) on literacy; size, urban" ///
+>     _b[literacy] _se[literacy] `=e(df_r)' `=e(N)' `=e(r2)' HC1 none "is docum
+> entation denser where literacy is higher?"
+
+. 
+. postclose `h'
+
+. use results/P_partition.dta, clear
+
+. list test outcome source setype b se p n note, sep(0) abbreviate(14)
+
+     +-----------------------------------------------------------------------+
+  1. |                test |                  outcome |               source |
+     |       P1_validation |            lx_main_hindu |      hindu_sikh_1931 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.11161792   |  .23753471   |  .64476616   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                       SD units; 17 clusters           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  2. |                test |                  outcome |               source |
+     |       P1_validation |       lx_archive_hindu_t |      hindu_sikh_1931 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.06730281   |  .16439924   |  .68768431   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                       SD units; 17 clusters           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  3. |                test |                  outcome |               source |
+     |       P1_validation |          lx_doam_hindu_t |      hindu_sikh_1931 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.14016071   |  .24633936   |  .57727412   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                       SD units; 17 clusters           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  4. |                test |                  outcome |               source |
+     |       P1_validation |           lx_osm_hindu_t |      hindu_sikh_1931 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   -.3602806   |     .11468   |  .00630513   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                       SD units; 17 clusters           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  5. |                test |                  outcome |               source |
+     |             P1_corr |            lx_main_hindu |      hindu_sikh_1931 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |          corr   |  -.03973068   |          .   |          .   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                                       |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  6. |                test |                  outcome |               source |
+     |           P2_exodus |                 literacy | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.00425508   |  .17163599   |  .98038033   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  7. |                test |                  outcome |               source |
+     |           P2_exodus |                 literacy | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.00425508   |  .22049565   |  .98484215   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.9866           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  8. |                test |                  outcome |               source |
+     |      P2_exodus_hist |                 literacy | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   -.0027981   |  .16443926   |  .98654451   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  9. |                test |                  outcome |               source |
+     |      P2_exodus_hist |                 literacy | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   -.0027981   |  .19859564   |  .98893281   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.9892           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 10. |                test |                  outcome |               source |
+     |          P3_temples |                 literacy |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .42159394   |  .09226839   |  .00009692   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 11. |                test |                  outcome |               source |
+     |          P3_temples |                 literacy |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .42159394   |  .08860836   |  .00021392   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0096           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 12. |                test |                  outcome |               source |
+     |            P3_share |                 literacy | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .03463417   |  .12010729   |  .77527312   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 13. |                test |                  outcome |               source |
+     |            P3_share |                 literacy | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .03463417   |    .151733   |  .82233777   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.8348           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 14. |                test |                  outcome |               source |
+     |           P4_inflow |                 literacy |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.32258253   |  .19703534   |  .11278443   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 15. |                test |                  outcome |               source |
+     |           P4_inflow |                 literacy |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.32258253   |  .24452051   |  .20565595   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.2407           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 16. |                test |                  outcome |               source |
+     |           P2_exodus |          literacy_female | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .07363653   |  .16864977   |  .66541027   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 17. |                test |                  outcome |               source |
+     |           P2_exodus |          literacy_female | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .07363653   |  .22533187   |   .7480617   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.7630           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 18. |                test |                  outcome |               source |
+     |      P2_exodus_hist |          literacy_female | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .07656267   |  .15087315   |  .61580341   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 19. |                test |                  outcome |               source |
+     |      P2_exodus_hist |          literacy_female | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .07656267   |   .1887739   |  .69042403   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.7115           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 20. |                test |                  outcome |               source |
+     |          P3_temples |          literacy_female |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .34434384   |  .09660908   |  .00138403   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 21. |                test |                  outcome |               source |
+     |          P3_temples |          literacy_female |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .34434384   |  .09410555   |  .00211751   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0418           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 22. |                test |                  outcome |               source |
+     |            P3_share |          literacy_female | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |    .1071361   |  .11947728   |  .37780139   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 23. |                test |                  outcome |               source |
+     |            P3_share |          literacy_female | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |    .1071361   |  .15362025   |  .49555709   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.5290           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 24. |                test |                  outcome |               source |
+     |           P4_inflow |          literacy_female |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.24226828   |  .18392669   |  .19844973   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 25. |                test |                  outcome |               source |
+     |           P4_inflow |          literacy_female |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.24226828   |  .23288435   |  .31366888   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.3407           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 26. |                test |                  outcome |               source |
+     |           P2_exodus |            literacy_male | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.10710531   |  .17508912   |  .54518435   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 27. |                test |                  outcome |               source |
+     |           P2_exodus |            literacy_male | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.10710531   |  .21217709   |  .62058621   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.6236           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 28. |                test |                  outcome |               source |
+     |      P2_exodus_hist |            literacy_male | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.10955161   |  .18265058   |  .55347088   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 29. |                test |                  outcome |               source |
+     |      P2_exodus_hist |            literacy_male | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.10955161   |  .21068339   |  .61019571   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.6277           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 30. |                test |                  outcome |               source |
+     |          P3_temples |            literacy_male |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .49878526   |  .09647034   |  .00001927   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 31. |                test |                  outcome |               source |
+     |          P3_temples |            literacy_male |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .49878526   |  .09271155   |  .00006133   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0044           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 32. |                test |                  outcome |               source |
+     |            P3_share |            literacy_male | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.06526571   |   .1274134   |  .61265086   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 33. |                test |                  outcome |               source |
+     |            P3_share |            literacy_male | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.06526571   |  .15472612   |  .67877338   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.7053           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 34. |                test |                  outcome |               source |
+     |           P4_inflow |            literacy_male |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.41528195   |  .21768738   |  .06673459   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 35. |                test |                  outcome |               source |
+     |           P4_inflow |            literacy_male |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.41528195   |  .25871634   |  .12801169   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.1728           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 36. |                test |                  outcome |               source |
+     |           P2_exodus |      mics_reading_skills | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .00060288   |   .1854879   |  .99742751   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 37. |                test |                  outcome |               source |
+     |           P2_exodus |      mics_reading_skills | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .00060288   |  .25201167   |  .99812082   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.9977           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 38. |                test |                  outcome |               source |
+     |      P2_exodus_hist |      mics_reading_skills | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .11860973   |  .20025389   |  .55840506   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 39. |                test |                  outcome |               source |
+     |      P2_exodus_hist |      mics_reading_skills | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .11860973   |  .23084025   |  .61440244   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.6541           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 40. |                test |                  outcome |               source |
+     |          P3_temples |      mics_reading_skills |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .65009271   |  .14172514   |   .0000924   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 41. |                test |                  outcome |               source |
+     |          P3_temples |      mics_reading_skills |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .65009271   |  .13915992   |  .00025532   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0045           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 42. |                test |                  outcome |               source |
+     |            P3_share |      mics_reading_skills | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .17632984   |  .12780896   |  .17901855   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 43. |                test |                  outcome |               source |
+     |            P3_share |      mics_reading_skills | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .17632984   |  .16238154   |  .29361421   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.3989           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 44. |                test |                  outcome |               source |
+     |           P4_inflow |      mics_reading_skills |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.30883973   |  .23590916   |  .20112698   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 45. |                test |                  outcome |               source |
+     |           P4_inflow |      mics_reading_skills |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.30883973   |  .23899504   |  .21462563   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.1907           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 46. |                test |                  outcome |               source |
+     |           P2_exodus | girls_15_19_ever_married | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.29177513   |  .17089399   |  .09775631   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 47. |                test |                  outcome |               source |
+     |           P2_exodus | girls_15_19_ever_married | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.29177513   |  .21577727   |  .19511457   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.2234           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 48. |                test |                  outcome |               source |
+     |      P2_exodus_hist | girls_15_19_ever_married | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.22508328   |  .15747614   |  .16397618   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 49. |                test |                  outcome |               source |
+     |      P2_exodus_hist | girls_15_19_ever_married | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.22508328   |  .18967438   |  .25267472   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.3213           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 50. |                test |                  outcome |               source |
+     |          P3_temples | girls_15_19_ever_married |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.40229177   |  .09679095   |  .00029234   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 51. |                test |                  outcome |               source |
+     |          P3_temples | girls_15_19_ever_married |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.40229177   |  .10929108   |  .00202223   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0252           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 52. |                test |                  outcome |               source |
+     |            P3_share | girls_15_19_ever_married | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.26080176   |  .13013192   |  .05518181   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 53. |                test |                  outcome |               source |
+     |            P3_share | girls_15_19_ever_married | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.26080176   |  .15425199   |  .11026818   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.1843           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 54. |                test |                  outcome |               source |
+     |           P4_inflow | girls_15_19_ever_married |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .18304414   |  .15100188   |  .23556653   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 55. |                test |                  outcome |               source |
+     |           P4_inflow | girls_15_19_ever_married |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .18304414   |  .18568198   |  .33890798   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.3295           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 56. |                test |                  outcome |               source |
+     |           P2_exodus |    never_attended_school | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .00062527   |    .173785   |  .99715232   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 57. |                test |                  outcome |               source |
+     |           P2_exodus |    never_attended_school | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .00062527   |  .22104006   |  .99777795   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.9981           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 58. |                test |                  outcome |               source |
+     |      P2_exodus_hist |    never_attended_school | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.00631587   |  .16597564   |  .96991546   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 59. |                test |                  outcome |               source |
+     |      P2_exodus_hist |    never_attended_school | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.00631587   |  .19862835   |  .97502689   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.9774           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 60. |                test |                  outcome |               source |
+     |          P3_temples |    never_attended_school |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.42416394   |  .09026211   |  .00006835   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 61. |                test |                  outcome |               source |
+     |          P3_temples |    never_attended_school |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.42416394   |  .08753296   |  .00017886   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0096           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 62. |                test |                  outcome |               source |
+     |            P3_share |    never_attended_school | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.04397633   |  .11833759   |  .71307807   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 63. |                test |                  outcome |               source |
+     |            P3_share |    never_attended_school | non_muslim_share_193 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.04397633   |  .14817717   |  .77045095   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.7884           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 64. |                test |                  outcome |               source |
+     |           P4_inflow |    never_attended_school |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .29880713   |  .19923478   |  .14486511   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 65. |                test |                  outcome |               source |
+     |           P4_inflow |    never_attended_school |   muhajir_share_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .29880713   |  .24343963   |  .23741158   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.2713           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 66. |                test |                  outcome |               source |
+     |            P4_first |     z_muhajir_share_1951 |      non_muslim_1931 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |    .6417478   |   .1954991   |  .00468788   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                                       |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 67. |                test |                  outcome |               source |
+     |               P4_iv |                 literacy |         muhajir_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.00436013   |  .26783188   |  .98721281   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                      KP F=10.78; exclusion is an assumption           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 68. |                test |                  outcome |               source |
+     |               P4_iv |          literacy_female |         muhajir_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .11930336   |  .27564058   |  .67092165   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                      KP F=10.78; exclusion is an assumption           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 69. |                test |                  outcome |               source |
+     |               P4_iv |            literacy_male |         muhajir_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   -.1707082   |  .26164051   |   .5233729   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                      KP F=10.78; exclusion is an assumption           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 70. |                test |                  outcome |               source |
+     |               P4_iv |      mics_reading_skills |         muhajir_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .18482296   |  .35036337   |  .60507265   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                      KP F=10.78; exclusion is an assumption           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 71. |                test |                  outcome |               source |
+     |               P4_iv | girls_15_19_ever_married |         muhajir_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.35073478   |  .33103387   |  .30509956   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                      KP F=10.78; exclusion is an assumption           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 72. |                test |                  outcome |               source |
+     |               P4_iv |    never_attended_school |         muhajir_1951 |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.00984167   |  .27012838   |  .97138755   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                      KP F=10.78; exclusion is an assumption           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 73. |                test |                  outcome |               source |
+     |      P5_temples_doc |                 literacy |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |     .549092   |  .13896884   |  .00056156   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 74. |                test |                  outcome |               source |
+     |      P5_temples_doc |                 literacy |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |     .549092   |  .14578382   |    .001688   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0020           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 75. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |                 literacy |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .09388834   |  .15050601   |  .53839812   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 76. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |                 literacy |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .09388834   |  .14205436   |  .51805995   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.5247           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 77. |                test |                  outcome |               source |
+     |      P5_temples_doc |          literacy_female |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .46352059   |  .14354681   |  .00346026   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 78. |                test |                  outcome |               source |
+     |      P5_temples_doc |          literacy_female |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .46352059   |  .15819308   |  .00980832   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0084           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 79. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |          literacy_female |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .06322116   |  .14799091   |  .67289329   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 80. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |          literacy_female |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .06322116   |  .14176635   |  .66160675   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.6605           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 81. |                test |                  outcome |               source |
+     |      P5_temples_doc |            literacy_male |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .62472556   |  .13854597   |    .000133   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 82. |                test |                  outcome |               source |
+     |      P5_temples_doc |            literacy_male |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .62472556   |  .13483384   |  .00027618   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0011           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 83. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |            literacy_male |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .12518869   |  .15873921   |  .43773538   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 84. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |            literacy_male |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .12518869   |  .14921106   |  .41382714   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.4267           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 85. |                test |                  outcome |               source |
+     |      P5_temples_doc |      mics_reading_skills |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .81049665   |   .1670478   |  .00005469   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 86. |                test |                  outcome |               source |
+     |      P5_temples_doc |      mics_reading_skills |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .81049665   |  .16776417   |  .00018425   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0007           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 87. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |      mics_reading_skills |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   .31362975   |  .18808704   |   .1079009   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 88. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |      mics_reading_skills |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   .31362975   |   .2142306   |    .162569   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.1715           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 89. |                test |                  outcome |               source |
+     |      P5_temples_doc | girls_15_19_ever_married |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.64128343   |  .16357931   |  .00060778   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 90. |                test |                  outcome |               source |
+     |      P5_temples_doc | girls_15_19_ever_married |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.64128343   |  .19576497   |  .00475579   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0029           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 91. |                test |                  outcome |               source |
+     | P5_temples_doc_arch | girls_15_19_ever_married |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.06860649   |  .17580413   |  .69966148   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 92. |                test |                  outcome |               source |
+     | P5_temples_doc_arch | girls_15_19_ever_married |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.06860649   |  .17391654   |  .69843555   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.6891           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 93. |                test |                  outcome |               source |
+     |      P5_temples_doc |    never_attended_school |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.56180689   |  .13175124   |   .0002508   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 94. |                test |                  outcome |               source |
+     |      P5_temples_doc |    never_attended_school |        lx_main_hindu |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |  -.56180689   |  .13963965   |  .00098278   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.0011           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 95. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |    never_attended_school |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |   -.1219453   |  .14533189   |  .40937562   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                                                    SD units           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 96. |                test |                  outcome |               source |
+     | P5_temples_doc_arch |    never_attended_school |   lx_archive_hindu_t |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |  cluster_1931   |   -.1219453   |  .13639039   |  .38452585   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |                        17 clusters; wild bootstrap p=0.3805           |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 97. |                test |                  outcome |               source |
+     |    P5_doam_literacy |                ldoam_all |             doam_all |
+     |------------------------------------------------+----------------------|
+     |        setype   |           b   |         se   |          p   |   n   |
+     |           HC1   |  -.00503242   |  .02096345   |  .81186653   |  36   |
+     |-----------------------------------------------------------------------|
+     |                                                        note           |
+     |           is documentation denser where literacy is higher?           |
+     +-----------------------------------------------------------------------+
+
+. export delimited using results/P_partition.csv, replace
+file results/P_partition.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/P_partition.log
+  log type:  text
+ closed on:  31 Oct 2026, 23:45:35
+-------------------------------------------------------------------------------

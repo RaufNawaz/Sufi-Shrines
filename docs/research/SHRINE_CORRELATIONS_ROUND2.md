@@ -61,11 +61,30 @@ top two.
   at the shrine by less than about 11%. Daily night lights (NASA Black Marble VNP46A2, behind an Earthdata login)
   would be the next test.
 
+## 3b. The partition design for D
+
+`research/partition/` and `stata/P_partition.do`.
+
+- **Data.** Census of India 1931, Table XVI (religion), for every district of today's Pakistan; Census of Pakistan
+  1951, Table 19-A (Muhajirs), for Punjab. Both were transcribed from the scans with page references (209 checks)
+  and mapped to modern districts through tahsil headquarters.
+- **Design.** After Bharadwaj, Khwaja and Mian (2008): the 1931 non-Muslim share measures the 1947 exodus, the 1951
+  Muhajir share the inflow. 36 Punjab districts, clustered by 1931 district (17 clusters), with a wild bootstrap.
+- **Findings.**
+  - Temple counts are unrelated to the 1931 Hindu and Sikh share (r = −0.04).
+  - The 1931 share predicts none of today's outcomes.
+  - The 1931 share does predict the 1951 refugee share (F 10.8), but the refugee share predicts nothing.
+  - The temple correlation survives the 1931 share, settlement history and documentation volume (reading +0.81 SD,
+    literacy +0.55, wild-bootstrap p < 0.01). It rests on DOAM's temple listings; the archive's own temples lose it.
+- **Verdict.** **D is not a partition legacy.** It is a robust correlation between where DOAM lists Hindu temples
+  and schooling today. Its likely meaning, the geography of surviving pre-1947 built heritage, is open.
+
 ## 4. What round 2 changes in the overall picture
 
 - **A** was the most visible correlation. It is now explained: shrines mark places that were already settled,
   built-up and lit before any outcome we measure.
-- **D**, the partition legacy (Punjab districts with more Hindu temples read better), is not old towns. It is the
-  strongest candidate for a causal design: the 1947 exodus, with 1931 census religious shares.
+- **D** (Punjab districts with more Hindu temples read better) is not old towns, and the partition design shows it
+  is not the 1947 exodus either. Temples do not track who left, and who left does not predict schooling. A robust
+  correlation whose meaning is open.
 - **B1**, landlessness, holds in direction and mostly in size. Its causal direction is still unknown.
 - **The festival economy (U)** is the one design here that is causal by construction. At monthly resolution it finds nothing, with a bound of about 11%; daily data would be needed to see a festival.

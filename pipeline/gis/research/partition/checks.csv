@@ -1,0 +1,210 @@
+check,result,detail
+source P31 sha256,pass,pipeline/gis/sources/census_1931/dli_56042/pt2.pdf: 6288a97903b37137a6ad591ab9a67aedd9da8cadf9fffe67a03d0421daf1e437
+source P31b sha256,pass,pipeline/gis/sources/census_1931/ignca_31124/31124.pdf: 9c7a5b4f339213b994a7d8974b7399ccbf4d599b7bfd6806410313073f975973
+source N31 sha256,pass,pipeline/gis/sources/census_1931/dli_56040/2015.56040.Census-Of-India-1931-Vol15-north-west-Frontier-Province-Pt1--Report-Pt2--Tables.pdf: 4fc557b3cea4019ae68df0990cd7ff6e27fe6f22c4519b896f63175da0123bfc
+source B31 sha256,pass,pipeline/gis/sources/census_1931/dli_56021/2015.56021.Census-Of-India-1931-Vol4-baluchistan-Pt1-Report-And-Pt2-Imperial-And-Provincial-Tables.pdf: 7ba6c0fc7cc2817ac437c2d6e0cd7e3cfc3a81b99fce4e90eefe6fded67cac22
+source S31 sha256,pass,pipeline/gis/sources/census_1931/dli_56029/2015.56029.Census-Of-India-1931-Vol8-Pt2-bombay-Presidency--Statical-Tables.pdf: 6b08d99d222e005b765ea3ad569ad7fdad05d91c29a7087f900f738cbb423483
+source IGI08 sha256,pass,pipeline/gis/sources/census_1931/igi_1908/2015.105552.Imperial-Gazetteer-Of-India-Provincial-Series-Punjab-Volii_djvu.txt: c30bf1ce0cf89a103c70620385ba6df66532fcb60459656c501bf288a8c671aa
+source P51 sha256,pass,pipeline/gis/sources/census_1951/pak1951_vol5_punjab.pdf: aa0a1815872cd6d9f7fc3418f4af5bb0017e30151202421ed125331e5ceebd37
+1931 sum Punjab/Lahore,pass,religions 1378570 vs total 1378570
+1931 males+females Punjab/Lahore,pass,
+1931 sum Punjab/Gurdaspur,pass,religions 970898 vs total 970898
+1931 males+females Punjab/Gurdaspur,pass,
+1931 sum Punjab/Sialkot,pass,religions 979617 vs total 979617
+1931 males+females Punjab/Sialkot,pass,
+1931 sum Punjab/Gujranwala,pass,religions 736138 vs total 736138
+1931 males+females Punjab/Gujranwala,pass,
+1931 sum Punjab/Sheikhupura,pass,religions 696732 vs total 696732
+1931 males+females Punjab/Sheikhupura,pass,
+1931 sum Punjab/Gujrat,pass,religions 922427 vs total 922427
+1931 males+females Punjab/Gujrat,pass,
+1931 sum Punjab/Shahpur,pass,religions 821490 vs total 821490
+1931 males+females Punjab/Shahpur,pass,
+1931 sum Punjab/Jhelum,pass,religions 541076 vs total 541076
+1931 males+females Punjab/Jhelum,pass,
+1931 sum Punjab/Rawalpindi,pass,religions 634357 vs total 634357
+1931 males+females Punjab/Rawalpindi,pass,
+1931 sum Punjab/Attock,pass,religions 583960 vs total 583960
+1931 males+females Punjab/Attock,pass,
+1931 sum Punjab/Mianwali,pass,religions 411539 vs total 411539
+1931 males+females Punjab/Mianwali,pass,
+1931 sum Punjab/Montgomery,pass,religions 999772 vs total 999772
+1931 males+females Punjab/Montgomery,pass,
+1931 sum Punjab/Lyallpur,pass,religions 1151351 vs total 1151351
+1931 males+females Punjab/Lyallpur,pass,
+1931 sum Punjab/Jhang,pass,religions 664833 vs total 664833
+1931 males+females Punjab/Jhang,pass,
+1931 sum Punjab/Multan,pass,religions 1174900 vs total 1174900
+1931 males+females Punjab/Multan,pass,
+1931 sum Punjab/Muzaffargarh,pass,religions 591375 vs total 591375
+1931 males+females Punjab/Muzaffargarh,pass,
+1931 sum Punjab/Dera Ghazi Khan,pass,religions 491044 vs total 491044
+1931 males+females Punjab/Dera Ghazi Khan,pass,
+1931 sum Punjab/Biloch trans-frontier tract,pass,religions 29642 vs total 29642
+1931 males+females Punjab/Biloch trans-frontier tract,pass,
+1931 sum Punjab/Bahawalpur,pass,religions 984612 vs total 984612
+1931 males+females Punjab/Bahawalpur,pass,
+1931 sum Punjab/Rawalpindi Division,pass,religions 3914849 vs total 3914849
+1931 males+females Punjab/Rawalpindi Division,pass,
+1931 sum Punjab/Multan Division,pass,religions 5102917 vs total 5102917
+1931 males+females Punjab/Multan Division,pass,"printed discrepancy, recorded: sikh: 230469+183058!=413522 (both scans (DLI 2015.56042 and IGNCA 31124) print 183,058 Sikh females for Multan Division; its persons (413,522) and males (230,469) equal the sums of its districts, and 413,522 - 230,469 = 183,053, which is also the sum of the district female figures. The printed figure is 5 too high.)"
+1931 sum NWFP/Hazara,pass,religions 670117 vs total 670117
+1931 males+females NWFP/Hazara,pass,
+1931 sum NWFP/Peshawar,pass,religions 974321 vs total 974321
+1931 males+females NWFP/Peshawar,pass,
+1931 sum NWFP/Kohat,pass,religions 236273 vs total 236273
+1931 males+females NWFP/Kohat,pass,
+1931 sum NWFP/Bannu,pass,religions 270301 vs total 270301
+1931 males+females NWFP/Bannu,pass,
+1931 sum NWFP/Dera Ismail Khan,pass,religions 274064 vs total 274064
+1931 males+females NWFP/Dera Ismail Khan,pass,
+"1931 sum NWFP/Malakand (Dir, Swat and Chitral)",pass,religions 3390 vs total 3390
+"1931 males+females NWFP/Malakand (Dir, Swat and Chitral)",pass,
+1931 sum NWFP/Khyber,pass,religions 16516 vs total 16516
+1931 males+females NWFP/Khyber,pass,
+1931 sum NWFP/Kurram,pass,religions 4832 vs total 4832
+1931 males+females NWFP/Kurram,pass,
+1931 sum NWFP/North Waziristan,pass,religions 13282 vs total 13282
+1931 males+females NWFP/North Waziristan,pass,
+1931 sum NWFP/South Waziristan,pass,religions 6713 vs total 6713
+1931 males+females NWFP/South Waziristan,pass,
+1931 sum NWFP/Tribal area under the Political control of the Deputy Commissioner of Dera Ismail Khan,pass,religions 1718 vs total 1718
+1931 males+females NWFP/Tribal area under the Political control of the Deputy Commissioner of Dera Ismail Khan,pass,
+1931 sum NWFP/Districts,pass,religions 2425076 vs total 2425076
+1931 males+females NWFP/Districts,pass,
+1931 sum NWFP/Agencies and Tribal Areas (population of posts only),pass,religions 46451 vs total 46451
+1931 males+females NWFP/Agencies and Tribal Areas (population of posts only),pass,
+1931 sum NWFP/N. W. F. Province (Districts and Trans-Frontier posts),pass,religions 2471527 vs total 2471527
+1931 males+females NWFP/N. W. F. Province (Districts and Trans-Frontier posts),pass,
+1931 sum Baluchistan/Quetta-Pishin,pass,religions 147541 vs total 147541
+1931 males+females Baluchistan/Quetta-Pishin,pass,
+1931 sum Baluchistan/Loralai,pass,religions 86087 vs total 86087
+1931 males+females Baluchistan/Loralai,pass,
+1931 sum Baluchistan/Zhob,pass,religions 57963 vs total 57963
+1931 males+females Baluchistan/Zhob,pass,
+1931 sum Baluchistan/Bolan,pass,religions 4688 vs total 4688
+1931 males+females Baluchistan/Bolan,pass,
+1931 sum Baluchistan/Chagai,pass,religions 24224 vs total 24224
+1931 males+females Baluchistan/Chagai,pass,
+1931 sum Baluchistan/Sibi,pass,religions 143005 vs total 143005
+1931 males+females Baluchistan/Sibi,pass,
+1931 sum Baluchistan/Administered area,pass,religions 87781 vs total 87781
+1931 males+females Baluchistan/Administered area,pass,
+1931 sum Baluchistan/Mari-Bugti Country,pass,religions 55224 vs total 55224
+1931 males+females Baluchistan/Mari-Bugti Country,pass,
+1931 sum Baluchistan/Kalat,pass,religions 342101 vs total 342101
+1931 males+females Baluchistan/Kalat,pass,
+1931 sum Baluchistan/Sarawan,pass,religions 28464 vs total 28464
+1931 males+females Baluchistan/Sarawan,pass,
+1931 sum Baluchistan/Jhalawan,pass,religions 88978 vs total 88978
+1931 males+females Baluchistan/Jhalawan,pass,
+1931 sum Baluchistan/Kachhi,pass,religions 105886 vs total 105886
+1931 males+females Baluchistan/Kachhi,pass,
+1931 sum Baluchistan/Dombki-Kaheri Country,pass,religions 26953 vs total 26953
+1931 males+females Baluchistan/Dombki-Kaheri Country,pass,
+1931 sum Baluchistan/Makran,pass,religions 68462 vs total 68462
+1931 males+females Baluchistan/Makran,pass,
+1931 sum Baluchistan/Kharan,pass,religions 23358 vs total 23358
+1931 males+females Baluchistan/Kharan,pass,
+1931 sum Baluchistan/Las-Bela,pass,religions 63008 vs total 63008
+1931 males+females Baluchistan/Las-Bela,pass,
+1931 sum Baluchistan/Districts,pass,religions 463508 vs total 463508
+1931 males+females Baluchistan/Districts,pass,
+1931 sum Baluchistan/States,pass,religions 405109 vs total 405109
+1931 males+females Baluchistan/States,pass,
+1931 sum Baluchistan/Baluchistan,pass,religions 868617 vs total 868617
+1931 males+females Baluchistan/Baluchistan,pass,
+1931 sum Sind/Hyderabad,pass,religions 662924 vs total 662924
+1931 males+females Sind/Hyderabad,pass,
+1931 sum Sind/Karachi,pass,religions 650240 vs total 650240
+1931 males+females Sind/Karachi,pass,
+1931 sum Sind/Larkana,pass,religions 693735 vs total 693735
+1931 males+females Sind/Larkana,pass,
+1931 sum Sind/Nawabshah,pass,religions 496612 vs total 496612
+1931 males+females Sind/Nawabshah,pass,
+1931 sum Sind/Sukkur,pass,religions 623779 vs total 623779
+1931 males+females Sind/Sukkur,pass,
+1931 sum Sind/Thar and Parkar,pass,religions 468040 vs total 468040
+1931 males+females Sind/Thar and Parkar,pass,
+1931 sum Sind/Upper Sind Frontier,pass,religions 291740 vs total 291740
+1931 males+females Sind/Upper Sind Frontier,pass,
+1931 sum Sind/Khairpur,pass,religions 227183 vs total 227183
+1931 males+females Sind/Khairpur,pass,
+1931 sum Sind/Sind,pass,religions 3887070 vs total 3887070
+1931 males+females Sind/Sind,pass,
+1931 aggregate Punjab/Rawalpindi Division = sum of 6 parts,pass,
+1931 aggregate Punjab/Multan Division = sum of 7 parts,pass,"sikh_f (printed discrepancy, recorded)"
+1931 aggregate NWFP/Districts = sum of 5 parts,pass,
+1931 aggregate NWFP/Agencies and Tribal Areas (population of posts only) = sum of 6 parts,pass,
+1931 aggregate NWFP/N. W. F. Province (Districts and Trans-Frontier posts) = sum of 2 parts,pass,
+1931 aggregate Baluchistan/Sibi = sum of 2 parts,pass,
+1931 aggregate Baluchistan/Kalat = sum of 6 parts,pass,
+1931 aggregate Baluchistan/Districts = sum of 6 parts,pass,
+1931 aggregate Baluchistan/States = sum of 2 parts,pass,
+1931 aggregate Baluchistan/Baluchistan = sum of 2 parts,pass,
+1931 aggregate Sind/Sind = sum of 7 parts,pass,
+every listed tahsil has a pin row,pass,
+every pin is a listed tahsil,pass,
+pins noted 'in India' fall outside the Pakistan boundary,pass,
+no unexpected pin outside Pakistan,pass,
+extra mapping Rawalpindi -> PK401: representative point in the 1908 tahsil box,pass,"33.6214,73.2102"
+every modern Punjab and Islamabad district has a 1931 unit,pass,
+no 1931 unit used twice without a flag,pass,
+"no duplicate (unit, district) pair",pass,
+every transcribed Punjab unit except the Biloch tract is mapped,pass,Biloch trans-frontier tract
+1951 Muhajir zones sum Gujranwala,pass,299145 vs 299145
+1951 Muslim <= total Gujranwala,pass,
+1951 Muhajir zones sum Lahore,pass,745078 vs 745078
+1951 Muslim <= total Lahore,pass,
+1951 Muhajir zones sum Sheikhupura,pass,309890 vs 309890
+1951 Muslim <= total Sheikhupura,pass,
+1951 Muhajir zones sum Sialkot,pass,369467 vs 369467
+1951 Muslim <= total Sialkot,pass,
+1951 Muhajir zones sum Dera Ghazi Khan,pass,35740 vs 35740
+1951 Muslim <= total Dera Ghazi Khan,pass,
+1951 Muhajir zones sum Jhang,pass,138649 vs 138649
+1951 Muslim <= total Jhang,pass,
+1951 Muhajir zones sum Lyallpur,pass,986236 vs 986236
+1951 Muslim <= total Lyallpur,pass,
+1951 Muhajir zones sum Montgomery,pass,713050 vs 713050
+1951 Muslim <= total Montgomery,pass,
+1951 Muhajir zones sum Multan,pass,646151 vs 646151
+1951 Muslim <= total Multan,pass,
+1951 Muhajir zones sum Muzaffargarh,pass,78559 vs 78559
+1951 Muslim <= total Muzaffargarh,pass,
+1951 Muhajir zones sum Campbellpur,pass,38121 vs 38121
+1951 Muslim <= total Campbellpur,pass,
+1951 Muhajir zones sum Gujrat,pass,135676 vs 135676
+1951 Muslim <= total Gujrat,pass,
+1951 Muhajir zones sum Jhelum,pass,52376 vs 52376
+1951 Muslim <= total Jhelum,pass,
+1951 Muhajir zones sum Mianwali,pass,46672 vs 46672
+1951 Muslim <= total Mianwali,pass,
+1951 Muhajir zones sum Rawalpindi,pass,106262 vs 106262
+1951 Muslim <= total Rawalpindi,pass,
+1951 Muhajir zones sum Shahpur,pass,207256 vs 207256
+1951 Muslim <= total Shahpur,pass,
+1951 Muhajir zones sum Bahawalpur,pass,298140 vs 298140
+1951 Muslim <= total Bahawalpur,pass,
+1951 Muhajir zones sum Rahimyarkhan,pass,74726 vs 74726
+1951 Muslim <= total Rahimyarkhan,pass,
+1951 Muhajir zones sum Bahawalpur State,pass,372866 vs 372866
+1951 Muslim <= total Bahawalpur State,pass,
+1951 Muhajir zones sum Lahore Division,pass,1723580 vs 1723580
+1951 Muslim <= total Lahore Division,pass,
+1951 Muhajir zones sum Multan Division,pass,2598385 vs 2598385
+1951 Muslim <= total Multan Division,pass,
+1951 Muhajir zones sum Rawalpindi Division,pass,586363 vs 586363
+1951 Muslim <= total Rawalpindi Division,pass,
+1951 Muhajir zones sum Punjab,pass,4908328 vs 4908328
+1951 Muslim <= total Punjab,pass,
+1951 Muhajir zones sum Punjab and Bahawalpur State,pass,5281194 vs 5281194
+1951 Muslim <= total Punjab and Bahawalpur State,pass,
+1951 aggregate Lahore Division = sum of parts,pass,
+1951 aggregate Multan Division = sum of parts,pass,
+1951 aggregate Rawalpindi Division = sum of parts,pass,
+1951 aggregate Bahawalpur State = sum of parts,pass,
+1951 aggregate Punjab = sum of parts,pass,
+1951 aggregate Punjab and Bahawalpur State = sum of parts,pass,
+every modern Punjab and Islamabad district has a primary 1931 predecessor,pass,
+every modern Punjab district has a 1951 Muhajir share,pass,

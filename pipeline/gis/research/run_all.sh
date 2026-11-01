@@ -28,12 +28,13 @@ cd "$HERE"
 "$PY" build_hex_history.py > /dev/null   # settlement history (GHSL observed epochs, DMSP 1992), uncapped VIIRS growth
 "$PY" urs/export_archive_events.py && (cd "$HERE/../../.." && npx vite-node pipeline/gis/research/urs/export_urs_windows.ts)
 "$PY" urs/build_auqaf_urs.py > /dev/null && (cd "$HERE/../../.." && npx vite-node pipeline/gis/research/urs/export_auqaf_urs_windows.ts)
+"$PY" partition/build_partition.py > /dev/null   # Census 1931 / 1951, transcribed, 209 checks
 "$PY" urs/build_urs_panel.py         # shrine x month VIIRS panel, core vs ring; archive and Auqaf urs dates
 "$PY" elections/verify_crosswalk.py > /dev/null   # crosswalk vs aiwan 2023 outlines and Gallup's districts
 "$PY" elections/form47/check_form47.py > /dev/null  # Form-47 PDFs: hashes, CSSR PDF = xlsx, tags
 
 cd "$HERE/stata"
-for f in A_local_premium B_D_district C_elections F_form47 V_packages S_strict R2_settlement U_urs; do
+for f in A_local_premium B_D_district C_elections F_form47 V_packages S_strict R2_settlement U_urs P_partition; do
     "$STATA" /e do "$f.do"
     # Stata in batch mode exits 0 even on error: read the log
     if grep -qE '^r\([0-9]+\);' "results/$f.log"; then

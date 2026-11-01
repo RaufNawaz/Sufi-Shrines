@@ -382,6 +382,52 @@ if (res.design == "U").any():
         files=["pipeline/gis/research/stata/U_urs.do", "pipeline/gis/research/urs/build_urs_panel.py",
                "pipeline/gis/research/urs/export_urs_windows.ts"]))
 
+# ---- the partition design for D (P_partition.do; research/partition/) ---------------------------------
+if (res.design == "P").any():
+    byid = {f["id"]: f for f in findings}
+    LABEL.update({"lx_main_hindu": "Temples (main set)", "lx_archive_hindu_t": "Temples (archive)",
+                  "lx_doam_hindu_t": "Temples (DOAM)", "lx_osm_hindu_t": "Temples (OSM)", "z_muhajir_share_1951": "Muhajir share 1951"})
+    D = byid["D"]
+    D["title"] = "Hindu temples and schooling in Punjab: not a partition legacy"
+    D["verdict"] = "robust correlation, not partition"
+    D["verdict_class"] = "partial"
+    D["question"] = ("Punjab districts with more Hindu temples read better and marry girls later. Is that the 1947 "
+                     "exodus of Hindus and Sikhs (Census of India 1931), or the refugees who replaced them (Census of "
+                     "Pakistan 1951)?")
+    D["summary"] = ("Punjab districts with more Hindu temples (archive + DOAM) have better children's reading, higher "
+                    "literacy, fewer girls married by 15-19 and fewer children never schooled, holding Muslim shrines, "
+                    "size, urban share and settlement history (built-up 1975, light 1992) fixed. The partition design "
+                    "says this is not the 1947 shock. Temple counts are unrelated to the 1931 Hindu and Sikh share of "
+                    "the same districts (transcribed from Census of India 1931, Table XVI; r = -0.04). The 1931 share "
+                    "itself, the size of the exodus, predicts none of today's outcomes; it does predict the 1951 refugee "
+                    "share (first stage F 10.8, as Bharadwaj, Khwaja and Mian found), and the refugee share predicts "
+                    "nothing either. The temple correlation survives the 1931 share, settlement history and the volume "
+                    "of documentation (DOAM's monuments of all kinds, OSM's mosques). It rests on DOAM's temple "
+                    "listings: the archive's own temples lose it. Its most likely meaning is the geography of surviving "
+                    "pre-1947 built heritage, which is concentrated in the north of the province.")
+    D["reading"] = "Robust, but not the partition: what DOAM's temple listings stand for is open."
+    D["tables"] = {
+        "Do temples measure who left? (temples on the 1931 Hindu+Sikh share)":
+            [x for x in [pick(LABEL.get(t, t), test="P1_validation", outcome=t) for t in
+                         ["lx_main_hindu", "lx_archive_hindu_t", "lx_doam_hindu_t", "lx_osm_hindu_t"]] if x],
+        "The exodus: 1931 non-Muslim share (clustered by 1931 district, wild bootstrap)":
+            rows("P2_exodus_hist", ["literacy", "mics_reading_skills", "girls_15_19_ever_married", "never_attended_school"],
+                 ["non_muslim_share_193"], setype="cluster_1931"),  # Stata str20 truncates the name
+        "Temples net of the 1931 share and settlement history":
+            rows("P3_temples", ["literacy", "mics_reading_skills", "girls_15_19_ever_married", "never_attended_school"],
+                 ["lx_main_hindu"], setype="cluster_1931"),
+        "Temples net of documentation (DOAM monuments, OSM mosques) too":
+            rows("P5_temples_doc", ["literacy", "mics_reading_skills", "girls_15_19_ever_married"], ["lx_main_hindu"],
+                 setype="cluster_1931")
+            + rows("P5_temples_doc_arch", ["literacy", "mics_reading_skills"], ["lx_archive_hindu_t"], setype="cluster_1931"),
+        "The inflow: 1951 Muhajir share, and 2SLS with the 1931 share as instrument":
+            [x for x in [pick("first stage", test="P4_first")] if x]
+            + rows("P4_inflow", ["literacy", "mics_reading_skills"], ["muhajir_share_1951"], setype="cluster_1931")
+            + rows("P4_iv", ["literacy", "mics_reading_skills", "girls_15_19_ever_married"], ["muhajir_1951"]),
+        **{k: v for k, v in D["tables"].items()}}
+    D["files"] = ["pipeline/gis/research/stata/P_partition.do", "pipeline/gis/research/partition/README.md",
+                  "pipeline/gis/research/stata/B_D_district.do"]
+
 # ---- every judgment layer removed (S_strict.do; build_strict_inputs.py) -------------------------------
 STRICT_T = "With every judgment layer removed (as built vs strict)"
 if (res.design == "S").any():

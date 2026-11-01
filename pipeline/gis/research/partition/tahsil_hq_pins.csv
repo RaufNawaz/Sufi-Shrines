@@ -1,0 +1,178 @@
+province,district_as_printed,tahsil_as_printed,pin_type,pin_ref,lat,lon,basis,note
+Punjab,Lahore,Lahore,geonames,1172451,,,town of the tahsil's name,
+Punjab,Lahore,Chunian,geonames,1180942,,,town of the tahsil's name,
+Punjab,Lahore,Kasur,geonames,1174625,,,town of the tahsil's name,
+Punjab,Gurdaspur,Gurdaspur,geonames,1270647,,,town of the tahsil's name,in India
+Punjab,Gurdaspur,Batala,geonames,1276720,,,town of the tahsil's name,in India
+Punjab,Gurdaspur,Pathankot,geonames,1260137,,,town of the tahsil's name,in India
+Punjab,Gurdaspur,Shakargarh,geonames,1165388,,,town of the tahsil's name,
+Punjab,Sialkot,Sialkot,geonames,1164909,,,town of the tahsil's name,
+Punjab,Sialkot,Pasrur,geonames,1168307,,,town of the tahsil's name,
+Punjab,Sialkot,Narowal,geonames,1169278,,,town of the tahsil's name,
+Punjab,Sialkot,Daska,geonames,1180436,,,town of the tahsil's name,GeoNames: Daska Kalan
+Punjab,Gujranwala,Gujranwala,geonames,1177662,,,town of the tahsil's name,
+Punjab,Gujranwala,Wazirabad,geonames,1162456,,,town of the tahsil's name,
+Punjab,Gujranwala,Hafizabad,geonames,1177384,,,town of the tahsil's name,
+Punjab,Sheikhupura,Sheikhupura,geonames,1165221,,,town of the tahsil's name,
+Punjab,Sheikhupura,Nankana Sahib,geonames,1169372,,,town of the tahsil's name,
+Punjab,Sheikhupura,Shahdara,nominatim,node 2405226776,31.6152721,74.2908644,town of the tahsil's name,cities1000 has only a Delhi Shahdara; OSM node in Lahore District
+Punjab,Gujrat,Gujrat,geonames,1177654,,,town of the tahsil's name,
+Punjab,Gujrat,Kharian,geonames,1174042,,,town of the tahsil's name,
+Punjab,Gujrat,Phalia,geonames,1168166,,,town of the tahsil's name,
+Punjab,Shahpur,Shahpur,geonames,1165518,,,town of the tahsil's name,
+Punjab,Shahpur,Khushab,geonames,1173687,,,town of the tahsil's name,
+Punjab,Shahpur,Bhalwal,geonames,1182787,,,town of the tahsil's name,
+Punjab,Shahpur,Sargodha,geonames,1166000,,,town of the tahsil's name,
+Punjab,Jhelum,Jhelum,geonames,1175864,,,town of the tahsil's name,
+Punjab,Jhelum,Pind Dadan Khan,geonames,1168036,,,town of the tahsil's name,
+Punjab,Jhelum,Chakwal,geonames,1181636,,,town of the tahsil's name,
+Punjab,Rawalpindi,Rawalpindi,geonames,1166993,,,town of the tahsil's name,
+Punjab,Rawalpindi,Gujar Khan,geonames,1177682,,,town of the tahsil's name,
+Punjab,Rawalpindi,Murree,geonames,1169684,,,town of the tahsil's name,
+Punjab,Rawalpindi,Kahuta,geonames,1175436,,,town of the tahsil's name,
+Punjab,Attock,Attock,geonames,1184249,,,town of the tahsil's name,GeoNames: Attock City (Campbellpur)
+Punjab,Attock,Pindigheb,geonames,1168015,,,town of the tahsil's name,
+Punjab,Attock,Talagang,geonames,1164069,,,town of the tahsil's name,
+Punjab,Attock,Fatehjang,geonames,1179331,,,town of the tahsil's name,
+Punjab,Mianwali,Mianwali,geonames,1170425,,,town of the tahsil's name,
+Punjab,Mianwali,Bhakkar,geonames,1182815,,,town of the tahsil's name,
+Punjab,Mianwali,Isa Khel,nominatim,node 872345994,32.6750144,71.2761153,IGI 1908 p. 200: Isa Khel the head-quarters,coordinate as used in exposure/colonial_mapping_evidence.py
+Punjab,Montgomery,Montgomery,geonames,1166548,,,town of the tahsil's name,GeoNames: Sahiwal (Montgomery)
+Punjab,Montgomery,Okara,geonames,1168718,,,town of the tahsil's name,
+Punjab,Montgomery,Dipalpur,geonames,1179760,,,town of the tahsil's name,
+Punjab,Montgomery,Pakpattan,geonames,1168555,,,town of the tahsil's name,
+Punjab,Lyallpur,Lyallpur,geonames,1179400,,,town of the tahsil's name,GeoNames: Faisalabad (Lyallpur)
+Punjab,Lyallpur,Samundri,nominatim,node 2499668067,31.0651430,72.9588416,IGI 1908 pp. 220-21: Samundri the head-quarters,not in cities1000
+Punjab,Lyallpur,Toba Tek Singh,geonames,1163272,,,town of the tahsil's name,
+Punjab,Lyallpur,Jaranwala,geonames,1176106,,,town of the tahsil's name,
+Punjab,Jhang,Jhang,geonames,1330335,,,town of the tahsil's name,GeoNames: Jhang City
+Punjab,Jhang,Chiniot,geonames,1181096,,,town of the tahsil's name,
+Punjab,Jhang,Shorkot,nominatim,node 2500907322,30.8349067,72.0764093,town of the tahsil's name,cities1000 'Shorkot' 1164987 is a different place in D. I. Khan; coordinate as used in exposure/colonial_mapping_evidence.py
+Punjab,Multan,Multan,geonames,1169825,,,town of the tahsil's name,
+Punjab,Multan,Shujabad,geonames,1164970,,,town of the tahsil's name,
+Punjab,Multan,Lodhran,geonames,1171965,,,town of the tahsil's name,
+Punjab,Multan,Mailsi,geonames,1171502,,,town of the tahsil's name,
+Punjab,Multan,Khanewal,geonames,1174220,,,town of the tahsil's name,
+Punjab,Multan,Kabirwala,geonames,1175560,,,town of the tahsil's name,
+Punjab,Muzaffargarh,Muzaffargarh,geonames,1169605,,,town of the tahsil's name,
+Punjab,Muzaffargarh,Alipur,geonames,1184655,,,town of the tahsil's name,
+Punjab,Muzaffargarh,Kot Adu,geonames,1173378,,,town of the tahsil's name,
+Punjab,Muzaffargarh,Leiah,geonames,1172035,,,town of the tahsil's name,GeoNames: Layyah
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,geonames,1180289,,,town of the tahsil's name,
+Punjab,Dera Ghazi Khan,Sanghar,geonames,1163724,,,"IGI 1908 pp. 256-57 (district) and p. 267 (tahsil): Sangarh tahsil, head-quarters at Taunsa",the headquarters is the 1908 one; the 1931 volume does not name it
+Punjab,Dera Ghazi Khan,Rajanpur,geonames,1167380,,,town of the tahsil's name,
+Punjab,Dera Ghazi Khan,Jampur,geonames,1176241,,,town of the tahsil's name,
+Punjab,Bahawalpur,Minchinabad,geonames,1170398,,,town of the tahsil's name,
+Punjab,Bahawalpur,Bahawalnagar,geonames,1183883,,,town of the tahsil's name,
+Punjab,Bahawalpur,Khairpur,geonames,1174355,,,"IGI 1908 pp. 349-50: Khairpur tahsil, head-quarters Khairpur (Khairpur Tamewali)",GeoNames: Khairpur Tamewah; see exposure/colonial_mapping_README.md correction 1
+Punjab,Bahawalpur,Bahawalpur,geonames,1183880,,,town of the tahsil's name,
+Punjab,Bahawalpur,Ahmadpur Sharqi,geonames,1184845,,,IGI 1908 p. 348: Ahmadpur East the head-quarters,GeoNames: Ahmadpur East
+Punjab,Bahawalpur,Allahabad,igi,IGI 1908 p. 351,28.95,70.8833,"IGI 1908 p. 351, Allahabad Town: 28 deg 57' N, 70 deg 53' E",neither cities1000 nor Nominatim has it
+Punjab,Bahawalpur,Khanpur,geonames,1174167,,,town of the tahsil's name,
+Punjab,Bahawalpur,Rahim Yar Khan,geonames,1167460,,,town of the tahsil's name,
+Punjab,Bahawalpur,Ahmadpur Lamma,igi,IGI 1908 pp. 349-53,28.3,70.0167,"IGI 1908: Ahmadpur West Town (Ahmadpur Lamma), head-quarters of the tahsil, 28 deg 18' N, 70 deg 1' E",page lost in the OCR; between the running heads 349 and 353
+NWFP,Hazara,Mansehra,geonames,1170951,,,town of the tahsil's name,
+NWFP,Hazara,Abbottabad,geonames,1185056,,,town of the tahsil's name,
+NWFP,Hazara,Haripur,geonames,1177107,,,town of the tahsil's name,
+NWFP,Hazara,Amb,unlocated,,,,,the volume gives no headquarters for Amb
+NWFP,Hazara,Phulra,geonames,1168087,,,town of the tahsil's name,
+NWFP,Peshawar,Peshawar,geonames,1168197,,,town of the tahsil's name,
+NWFP,Peshawar,Charsadda,geonames,1181439,,,town of the tahsil's name,
+NWFP,Peshawar,Mardan,geonames,1170880,,,town of the tahsil's name,
+NWFP,Peshawar,Swabi,geonames,1164216,,,town of the tahsil's name,
+NWFP,Peshawar,Nowshera,geonames,1168864,,,town of the tahsil's name,
+NWFP,Kohat,Kohat,geonames,1173491,,,town of the tahsil's name,
+NWFP,Kohat,Teri,nominatim,way 1481965594,33.2997741,71.1012886,town of the tahsil's name,not in cities1000
+NWFP,Kohat,Hangu,geonames,1177203,,,town of the tahsil's name,
+NWFP,Bannu,Bannu,geonames,1183460,,,town of the tahsil's name,
+NWFP,Bannu,Marwat,unlocated,,,,,Marwat is not a town and the volume gives no headquarters
+NWFP,Dera Ismail Khan,Dera Ismail Khan,geonames,1180281,,,town of the tahsil's name,
+NWFP,Dera Ismail Khan,Tank,geonames,1163905,,,town of the tahsil's name,
+NWFP,Dera Ismail Khan,Kulachi,geonames,1172779,,,town of the tahsil's name,
+Baluchistan,Quetta-Pishin,Pishin Tahsil,geonames,1167821,,,town of the tahsil's name,
+Baluchistan,Quetta-Pishin,Chaman Tahsil,geonames,1181611,,,town of the tahsil's name,
+Baluchistan,Quetta-Pishin,Quetta Tahsil,geonames,1167528,,,town of the tahsil's name,
+Baluchistan,Loralai,Duki Tahsil,geonames,1179515,,,town of the tahsil's name,
+Baluchistan,Loralai,Bori Tahsil,unlocated,,,,,no town of that name in cities1000 or Nominatim; the volume gives no headquarters
+Baluchistan,Loralai,Sanjawi Sub-Tahsil,nominatim,node 11307894235,30.2704730,68.3190473,town of the tahsil's name,not in cities1000
+Baluchistan,Loralai,Barkhan Tahsil,geonames,1183307,,,town of the tahsil's name,
+Baluchistan,Loralai,Musakhel Tahsil,geonames,1169663,,,town of the tahsil's name,GeoNames: Musa Khel Bazar
+Baluchistan,Zhob,Fort Sandeman Tahsil,geonames,1162105,,,town of the tahsil's name,GeoNames: Zhob (alternate name Fort Sandeman)
+Baluchistan,Zhob,Hindubagh Tahsil,unlocated,,,,,no place named Hindubagh in cities1000; any rename was not checked against a source
+Baluchistan,Zhob,Killa Saifullah Tahsil,geonames,1167550,,,town of the tahsil's name,GeoNames: Qila Saifullah
+Baluchistan,Chagai,Nushki Tahsil,geonames,1168749,,,town of the tahsil's name,
+Baluchistan,Chagai,Dalbandin including Western Sanjrani,geonames,1180729,,,town of the tahsil's name,
+Baluchistan,Chagai,Shorarud Sub-Tahsil,unlocated,,,,,not found
+Baluchistan,Sibi,Sibi Tahsil,geonames,1164896,,,town of the tahsil's name,
+Baluchistan,Sibi,Shahrig Tahsil,unlocated,,,,,not found
+Baluchistan,Sibi,Nasirabad Tahsil,unlocated,,,,,the only cities1000 Nasirabad in Pakistan is in Sindh; the volume gives no headquarters
+Baluchistan,Sibi,Kohlu Sub-Tahsil,geonames,1173464,,,town of the tahsil's name,
+Baluchistan,Sibi,Mari Country,unlocated,,,,,a tribal country; no headquarters
+Baluchistan,Sibi,Bugti Country,unlocated,,,,,a tribal country; no headquarters
+Baluchistan,Kalat,Sarawan,unlocated,,,,,a division of Kalat State; no headquarters given
+Baluchistan,Kalat,Jhalawan,unlocated,,,,,a division of Kalat State; no headquarters given
+Baluchistan,Kalat,Kachhi,unlocated,,,,,a division of Kalat State; no headquarters given
+Baluchistan,Kalat,Dombki-Kaheri Country,unlocated,,,,,a tribal country; no headquarters
+Baluchistan,Kalat,Makran,unlocated,,,,,a division of Kalat State; no headquarters given
+Baluchistan,Kalat,Kharan,geonames,1174062,,,town of the tahsil's name,Kharan was a Kalat feudatory; the town is its capital in the unit's name
+Sind,Hyderabad,Badin,geonames,1184055,,,town of the taluka's name,
+Sind,Hyderabad,Dero Mohbat,unlocated,,,,,not found
+Sind,Hyderabad,Guni,unlocated,,,,,not found
+Sind,Hyderabad,Hala,geonames,1177278,,,town of the taluka's name,
+Sind,Hyderabad,Hyderabad,geonames,1176734,,,town of the taluka's name,
+Sind,Hyderabad,Tando Allahyar,geonames,1163965,,,town of the taluka's name,
+Sind,Hyderabad,Tando Bago,geonames,1163964,,,town of the taluka's name,
+Sind,Karachi,Ghorabari,nominatim,node 891089998,24.3942297,67.8274023,town of the taluka's name,
+Sind,Karachi,Keti Bandar Petha,geonames,1174451,,,town of the taluka's name,
+Sind,Karachi,Jati,geonames,1176048,,,town of the taluka's name,
+Sind,Karachi,Karachi,geonames,1174872,,,town of the taluka's name,
+Sind,Karachi,Kotri,geonames,1172904,,,town of the taluka's name,
+Sind,Karachi,Manjhand Petha,geonames,1170989,,,town of the taluka's name,
+Sind,Karachi,Kohistan Petha,unlocated,,,,,Kohistan is a hill region; no headquarters given
+Sind,Karachi,Mirpur Batoro,geonames,1170299,,,town of the taluka's name,GeoNames: Mirpur Bhtoro
+Sind,Karachi,Mirpur Sakro,geonames,1170290,,,town of the taluka's name,
+Sind,Karachi,Shah Bandar,nominatim,way 406827083,24.1658954,67.9000091,town of the taluka's name,
+Sind,Karachi,Sujawal,nominatim,node 767436902,24.6033770,68.0789001,town of the taluka's name,
+Sind,Karachi,Tatta,geonames,1163582,,,town of the taluka's name,GeoNames: Thatta
+Sind,Larkana,Dadu,geonames,1180809,,,town of the taluka's name,
+Sind,Larkana,Johi,geonames,1175678,,,town of the taluka's name,
+Sind,Larkana,Kakar,nominatim,node 8455827072,26.9651358,67.6891736,village of the taluka's name,the village is not confirmed as the 1931 headquarters
+Sind,Larkana,Kambar,geonames,1167622,,,town of the taluka's name,
+Sind,Larkana,Labdarya,unlocated,,,,,not found
+Sind,Larkana,Larkana,geonames,1172128,,,town of the taluka's name,
+Sind,Larkana,Mehar,geonames,1170584,,,town of the taluka's name,
+Sind,Larkana,Mirakhan,geonames,1170312,,,town of the taluka's name (spelling variant),GeoNames: Miro Khan
+Sind,Larkana,Rato-Dero,geonames,1167031,,,town of the taluka's name,GeoNames: Ratodero
+Sind,Larkana,Sehwan,geonames,1165789,,,town of the taluka's name,
+Sind,Larkana,Warah,geonames,1162589,,,town of the taluka's name,
+Sind,Nawabshah,Kandiaro,geonames,1175010,,,town of the taluka's name,
+Sind,Nawabshah,Moro,geonames,1170013,,,town of the taluka's name,
+Sind,Nawabshah,Naushahro Feroz,geonames,1169143,,,town of the taluka's name,GeoNames: Naushahro Firoz
+Sind,Nawabshah,Nawabshah,geonames,1169116,,,town of the taluka's name,
+Sind,Nawabshah,Sakrand,geonames,1166381,,,town of the taluka's name,
+Sind,Nawabshah,Shahadadpur,geonames,1165635,,,town of the taluka's name (spelling variant),GeoNames: Shahdadpur
+Sind,Nawabshah,Sinjhoro,geonames,1164776,,,town of the taluka's name,
+Sind,Sukkur,Ghariyasin,geonames,1178843,,,town of the taluka's name (spelling variant),GeoNames: Garhiyasin
+Sind,Sukkur,Ghotki,geonames,1178456,,,town of the taluka's name,
+Sind,Sukkur,Mirpur Mathelo,geonames,1170294,,,town of the taluka's name,
+Sind,Sukkur,Pano Akil,geonames,1168412,,,town of the taluka's name,GeoNames: Pano Aqil
+Sind,Sukkur,Rohri,geonames,1166827,,,town of the taluka's name,
+Sind,Sukkur,Shikarpur,geonames,1165108,,,town of the taluka's name,
+Sind,Sukkur,Sukkur,geonames,1164408,,,town of the taluka's name,
+Sind,Sukkur,Ubauro,geonames,1163021,,,town of the taluka's name,
+Sind,Thar and Parkar,Chachro,nominatim,node 2723538546,25.1161433,70.2517568,town of the taluka's name,
+Sind,Thar and Parkar,Digri,geonames,1179837,,,town of the taluka's name,
+Sind,Thar and Parkar,Diplo,geonames,1179758,,,town of the taluka's name,
+Sind,Thar and Parkar,Jamesabad,nominatim,node 7881528885,25.2839977,69.2495281,town of the taluka's name,
+Sind,Thar and Parkar,Khipro,nominatim,node 2487039858,25.8273375,69.3757258,town of the taluka's name,
+Sind,Thar and Parkar,Mirpurkhas,geonames,1170295,,,town of the taluka's name,
+Sind,Thar and Parkar,Mithi,geonames,1170219,,,town of the taluka's name,
+Sind,Thar and Parkar,Nagar Parkar,nominatim,way 265868906,24.3579216,70.7551000,town of the taluka's name,
+Sind,Thar and Parkar,Samaro,geonames,1166275,,,town of the taluka's name,
+Sind,Thar and Parkar,Sanghar,geonames,1166164,,,town of the taluka's name,
+Sind,Thar and Parkar,Umarkot,geonames,1162959,,,town of the taluka's name,
+Sind,Upper Sind Frontier,Jacobabad,geonames,1176515,,,town of the taluka's name,
+Sind,Upper Sind Frontier,Kandhkot,geonames,1175021,,,town of the taluka's name,
+Sind,Upper Sind Frontier,Kashmor,geonames,1174653,,,town of the taluka's name,
+Sind,Upper Sind Frontier,Shahadadkot,geonames,1165638,,,town of the taluka's name (spelling variant),GeoNames: Shahdad Kot
+Sind,Upper Sind Frontier,Thul,geonames,1163414,,,town of the taluka's name,
