@@ -1,0 +1,54 @@
+check,result,detail
+research/satellite/sources.tsv present,pass,
+judgment layer files present: Auqaf register matches and zone/district placements,pass,
+judgment layer files present: Colonial-to-modern district mapping for the gazetteer,pass,
+judgment layer files present: Election constituency-to-district crosswalk and lineage links,pass,
+judgment layer files present: Existence check (LLM web search) and its spot-check overrides,pass,
+judgment layer files present: Verified-DB kind and tradition labels,pass,
+judgment layer files present: aiwan Form-47 extraction (and CSSR nearest-vote role matching),pass,
+judgment layer files present: Cross-source place deduplication (which records are one place),pass,
+judgment layer files present: Colonial gazetteer matches to places,pass,
+judgment layer files present: Malik-Mirza political shrines: hand transcription and matches,pass,
+judgment layer files present: Party-label classification and sect groups,pass,
+judgment layer files present: Spiritual-title tokens in candidate names,pass,
+judgment layer files present: PTI backing 2024 (Gallup IND (PTI) matched by name within seat),pass,
+"judgment layer files present: Survey/report district crosswalks (ALIAS, SPLIT) and census tehsil crosswalk",pass,
+judgment layer files present: Archive pin review (placeholder pins moved in the sheet),pass,
+every file of a research input is recorded,pass,
+every recorded hash of a research input matches the bytes,pass,
+satellite inputs: recorded hashes match (in progress; cannot fail the run),pass,
+"lost raw OSM/GeoNames pulls: the committed snapshot equals today's re-pull up to additions (reconstruction, not a hash)",pass,"external_sites_drift_ids_2026-11-01.csv: 2 change(s), all additions"
+every research input file is on disk,pass,
+"every research input has a source record (the lost OSM/GeoNames pull excepted, verified by re-pull)",pass,0 without: 
+record outcomes_by_category/shocks-and-security/build_newer_waves.py (constant): every entry has a url,pass,0 of 2 without
+record outcomes_by_category/shocks-and-security/build_newer_waves.py (constant): every entry has a citation or licence,warn,2 of 2 without
+record outcomes_by_category/wealth-and-poverty/build_mpi_2019_20.py (docstring): every entry has a url,pass,0 of 1 without
+record outcomes_by_category/wealth-and-poverty/build_mpi_2019_20.py (docstring): every entry has a citation or licence,pass,0 of 1 without
+record outcomes_by_category/wealth-and-poverty/build_newer_waves_2024.py (constant): every entry has a url,warn,1 of 1 without
+record outcomes_by_category/wealth-and-poverty/build_newer_waves_2024.py (constant): every entry has a citation or licence,warn,1 of 1 without
+record research/elections/sources.tsv: every entry has a url,pass,0 of 47 without
+record research/elections/sources.tsv: every entry has a citation or licence,warn,47 of 47 without
+record research/geography/sources.tsv: every entry has a url,pass,0 of 12 without
+record research/geography/sources.tsv: every entry has a citation or licence,pass,0 of 12 without
+record research/satellite/sources.tsv: every entry has a url,pass,0 of 373 without
+record research/satellite/sources.tsv: every entry has a citation or licence,pass,0 of 373 without
+record shrine_sources/registers/README_academic.md (hash prefix): every entry has a url,warn,1 of 4 without
+record shrine_sources/registers/README_academic.md (hash prefix): every entry has a citation or licence,warn,1 of 4 without
+record sources/fetched.tsv: every entry has a url,pass,0 of 20 without
+record sources/fetched.tsv: every entry has a citation or licence,pass,0 of 20 without
+record sources/shrine_dbs/fetch_manifest.csv: every entry has a url,warn,7 of 7 without
+record sources/shrine_dbs/fetch_manifest.csv: every entry has a citation or licence,warn,7 of 7 without
+record sources/shrine_dbs/heritage/fetch_manifest.csv: every entry has a url,pass,0 of 7031 without
+record sources/shrine_dbs/heritage/fetch_manifest.csv: every entry has a citation or licence,warn,7031 of 7031 without
+record welfare/fetched_extended.tsv: every entry has a url,pass,0 of 86 without
+record welfare/fetched_extended.tsv: every entry has a citation or licence,warn,2 of 86 without
+record welfare/sources.tsv: every entry has a url,pass,0 of 11 without
+record welfare/sources.tsv: every entry has a citation or licence,pass,0 of 11 without
+record welfare/sources_extended.tsv: every entry has a url,pass,0 of 61 without
+record welfare/sources_extended.tsv: every entry has a citation or licence,pass,0 of 61 without
+registry prefix sources/heigit/: url and licence,pass,
+registry prefix sources/dhs_ms/: url and licence,pass,
+registry prefix sources/census_pakpc2023/PakPC2023/: url and licence,pass,
+registry prefix sources/grip4/: url and licence,pass,
+every recorded file is on disk,warn,2 missing (see file_issues.csv); none is a research input
+raw files under sources/ that no record or input names (informational),pass,774 files in 24 directories

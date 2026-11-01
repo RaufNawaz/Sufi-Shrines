@@ -1,0 +1,24 @@
+source,tradition,kind,committed,today,change
+geonames,hindu,(all kinds),66,66,0
+geonames,hindu,temple,66,66,0
+geonames,muslim,(all kinds),900,901,1
+geonames,muslim,shrine,900,901,1
+geonames,unknown,(all kinds),890,890,0
+geonames,unknown,religious site,1,1,0
+geonames,unknown,tomb,889,889,0
+osm,buddhist,(all kinds),6,6,0
+osm,buddhist,place_of_worship,6,6,0
+osm,hindu,(all kinds),98,98,0
+osm,hindu,place_of_worship,98,98,0
+osm,jain,(all kinds),2,2,0
+osm,jain,place_of_worship,2,2,0
+osm,muslim,(all kinds),269,270,1
+osm,muslim,place_of_worship,266,267,1
+osm,muslim,tomb,3,3,0
+osm,sikh,(all kinds),41,41,0
+osm,sikh,place_of_worship,39,39,0
+osm,sikh,tomb,2,2,0
+osm,untagged,(all kinds),357,357,0
+osm,untagged,memorial,5,5,0
+osm,untagged,monument,92,92,0
+osm,untagged,tomb,260,260,0
