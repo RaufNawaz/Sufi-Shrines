@@ -1,0 +1,36 @@
+variable,files,units,definition
+h3_id,hex,,"H3 resolution-6 cell id (foundation grid_h3_r6; = research/geography, stata/data/hex.csv)"
+tehsil_code,tehsil,,OCHA COD-AB P-code of the tehsil (admin_tehsil)
+district_code,district,,OCHA COD-AB P-code of the district (admin_district)
+year,ntl_annual;ntl_monthly,year,Calendar year of the composite
+product,ntl_annual,,"calDMSP = inter-calibrated DMSP-OLS (1992-2013); simVIIRS = VIIRS converted to the DMSP scale (2013 overlap file, 2014-2024)"
+vintage,ntl_annual,,"Which issue of the file: v10 = figshare 9828827 v10 (2025 re-issue for 2014+ simVIIRS); v2020 = DN_NTL_2013_simVIIRS.tif, uploaded 2020 and not re-issued; v8 = the 2014 simVIIRS as issued before the 2025 re-issue (kept only to measure the change)"
+main_series,ntl_annual,0/1,"1 for the one row per unit-year forming the continuous series: calDMSP 1992-2013, simVIIRS v10 2014-2024. Filter on this for a panel"
+n_pix,ntl_annual,count,30-arc-second pixels (about 0.8 km2 at 30N) whose centre lies in the unit and inside Pakistan
+ntl_sum,ntl_annual,DN,Sum of lights: DN summed over the unit's pixels
+ntl_sum_gt7,ntl_annual,DN,"Sum of DN over pixels with DN > 7, the publisher's suggested noise floor"
+ntl_mean,ntl_annual,DN 0-63,Area mean DN over the unit's pixels; blank when n_pix = 0
+share_area_lit_gt0,ntl_annual,% of pixels,Pixels with DN > 0
+share_area_lit_gt7,ntl_annual,% of pixels,Pixels with DN > 7
+ntl_popw,ntl_annual,DN 0-63,"Population-weighted DN: Kontur 2023 res-8 cells (pixel under the cell centre), the welfare layers' method; = ntl_YYYY_popw in the atlas. Blank where Kontur has no population"
+share_pop_lit_gt0,ntl_annual,% of people,Share of Kontur 2023 population in a cell with DN > 0; = share_pop_lit_at_night in the atlas
+share_pop_lit_gt7,ntl_annual,% of people,Share of Kontur 2023 population in a cell with DN > 7
+epoch,ghsl,year,"GHSL epoch, 1975-2030 every 5 years"
+epoch_basis,ghsl,,"From the GHSL Data Package 2023: observed collections support 1975, 1990, 2000, 2014 and 2018; other epochs are interpolated, and 2025 and 2030 are extrapolated"
+area_km2_100m,ghsl,km2,"100 m Mollweide pixels whose centre lies in the unit and inside Pakistan, times 0.01 km2 (equal-area grid)"
+built_km2,ghsl,km2,"GHS-BUILT-S R2023A total built-up surface (roofed area, all uses) summed over the unit's 100 m pixels"
+built_share,ghsl,% of area,built_km2 / area_km2_100m
+share_area_any_built,ghsl,% of area,100 m pixels with any built-up surface (> 0 m2)
+n_pix_1km,ghsl,count,1 km GHS-POP pixels whose centre lies in the unit and inside Pakistan (hexagons get about 36)
+pop_ghs,ghsl,people,GHS-POP R2023A residential population summed over those 1 km pixels
+pop_density_ghs,ghsl,people/km2,pop_ghs / area_km2_100m
+built_m2_per_person,ghsl,m2/person,1e6 * built_km2 / pop_ghs; blank when pop_ghs = 0
+ym,ntl_monthly,YYYYMM,Month of the composite
+month,ntl_monthly,1-12,Calendar month
+version,ntl_monthly,,"EOG composite stream and version as named in the bucket: vcm-slcorr_rp2 2012-01 to 2017-03, vcm-slcorr_ops 2017-04 to 2017-12, ecm-slcorr_ops 2018-01 on, ecmslcfg_ops 2024-10; processing breaks"
+rad_mean,ntl_monthly,nW/cm2/sr,"Mean avg_rade9 radiance over the unit's cloud-free pixels (n_cf > 0); blank when none. 2017-10 and 2017-11 have no n_cf in the bucket and are averaged over all pixels. Negative values are noise, kept as published"
+rad_sum,ntl_monthly,nW/cm2/sr,Sum of avg_rade9 over the unit's cloud-free pixels
+share_area_cf,ntl_monthly,% of pixels,15-arc-second pixels in the unit with at least one cloud-free observation that month
+cf_obs_mean,ntl_monthly,observations,Mean cloud-free observation count per pixel (n_cf); blank for 2017-10 and 2017-11
+rad_popw,ntl_monthly,nW/cm2/sr,Population-weighted radiance over Kontur 2023 cells whose pixel is cloud-free that month
+share_pop_cf,ntl_monthly,% of people,Share of Kontur 2023 population in a cloud-free pixel that month
