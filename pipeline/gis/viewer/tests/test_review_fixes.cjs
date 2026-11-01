@@ -444,7 +444,9 @@ const seed = (log) => ({
     );
     check(!(await p.$('#cjOut .match')), '#8 no green "sign matches" success state');
     check(
-      /Without Lahore[^.]*moves from 1\.33\d to 2\.65\d/.test(out) &&
+      // 2.65x until 1 Nov 2026; 2.661 since the census builder was corrected against PBS's own tables
+      // (Tando Muhammad Khan, Muzaffargarh and Batagram literacy; HANDOVER 9.465). The flag is what is tested.
+      /Without Lahore[^.]*moves from 1\.33\d to 2\.6[56]\d/.test(out) &&
         /Lahore has leverage 0\.73/.test(out),
       '#5 the Lahore dependence of literacy ~ n_site is flagged (estimate doubles, leverage 0.73)',
     );

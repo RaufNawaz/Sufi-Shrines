@@ -1,0 +1,865 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/V_packages.log
+  log type:  text
+ opened on:  31 Oct 2026, 22:14:25
+
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/V_packages.dta, replace
+
+. global RESULTS `h'
+
+. 
+. * ---------------------------------------------------------------------------
+>  district (B1, B3)
+. import delimited using data/district.csv, clear asdouble case(preserve) strin
+> gcols(1 2 3) encoding(utf-8)
+(422 vars, 160 obs)
+
+. encode province_code, gen(prov)
+
+. quietly tabulate prov, gen(pd_)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. local GEO ""
+
+. foreach g in elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm temp
+> _mean_c gaez_wheat_rainfed_high {
+  2.     capture confirm variable `g'
+  3.     if !_rc local GEO `GEO' `g'
+  4. }
+
+. foreach s in main_muslim osm_muslim_t geonames_muslim_t {
+  2.     gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. 
+. foreach y in pslm_hh_own_agri_land pslm_rural_hh_own_agri_land pslm_hh_own_ca
+> ttle {
+  2.     * ---- V1 Conley, same standardisation as zfit in B_D_district.do
+.     tempvar s zy zx
+  3.     quietly regress `y' lx_main_muslim lpop larea urban_share i.prov
+  4.     gen byte `s' = e(sample)
+  5.     quietly summarize `y' if `s'
+  6.     gen double `zy' = (`y' - r(mean)) / r(sd) if `s'
+  7.     quietly summarize lx_main_muslim if `s'
+  8.     gen double `zx' = (lx_main_muslim - r(mean)) / r(sd) if `s'
+  9.     conley_fe `zy' `zx' lpop larea urban_share if `s', fe(prov) xc(cx_m) y
+> c(cy_m) cutoff(100)
+ 10.     matrix b = r(b)
+ 11.     matrix V = r(V)
+ 12.     post_row V V1_conley_own `y' lx_main_muslim main_muslim "B1: province 
+> FE + lpop larea urban" ///
+>         `=b[1,1]' `=sqrt(V[1,1])' . `=r(N)' . conley_100km_own province "conl
+> ey_fe, projected metres"
+ 13.     acreg `zy' `zx' lpop larea urban_share if `s', spatial latitude(centro
+> id_lat) longitude(centroid_lon) ///
+>         dist(100) pfe1(prov) bartlett
+ 14.     post_row V V1_conley_acreg `y' lx_main_muslim main_muslim "B1: provinc
+> e FE + lpop larea urban" ///
+>         _b[`zx'] _se[`zx'] . `=e(N)' . conley_100km_acreg province "acreg, gr
+> eat-circle, Bartlett"
+ 15. 
+.     * ---- V2 Oster: own approximation vs psacalc's exact root
+.     oster_delta `y' lx_main_muslim, short(lpop larea) long(lpop larea urban_s
+> hare lmosq `GEO') absorb(prov)
+ 16.     local own = r(delta)
+ 17.     local rmax = r(rmax)
+ 18.     quietly regress `y' lx_main_muslim lpop larea urban_share lmosq `GEO' 
+> pd_2-pd_7
+ 19.     psacalc delta lx_main_muslim, mcontrol(lpop larea pd_2-pd_7) rmax(`rma
+> x')
+ 20.     local exact = r(delta)
+ 21.     post_row V V2_oster `y' lx_main_muslim main_muslim "B1: short lpop lar
+> ea; long + urban mosques geo" ///
+>         `exact' . . . `=e(r2)' psacalc province ///
+>         "psacalc delta=`=string(`exact',"%8.3f")'; own approx=`=string(`own',
+> "%8.3f")'; Rmax=`=string(`rmax',"%5.3f")'"
+ 22.     psacalc beta lx_main_muslim, mcontrol(lpop larea pd_2-pd_7) rmax(`rmax
+> ') delta(1)
+ 23.     post_row V V2_oster_beta `y' lx_main_muslim main_muslim "B1: beta* at 
+> delta=1" ///
+>         `=r(beta)' . . . . psacalc province "bias-adjusted beta at delta=1, r
+> aw units"
+ 24.     drop `s' `zy' `zx'
+ 25. 
+.     * ---- V3 B3 with ivreghdfe
+.     ivreghdfe `y' lpop larea urban_share (lx_osm_muslim_t = lx_geonames_musli
+> m_t), absorb(prov) robust
+ 26.     post_row V V3_eiv_ivreghdfe `y' lx_osm_muslim_t osm_by_geonames "2SLS,
+>  OSM by GeoNames, province FE" ///
+>         _b[lx_osm_muslim_t] _se[lx_osm_muslim_t] . `=e(N)' . robust province 
+> ///
+>         "KP F=`=string(e(widstat),"%8.2f")'; diagnostic only"
+ 27. }
+(31 missing values generated)
+(31 missing values generated)
+SPATIAL CORRECTION
+DistCutoff: 100
+LagCutoff:  0
+No HAC Correction
+Absorbed FE: prov 
+Included instruments: __000003 lpop larea urban_share
+                                                      Number of obs =      129
+Total (centered) SS     =  85.94112132                Centered R2   =   0.2861
+Total (uncentered) SS   =  85.94112132                Uncentered R2 =   0.2861
+Residual SS             =  61.35549975
+
+------------------------------------------------------------------------------
+    __000002 | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+    __000003 |   -.154428   .0592537    -2.61   0.009    -.2705632   -.0382927
+        lpop |  -.3770983   .1299946    -2.90   0.004     -.631883   -.1223137
+       larea |   .0841332   .0745855     1.13   0.259    -.0620517    .2303181
+ urban_share |    -.01062   .0041551    -2.56   0.011    -.0187637   -.0024762
+       _cons |  -1.18e-16   .0725748    -0.00   1.000    -.1422439    .1422439
+------------------------------------------------------------------------------
+nb: total SS, model and R2s are after partialling out.
+To get the corrected ones use the option correctr2
+
+                 ---- Bound Estimate ----
+-------------+----------------------------------------------------------------
+delta        |      10.09853
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.                      R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |       -2.65530                   0.501
+Controlled   |       -2.59138                   0.646
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.834
+Beta         |    0.000000
+Unr. Controls|   lpop larea pd_2-pd_7
+-------------+----------------------------------------------------------------
+
+                 ---- Treatment Effect Estimate ----
+             |     Estimate           Sq. difference      Bias changes
+             |                      from controlled beta    direction
+-------------+----------------------------------------------------------------
+Beta         |      -2.49853               .00862             
+Alt. sol. 1  |    -954.72006               906549             Yes
+Alt. sol. 2  |                                                
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.            R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |       -2.65530         0.501
+Controlled   |       -2.59138         0.646
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.834
+Delta        |   1.000
+Unr. Controls|   lpop larea pd_2-pd_7
+-------------+----------------------------------------------------------------
+(dropped 1 singleton observations)
+(MWFE estimator converged in 1 iterations)
+
+IV (2SLS) estimation
+--------------------
+
+Estimates efficient for homoskedasticity only
+Statistics robust to heteroskedasticity
+
+                                                      Number of obs =      128
+                                                      F(  4,   120) =    10.92
+                                                      Prob > F      =   0.0000
+Total (centered) SS     =  24258.68045                Centered R2   =   0.1267
+Total (uncentered) SS   =  24258.68045                Uncentered R2 =   0.1267
+Residual SS             =  21185.31607                Root MSE      =    13.29
+
+------------------------------------------------------------------------------
+             |               Robust
+pslm_hh_ow~d | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+lx_osm_mus~t |  -9.990818   10.44382    -0.96   0.341    -30.66886    10.68723
+        lpop |  -5.534489   2.756245    -2.01   0.047    -10.99166   -.0773149
+       larea |  -.2340763    1.72508    -0.14   0.892    -3.649614    3.181461
+ urban_share |   .0549973   .2678706     0.21   0.838     -.475368    .5853625
+------------------------------------------------------------------------------
+Underidentification test (Kleibergen-Paap rk LM statistic):              3.328
+                                                   Chi-sq(1) P-val =    0.0681
+------------------------------------------------------------------------------
+Weak identification test (Cragg-Donald Wald F statistic):                2.808
+                         (Kleibergen-Paap rk Wald F statistic):          3.305
+Stock-Yogo weak ID test critical values: 10% maximal IV size             16.38
+                                         15% maximal IV size              8.96
+                                         20% maximal IV size              6.66
+                                         25% maximal IV size              5.53
+Source: Stock-Yogo (2005).  Reproduced by permission.
+NB: Critical values are for Cragg-Donald F statistic and i.i.d. errors.
+------------------------------------------------------------------------------
+Hansen J statistic (overidentification test of all instruments):         0.000
+                                                 (equation exactly identified)
+------------------------------------------------------------------------------
+Instrumented:         lx_osm_muslim_t
+Included instruments: lpop larea urban_share
+Excluded instruments: lx_geonames_muslim_t
+Partialled-out:       _cons
+                      nb: total SS, model F and R2s are after partialling-out;
+                          any small-sample adjustments include partialled-out
+                          variables in regressor count K
+------------------------------------------------------------------------------
+
+Absorbed degrees of freedom:
+-----------------------------------------------------+
+ Absorbed FE | Categories  - Redundant  = Num. Coefs |
+-------------+---------------------------------------|
+        prov |         4           0           4     |
+-----------------------------------------------------+
+(36 missing values generated)
+(36 missing values generated)
+SPATIAL CORRECTION
+DistCutoff: 100
+LagCutoff:  0
+No HAC Correction
+Absorbed FE: prov 
+Included instruments: __000006 lpop larea urban_share
+                                                      Number of obs =      124
+Total (centered) SS     =  87.01566698                Centered R2   =   0.1709
+Total (uncentered) SS   =  87.01566698                Uncentered R2 =   0.1709
+Residual SS             =  72.14668426
+
+------------------------------------------------------------------------------
+    __000005 | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+    __000006 |  -.1122037    .068008    -1.65   0.099    -.2454969    .0210895
+        lpop |  -.3980791   .1283568    -3.10   0.002    -.6496539   -.1465044
+       larea |   .1243309   .0838867     1.48   0.138     -.040084    .2887459
+ urban_share |  -.0076328   .0054707    -1.40   0.163    -.0183551    .0030895
+       _cons |  -1.09e-16   .0804591    -0.00   1.000    -.1576969    .1576969
+------------------------------------------------------------------------------
+nb: total SS, model and R2s are after partialling out.
+To get the corrected ones use the option correctr2
+
+                 ---- Bound Estimate ----
+-------------+----------------------------------------------------------------
+delta        |       7.08265
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.                      R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |       -2.07241                   0.406
+Controlled   |       -1.89359                   0.572
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.735
+Beta         |    0.000000
+Unr. Controls|   lpop larea pd_2-pd_7
+-------------+----------------------------------------------------------------
+
+                 ---- Treatment Effect Estimate ----
+             |     Estimate           Sq. difference      Bias changes
+             |                      from controlled beta    direction
+-------------+----------------------------------------------------------------
+Beta         |      -1.70425                .0359             
+Alt. sol. 1  |    -454.78796               205113             Yes
+Alt. sol. 2  |                                                
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.            R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |       -2.07241         0.406
+Controlled   |       -1.89359         0.572
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.735
+Delta        |   1.000
+Unr. Controls|   lpop larea pd_2-pd_7
+-------------+----------------------------------------------------------------
+(dropped 1 singleton observations)
+(MWFE estimator converged in 1 iterations)
+
+IV (2SLS) estimation
+--------------------
+
+Estimates efficient for homoskedasticity only
+Statistics robust to heteroskedasticity
+
+                                                      Number of obs =      123
+                                                      F(  4,   115) =     6.41
+                                                      Prob > F      =   0.0001
+Total (centered) SS     =  25417.03794                Centered R2   =   0.0381
+Total (uncentered) SS   =  25417.03794                Uncentered R2 =   0.0381
+Residual SS             =  24449.33818                Root MSE      =    14.58
+
+------------------------------------------------------------------------------
+             |               Robust
+pslm_rural~d | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+lx_osm_mus~t |  -9.959416   16.61409    -0.60   0.550    -42.86874    22.94991
+        lpop |  -5.989354   3.348448    -1.79   0.076    -12.62199    .6432774
+       larea |  -.0907319   3.584572    -0.03   0.980    -7.191079    7.009616
+ urban_share |   .1259235   .4567397     0.28   0.783      -.77879    1.030637
+------------------------------------------------------------------------------
+Underidentification test (Kleibergen-Paap rk LM statistic):              1.801
+                                                   Chi-sq(1) P-val =    0.1796
+------------------------------------------------------------------------------
+Weak identification test (Cragg-Donald Wald F statistic):                1.392
+                         (Kleibergen-Paap rk Wald F statistic):          1.708
+Stock-Yogo weak ID test critical values: 10% maximal IV size             16.38
+                                         15% maximal IV size              8.96
+                                         20% maximal IV size              6.66
+                                         25% maximal IV size              5.53
+Source: Stock-Yogo (2005).  Reproduced by permission.
+NB: Critical values are for Cragg-Donald F statistic and i.i.d. errors.
+------------------------------------------------------------------------------
+Hansen J statistic (overidentification test of all instruments):         0.000
+                                                 (equation exactly identified)
+------------------------------------------------------------------------------
+Instrumented:         lx_osm_muslim_t
+Included instruments: lpop larea urban_share
+Excluded instruments: lx_geonames_muslim_t
+Partialled-out:       _cons
+                      nb: total SS, model F and R2s are after partialling-out;
+                          any small-sample adjustments include partialled-out
+                          variables in regressor count K
+------------------------------------------------------------------------------
+
+Absorbed degrees of freedom:
+-----------------------------------------------------+
+ Absorbed FE | Categories  - Redundant  = Num. Coefs |
+-------------+---------------------------------------|
+        prov |         4           0           4     |
+-----------------------------------------------------+
+(31 missing values generated)
+(31 missing values generated)
+SPATIAL CORRECTION
+DistCutoff: 100
+LagCutoff:  0
+No HAC Correction
+Absorbed FE: prov 
+Included instruments: __000009 lpop larea urban_share
+                                                      Number of obs =      129
+Total (centered) SS     =  83.38353144                Centered R2   =   0.3331
+Total (uncentered) SS   =  83.38353144                Uncentered R2 =   0.3331
+Residual SS             =  55.61190729
+
+------------------------------------------------------------------------------
+    __000008 | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+    __000009 |  -.0561552   .0644301    -0.87   0.383    -.1824359    .0701254
+        lpop |  -.2936002   .1342415    -2.19   0.029    -.5567088   -.0304917
+       larea |    .051424   .0731248     0.70   0.482    -.0918979     .194746
+ urban_share |   -.016862   .0044754    -3.77   0.000    -.0256337   -.0080903
+       _cons |  -8.18e-17   .0735196    -0.00   1.000    -.1440957    .1440957
+------------------------------------------------------------------------------
+nb: total SS, model and R2s are after partialling out.
+To get the corrected ones use the option correctr2
+
+                 ---- Bound Estimate ----
+-------------+----------------------------------------------------------------
+delta        |       4.21904
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.                      R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |       -1.47676                   0.516
+Controlled   |       -1.26433                   0.712
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.920
+Beta         |    0.000000
+Unr. Controls|   lpop larea pd_2-pd_7
+-------------+----------------------------------------------------------------
+
+                 ---- Treatment Effect Estimate ----
+             |     Estimate           Sq. difference      Bias changes
+             |                      from controlled beta    direction
+-------------+----------------------------------------------------------------
+Beta         |      -1.01586                .0617             
+Alt. sol. 1  |    -531.65927               281319             Yes
+Alt. sol. 2  |                                                
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.            R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |       -1.47676         0.516
+Controlled   |       -1.26433         0.712
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.920
+Delta        |   1.000
+Unr. Controls|   lpop larea pd_2-pd_7
+-------------+----------------------------------------------------------------
+(dropped 1 singleton observations)
+(MWFE estimator converged in 1 iterations)
+
+IV (2SLS) estimation
+--------------------
+
+Estimates efficient for homoskedasticity only
+Statistics robust to heteroskedasticity
+
+                                                      Number of obs =      128
+                                                      F(  4,   120) =     7.03
+                                                      Prob > F      =   0.0000
+Total (centered) SS     =  31825.05062                Centered R2   =  -0.4405
+Total (uncentered) SS   =  31825.05062                Uncentered R2 =  -0.4405
+Residual SS             =  45845.29745                Root MSE      =    19.55
+
+------------------------------------------------------------------------------
+             |               Robust
+pslm_hh_ow~e | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+lx_osm_mus~t |  -24.02478   14.43859    -1.66   0.099    -52.61218    4.562617
+        lpop |  -2.500877   3.836244    -0.65   0.516    -10.09637    5.094618
+       larea |   -1.40755   2.807399    -0.50   0.617    -6.966004    4.150905
+ urban_share |   .2559867   .3773484     0.68   0.499    -.4911368     1.00311
+------------------------------------------------------------------------------
+Underidentification test (Kleibergen-Paap rk LM statistic):              3.328
+                                                   Chi-sq(1) P-val =    0.0681
+------------------------------------------------------------------------------
+Weak identification test (Cragg-Donald Wald F statistic):                2.808
+                         (Kleibergen-Paap rk Wald F statistic):          3.305
+Stock-Yogo weak ID test critical values: 10% maximal IV size             16.38
+                                         15% maximal IV size              8.96
+                                         20% maximal IV size              6.66
+                                         25% maximal IV size              5.53
+Source: Stock-Yogo (2005).  Reproduced by permission.
+NB: Critical values are for Cragg-Donald F statistic and i.i.d. errors.
+------------------------------------------------------------------------------
+Hansen J statistic (overidentification test of all instruments):         0.000
+                                                 (equation exactly identified)
+------------------------------------------------------------------------------
+Instrumented:         lx_osm_muslim_t
+Included instruments: lpop larea urban_share
+Excluded instruments: lx_geonames_muslim_t
+Partialled-out:       _cons
+                      nb: total SS, model F and R2s are after partialling-out;
+                          any small-sample adjustments include partialled-out
+                          variables in regressor count K
+------------------------------------------------------------------------------
+
+Absorbed degrees of freedom:
+-----------------------------------------------------+
+ Absorbed FE | Categories  - Redundant  = Num. Coefs |
+-------------+---------------------------------------|
+        prov |         4           0           4     |
+-----------------------------------------------------+
+
+. 
+. * ---------------------------------------------------------------------------
+>  hexagons (A1, A6)
+. import delimited using data/hex.csv, clear asdouble case(preserve) stringcols
+> (1 2 3 4) encoding(utf-8)
+(79 vars, 22,982 obs)
+
+. keep if pop_kontur_2023 > 0 & !missing(pop_kontur_2023) & district_code != ""
+(3,785 observations deleted)
+
+. encode district_code, gen(dist)
+
+. quietly tabulate dist, gen(dd_)
+
+. local ND = r(r)
+
+. gen double lpop = ln(pop_kontur_2023)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. gen byte any_main_muslim = n_main_muslim > 0
+
+. local GEO ""
+
+. foreach g in elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm temp
+> _mean_c gaez_wheat_rainfed_high {
+  2.     capture confirm variable `g'
+  3.     if !_rc local GEO `GEO' `g'
+  4. }
+
+. foreach y in ntl_2023_popw rwi_popw dhsms_women_literate {
+  2.     conley_fe `y' any_main_muslim lpop, fe(dist) xc(cx_m) yc(cy_m) cutoff(
+> 50)
+  3.     matrix b = r(b)
+  4.     matrix V = r(V)
+  5.     post_row V V1_conley_own `y' any_main_muslim main_muslim "A1: district
+>  FE + log pop" ///
+>         `=b[1,1]' `=sqrt(V[1,1])' . `=r(N)' . conley_50km_own district "conle
+> y_fe, projected metres"
+  6.     capture noisily acreg `y' any_main_muslim lpop, spatial latitude(lat) 
+> longitude(lon) dist(50) ///
+>         pfe1(dist) bartlett
+  7.     if !_rc {
+  8.         post_row V V1_conley_acreg `y' any_main_muslim main_muslim "A1: di
+> strict FE + log pop" ///
+>             _b[any_main_muslim] _se[any_main_muslim] . `=e(N)' . conley_50km_
+> acreg district "acreg, great-circle, Bartlett"
+  9.     }
+ 10.     else {
+ 11.         post_row V V1_conley_acreg `y' any_main_muslim main_muslim "A1: di
+> strict FE + log pop" ///
+>             . . . . . conley_50km_acreg district "acreg failed, rc=`=_rc' (N 
+> x N distance matrix)"
+ 12.     }
+ 13. 
+.     oster_delta `y' any_main_muslim, short(lpop) long(lpop lmosq share_pop_fl
+> ooded_2010 `GEO') absorb(dist)
+ 14.     local own = r(delta)
+ 15.     local rmax = r(rmax)
+ 16.     quietly regress `y' any_main_muslim lpop lmosq share_pop_flooded_2010 
+> `GEO' dd_2-dd_`ND'
+ 17.     psacalc delta any_main_muslim, mcontrol(lpop dd_2-dd_`ND') rmax(`rmax'
+> )
+ 18.     local exact = r(delta)
+ 19.     post_row V V2_oster `y' any_main_muslim main_muslim "A6: short lpop; l
+> ong + mosques flood geo" ///
+>         `exact' . . . `=e(r2)' psacalc district ///
+>         "psacalc delta=`=string(`exact',"%8.3f")'; own approx=`=string(`own',
+> "%8.3f")'; Rmax=`=string(`rmax',"%5.3f")'"
+ 20. }
+SPATIAL CORRECTION
+DistCutoff: 50
+LagCutoff:  0
+No HAC Correction
+Absorbed FE: dist 
+Included instruments: any_main_muslim lpop
+                                                      Number of obs =    19197
+Total (centered) SS     =  710009.2648                Centered R2   =   0.1632
+Total (uncentered) SS   =  710009.2648                Uncentered R2 =   0.1632
+Residual SS             =  594165.4959
+
+------------------------------------------------------------------------------
+ntl_2023_p~w | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+any_main_m~m |    4.50687   .6249933     7.21   0.000     3.281906    5.731834
+        lpop |   1.392783    .083296    16.72   0.000     1.229526     1.55604
+       _cons |  -1.16e-15   .1066166    -0.00   1.000    -.2089648    .2089648
+------------------------------------------------------------------------------
+nb: total SS, model and R2s are after partialling out.
+To get the corrected ones use the option correctr2
+
+                 ---- Bound Estimate ----
+-------------+----------------------------------------------------------------
+delta        |       0.25767
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.                      R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |        4.50687                   0.600
+Controlled   |        2.00382                   0.664
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.863
+Beta         |    0.000000
+Unr. Controls|   lpop dd_2-dd_160
+-------------+----------------------------------------------------------------
+SPATIAL CORRECTION
+DistCutoff: 50
+LagCutoff:  0
+No HAC Correction
+Absorbed FE: dist 
+Included instruments: any_main_muslim lpop
+                                                      Number of obs =    14974
+Total (centered) SS     =  1035.067698                Centered R2   =   0.2088
+Total (uncentered) SS   =  1035.067698                Uncentered R2 =   0.2088
+Residual SS             =  818.9915861
+
+------------------------------------------------------------------------------
+    rwi_popw | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+any_main_m~m |   .1528352   .0170918     8.94   0.000     .1193358    .1863345
+        lpop |   .0863672    .003727    23.17   0.000     .0790624    .0936719
+       _cons |   2.51e-18   .0035473     0.00   1.000    -.0069526    .0069526
+------------------------------------------------------------------------------
+nb: total SS, model and R2s are after partialling out.
+To get the corrected ones use the option correctr2
+
+                 ---- Bound Estimate ----
+-------------+----------------------------------------------------------------
+delta        |       0.32473
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.                      R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |        0.15284                   0.506
+Controlled   |        0.08425                   0.549
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   0.714
+Beta         |    0.000000
+Unr. Controls|   lpop dd_2-dd_160
+-------------+----------------------------------------------------------------
+SPATIAL CORRECTION
+DistCutoff: 50
+LagCutoff:  0
+No HAC Correction
+Absorbed FE: dist 
+Included instruments: any_main_muslim lpop
+                                                      Number of obs =    19184
+Total (centered) SS     =  1374281.047                Centered R2   =   0.0653
+Total (uncentered) SS   =  1374281.047                Uncentered R2 =   0.0653
+Residual SS             =  1284567.636
+
+------------------------------------------------------------------------------
+dhsms_wome~e | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+any_main_m~m |    3.75689    .649285     5.79   0.000     2.484314    5.029465
+        lpop |   1.233325   .1293448     9.54   0.000     .9798141    1.486836
+       _cons |  -1.52e-16   .2297378    -0.00   1.000    -.4502778    .4502778
+------------------------------------------------------------------------------
+nb: total SS, model and R2s are after partialling out.
+To get the corrected ones use the option correctr2
+
+                 ---- Bound Estimate ----
+-------------+----------------------------------------------------------------
+delta        |       0.11518
+-------------+----------------------------------------------------------------
+
+                 ---- Inputs from Regressions ----
+             |      Coeff.                      R-Squared
+-------------+----------------------------------------------------------------
+Uncontrolled |        3.75689                   0.815
+Controlled   |        1.81624                   0.836
+-------------+----------------------------------------------------------------
+
+                 ---- Other Inputs ----
+-------------+----------------------------------------------------------------
+R_max        |   1.000
+Beta         |    0.000000
+Unr. Controls|   lpop dd_2-dd_160
+-------------+----------------------------------------------------------------
+
+. 
+. postclose `h'
+
+. use results/V_packages.dta, clear
+
+. list test outcome b se note, sep(0) abbreviate(20)
+
+     +-----------------------------------------------------------------+
+  1. |             test  |                     outcome  |           b  |
+     |    V1_conley_own  |       pslm_hh_own_agri_land  |  -.15442795  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .05967355 |                         conley_fe, projected metres |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  2. |             test  |                     outcome  |           b  |
+     |  V1_conley_acreg  |       pslm_hh_own_agri_land  |  -.15442795  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .05925375 |                       acreg, great-circle, Bartlett |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  3. |             test  |                     outcome  |           b  |
+     |         V2_oster  |       pslm_hh_own_agri_land  |   10.098527  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . | psacalc delta=10.099; own approx=30.721; Rmax=0.834 |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  4. |             test  |                     outcome  |           b  |
+     |    V2_oster_beta  |       pslm_hh_own_agri_land  |  -2.4985311  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |            bias-adjusted beta at delta=1, raw units |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  5. |             test  |                     outcome  |           b  |
+     | V3_eiv_ivreghdfe  |       pslm_hh_own_agri_land  |  -9.9908184  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | 10.443825 |                          KP F=3.30; diagnostic only |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  6. |             test  |                     outcome  |           b  |
+     |    V1_conley_own  | pslm_rural_hh_own_agri_land  |  -.11220372  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .06837793 |                         conley_fe, projected metres |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  7. |             test  |                     outcome  |           b  |
+     |  V1_conley_acreg  | pslm_rural_hh_own_agri_land  |  -.11220372  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .06800798 |                       acreg, great-circle, Bartlett |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  8. |             test  |                     outcome  |           b  |
+     |         V2_oster  | pslm_rural_hh_own_agri_land  |   7.0826483  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |  psacalc delta=7.083; own approx=10.565; Rmax=0.735 |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+  9. |             test  |                     outcome  |           b  |
+     |    V2_oster_beta  | pslm_rural_hh_own_agri_land  |  -1.7042521  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |            bias-adjusted beta at delta=1, raw units |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 10. |             test  |                     outcome  |           b  |
+     | V3_eiv_ivreghdfe  | pslm_rural_hh_own_agri_land  |  -9.9594157  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | 16.614095 |                          KP F=1.71; diagnostic only |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 11. |             test  |                     outcome  |           b  |
+     |    V1_conley_own  |          pslm_hh_own_cattle  |  -.05615525  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .06461307 |                         conley_fe, projected metres |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 12. |             test  |                     outcome  |           b  |
+     |  V1_conley_acreg  |          pslm_hh_own_cattle  |  -.05615525  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .06443008 |                       acreg, great-circle, Bartlett |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 13. |             test  |                     outcome  |           b  |
+     |         V2_oster  |          pslm_hh_own_cattle  |   4.2190428  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |   psacalc delta=4.219; own approx=5.553; Rmax=0.920 |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 14. |             test  |                     outcome  |           b  |
+     |    V2_oster_beta  |          pslm_hh_own_cattle  |    -1.01586  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |            bias-adjusted beta at delta=1, raw units |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 15. |             test  |                     outcome  |           b  |
+     | V3_eiv_ivreghdfe  |          pslm_hh_own_cattle  |  -24.024782  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | 14.438587 |                          KP F=3.30; diagnostic only |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 16. |             test  |                     outcome  |           b  |
+     |    V1_conley_own  |               ntl_2023_popw  |     4.50687  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .62503373 |                         conley_fe, projected metres |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 17. |             test  |                     outcome  |           b  |
+     |  V1_conley_acreg  |               ntl_2023_popw  |     4.50687  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .62499328 |                       acreg, great-circle, Bartlett |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 18. |             test  |                     outcome  |           b  |
+     |         V2_oster  |               ntl_2023_popw  |   .25767415  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |   psacalc delta=0.258; own approx=0.256; Rmax=0.863 |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 19. |             test  |                     outcome  |           b  |
+     |    V1_conley_own  |                    rwi_popw  |   .15283517  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .01709384 |                         conley_fe, projected metres |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 20. |             test  |                     outcome  |           b  |
+     |  V1_conley_acreg  |                    rwi_popw  |   .15283517  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .01709184 |                       acreg, great-circle, Bartlett |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 21. |             test  |                     outcome  |           b  |
+     |         V2_oster  |                    rwi_popw  |   .32473268  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |   psacalc delta=0.325; own approx=0.321; Rmax=0.714 |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 22. |             test  |                     outcome  |           b  |
+     |    V1_conley_own  |        dhsms_women_literate  |   3.7568897  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .64907499 |                         conley_fe, projected metres |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 23. |             test  |                     outcome  |           b  |
+     |  V1_conley_acreg  |        dhsms_women_literate  |   3.7568897  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     | .64928498 |                       acreg, great-circle, Bartlett |
+     +-----------------------------------------------------------------+
+
+     +-----------------------------------------------------------------+
+ 24. |             test  |                     outcome  |           b  |
+     |         V2_oster  |        dhsms_women_literate  |   .11517547  |
+     |-----------------------------------------------------------------|
+     |        se |                                                note |
+     |         . |   psacalc delta=0.115; own approx=0.118; Rmax=1.000 |
+     +-----------------------------------------------------------------+
+
+. export delimited using results/V_packages.csv, replace
+file results/V_packages.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/V_packages.log
+  log type:  text
+ closed on:  31 Oct 2026, 22:17:51
+-------------------------------------------------------------------------------

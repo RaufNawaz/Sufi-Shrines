@@ -80,7 +80,7 @@ foreach y of local LAND {
     oster_delta `y' lx_main_muslim, short(lpop larea) long(lpop larea urban_share lmosq `GEO') absorb(prov)
     post_row B B1_oster `y' lx_main_muslim main_muslim "short lpop larea; long + urban mosques geo" ///
         `=r(b_long)' . . . `=r(r_long)' oster_delta province ///
-        "delta=`=string(r(delta),"%6.2f")' bstar=`=string(r(bstar),"%9.4f")' b_short=`=string(r(b_short),"%9.4f")'"
+        "delta=`=string(r(delta_exact),"%6.2f")' bstar=`=string(r(bstar_exact),"%9.4f")' (psacalc exact; first-order approx `=string(r(delta),"%6.2f")') b_short=`=string(r(b_short),"%9.4f")'"
 }
 
 * ---- B3 errors-in-variables IV (diagnostic) --------------------------------------------------

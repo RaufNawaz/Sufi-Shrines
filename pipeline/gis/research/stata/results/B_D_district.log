@@ -3,7 +3,7 @@
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/B_D_district.log
   log type:  text
- opened on:  31 Oct 2026, 16:49:19
+ opened on:  31 Oct 2026, 22:13:27
 
 . tempname h
 
@@ -103,8 +103,9 @@ geography controls: elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm
   7.     post_row B B1_oster `y' lx_main_muslim main_muslim "short lpop larea; 
 > long + urban mosques geo" ///
 >         `=r(b_long)' . . . `=r(r_long)' oster_delta province ///
->         "delta=`=string(r(delta),"%6.2f")' bstar=`=string(r(bstar),"%9.4f")' 
-> b_short=`=string(r(b_short),"%9.4f")'"
+>         "delta=`=string(r(delta_exact),"%6.2f")' bstar=`=string(r(bstar_exact
+> ),"%9.4f")' (psacalc exact; first-order approx `=string(r(delta),"%6.2f")') b
+> _short=`=string(r(b_short),"%9.4f")'"
   8. }
 (31 missing values generated)
 (31 missing values generated)
@@ -342,5 +343,5 @@ file results/B_D_district.csv saved
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/B_D_district.log
   log type:  text
- closed on:  31 Oct 2026, 16:49:31
+ closed on:  31 Oct 2026, 22:13:43
 -------------------------------------------------------------------------------

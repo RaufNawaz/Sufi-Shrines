@@ -3,7 +3,7 @@
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/A_local_premium.log
   log type:  text
- opened on:  31 Oct 2026, 16:47:14
+ opened on:  31 Oct 2026, 22:09:00
 
 . 
 . tempname h
@@ -57,7 +57,7 @@ any_osm_mu~t |     19,197    .0188571    .1360238          0          1
 -------------+---------------------------------------------------------
 any_geonam~t |     19,197      .03985    .1956117          0          1
 any_wikida~t |     19,197    .0010418    .0322614          0          1
-any_final_~t |     19,197    .0212533    .1442314          0          1
+any_final_~t |     19,197    .0220868    .1469697          0          1
 any_main_h~u |     19,197    .0066677    .0813855          0          1
 any_main_s~h |     19,197    .0028129    .0529639          0          1
 -------------+---------------------------------------------------------
@@ -212,8 +212,9 @@ travel_cit~w |     19,197    188.6803    294.8789          0    4666.58
   3.     post_row A A6_oster `y' any_main_muslim main_muslim "short: lpop; long
 > : + mosques, flood 2010 `GEO'" ///
 >         `=r(b_long)' . . . `=r(r_long)' oster_delta district ///
->         "delta=`=string(r(delta),"%6.2f")' bstar=`=string(r(bstar),"%9.4f")' 
-> b_short=`=string(r(b_short),"%9.4f")' Rmax=`=string(r(rmax),"%5.3f")'"
+>         "delta=`=string(r(delta_exact),"%6.2f")' bstar=`=string(r(bstar_exact
+> ),"%9.4f")' (psacalc exact; first-order approx `=string(r(delta),"%6.2f")') b
+> _short=`=string(r(b_short),"%9.4f")' Rmax=`=string(r(rmax),"%5.3f")'"
   4. }
 
 . 
@@ -245,5 +246,5 @@ file results/A_local_premium.csv saved
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/A_local_premium.log
   log type:  text
- closed on:  31 Oct 2026, 16:49:18
+ closed on:  31 Oct 2026, 22:13:26
 -------------------------------------------------------------------------------

@@ -1,0 +1,911 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/S_strict.log
+  log type:  text
+ opened on:  31 Oct 2026, 22:17:53
+
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/S_strict.dta, replace
+
+. global RESULTS `h'
+
+. 
+. * ---------------------------------------------------------------------------
+>  A: hexagons
+. import delimited using data/strict_hex.csv, clear asdouble case(preserve) str
+> ingcols(1) encoding(utf-8)
+(6 vars, 22,982 obs)
+
+. tempfile sh
+
+. save `sh'
+file C:\Users\g16\AppData\Local\Temp\ST_9c2c_000001.tmp saved as .dta format
+
+. import delimited using data/hex.csv, clear asdouble case(preserve) stringcols
+> (1 2 3 4) encoding(utf-8)
+(79 vars, 22,982 obs)
+
+. merge 1:1 h3_id using `sh', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                            22,982  
+    -----------------------------------------
+
+. keep if pop_kontur_2023 > 0 & !missing(pop_kontur_2023) & district_code != ""
+(3,785 observations deleted)
+
+. encode district_code, gen(dist)
+
+. gen double lpop = ln(pop_kontur_2023)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. gen byte any_built = n_main_muslim > 0
+
+. gen byte any_strict = n_strict_main_muslim > 0
+
+. gen byte any_mosque = n_osm_mosque > 0
+
+. gen byte any_auqaf_built = n_auqaf > 0
+
+. gen byte any_auqaf_exact = n_auqaf_exact > 0
+
+. foreach y in ntl_2023_popw rwi_popw dhsms_women_literate private_facilities_p
+> er_100k {
+  2.     foreach v in built strict {
+  3.         quietly reghdfe `y' any_`v' lpop, absorb(dist) vce(cluster dist)
+  4.         post_row S S_A1 `y' any_`v' `v' "district FE + log pop" _b[any_`v'
+> ] _se[any_`v'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district "main set, 
+> Muslim; `v'"
+  5.         quietly reghdfe `y' any_`v' any_mosque lpop, absorb(dist) vce(clus
+> ter dist)
+  6.         post_row S S_A2 `y' any_`v' `v' "district FE + log pop + OSM mosqu
+> e in cell" _b[any_`v'] _se[any_`v'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district "placebo mo
+> del; `v'"
+  7.     }
+  8.     foreach v in auqaf_built auqaf_exact {
+  9.         quietly reghdfe `y' any_`v' any_strict lpop lmosq, absorb(dist) vc
+> e(cluster dist)
+ 10.         post_row S S_A5 `y' any_`v' `v' "district FE + log pop + mosques +
+>  any shrine" _b[any_`v'] _se[any_`v'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district "Auqaf cell
+>  beyond any shrine; `v'"
+ 11.     }
+ 12. }
+
+. 
+. * ---------------------------------------------------------------------------
+>  B1, D: districts
+. import delimited using data/strict_district.csv, clear asdouble case(preserve
+> ) stringcols(1) encoding(utf-8)
+(13 vars, 160 obs)
+
+. tempfile sd
+
+. save `sd'
+file C:\Users\g16\AppData\Local\Temp\ST_9c2c_000002.tmp saved as .dta format
+
+. import delimited using data/district.csv, clear asdouble case(preserve) strin
+> gcols(1 2 3) encoding(utf-8)
+(422 vars, 160 obs)
+
+. merge 1:1 district_code using `sd', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               160  
+    -----------------------------------------
+
+. encode province_code, gen(prov)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. local GEO ""
+
+. foreach g in elev_mean_m tri_mean_m dist_river_hr100_km precip_annual_mm temp
+> _mean_c gaez_wheat_rainfed_high {
+  2.     capture confirm variable `g'
+  3.     if !_rc local GEO `GEO' `g'
+  4. }
+
+. gen double lx_built = ln(1 + n_main_muslim)
+
+. gen double lx_strict = ln(1 + n_strict_main_muslim)
+
+. gen double lh_built = ln(1 + n_main_hindu)
+
+. gen double lh_strict = ln(1 + n_strict_main_hindu)
+
+. gen double ls_built = ln(1 + n_main_sikh)
+
+. gen double ls_strict = ln(1 + n_strict_main_sikh)
+
+. foreach y in pslm_hh_own_agri_land pslm_rural_hh_own_agri_land {
+  2.     foreach v in built strict {
+  3.         foreach spec in base geo {
+  4.             local c "lpop larea urban_share"
+  5.             if "`spec'" == "geo" local c "lpop larea urban_share lmosq `GE
+> O'"
+  6.             quietly regress `y' lx_`v' `c' i.prov, vce(robust)
+  7.             quietly summarize lx_`v' if e(sample)
+  8.             local sx = r(sd)
+  9.             quietly summarize `y' if e(sample)
+ 10.             local sy = r(sd)
+ 11.             quietly regress `y' lx_`v' `c' i.prov, vce(robust)
+ 12.             post_row S S_B1 `y' lx_`v' `v' "province FE + `spec' controls"
+>  `=_b[lx_`v']*`sx'/`sy'' ///
+>                 `=_se[lx_`v']*`sx'/`sy'' `=e(df_r)' `=e(N)' `=e(r2)' HC1 prov
+> ince "SD units; `v'"
+ 13.         }
+ 14.     }
+ 15. }
+
+. * every substitution removed as well: no district given its parent's PSLM val
+> ue, census population only
+. foreach y in pslm_hh_own_agri_land pslm_rural_hh_own_agri_land {
+  2.     foreach spec in base geo {
+  3.         local c "lpop larea urban_share"
+  4.         if "`spec'" == "geo" local c "lpop larea urban_share lmosq `GEO'"
+  5.         quietly regress `y' lx_strict `c' i.prov if child_pslm == 0 & cens
+> us_pop == 1, vce(robust)
+  6.         quietly summarize lx_strict if e(sample)
+  7.         local sx = r(sd)
+  8.         quietly summarize `y' if e(sample)
+  9.         local sy = r(sd)
+ 10.         quietly regress `y' lx_strict `c' i.prov if child_pslm == 0 & cens
+> us_pop == 1, vce(robust)
+ 11.         post_row S S_B1 `y' lx_strict strict_nosub "province FE + `spec' c
+> ontrols" `=_b[lx_strict]*`sx'/`sy'' ///
+>             `=_se[lx_strict]*`sx'/`sy'' `=e(df_r)' `=e(N)' `=e(r2)' HC1 provi
+> nce ///
+>             "SD units; strict; no parent-valued district; census population"
+ 12.     }
+ 13. }
+
+. foreach y in literacy mics_reading_skills girls_15_19_ever_married {
+  2.     foreach v in built strict {
+  3.         quietly regress `y' lh_`v' ls_`v' lx_`v' lpop larea urban_share if
+>  province_code == "PK6", vce(robust)
+  4.         quietly summarize lh_`v' if e(sample)
+  5.         local sx = r(sd)
+  6.         quietly summarize `y' if e(sample)
+  7.         local sy = r(sd)
+  8.         post_row S S_D `y' lh_`v' `v' "Punjab; joint; lpop larea urban" `=
+> _b[lh_`v']*`sx'/`sy'' ///
+>             `=_se[lh_`v']*`sx'/`sy'' `=e(df_r)' `=e(N)' `=e(r2)' HC1 none "SD
+>  units; Hindu temples; `v'"
+  9.     }
+ 10. }
+
+. 
+. * ---------------------------------------------------------------------------
+>  tehsils: census population only
+. * 278 of 577 tehsils have no 2023 census population matched, so pop_used is K
+> ontur's modelled count there.
+. import delimited using data/strict_tehsil.csv, clear asdouble case(preserve) 
+> stringcols(1) encoding(utf-8)
+(2 vars, 577 obs)
+
+. tempfile st
+
+. save `st'
+file C:\Users\g16\AppData\Local\Temp\ST_9c2c_000003.tmp saved as .dta format
+
+. import delimited using data/tehsil.csv, clear asdouble case(preserve) stringc
+> ols(1 2 3 4) encoding(utf-8)
+(211 vars, 577 obs)
+
+. merge 1:1 tehsil_code using `st', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               577  
+    -----------------------------------------
+
+. encode district_code, gen(dist)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double gaz_pc = n_gazetteer / pop_used * 1e5
+
+. foreach s in main_muslim main_hindu main_sikh {
+  2.     gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. foreach smp in all census {
+  2.     local cond ""
+  3.     if "`smp'" == "census" local cond "if census_pop == 1"
+  4.     foreach y in literacy literacy_female {
+  5.         quietly reghdfe `y' lx_main_hindu lx_main_sikh lx_main_muslim lpop
+>  larea urban_share `cond', ///
+>             absorb(dist) vce(cluster dist)
+  6.         quietly summarize lx_main_hindu if e(sample)
+  7.         local sx = r(sd)
+  8.         quietly summarize `y' if e(sample)
+  9.         local sy = r(sd)
+ 10.         post_row S S_D_tehsil `y' lx_main_hindu `smp' "tehsils, district F
+> E; lpop larea urban" ///
+>             `=_b[lx_main_hindu]*`sx'/`sy'' `=_se[lx_main_hindu]*`sx'/`sy'' `=
+> e(df_r)' `=e(N)' `=e(r2)' ///
+>             cluster_district district "SD units; `smp' tehsils"
+ 11.         local cp ""
+ 12.         if "`smp'" == "census" local cp "& census_pop == 1"
+ 13.         quietly reghdfe `y' gaz_pc lpop larea urban_share if province_code
+>  == "PK6" `cp', absorb(dist) vce(cluster dist)
+ 14.         quietly summarize gaz_pc if e(sample)
+ 15.         local sx = r(sd)
+ 16.         quietly summarize `y' if e(sample)
+ 17.         local sy = r(sd)
+ 18.         post_row S S_B2_tehsil `y' gaz_pc `smp' "Punjab tehsils, district 
+> FE; lpop larea urban" ///
+>             `=_b[gaz_pc]*`sx'/`sy'' `=_se[gaz_pc]*`sx'/`sy'' `=e(df_r)' `=e(N
+> )' `=e(r2)' cluster_district district ///
+>             "SD units; `smp' tehsils"
+ 19.     }
+ 20. }
+
+. 
+. * ---------------------------------------------------------------------------
+>  C: strict election units
+. import delimited using data/strict_units.csv, clear asdouble case(preserve) s
+> tringcols(1) encoding(utf-8)
+(2 vars, 58 obs)
+
+. tempfile su
+
+. save `su'
+file C:\Users\g16\AppData\Local\Temp\ST_9c2c_000004.tmp saved as .dta format
+
+. import delimited using data/elections_units.csv, clear asdouble case(preserve
+> ) stringcols(1) encoding(utf-8)
+(138 vars, 406 obs)
+
+. merge m:1 unit using `su', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               406  
+    -----------------------------------------
+
+. encode unit, gen(uid)
+
+. encode province_code, gen(prov)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double lx = ln(1 + n_main_muslim)
+
+. bysort uid (year): gen byte first = _n == 1
+
+. quietly summarize lx if first
+
+. gen double z = (lx - r(mean)) / r(sd)
+
+. gen double ba_z = z * inlist(year, 2002, 2008)
+
+. gen double p13_z = z * (year >= 2013)
+
+. foreach smp in all strict {
+  2.     local cond ""
+  3.     if "`smp'" == "strict" local cond "if strict == 1"
+  4.     foreach y in ss_title_strict vs_barelvi vs_deobandi vs_religious_total
+>  {
+  5.         capture quietly reghdfe `y' ba_z p13_z c.lpop#i.year c.larea#i.yea
+> r c.urban_share#i.year i.prov#i.year ///
+>             `cond', absorb(uid) vce(cluster uid)
+  6.         if _rc continue
+  7.         local b1 = _b[ba_z]
+  8.         local s1 = _se[ba_z]
+  9.         local df = e(df_r)
+ 10.         local N = e(N)
+ 11.         local r2 = e(r2)
+ 12.         local G = e(N_clust)
+ 13.         capture quietly boottest ba_z, reps(9999) weight(webb) seed(202610
+> 31) nograph
+ 14.         local pb = cond(_rc, ., r(p))
+ 15.         post_row S S_C3 `y' ba_z `smp' "z x (2002|2008); unit + prov x yea
+> r FE; size x year" `b1' `s1' `df' ///
+>             `N' `r2' cluster_unit unit_provyear "`smp' units (`G'); wild boot
+> strap p = `=string(`pb',"%6.4f")'"
+ 16.     }
+ 17.     foreach y in vs_barelvi vs_deobandi {
+ 18.         if "`smp'" == "strict" local cond2 "if year >= 2018 & strict == 1"
+ 19.         else local cond2 "if year >= 2018"
+ 20.         quietly reghdfe `y' z lpop larea urban_share `cond2', absorb(prov#
+> year) vce(cluster uid)
+ 21.         post_row S S_C1 `y' z `smp' "2018+2024; province x year FE; lpop l
+> area urban" _b[z] _se[z] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_unit province_year "`smp' uni
+> ts"
+ 22.     }
+ 23. }
+
+. 
+. * ---------------------------------------------------------------------------
+>  F: Form 47 from CSSR only
+. import delimited using data/form47_strict.csv, clear asdouble case(preserve) 
+> stringcols(1 2 3) encoding(utf-8)
+(34 vars, 263 obs)
+
+. encode province, gen(prov)
+
+. encode district_group, gen(grp)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double lreg = ln(registered)
+
+. gen double lx = ln(1 + n_main_muslim)
+
+. quietly summarize lx
+
+. gen double z = (lx - r(mean)) / r(sd)
+
+. foreach y in d_lead_strict abs_d_lead_strict d_top2_strict {
+  2.     quietly reghdfe `y' z lpop larea urban_share lreg margin_f47 turnout_f
+> 47 seats_in_group, absorb(prov) vce(cluster grp)
+  3.     post_row S S_F `y' z cssr_only "province FE + controls" _b[z] _se[z] `
+> =e(df_r)' `=e(N)' `=e(r2)' ///
+>         cluster_group province "CSSR Form 47 vs revised top two, no name matc
+> hing"
+  4. }
+
+. 
+. postclose `h'
+
+. use results/S_strict.dta, clear
+
+. list test outcome source b se p n, sep(0) abbreviate(20)
+
+     +-----------------------------------------------------------------------+
+  1. |        test |                     outcome |       source |          b |
+     |        S_A1 |               ntl_2023_popw |        built |    4.50687 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .64509805        |       7.304e-11        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  2. |        test |                     outcome |       source |          b |
+     |        S_A2 |               ntl_2023_popw |        built |  3.3194032 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .57417419        |       3.815e-08        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  3. |        test |                     outcome |       source |          b |
+     |        S_A1 |               ntl_2023_popw |       strict |  4.5484592 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .64236003        |       4.356e-11        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  4. |        test |                     outcome |       source |          b |
+     |        S_A2 |               ntl_2023_popw |       strict |  3.3515683 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .57005159        |       2.349e-08        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  5. |        test |                     outcome |       source |          b |
+     |        S_A5 |               ntl_2023_popw |  auqaf_built |  1.6693994 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       1.6375681        |       .30954365        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  6. |        test |                     outcome |       source |          b |
+     |        S_A5 |               ntl_2023_popw |  auqaf_exact | -.01573795 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |        2.234796        |       .99438999        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  7. |        test |                     outcome |       source |          b |
+     |        S_A1 |                    rwi_popw |        built |  .15283517 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .01814163        |       2.031e-14        |        14974        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  8. |        test |                     outcome |       source |          b |
+     |        S_A2 |                    rwi_popw |        built |   .1196207 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .01604443        |       5.436e-12        |        14974        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+  9. |        test |                     outcome |       source |          b |
+     |        S_A1 |                    rwi_popw |       strict |   .1533078 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .01805296        |       1.362e-14        |        14974        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 10. |        test |                     outcome |       source |          b |
+     |        S_A2 |                    rwi_popw |       strict |  .11984507 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .01585616        |       3.047e-12        |        14974        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 11. |        test |                     outcome |       source |          b |
+     |        S_A5 |                    rwi_popw |  auqaf_built |  .04512975 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .04242018        |       .28899856        |        14974        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 12. |        test |                     outcome |       source |          b |
+     |        S_A5 |                    rwi_popw |  auqaf_exact | -.01647006 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .05399076        |       .76072457        |        14974        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 13. |        test |                     outcome |       source |          b |
+     |        S_A1 |        dhsms_women_literate |        built |  3.7568897 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .77273927        |       2.772e-06        |        19184        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 14. |        test |                     outcome |       source |          b |
+     |        S_A2 |        dhsms_women_literate |        built |  2.8744063 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .75994534        |       .00021951        |        19184        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 15. |        test |                     outcome |       source |          b |
+     |        S_A1 |        dhsms_women_literate |       strict |  3.8053172 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .76893847        |       1.886e-06        |        19184        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 16. |        test |                     outcome |       source |          b |
+     |        S_A2 |        dhsms_women_literate |       strict |  2.9161025 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .75840054        |       .00017399        |        19184        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 17. |        test |                     outcome |       source |          b |
+     |        S_A5 |        dhsms_women_literate |  auqaf_built |  .35270412 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       1.6093162        |       .82680341        |        19184        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 18. |        test |                     outcome |       source |          b |
+     |        S_A5 |        dhsms_women_literate |  auqaf_exact | -3.0848218 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       1.7733887        |       .08388083        |        19184        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 19. |        test |                     outcome |       source |          b |
+     |        S_A1 | private_facilities_per_100k |        built |  3.9519081 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .71439998        |       1.278e-07        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 20. |        test |                     outcome |       source |          b |
+     |        S_A2 | private_facilities_per_100k |        built |  3.0941094 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .71368746        |       .00002573        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 21. |        test |                     outcome |       source |          b |
+     |        S_A1 | private_facilities_per_100k |       strict |  3.8891689 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .69831744        |       1.067e-07        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 22. |        test |                     outcome |       source |          b |
+     |        S_A2 | private_facilities_per_100k |       strict |  3.0237451 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .70043038        |       .00002772        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 23. |        test |                     outcome |       source |          b |
+     |        S_A5 | private_facilities_per_100k |  auqaf_built |  6.0839928 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       2.0749836        |       .00386434        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 24. |        test |                     outcome |       source |          b |
+     |        S_A5 | private_facilities_per_100k |  auqaf_exact |  4.3790337 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       2.4327914        |       .07375588        |        19197        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 25. |        test |                     outcome |       source |          b |
+     |        S_B1 |       pslm_hh_own_agri_land |        built | -.15442795 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .06548174        |       .01997371        |          129        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 26. |        test |                     outcome |       source |          b |
+     |        S_B1 |       pslm_hh_own_agri_land |        built | -.16628421 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |        .0587538        |       .00550732        |          129        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 27. |        test |                     outcome |       source |          b |
+     |        S_B1 |       pslm_hh_own_agri_land |       strict | -.16779209 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .06638713        |       .01278838        |          129        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 28. |        test |                     outcome |       source |          b |
+     |        S_B1 |       pslm_hh_own_agri_land |       strict | -.18129091 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .06035221        |        .0032831        |          129        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 29. |        test |                     outcome |       source |          b |
+     |        S_B1 | pslm_rural_hh_own_agri_land |        built | -.11220372 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .07575795        |       .14131949        |          124        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 30. |        test |                     outcome |       source |          b |
+     |        S_B1 | pslm_rural_hh_own_agri_land |        built | -.11695534 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .06470121        |       .07344882        |          124        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 31. |        test |                     outcome |       source |          b |
+     |        S_B1 | pslm_rural_hh_own_agri_land |       strict | -.12580435 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .07662829        |       .10337419        |          124        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 32. |        test |                     outcome |       source |          b |
+     |        S_B1 | pslm_rural_hh_own_agri_land |       strict | -.13391528 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .06677909        |       .04742699        |          124        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 33. |        test |                     outcome |       source |          b |
+     |        S_B1 |       pslm_hh_own_agri_land | strict_nosub | -.16844889 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |         .072823        |       .02249333        |          124        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 34. |        test |                     outcome |       source |          b |
+     |        S_B1 |       pslm_hh_own_agri_land | strict_nosub | -.19157247 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .07052944        |       .00769159        |          124        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 35. |        test |                     outcome |       source |          b |
+     |        S_B1 | pslm_rural_hh_own_agri_land | strict_nosub | -.11262035 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .08201237        |       .17247916        |          119        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 36. |        test |                     outcome |       source |          b |
+     |        S_B1 | pslm_rural_hh_own_agri_land | strict_nosub |  -.1212036 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .07367837        |       .10301086        |          119        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 37. |        test |                     outcome |       source |          b |
+     |         S_D |                    literacy |        built |  .44396868 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .10633191        |       .00024806        |           36        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 38. |        test |                     outcome |       source |          b |
+     |         S_D |                    literacy |       strict |  .44447489 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .10614953        |       .00024008        |           36        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 39. |        test |                     outcome |       source |          b |
+     |         S_D |         mics_reading_skills |        built |  .65892599 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .11914688        |       5.816e-06        |           36        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 40. |        test |                     outcome |       source |          b |
+     |         S_D |         mics_reading_skills |       strict |  .65928937 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .11894995        |       5.623e-06        |           36        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 41. |        test |                     outcome |       source |          b |
+     |         S_D |    girls_15_19_ever_married |        built | -.40099322 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .11027552        |        .0010634        |           36        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 42. |        test |                     outcome |       source |          b |
+     |         S_D |    girls_15_19_ever_married |       strict |   -.401618 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .11015585        |       .00103655        |           36        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 43. |        test |                     outcome |       source |          b |
+     |  S_D_tehsil |                    literacy |          all | -.05993154 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .02623164        |       .02527913        |          293        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 44. |        test |                     outcome |       source |          b |
+     | S_B2_tehsil |                    literacy |          all | -.05008274 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .04821532        |       .30849396        |          104        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 45. |        test |                     outcome |       source |          b |
+     |  S_D_tehsil |             literacy_female |          all | -.04299675 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .02267512        |       .06194513        |          293        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 46. |        test |                     outcome |       source |          b |
+     | S_B2_tehsil |             literacy_female |          all | -.05473123 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .04704494        |        .2552407        |          104        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 47. |        test |                     outcome |       source |          b |
+     |  S_D_tehsil |                    literacy |       census | -.05993154 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .02623164        |       .02527913        |          293        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 48. |        test |                     outcome |       source |          b |
+     | S_B2_tehsil |                    literacy |       census | -.05008274 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .04821532        |       .30849396        |          104        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 49. |        test |                     outcome |       source |          b |
+     |  S_D_tehsil |             literacy_female |       census | -.04299675 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .02267512        |       .06194513        |          293        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 50. |        test |                     outcome |       source |          b |
+     | S_B2_tehsil |             literacy_female |       census | -.05473123 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .04704494        |        .2552407        |          104        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 51. |        test |                     outcome |       source |          b |
+     |        S_C3 |             ss_title_strict |          all |  .03069529 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |        .0169331        |       .07513922        |          406        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 52. |        test |                     outcome |       source |          b |
+     |        S_C3 |                  vs_barelvi |          all | -.00129306 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00090091        |       .15667316        |          406        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 53. |        test |                     outcome |       source |          b |
+     |        S_C3 |                 vs_deobandi |          all | -.00216849 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00420217        |       .60782174        |          406        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 54. |        test |                     outcome |       source |          b |
+     |        S_C3 |          vs_religious_total |          all | -.00705189 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00725528        |       .33517431        |          406        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 55. |        test |                     outcome |       source |          b |
+     |        S_C1 |                  vs_barelvi |          all |   .0038787 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00504468        |       .44520071        |          114        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 56. |        test |                     outcome |       source |          b |
+     |        S_C1 |                 vs_deobandi |          all |   -.001368 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00535494        |       .79929967        |          114        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 57. |        test |                     outcome |       source |          b |
+     |        S_C3 |             ss_title_strict |       strict |   .0390865 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .02069954        |       .06644361        |          280        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 58. |        test |                     outcome |       source |          b |
+     |        S_C3 |                  vs_barelvi |       strict | -.00140794 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00101053        |        .1714288        |          280        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 59. |        test |                     outcome |       source |          b |
+     |        S_C3 |                 vs_deobandi |       strict | -.00537841 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00377221        |       .16188281        |          280        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 60. |        test |                     outcome |       source |          b |
+     |        S_C3 |          vs_religious_total |       strict |  -.0093423 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00580565        |       .11564432        |          280        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 61. |        test |                     outcome |       source |          b |
+     |        S_C1 |                  vs_barelvi |       strict | -.00041147 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00476021        |       .93157061        |           78        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 62. |        test |                     outcome |       source |          b |
+     |        S_C1 |                 vs_deobandi |       strict |  .00684526 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .00407558        |        .1012447        |           78        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 63. |        test |                     outcome |       source |          b |
+     |         S_F |               d_lead_strict |    cssr_only | -.01783951 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .04657261        |        .7024819        |          262        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 64. |        test |                     outcome |       source |          b |
+     |         S_F |           abs_d_lead_strict |    cssr_only | -.06991726 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .05626485        |       .21684765        |          262        |
+     +-----------------------------------------------------------------------+
+
+     +-----------------------------------------------------------------------+
+ 65. |        test |                     outcome |       source |          b |
+     |         S_F |               d_top2_strict |    cssr_only | -.00313699 |
+     |-----------------------------------------------------------------------|
+     |              se        |               p        |            n        |
+     |       .11512188        |       .97831412        |          262        |
+     +-----------------------------------------------------------------------+
+
+. export delimited using results/S_strict.csv, replace
+file results/S_strict.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/S_strict.log
+  log type:  text
+ closed on:  31 Oct 2026, 22:18:05
+-------------------------------------------------------------------------------

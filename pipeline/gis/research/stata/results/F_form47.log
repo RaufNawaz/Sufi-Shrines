@@ -1,0 +1,667 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/F_form47.log
+  log type:  text
+ opened on:  31 Oct 2026, 22:14:12
+
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/F_form47.dta, replace
+
+. global RESULTS `h'
+
+. 
+. import delimited using data/form47_seats.csv, clear asdouble case(preserve) s
+> tringcols(1 2 3) encoding(utf-8)
+(65 vars, 265 obs)
+
+. encode province, gen(prov)
+
+. encode district_group, gen(grp)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double lreg = ln(registered)
+(1 missing value generated)
+
+. foreach s in main_muslim main main_saint auqaf osm_muslim_t geonames_muslim_t
+>  archive_muslim_t doam_muslim_t {
+  2.     gen double lx_`s' = ln(1 + n_`s')
+  3.     quietly summarize lx_`s'
+  4.     gen double z_`s' = (lx_`s' - r(mean)) / r(sd)
+  5. }
+
+. gen double pc_main_muslim = asinh(n_main_muslim / pop_used * 1e5)
+
+. quietly summarize pc_main_muslim
+
+. gen double z_pc_main_muslim = (pc_main_muslim - r(mean)) / r(sd)
+
+. local CTRL lpop larea urban_share lreg margin_f47 turnout_f47 seats_in_group
+
+. summarize d_w d_r d_margin abs_d_margin changed d_valid reversal d_pti z_* `C
+> TRL'
+
+    Variable |        Obs        Mean    Std. dev.       Min        Max
+-------------+---------------------------------------------------------
+         d_w |        265    .1988348    1.361157  -4.735422   13.07555
+         d_r |        265    .0682274    2.842724  -41.95245   13.72606
+    d_margin |        265    .1306075    2.762704  -6.130033   42.32514
+abs_d_margin |        265    .4528543    2.728333          0   42.32514
+     changed |        265    .8566038    .3511396          0          1
+-------------+---------------------------------------------------------
+     d_valid |        265    .3829211    2.015378  -5.821524   26.75472
+    reversal |        265    .0188679     .136316          0          1
+       d_pti |        175   -.0321666    .8025276  -4.584596   6.130033
+z_main_mus~m |        265   -2.56e-17           1  -1.345538   2.224849
+      z_main |        265    4.51e-17           1  -1.553933   2.136777
+-------------+---------------------------------------------------------
+z_main_saint |        265   -8.59e-17           1  -.7960752    2.86999
+     z_auqaf |        265   -2.12e-17           1  -.7104248   3.156243
+z_osm_musl~t |        265   -4.11e-18           1  -1.354288   2.298153
+z_geonames~t |        265    4.18e-16           1  -2.446093   1.490708
+z_archive_~t |        265   -3.14e-17           1  -.6811746   3.021204
+-------------+---------------------------------------------------------
+z_doam_mus~t |        265    5.93e-17           1  -1.227575   2.150855
+z_pc_main_~m |        265    6.37e-19           1  -.7724377   5.080365
+        lpop |        265    14.87446    .7018992   13.15374   16.38078
+       larea |        265    8.192692    1.180003   4.162937   11.48859
+ urban_share |        264    38.93113    27.46178          0        100
+-------------+---------------------------------------------------------
+        lreg |        264    13.06161    .2392959   11.95557   13.60568
+  margin_f47 |        265    15.69555    14.51733   .1351214   75.45239
+ turnout_f47 |        263    .4735773    .0870243   .1633454   .7094028
+seats_in_g~p |        265    4.071698    3.111342          1         14
+
+. 
+. * ---- F1: the revision on shrine density, source by source -----------------
+> ------------------------
+. foreach y in d_margin abs_d_margin changed d_valid reversal {
+  2.     foreach s in main_muslim pc_main_muslim main main_saint auqaf osm_musl
+> im_t geonames_muslim_t archive_muslim_t doam_muslim_t {
+  3.         foreach smp in all clean {
+  4.             local cond ""
+  5.             if "`smp'" == "clean" local cond "if clean == 1"
+  6.             quietly reghdfe `y' z_`s' `CTRL' `cond', absorb(prov) vce(clus
+> ter grp)
+  7.             post_row F F1_revision `y' z_`s' `s' "`smp' seats; province FE
+>  + controls" _b[z_`s'] _se[z_`s'] ///
+>                 `=e(df_r)' `=e(N)' `=e(r2)' cluster_group province "per SD of
+>  log(1+shrines); y per 100 F47 valid votes"
+  8.         }
+  9.     }
+ 10. }
+
+. * wild cluster bootstrap for the main measure (few clusters in some provinces
+> )
+. foreach y in d_margin abs_d_margin d_valid {
+  2.     quietly regress `y' z_main_muslim `CTRL' i.prov, vce(cluster grp)
+  3.     local bb = _b[z_main_muslim]
+  4.     local nn = e(N)
+  5.     boottest z_main_muslim, reps(9999) weight(webb) seed(20261031) nograph
+  6.     post_row F F1_boot `y' z_main_muslim main_muslim "all seats; province 
+> dummies + controls" ///
+>         `bb' . . `nn' . wild_webb_9999 province "boottest p=`=string(r(p),"%6
+> .4f")'"
+  7. }
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by grp, Webb weights:
+  z_main_muslim
+
+                          t(102) =    -0.9995
+                        Prob>|t| =     0.2214
+
+95% confidence set for null hypothesis expression: [−.4996, .05243]
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by grp, Webb weights:
+  z_main_muslim
+
+                          t(102) =    -0.8081
+                        Prob>|t| =     0.3505
+
+95% confidence set for null hypothesis expression: [−.5086, .07384]
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by grp, Webb weights:
+  z_main_muslim
+
+                          t(102) =    -0.0941
+                        Prob>|t| =     0.9492
+
+95% confidence set for null hypothesis expression: [−.3766, .2918]
+
+. 
+. * ---- F2: the net move toward PTI-backed candidates ------------------------
+> ---------------------
+. foreach s in main_muslim main auqaf osm_muslim_t geonames_muslim_t {
+  2.     foreach smp in all clean {
+  3.         local cond "if pti_contest == 1"
+  4.         if "`smp'" == "clean" local cond "if pti_contest == 1 & clean == 1
+> "
+  5.         quietly reghdfe d_pti z_`s' `CTRL' `cond', absorb(prov) vce(cluste
+> r grp)
+  6.         post_row F F2_toward_pti d_pti z_`s' `s' "`smp' PTI-vs-other seats
+> ; province FE + controls" ///
+>             _b[z_`s'] _se[z_`s'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_group pr
+> ovince "+ = revision moved toward PTI"
+  7.     }
+  8. }
+
+. quietly summarize d_pti if pti_contest == 1
+
+. post_row F F2_mean d_pti constant all "mean net move toward PTI, PTI-vs-other
+>  seats" `=r(mean)' ///
+>     `=r(sd)/sqrt(r(N))' . `=r(N)' . mean_se none "per 100 F47 valid votes"
+
+. quietly summarize d_pti if pti_contest == 1 & clean == 1
+
+. post_row F F2_mean d_pti constant clean "mean, clean seats" `=r(mean)' `=r(sd
+> )/sqrt(r(N))' . `=r(N)' . mean_se none ""
+
+. 
+. * ---- F4: TLP, the Barelvi party, and shrines (adaad.org, "Punching above it
+> s vote", 14 Oct 2026) ----------
+. * adaad's published seat file (data/2026-10/tlp_margin_seats_2024.csv, CC BY 
+> 4.0; built from aiwan's 2024
+. * candidate results): TLP's vote share per seat, and whether TLP polled more 
+> than the winning margin while
+. * finishing third or lower ("above_margin"). Does either follow shrine densit
+> y? Revised-count margins, as adaad's.
+. preserve
+
+. import delimited using data/adaad_tlp_margin_seats_2024.csv, clear asdouble c
+> ase(preserve) stringcols(1 2 3) ///
+>     encoding(utf-8)
+(16 vars, 266 obs)
+
+. rename na seat
+
+. gen byte tlp_above = above_margin == "True"
+
+. tempfile tlp
+
+. save `tlp'
+file C:\Users\g16\AppData\Local\Temp\ST_4ff0_000002.tmp saved as .dta format
+
+. restore
+
+. preserve
+
+. merge 1:1 seat using `tlp', keep(match) nogen
+(variable province was str3, now str27 to accommodate using data's values)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               265  
+    -----------------------------------------
+
+. foreach s in main_muslim main_saint auqaf osm_muslim_t geonames_muslim_t {
+  2.     foreach y in tlp_pct tlp_above {
+  3.         quietly reghdfe `y' z_`s' lpop larea urban_share lreg, absorb(prov
+> ) vce(cluster grp)
+  4.         post_row F F4_tlp `y' z_`s' `s' "all seats; province FE + size, ur
+> ban, registered" _b[z_`s'] _se[z_`s'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_group province "adaad TLP sea
+> t file; per SD of log shrines"
+  5.     }
+  6. }
+
+. foreach y in tlp_pct tlp_above {
+  2.     quietly reghdfe `y' z_main_muslim lpop larea urban_share lreg if provi
+> nce == "PK6", noabsorb vce(cluster grp)
+  3.     post_row F F4_tlp `y' z_main_muslim main_muslim "Punjab seats; size, u
+> rban, registered" _b[z_main_muslim] ///
+>         _se[z_main_muslim] `=e(df_r)' `=e(N)' `=e(r2)' cluster_group none "84
+> % of TLP's vote is in Punjab"
+  4. }
+
+. restore
+
+. 
+. * ---- F3: within seat, titled candidates -----------------------------------
+> ----------------------
+. tempfile zt
+
+. preserve
+
+. keep seat z_main_muslim z_auqaf clean
+
+. save `zt'
+file C:\Users\g16\AppData\Local\Temp\ST_4ff0_000004.tmp saved as .dta format
+
+. restore
+
+. preserve
+
+. import delimited using data/form47_top2.csv, clear asdouble case(preserve) st
+> ringcols(1 2) encoding(utf-8)
+(14 vars, 530 obs)
+
+. encode seat, gen(sid)
+
+. encode district_group, gen(grp)
+
+. merge m:1 seat using `zt', nogen keep(match) keepusing(z_main_muslim z_auqaf 
+> clean)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               530  
+    -----------------------------------------
+
+. gen double title_x_shrine = title * z_main_muslim
+
+. gen double title_x_auqaf = title * z_auqaf
+
+. foreach smp in all clean {
+  2.     local cond ""
+  3.     if "`smp'" == "clean" local cond "if clean == 1"
+  4.     quietly reghdfe d_votes title pti f47_winner `cond', absorb(sid) vce(c
+> luster grp)
+  5.     post_row F F3_title d_votes title title "`smp'; top-two stack, seat FE
+> ; pti, F47 winner" _b[title] _se[title] ///
+>         `=e(df_r)' `=e(N)' `=e(r2)' cluster_group seat "titled candidate's ga
+> in relative to rival"
+  6.     post_row F F3_pti d_votes pti pti "`smp'; top-two stack, seat FE; titl
+> e, F47 winner" _b[pti] _se[pti] ///
+>         `=e(df_r)' `=e(N)' `=e(r2)' cluster_group seat "PTI-backed candidate'
+> s gain relative to rival"
+  7.     quietly reghdfe d_votes title title_x_shrine title_x_auqaf pti f47_win
+> ner `cond', absorb(sid) vce(cluster grp)
+  8.     post_row F F3_title_shrine d_votes title_x_shrine main_muslim "`smp'; 
+> + title x shrine density, title x Auqaf" ///
+>         _b[title_x_shrine] _se[title_x_shrine] `=e(df_r)' `=e(N)' `=e(r2)' cl
+> uster_group seat ""
+  9.     post_row F F3_title_auqaf d_votes title_x_auqaf auqaf "`smp'; + title 
+> x shrine density, title x Auqaf" ///
+>         _b[title_x_auqaf] _se[title_x_auqaf] `=e(df_r)' `=e(N)' `=e(r2)' clus
+> ter_group seat ""
+ 10. }
+
+. count if title == 1
+  21
+
+. restore
+
+. 
+. postclose `h'
+
+. use results/F_form47.dta, clear
+
+. * Benjamini-Hochberg q over the F1 and F2 family
+. gen double pv = p
+(3 missing values generated)
+
+. gen byte fam = inlist(test, "F1_revision", "F2_toward_pti")
+
+. sort fam pv
+
+. by fam: gen double rank = _n if fam == 1
+(25 missing values generated)
+
+. by fam: egen double m = count(pv) if fam == 1
+(25 missing values generated)
+
+. gen double q = pv * m / rank if fam == 1
+(25 missing values generated)
+
+. gsort fam -pv
+
+. by fam: replace q = min(q, q[_n - 1]) if fam == 1 & _n > 1
+(88 real changes made)
+
+. replace q = min(q, 1) if !missing(q)
+(0 real changes made)
+
+. drop rank m fam
+
+. sort test outcome regressor spec
+
+. list test outcome source spec b se pv q n if inlist(test, "F1_revision", "F2_
+> toward_pti") & pv < .1, sep(0) abbreviate(16)
+
+     +---------------------------------------------------------------+
+ 19. |            test   |        outcome   |              source    |
+     |     F1_revision   |   abs_d_margin   |        osm_muslim_t    |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |              clean seats; province FE + controls | -.14767712 |
+     |---------------------------------------------------------------|
+     |          se    |          pv    |            q    |      n    |
+     |   .07114634    |   .04071405    |    .87258731    |    229    |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 73. |            test   |        outcome   |              source    |
+     |     F1_revision   |        d_valid   |        osm_muslim_t    |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |              clean seats; province FE + controls | -.52695594 |
+     |---------------------------------------------------------------|
+     |          se    |          pv    |            q    |      n    |
+     |   .30507167    |   .08746629    |    .87258731    |    229    |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 99. |            test   |        outcome   |              source    |
+     |   F2_toward_pti   |          d_pti   |   geonames_muslim_t    |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | clean PTI-vs-other seats; province FE + controls |  .14348244 |
+     |---------------------------------------------------------------|
+     |          se    |          pv    |            q    |      n    |
+     |   .08405343    |   .09281894    |    .87258731    |    152    |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+102. |            test   |        outcome   |              source    |
+     |   F2_toward_pti   |          d_pti   |         main_muslim    |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |   all PTI-vs-other seats; province FE + controls | -.06366438 |
+     |---------------------------------------------------------------|
+     |          se    |          pv    |            q    |      n    |
+     |   .03748643    |     .094017    |    .87258731    |    174    |
+     +---------------------------------------------------------------+
+
+. list test outcome source spec b se pv n if !inlist(test, "F1_revision", "F2_t
+> oward_pti"), sep(0) abbreviate(16)
+
+     +---------------------------------------------------------------+
+  1. |             test   |        outcome   |              source   |
+     |          F1_boot   |   abs_d_margin   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |           all seats; province dummies + controls | -.10135809 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |              .       |              .       |       262       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+  2. |             test   |        outcome   |              source   |
+     |          F1_boot   |       d_margin   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |           all seats; province dummies + controls | -.12255006 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |              .       |              .       |       262       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+  3. |             test   |        outcome   |              source   |
+     |          F1_boot   |        d_valid   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |           all seats; province dummies + controls | -.01229085 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |              .       |              .       |       262       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 94. |             test   |        outcome   |              source   |
+     |          F2_mean   |          d_pti   |                 all   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |     mean net move toward PTI, PTI-vs-other seats | -.03216663 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .06066538       |      .59595222       |       175       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 95. |             test   |        outcome   |              source   |
+     |          F2_mean   |          d_pti   |               clean   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                                mean, clean seats | -.02095219 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .03841057       |      .58542348       |       154       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+106. |             test   |        outcome   |              source   |
+     |           F3_pti   |        d_votes   |                 pti   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |   all; top-two stack, seat FE; title, F47 winner | -.03886975 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .07831431       |      .62071904       |       530       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+107. |             test   |        outcome   |              source   |
+     |           F3_pti   |        d_votes   |                 pti   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | clean; top-two stack, seat FE; title, F47 winner | -.02393022 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .04662807       |      .60900518       |       462       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+108. |             test   |        outcome   |              source   |
+     |         F3_title   |        d_votes   |               title   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |     all; top-two stack, seat FE; pti, F47 winner |  .01222517 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .14532821       |      .93312343       |       530       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+109. |             test   |        outcome   |              source   |
+     |         F3_title   |        d_votes   |               title   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |   clean; top-two stack, seat FE; pti, F47 winner |  .04219459 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .14160581       |      .76638203       |       462       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+110. |             test   |        outcome   |              source   |
+     |   F3_title_auqaf   |        d_votes   |               auqaf   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |     all; + title x shrine density, title x Auqaf |  .00859148 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .06190844       |      .88989719       |       530       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+111. |             test   |        outcome   |              source   |
+     |   F3_title_auqaf   |        d_votes   |               auqaf   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |   clean; + title x shrine density, title x Auqaf | -.00661142 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .04033405       |       .8701488       |       462       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+112. |             test   |        outcome   |              source   |
+     |  F3_title_shrine   |        d_votes   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |     all; + title x shrine density, title x Auqaf | -.05418884 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .23999564       |      .82181145       |       530       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+113. |             test   |        outcome   |              source   |
+     |  F3_title_shrine   |        d_votes   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |   clean; + title x shrine density, title x Auqaf | -.06266176 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .23291099       |      .78849056       |       462       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+114. |             test   |        outcome   |              source   |
+     |           F4_tlp   |      tlp_above   |               auqaf   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .02685772 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .03258136       |      .41167675       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+115. |             test   |        outcome   |              source   |
+     |           F4_tlp   |      tlp_above   |   geonames_muslim_t   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered | -.02682173 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .03324398       |      .42165049       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+116. |             test   |        outcome   |              source   |
+     |           F4_tlp   |      tlp_above   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |            Punjab seats; size, urban, registered |  .00485703 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |        .040593       |      .90544301       |       140       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+117. |             test   |        outcome   |              source   |
+     |           F4_tlp   |      tlp_above   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .01935534 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .02612002       |      .46038666       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+118. |             test   |        outcome   |              source   |
+     |           F4_tlp   |      tlp_above   |          main_saint   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered | -.00199457 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .03320789       |      .95222288       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+119. |             test   |        outcome   |              source   |
+     |           F4_tlp   |      tlp_above   |        osm_muslim_t   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .05021495 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .03535375       |      .15855321       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+120. |             test   |        outcome   |              source   |
+     |           F4_tlp   |        tlp_pct   |               auqaf   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .52613235 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .35526221       |      .14169731       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+121. |             test   |        outcome   |              source   |
+     |           F4_tlp   |        tlp_pct   |   geonames_muslim_t   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .27922829 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .35322848       |      .43106798       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+122. |             test   |        outcome   |              source   |
+     |           F4_tlp   |        tlp_pct   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |            Punjab seats; size, urban, registered |  .21823606 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .44086428       |       .6236804       |       140       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+123. |             test   |        outcome   |              source   |
+     |           F4_tlp   |        tlp_pct   |         main_muslim   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .38898156 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .21874238       |      .07834022       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+124. |             test   |        outcome   |              source   |
+     |           F4_tlp   |        tlp_pct   |          main_saint   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |   .0633311 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .35719268       |      .85962252       |       263       |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+125. |             test   |        outcome   |              source   |
+     |           F4_tlp   |        tlp_pct   |        osm_muslim_t   |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | all seats; province FE + size, urban, registered |  .89696253 |
+     |---------------------------------------------------------------|
+     |             se       |             pv       |         n       |
+     |      .34263906       |      .01019638       |       263       |
+     +---------------------------------------------------------------+
+
+. save results/F_form47.dta, replace
+file results/F_form47.dta saved
+
+. export delimited using results/F_form47.csv, replace
+file results/F_form47.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/F_form47.log
+  log type:  text
+ closed on:  31 Oct 2026, 22:14:24
+-------------------------------------------------------------------------------

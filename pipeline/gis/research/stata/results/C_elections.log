@@ -3,7 +3,7 @@
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/C_elections.log
   log type:  text
- opened on:  31 Oct 2026, 16:49:32
+ opened on:  31 Oct 2026, 22:13:44
 
 . tempname h
 
@@ -158,5 +158,5 @@ file results/C_elections.csv saved
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/C_elections.log
   log type:  text
- closed on:  31 Oct 2026, 16:49:50
+ closed on:  31 Oct 2026, 22:14:11
 -------------------------------------------------------------------------------

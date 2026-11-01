@@ -136,7 +136,7 @@ foreach y of local Y {
     oster_delta `y' any_main_muslim, short(lpop) long(lpop lmosq share_pop_flooded_2010 `GEO') absorb(dist)
     post_row A A6_oster `y' any_main_muslim main_muslim "short: lpop; long: + mosques, flood 2010 `GEO'" ///
         `=r(b_long)' . . . `=r(r_long)' oster_delta district ///
-        "delta=`=string(r(delta),"%6.2f")' bstar=`=string(r(bstar),"%9.4f")' b_short=`=string(r(b_short),"%9.4f")' Rmax=`=string(r(rmax),"%5.3f")'"
+        "delta=`=string(r(delta_exact),"%6.2f")' bstar=`=string(r(bstar_exact),"%9.4f")' (psacalc exact; first-order approx `=string(r(delta),"%6.2f")') b_short=`=string(r(b_short),"%9.4f")' Rmax=`=string(r(rmax),"%5.3f")'"
 }
 
 * ---- A7: drop the most populous 1% -----------------------------------------------------------

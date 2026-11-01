@@ -138,8 +138,26 @@ if ep.exists():
     s = ed[ed.year >= 1993].groupby("district_code").seatshare_title_strict.mean()
     add("rs_ss_title_strict_mean", "Seats won by spiritual-title candidates, mean 1993-2024", None,
         "Share of the unit's NA seats won by a candidate whose name carries Pir, Makhdoom, Sahibzada, Diwan, "
-        "Sajjada or Gaddi Nashin, averaged over 1993-2024. Names are the only evidence: 'Pir' is also a first name.",
-        "district", s)
+        "Sajjada, Gaddi Nashin or Pirzada, averaged over 1993-2024. Names are the only evidence: 'Pir' is also a "
+        "first name.", "district", s)
+
+# ---------------- 2024: Form 47 against the revised count ----------------
+fp = D / "form47_seats.csv"
+if fp.exists():
+    f = pd.read_csv(fp)
+    rows = []
+    for _, r in f.iterrows():
+        for code in str(r.district_group).split("+"):
+            rows.append(dict(district_code=code, abs_d_margin=r.abs_d_margin, d_valid=r.d_valid,
+                             reversal=r.reversal))
+    fd = pd.DataFrame(rows).groupby("district_code")
+    add("rs_f47_abs_revision", "2024: how far the revision moved the margin (mean per seat)", None,
+        "Mean over the seats of the district's election unit of |change in the winner's lead|, revised count minus "
+        "Form 47, per 100 Form-47 valid votes (build_form47_panel.py). Form 47 is the result of record.",
+        "district", fd.abs_d_margin.mean())
+    add("rs_f47_reversal", "2024: a seat whose Form-47 winner lost in the revised count", None,
+        "1 if any seat of the district's election unit was won on Form 47 by a candidate who is not first in the "
+        "revised count (NA-79, NA-81, NA-154, NA-251, NA-261).", "district", fd.reversal.max())
 
 # only units the viewer has (election units such as "FR:..." Frontier Regions are not map units)
 KNOWN = {"hex": set(h.index), "tehsil": set(t.index), "district": set(d.index)}

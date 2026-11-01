@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Rebuild the shrines x welfare research from its inputs, in dependency order; stop at the first failure.
 # Run from anywhere:  bash pipeline/gis/research/run_all.sh
-# Needs: the gis venv (PY), StataNow 19 with reghdfe/ftools/boottest (STATA), and the subagent outputs
+# Needs: the gis venv (PY), StataNow 19 with reghdfe/ftools/boottest and, since 31 Oct 2026, acreg, psacalc,
+# ivreghdfe/ivreg2 and estout from SSC (STATA), and the subagent outputs
 # already in research/elections, research/auqaf, research/geography (their own builders re-make them).
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
@@ -12,14 +13,22 @@ export PYTHONIOENCODING=utf-8
 export MSYS_NO_PATHCONV=1
 
 cd "$HERE"
+# Upstream, committed, and rebuilt by hand when their inputs change (each exits 1 on a failed check):
+#   python -I pipeline/gis/shrine_sources/verified_db/build_verified_db.py  (then prettier the .geojson)
+#     reads research/auqaf's register matches as a source since 31 Oct 2026
+#   python pipeline/gis/research/elections/build_elections.py
 "$PY" build_exposure.py
 "$PY" explore_round1.py
 "$PY" explore_round1b.py > round1/tradition_split_print.txt
 "$PY" build_analysis_panels.py
 "$PY" build_election_units.py
+"$PY" build_form47_panel.py
+"$PY" build_strict_inputs.py        # every judgment layer removed, for S_strict.do
+"$PY" elections/verify_crosswalk.py > /dev/null   # crosswalk vs aiwan 2023 outlines and Gallup's districts
+"$PY" elections/form47/check_form47.py > /dev/null  # Form-47 PDFs: hashes, CSSR PDF = xlsx, tags
 
 cd "$HERE/stata"
-for f in A_local_premium B_D_district C_elections; do
+for f in A_local_premium B_D_district C_elections F_form47 V_packages S_strict; do
     "$STATA" /e do "$f.do"
     # Stata in batch mode exits 0 even on error: read the log
     if grep -qE '^r\([0-9]+\);' "results/$f.log"; then

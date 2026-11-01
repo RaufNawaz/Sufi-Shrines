@@ -108,7 +108,7 @@ for y in HEXY:
                        regressor="any_mosque"))
 a_tables["Placebo: shrine next to mosque in the same regression"] = [x for x in hr if x]
 osters = [pick(f"Oster: {LABEL[y]}", test="A6_oster", outcome=y) for y in HEXY]
-a_tables["Selection on unobservables (Oster 2019, first-order approximation)"] = [x for x in osters if x]
+a_tables["Selection on unobservables (Oster 2019, exact root from psacalc)"] = [x for x in osters if x]
 auq = res[res.test == "A5_auqaf"]
 if len(auq):
     a_tables["Auqaf-administered vs other Muslim shrines (same model, plus prominence)"] = [
@@ -220,7 +220,7 @@ findings.append(dict(
     unit="district", verdict="null", verdict_class="null",
     summary=("National Assembly results 1993-2024 on 58 stable units. Shrine density predicts neither Barelvi "
              "(TLP era) nor Deobandi vote shares, in any source. The share of seats won by candidates with a "
-             "spiritual title (Pir, Makhdoom, Sahibzada, Diwan, Sajjada, Gaddi Nashin) was higher in shrine-dense "
+             "spiritual title (Pir, Pirzada, Makhdoom, Sahibzada, Diwan, Sajjada, Gaddi Nashin) was higher in shrine-dense "
              "units in 2002 and 2008 relative to 1997, but just as high in 1993: the pre-trend fails, and the "
              "wild-bootstrap p is about 0.10. With 58 clusters and names as the only lineage evidence, this design "
              "cannot see an effect smaller than a few percentage points of seats."),
@@ -236,6 +236,117 @@ findings.append(dict(
            dict(label="Seats won by spiritual-title candidates (mean, 1993-2024)", unit="district", mode="single",
                 indicators=["rs_ss_title_strict_mean"])],
     files=["pipeline/gis/research/stata/C_elections.do", "pipeline/gis/research/build_election_units.py"]))
+
+# ---- E: Form 47 against the revised count, 2024 ------------------------------------------------
+FY = ["d_margin", "abs_d_margin", "d_valid", "changed"]
+LABEL.update({"d_margin": "Revision: margin moved toward the Form-47 winner", "abs_d_margin": "Revision: size of the margin change",
+              "d_valid": "Revision: valid votes added", "changed": "Revision: any change in the top two's votes",
+              "reversal": "Form-47 winner lost in the revised count", "d_pti": "Revision: net move toward PTI-backed candidate",
+              "d_votes": "Candidate's revision gain", "tlp_pct": "TLP vote share (%)",
+              "tlp_above": "TLP polled more than the winning margin"})
+SOURCE.update({"auqaf": "Auqaf-administered places", "pc_main_muslim": "Main set per 100k", "title": "Spiritual title",
+               "pti": "PTI-backed", "main_saint": "Saints' shrines", "constant": "mean"})
+f47m = res[res.test == "F2_mean"]
+findings.append(dict(
+    id="E", design="F", title="2024: Form 47 against the revised count",
+    question=("Form 47 is the result of record; the revised count is the post-change result. Did the revision move "
+              "more, or toward particular candidates, where shrines are dense or where a candidate carries a "
+              "spiritual title?"),
+    unit="district", verdict="null", verdict_class="null",
+    summary=("Form 47 gives the winner's and runner-up's votes in 265 seats; the revised count changed them in most "
+             "seats, and in five (NA-79, NA-81 and NA-154 in Punjab, NA-251 and NA-261 in Balochistan) the Form-47 "
+             "winner is not first in the revised count. The three Punjab reversals moved a PTI-backed winner's "
+             "seat to PML-N; the two in Balochistan went to JUI-F. Across seats, the size and direction of the "
+             "revision bear no relation to shrine density in any source, to Auqaf-administered shrines, or to how "
+             "far revisions moved toward or away from PTI-backed candidates. Within a seat, a candidate with a "
+             "spiritual title (Pir, Pirzada, Makhdoom, Sahibzada, Diwan, Sajjada, Gaddi Nashin) gained no more "
+             "in the revision than the rival. Results hold in the clean seats (no label conflict between the "
+             "sources, nothing flagged on the form), and with CSSR's typed Form-47 figures alone and no name "
+             "matching. TLP, the Barelvi party, is no different: following adaad.org's seat file ('Punching above "
+             "its vote', October 2026), neither TLP's vote share nor the seats where TLP polled more than the "
+             "winning margin follow shrine density, except in OSM, whose coverage leans to the towns where TLP "
+             "is strong. Shrine exposure is the district's."),
+    reading="The revision is unrelated to shrines or to titled candidates. A null with a tight interval.",
+    tables={"Seat level, main set (per SD of log shrines; province FE; clustered by election unit)":
+                [x for x in [pick(f"{LABEL[y]} - {smp}", test="F1_revision", outcome=y, source="main_muslim",
+                                  spec=f"{smp} seats; province FE + controls")
+                             for y in FY + ["reversal"] for smp in ["all", "clean"]] if x],
+            "Other sources (clean seats)":
+                [x for x in [pick(f"{LABEL[y]} - {SOURCE.get(s, s)}", test="F1_revision", outcome=y, source=s,
+                                  spec="clean seats; province FE + controls")
+                             for y in ["d_margin", "abs_d_margin"]
+                             for s in ["auqaf", "osm_muslim_t", "geonames_muslim_t", "archive_muslim_t", "main_saint"]] if x],
+            "Wild cluster bootstrap (Webb, 9,999), main set": rows("F1_boot", ["d_margin", "abs_d_margin", "d_valid"],
+                                                                     ["main_muslim"]),
+            "Toward or away from PTI-backed candidates":
+                [x for x in [pick(f"Shrine density - {smp}", test="F2_toward_pti", source="main_muslim",
+                                  spec=f"{smp} PTI-vs-other seats; province FE + controls") for smp in ["all", "clean"]]
+                 + [pick(f"Mean net move toward PTI - {smp}", test="F2_mean", source=smp) for smp in ["all", "clean"]] if x],
+            "TLP's vote and pivotal seats (adaad.org seat file, revised count)":
+                [x for x in [pick(f"{lab} - {SOURCE.get(src, src)}", test="F4_tlp", outcome=y, source=src,
+                                  spec="all seats; province FE + size, urban, registered")
+                             for y, lab in [("tlp_pct", "TLP vote share"), ("tlp_above", "TLP above the margin")]
+                             for src in ["main_muslim", "osm_muslim_t", "geonames_muslim_t", "auqaf"]] if x]
+                + [x for x in [pick(f"{lab} - Punjab seats", test="F4_tlp", outcome=y, source="main_muslim",
+                                    spec="Punjab seats; size, urban, registered")
+                               for y, lab in [("tlp_pct", "TLP vote share"), ("tlp_above", "TLP above the margin")]] if x],
+            "Within seat: titled and PTI-backed candidates' gain relative to the rival (seat FE)":
+                [x for x in [pick(f"{lab} - {smp}", test=t, spec=f"{smp}; " + sp)
+                             for t, lab, sp in [("F3_title", "Spiritual title", "top-two stack, seat FE; pti, F47 winner"),
+                                                ("F3_pti", "PTI-backed", "top-two stack, seat FE; title, F47 winner"),
+                                                ("F3_title_shrine", "Title x shrine density",
+                                                 "+ title x shrine density, title x Auqaf")]
+                             for smp in ["all", "clean"]] if x]},
+    views=[dict(label="Size of the 2024 revision and shrine density", unit="district", mode="compare",
+                indicators=["rs_pc_main_muslim", "rs_f47_abs_revision"]),
+           dict(label="Seats whose Form-47 winner lost in the revised count", unit="district", mode="single",
+                indicators=["rs_f47_reversal"])],
+    files=["pipeline/gis/research/stata/F_form47.do", "pipeline/gis/research/build_form47_panel.py",
+           "pipeline/gis/research/stata/results/F_form47.csv"]))
+
+# ---- package cross-checks, attached to B1 and A ------------------------------------------------
+vp = res[res.design == "V"]
+if len(vp):
+    b1 = next(f for f in findings if f["id"] == "B1")
+    b1["tables"]["Cross-check with SSC packages (acreg Conley; psacalc exact Oster)"] = [
+        x for x in [pick(f"{LABEL.get(y, y)} - {lab}", test=t, outcome=y)
+                    for y in LAND for t, lab in [("V1_conley_own", "Conley 100 km, own code"),
+                                                 ("V1_conley_acreg", "Conley 100 km, acreg"),
+                                                 ("V2_oster", "Oster delta, psacalc"),
+                                                 ("V2_oster_beta", "bias-adjusted beta at delta = 1")]] if x]
+    a = next(f for f in findings if f["id"] == "A")
+    a["tables"]["Cross-check with SSC packages (acreg Conley; psacalc exact Oster)"] = [
+        x for x in [pick(f"{LABEL.get(y, y)} - {lab}", test=t, outcome=y)
+                    for y in ["ntl_2023_popw", "rwi_popw", "dhsms_women_literate"]
+                    for t, lab in [("V1_conley_own", "Conley 50 km, own code"), ("V1_conley_acreg", "Conley 50 km, acreg"),
+                                   ("V2_oster", "Oster delta, psacalc")]] if x]
+
+# ---- every judgment layer removed (S_strict.do; build_strict_inputs.py) -------------------------------
+STRICT_T = "With every judgment layer removed (as built vs strict)"
+if (res.design == "S").any():
+    byid = {f["id"]: f for f in findings}
+    byid["A"]["tables"][STRICT_T] = [x for x in [
+        pick(f"{LABEL.get(y, y)} - {v}", test="S_A1", outcome=y, source=v)
+        for y in ["ntl_2023_popw", "rwi_popw", "dhsms_women_literate", "private_facilities_per_100k"]
+        for v in ["built", "strict"]] if x]
+    byid["B1"]["tables"][STRICT_T] = [x for x in [
+        pick(f"{LABEL.get(y, y)} - {v}, {sp} controls", test="S_B1", outcome=y, source=v, spec=f"province FE + {sp} controls")
+        for y in LAND for v in ["built", "strict"] for sp in ["base", "geo"]] if x]
+    byid["D"]["tables"][STRICT_T] = [x for x in [
+        pick(f"{LABEL.get(y, y)} - {v}", test="S_D", outcome=y, source=v)
+        for y in ["literacy", "mics_reading_skills", "girls_15_19_ever_married"] for v in ["built", "strict"]] if x]
+    byid["C"]["tables"][STRICT_T + ": units with no hand-coded or uncertain seat"] = [x for x in [
+        pick(f"{LABEL.get(y, y)} - {v} units", test="S_C3", outcome=y, source=v)
+        for y in ["ss_title_strict", "vs_barelvi", "vs_deobandi", "vs_religious_total"] for v in ["all", "strict"]] if x]
+    byid["E"]["tables"][STRICT_T + ": CSSR's typed Form 47 only, no name matching"] = [x for x in [
+        pick(lab, test="S_F", outcome=y) for y, lab in [("d_lead_strict", "Change in the leading margin"),
+                                                         ("abs_d_lead_strict", "Size of that change"),
+                                                         ("d_top2_strict", "Change in the top two's votes")]] if x]
+    for f in findings:
+        if f["id"] in ("A", "B1", "D", "C", "E"):
+            f["strict_note"] = ("Strict = kinds from the source records only (not the LLM existence check), Auqaf "
+                                "matches with exact names, election units with no hand-coded or uncertain seat, and "
+                                "Form 47 from CSSR's compilation alone. build_strict_inputs.py; S_strict.do.")
 
 # tidy None rows out
 for f in findings:

@@ -5,7 +5,7 @@
 *               OLS with fixed effects absorbed by demeaning (reghdfe), then Conley (1999) standard
 *               errors with a Bartlett kernel on projected coordinates in metres. Returns r(b), r(V)
 *               for the named regressors and r(N). Coefficients equal reghdfe's exactly (FWL).
-*   oster_delta Oster (2019) delta for beta = 0, first-order approximation
+*   oster_delta Oster (2019) delta for beta = 0: first-order approximation, and the exact root (psacalc)
 *               delta ~= b_long*(R_long - R_short) / ((b_short - b_long)*(Rmax - R_long)),
 *               with Rmax = min(1, 1.3*R_long); and beta* at delta = 1. Not the exact cubic of psacalc.
 *   post_row    appends one estimate to the results file opened by the master do-file.
@@ -102,8 +102,32 @@ program define oster_delta, rclass
     }
     local bstar = .
     if (`rl' - `rs') > 0 local bstar = `bl' - (`bs' - `bl') * (`rmax' - `rl') / (`rl' - `rs')
+    * Exact root with psacalc (Oster 2019), fixed effects entered as dummies in BOTH regressions, so they
+    * count as observed controls exactly as in the approximation above. Added 31 October 2026, when the
+    * SSC packages were allowed: for B1 the approximation gave 68 and the exact root 12.5 (V_packages.do),
+    * partly because the two reghdfe calls above need not share a sample. Use delta_exact.
+    local dexact = .
+    local bexact = .
+    capture which psacalc
+    if !_rc {
+        capture drop _osfe_*
+        local fed ""
+        if "`absorb'" != "" {
+            quietly tabulate `absorb', gen(_osfe_)
+            local k = r(r)
+            if `k' > 1 local fed _osfe_2-_osfe_`k'
+        }
+        quietly regress `y' `t' `long' `fed'
+        capture quietly psacalc delta `t', mcontrol(`short' `fed') rmax(`rmax')
+        if !_rc local dexact = r(delta)
+        capture quietly psacalc beta `t', mcontrol(`short' `fed') rmax(`rmax') delta(1)
+        if !_rc local bexact = r(beta)
+        capture drop _osfe_*
+    }
     return scalar delta = `delta'
     return scalar bstar = `bstar'
+    return scalar delta_exact = `dexact'
+    return scalar bstar_exact = `bexact'
     return scalar b_short = `bs'
     return scalar b_long = `bl'
     return scalar r_short = `rs'
