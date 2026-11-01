@@ -34,15 +34,46 @@ ROOT = GIS.parents[1]
 VI = GIS / "sources" / "satellite" / "viirs_monthly"
 CORE_KM, RING_KM = (0, 1.0), (3.0, 6.0)
 
-w = pd.read_csv(HERE / "urs_windows.csv", parse_dates=["window_start", "window_end"])
+# Units are places of the verified database. Two published sources date their urs:
+#   archive  the archive's Events texts (urs_windows.csv; the pin is the archive's own)
+#   auqaf    the Punjab and Sindh Auqaf departments' urs calendars (auqaf_urs_windows.csv), Hijri-dated entries
+#            matched to a place with a point (auqaf_urs_matches.csv, verdict match, design_hijri = 1)
+# Each unit carries both schedules (urs_share_archive, urs_share_auqaf); where both date the same place, whether
+# they agree on the month is recorded (auqaf_vs_archive_dates.csv), and U_urs.do estimates every combination.
+V = pd.read_csv(GIS / "shrine_sources" / "verified_db" / "shrines_verified.csv", dtype=str)
+a2p = dict(zip(V.archive_id, V.place_id))
+wa = pd.read_csv(HERE / "urs_windows.csv", parse_dates=["window_start", "window_end"])
+wa["place_id"] = wa.id.map(a2p)
 arc = pd.read_csv(ROOT / "data" / "shrines.csv", dtype=str).set_index("id")
-sh = w.drop_duplicates("id")[["id", "name", "calendar", "precision"]].copy()
-sh["lat"] = pd.to_numeric(sh.id.map(arc.Latitude), errors="coerce")
-sh["lon"] = pd.to_numeric(sh.id.map(arc.Longitude), errors="coerce")
-miss = sh[sh.lat.isna()]
+ua = wa.drop_duplicates("id")[["id", "place_id", "name", "calendar", "precision"]].copy()
+ua["lat"] = pd.to_numeric(ua.id.map(arc.Latitude), errors="coerce")
+ua["lon"] = pd.to_numeric(ua.id.map(arc.Longitude), errors="coerce")
+miss = ua[ua.lat.isna()]
 if len(miss):
-    print("no pin, dropped:", ", ".join(miss.id))
-sh = sh.dropna(subset=["lat", "lon"])
+    print("archive urs without a pin, dropped:", ", ".join(miss.id))
+ua = ua.dropna(subset=["lat", "lon"])
+mq = pd.read_csv(HERE / "auqaf_urs_matches.csv", dtype=str)
+mq = mq[mq.verdict.eq("match") & mq.design_hijri.eq("1")]
+wq = pd.read_csv(HERE / "auqaf_urs_windows.csv", parse_dates=["window_start", "window_end"])
+wq = wq[wq.id.isin(mq.entry_id)].copy()
+wq["place_id"] = wq.id.map(dict(zip(mq.entry_id, mq.place_id)))
+uq = mq[["entry_id", "place_id", "name_as_written", "hijri_precision", "lat", "lon"]].rename(
+    columns={"entry_id": "id", "name_as_written": "name", "hijri_precision": "precision"})
+uq["calendar"] = "hijri"
+uq[["lat", "lon"]] = uq[["lat", "lon"]].astype(float)
+cmp_ = pd.read_csv(HERE / "auqaf_vs_archive_dates.csv", dtype=str)
+agree = dict(zip(cmp_.place_id, cmp_.comparison))
+# one unit per place: the archive's pin where the archive dates it, else the Auqaf match's point
+units = pd.concat([ua.assign(src="archive"), uq[~uq.place_id.isin(set(ua.place_id))].assign(src="auqaf")])
+units = units.drop_duplicates("place_id").rename(columns={"id": "src_id", "place_id": "unit"})
+units["has_archive"] = units.unit.isin(set(ua.place_id)).astype(int)
+units["has_auqaf"] = units.unit.isin(set(uq.place_id)).astype(int)
+units["archive_hijri"] = units.unit.isin(set(ua.loc[ua.calendar.eq("hijri"), "place_id"])).astype(int)
+units["dates_compare"] = units.unit.map(agree).fillna("")
+sh = units.rename(columns={"unit": "id"})
+w = pd.concat([wa.assign(src="archive"), wq.assign(src="auqaf")])
+print(f"units: {len(sh)} (archive-dated {int(sh.has_archive.sum())}, Hijri {int(sh.archive_hijri.sum())}; "
+      f"Auqaf-dated {int(sh.has_auqaf.sum())}; both {int((sh.has_archive & sh.has_auqaf).sum())})")
 
 files = sorted(VI.glob("*_avg_rade9_pk.tif")) + sorted(VI.glob("*_avg_rade9*_pk.tif"))
 months = {}
@@ -109,17 +140,24 @@ def urs_share(g):
     return pd.Series(out)
 
 
-U = w.groupby("id").apply(urs_share, include_groups=False).stack().rename("urs_share").reset_index()
-U.columns = ["id", "ym", "urs_share"]
-P = P.merge(U, on=["id", "ym"], how="left").merge(sh[["id", "name", "calendar", "precision", "lat", "lon"]], on="id")
+for srcn in ("archive", "auqaf"):
+    ws = w[w.src == srcn]
+    U = ws.groupby("place_id").apply(urs_share, include_groups=False).stack().rename(f"urs_share_{srcn}").reset_index()
+    U.columns = ["id", "ym", f"urs_share_{srcn}"]
+    P = P.merge(U, on=["id", "ym"], how="left")
+    P[f"urs_share_{srcn}"] = P[f"urs_share_{srcn}"].fillna(0)
+P = P.merge(sh[["id", "name", "calendar", "precision", "lat", "lon", "src", "has_archive", "has_auqaf",
+                "archive_hijri", "dates_compare"]], on="id")
+P["urs_share"] = P.urs_share_archive   # the round-2 measure, kept for continuity
 P["urs_any"] = (P.urs_share > 0).astype(int)
+P["urs_any_auqaf"] = (P.urs_share_auqaf > 0).astype(int)
 P["year"] = P.date.dt.year
 P["cal_month"] = P.date.dt.month
 P = P.drop(columns="date")
 out = R / "stata" / "data" / "urs_panel.csv"
 P.to_csv(out, index=False, lineterminator="\n")
-ok = (P.groupby(["id", "ym"]).size() == 2).all() and P.urs_share.between(0, 1).all()
+ok = (P.groupby(["id", "ym"]).size() == 2).all() and P.urs_share.between(0, 1).all() and P.urs_share_auqaf.between(0, 1).all()
 print(f"{P.id.nunique()} shrines x {P.ym.nunique()} months x 2 zones = {len(P)} rows; "
       f"urs months per shrine: {P[P.zone == 'core'].groupby('id').urs_any.sum().describe()[['min', 'mean', 'max']].round(1).to_dict()}")
-print("Hijri-dated shrines:", P[P.calendar == "hijri"].id.nunique())
+print("units with an Auqaf Hijri date:", P[P.has_auqaf == 1].id.nunique(), "| archive Hijri:", P[P.archive_hijri == 1].id.nunique())
 sys.exit(0 if ok else 1)

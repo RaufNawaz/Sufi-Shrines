@@ -358,21 +358,25 @@ if (res.design == "U").any():
         id="U", design="U", title="Does the urs light up the shrine? (Hijri drift, monthly VIIRS)",
         question=("An urs dated in the Hijri calendar moves about 11 days a year through the seasons. In the month "
                   "it falls in, is the shrine brighter than its own town?"),
-        unit="district", verdict="suggestive, not established", verdict_class="partial",
+        unit="district", verdict="null at monthly resolution", verdict_class="null",
         summary=("Monthly VIIRS radiance 2012-2025 within 1 km of each shrine, against a ring 3-6 km out in the "
                  "same town, with shrine x month fixed effects (season, Ramadan, Muharram, Mawlid illuminations, "
-                 "sensor changes all cancel), each zone's own seasonality and growth. Urs dates from the archive's "
-                 "Events texts, read by the site's own parser and projected with the Umm al-Qura calendar. The "
-                 "festival month is about 16% brighter at the shrine than in its town, but the estimate rests on 18 "
-                 "Hijri-dated shrines and is not significant (clustered p 0.16; wild bootstrap 0.19; randomization "
-                 "inference 0.11). Gregorian-dated urs cannot identify anything here and are absorbed, as designed. "
-                 "The provincial Auqaf urs calendars, being added, should raise the sample several-fold."),
-        reading="The causal design works mechanically; it needs more dated shrines.",
-        tables={"Core x urs share (asinh radiance)": [x for x in [pick(f"{s}", test="U1_urs", source=s) for s in ["hijri", "all"]]
-                                                      + [pick("wild bootstrap", test="U1_boot"), pick("randomization inference", test="U3_ri")] if x],
-                "Event time (months from the urs)": [x for x in [pick(v, test="U2_event", regressor=v) for v in
-                                                                 ["c_lead3", "c_lead2", "c_lead1", "c_urs0", "c_lag1", "c_lag2", "c_lag3"]] if x],
-                "Subsamples": [x for x in [pick(s, test="U4_het", source=s) for s in ["day", "month", "cf"]] if x]},
+                 "sensor changes all cancel) and each zone's own seasonality and growth. Urs dates from two "
+                 "published sources: the archive's Events texts and the Punjab and Sindh Auqaf departments' urs "
+                 "calendars, 50 Hijri-dated shrines once the 8 where the two disagree are set aside. The festival "
+                 "month is no brighter at the shrine than in its town (+0.02 asinh; wild-bootstrap 95% CI -0.05 to "
+                 "0.11; randomization inference p 0.48), whichever source governs the conflicting dates. A two- or "
+                 "three-day festival averaged over a month may simply be too small to see: daily night lights "
+                 "(NASA Black Marble, behind an Earthdata login) would be the next test."),
+        reading="A null with a bound: an urs raises its month's light at the shrine by less than about 11%.",
+        tables={"Core x urs share (asinh radiance), every date source": [x for x in [pick(v, test="U1_urs", source=v) for v in
+                    ["union_no_conflict", "archive", "auqaf", "union_auqaf_rules", "union_archive_rules"]] if x]
+                + [x for x in [pick(f"wild bootstrap - {v}", test="U1_boot", source=v) for v in ["union_no_conflict", "auqaf", "archive"]] if x]
+                + [x for x in [pick("randomization inference", test="U3_ri")] if x],
+                "Event time (months from the urs), main variant": [x for x in [pick(v, test="U2_event", regressor=v) for v in
+                    ["c_lead3", "c_lead2", "c_lead1", "c_urs0", "c_lag1", "c_lag2", "c_lag3"]] if x],
+                "Subsamples, main variant": [x for x in [pick(v, test="U4_het", source=v) for v in
+                    ["day", "month", "cf", "auqaf_only", "archive_dated"]] if x]},
         views=[dict(label="Night lights 1992 and shrines", unit="hex", mode="compare",
                     indicators=["rs_any_shrine_muslim", "rs_dn_1992"])],
         files=["pipeline/gis/research/stata/U_urs.do", "pipeline/gis/research/urs/build_urs_panel.py",

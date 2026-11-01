@@ -23289,3 +23289,23 @@ He then asked that every input be verifiable published data, taken as it is (the
   changes without the judgment layers and substitutions. Run them after any change to the inputs.
 - **A test hard-codes a data value.** `test_review_fixes.cjs` #5 encodes the Lahore leverage case to three decimals;
   the census correction moved 2.65x to 2.661. Such tests move when verified data is corrected; the flag is the point.
+
+### 9.467, 1 November 2026 (Windows PC): the Punjab and Sindh Auqaf urs calendars, transcribed, parsed and matched
+
+For the urs event study (`stata/U_urs.do`), whose archive-only sample (18 Hijri-dated shrines) gave +0.155, p ≈ 0.16.
+Everything is in `pipeline/gis/research/urs/` (`README_auqaf_urs.md`); `build_auqaf_urs.py` rebuilds it and exits 1 on
+any failed check, `export_auqaf_urs_windows.ts` projects the windows with the site's Umm al-Qura code.
+
+- **260 entries** (Punjab 212 by zone, Sindh 48 by serial, one of which reads "No Urs in this month"), counted two
+  ways against the page. Every date parses (0 unparsed). Punjab dates mostly by the solar calendars (85 Gregorian-only
+  and 58 desi entries overall); Sindh entirely by the Hijri one.
+- **112 entries are Hijri-only at day or month precision; 48 of them match a place with a point** (Punjab 28, Sindh
+  20; 48 distinct places, 39 not among the archive's Hijri-dated shrines). 18 more are `possible`. Spot check of 25
+  random matches (seed 20261101): 25 confirmed, after two fixes it prompted.
+- **The two pages had no source record.** Re-fetched into `refetch_2026-11-01/`: Punjab byte-identical, Sindh
+  identical but for the CSRF token. Recorded in `urs/auqaf_urs_sources.csv`, not yet in the welfare manifests.
+- **The Auqaf calendar and the archive disagree** on the urs month for 8 of the 12 matched archive shrines that both
+  date (`auqaf_vs_archive_dates.csv`): e.g. Abul Maali 15-17 Shaban vs 15-17 Rabi al-Awwal, Shah Jamal 3-4 Rabi
+  al-Awwal vs 3-5 Rabi al-Thani, Malik Ayaz Shaban vs Dhu al-Hijjah, Madho Lal Hussain "Last Sat-Sun March" vs 9-11
+  Shawwal. Not resolved; which source governs for these shrines is Rauf's call.
+- The verified database labels `U01421` (Khanqah Mian Channun Sahib) a Hindu temple; its duplicate `U00198` is used.

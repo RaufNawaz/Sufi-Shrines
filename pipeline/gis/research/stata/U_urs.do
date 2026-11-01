@@ -1,23 +1,25 @@
 * U_urs.do -- does the urs light up the shrine? A Hijri-drift event study with monthly VIIRS
 *
-* Data: data/urs_panel.csv (research/urs/build_urs_panel.py). 32 archive shrines whose Events text dates an
-* urs (18 by the Hijri calendar), 158 months 2012-01..2025-06, two zones per shrine: the core (within 1 km of the
-* pin) and a ring 3-6 km out in the same town.
+* Data: data/urs_panel.csv (research/urs/build_urs_panel.py). Units are places of the verified database with an urs
+* date from either of two published sources: the archive's Events texts, and the Punjab and Sindh Auqaf
+* departments' urs calendars (research/urs/README_auqaf_urs.md). 158 months 2012-01..2025-06; two zones per shrine:
+* the core (within 1 km of the point) and a ring 3-6 km out in the same town.
 *
 * Identification. y = asinh(monthly mean radiance). Fixed effects:
-*   shrine x month          everything the town shares in a month: season, Ramadan, Muharram, Mawlid
-*                           illuminations, cloud, sensor and processing changes
+*   shrine x month                   everything the town shares that month: season, Ramadan, Muharram, Mawlid
+*                                    illuminations, cloud, sensor and processing changes
 *   shrine x zone x calendar month   each zone's own seasonality
-*   shrine x zone x year    each zone's own growth
-* The coefficient on core x urs_share is the festival's light at the shrine, relative to its town, in the month
-* the urs falls in. A Gregorian-dated urs recurs in the same calendar month every year and is absorbed by the
-* zone x calendar-month FE: only the Hijri drift identifies it. SEs clustered by shrine (18 or 32 clusters), with
-* a wild cluster bootstrap and randomization inference (each Hijri shrine given another's schedule).
+*   shrine x zone x year             each zone's own growth
+* The coefficient on core x urs_share is the festival's light at the shrine, relative to its town, in the month the
+* urs falls in. Only the Hijri drift identifies it (a fixed solar date is absorbed by the zone x calendar-month FE).
+* SEs clustered by shrine; wild cluster bootstrap; randomization inference over schedule rotations.
 *
-* U1  core x urs_share, Hijri shrines; and all shrines
-* U2  event time: core x 1[urs month + k], k = -3..+3
-* U3  randomization inference: the 17 rotations of the Hijri schedules
-* U4  heterogeneity: day-precise vs month-precise dates; cloud-free months only
+* Where both sources date the same shrine they disagree on the month for 8 places (auqaf_vs_archive_dates.csv), a
+* question for Rauf. Every combination is estimated:
+*   V1 archive dates only (18 Hijri)        V2 Auqaf dates only (48)
+*   V3 union, the 8 conflicting shrines dropped (main; it does not depend on the ruling)
+*   V4 union, the Auqaf date governing       V5 union, the archive date governing
+* U2 event time, U3 randomization inference and U4 subsamples are on V3.
 
 version 17
 clear all
@@ -37,68 +39,93 @@ gen int t = ym(floor(real(ym) / 100), mod(real(ym), 100))
 format t %tm
 gen byte core = zone == "core"
 gen double y = asinh(rad_mean)
-gen byte hijri = calendar == "hijri"
-gen double cu = core * urs_share
-* event-time indicators from the shrine's urs months (urs_any), by month offset
-xtset, clear
-egen long pz = group(sid zone)
+capture confirm string variable dates_compare
+if _rc tostring dates_compare, replace
+replace dates_compare = "" if dates_compare == "."
+gen byte conflict = dates_compare == "differ"
+* the five variants: a schedule and a sample each
+gen double u1 = urs_share_archive
+gen byte s1 = archive_hijri == 1
+gen double u2 = urs_share_auqaf
+gen byte s2 = has_auqaf == 1
+gen double u3 = cond(archive_hijri == 1, urs_share_archive, urs_share_auqaf)
+gen byte s3 = (archive_hijri == 1 | has_auqaf == 1) & !conflict
+gen double u4 = cond(has_auqaf == 1, urs_share_auqaf, urs_share_archive)
+gen byte s4 = has_auqaf == 1 | (archive_hijri == 1 & !conflict)
+gen double u5 = cond(archive_hijri == 1, urs_share_archive, urs_share_auqaf)
+gen byte s5 = archive_hijri == 1 | has_auqaf == 1
+local VNAME1 archive
+local VNAME2 auqaf
+local VNAME3 union_no_conflict
+local VNAME4 union_auqaf_rules
+local VNAME5 union_archive_rules
+egen long pz = group(sid core)
 xtset pz t
+
+* ---- U1: every variant -----------------------------------------------------------------------------
+forvalues v = 1/5 {
+    gen double cu`v' = core * u`v'
+    quietly reghdfe y cu`v' if s`v', absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
+    post_row U U1_urs y cu`v' `VNAME`v'' "core x urs share; shrine-month, zone-calmonth, zone-year FE" ///
+        _b[cu`v'] _se[cu`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrine_month "`=e(N_clust)' shrines"
+}
+* wild cluster bootstrap for the main variant and the two single-source ones
+foreach v in 3 2 1 {
+    quietly reghdfe y cu`v' i.sid#i.core#i.cal_month i.sid#i.core#i.year if s`v', absorb(sid#t) vce(cluster sid)
+    local bb = _b[cu`v']
+    local nn = e(N)
+    boottest cu`v', reps(9999) weight(webb) seed(20261101) nograph
+    post_row U U1_boot y cu`v' `VNAME`v'' "same model, wild cluster bootstrap" `bb' . . `nn' . wild_webb_9999 ///
+        shrine_month "boottest p=`=string(r(p),"%6.4f")'; CI [`=string(r(CI)[1,1],"%6.3f")', `=string(r(CI)[1,2],"%6.3f")']"
+}
+
+* ---- U2 event time, main variant -----------------------------------------------------------------
+gen byte ua3 = u3 > 0
 foreach k in 1 2 3 {
-    gen byte lead`k' = F`k'.urs_any
-    gen byte lag`k' = L`k'.urs_any
+    gen byte lead`k' = F`k'.ua3
+    gen byte lag`k' = L`k'.ua3
     replace lead`k' = 0 if missing(lead`k')
     replace lag`k' = 0 if missing(lag`k')
     gen double c_lead`k' = core * lead`k'
     gen double c_lag`k' = core * lag`k'
 }
-gen double c_urs0 = core * urs_any
-summarize y urs_share urs_any cf_mean if core
-
-* ---- U1 ----------------------------------------------------------------------------------------
-foreach smp in hijri all {
-    local cond ""
-    if "`smp'" == "hijri" local cond "if hijri"
-    quietly reghdfe y cu `cond', absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
-    local b = _b[cu]
-    local s = _se[cu]
-    local df = e(df_r)
-    local N = e(N)
-    local G = e(N_clust)
-    post_row U U1_urs y cu `smp' "core x urs share; shrine-month, zone-calmonth, zone-year FE" `b' `s' `df' `N' ///
-        `=e(r2)' cluster_shrine shrine_month "`G' shrines; asinh radiance"
-}
-* wild cluster bootstrap on the Hijri sample (18 clusters); boottest needs one absorbed FE, so the shrine x month
-* FE is absorbed and the others enter as dummies
-quietly reghdfe y cu i.sid#i.core#i.cal_month i.sid#i.core#i.year if hijri, absorb(sid#t) vce(cluster sid)
-local bb = _b[cu]
-local nn = e(N)
-boottest cu, reps(9999) weight(webb) seed(20261101) nograph
-post_row U U1_boot y cu hijri "same model, wild cluster bootstrap" `bb' . . `nn' . wild_webb_9999 shrine_month ///
-    "boottest p=`=string(r(p),"%6.4f")'; CI [`=string(r(CI)[1,1],"%6.3f")', `=string(r(CI)[1,2],"%6.3f")']"
-
-* ---- U2 event time -------------------------------------------------------------------------------
-quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if hijri, ///
+gen double c_urs0 = core * ua3
+quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if s3, ///
     absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
 foreach v in c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 {
-    post_row U U2_event y `v' hijri "core x 1[urs month + k]; same FE" _b[`v'] _se[`v'] `=e(df_r)' `=e(N)' ///
-        `=e(r2)' cluster_shrine shrine_month "k from the variable name"
+    post_row U U2_event y `v' union_no_conflict "core x 1[urs month + k]; same FE" _b[`v'] _se[`v'] ///
+        `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrine_month "k from the variable name"
 }
 
-* ---- U3 randomization inference: give each Hijri shrine another Hijri shrine's schedule --------------
+* ---- U4 subsamples, main variant (before U3 changes the data) --------------------------------------
+gen byte day_prec = precision == "day"
+foreach smp in day month cf auqaf_only archive_dated {
+    if "`smp'" == "day" local cond "if s3 & day_prec"
+    if "`smp'" == "month" local cond "if s3 & !day_prec"
+    if "`smp'" == "cf" local cond "if s3 & cf_mean >= 2"
+    if "`smp'" == "auqaf_only" local cond "if s3 & archive_hijri == 0"
+    if "`smp'" == "archive_dated" local cond "if s3 & archive_hijri == 1"
+    capture quietly reghdfe y cu3 `cond', absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
+    if !_rc {
+        post_row U U4_het y cu3 `smp' "main variant; `smp' subsample" _b[cu3] _se[cu3] `=e(df_r)' `=e(N)' ///
+            `=e(r2)' cluster_shrine shrine_month "`=e(N_clust)' shrines"
+    }
+}
+
+* ---- U3 randomization inference, main variant: each shrine given another shrine's schedule ----------
+keep if s3
 preserve
-keep if hijri & core
-keep sid ym urs_share
+keep if core
+keep sid ym u3
 egen hid = group(sid)
 quietly summarize hid
 local H = r(max)
 drop sid
-rename urs_share sched
+rename u3 sched
 tempfile sch
 save `sch'
 restore
-keep if hijri
 egen hid = group(sid)
-local true = .
 forvalues k = 0/`=`H'-1' {
     capture drop donor sched cuk
     gen donor = mod(hid - 1 + `k', `H') + 1
@@ -111,29 +138,13 @@ forvalues k = 0/`=`H'-1' {
     gen double cuk = core * sched
     quietly reghdfe y cuk, absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
     local bk`k' = _b[cuk]
-    if `k' == 0 local true = _b[cuk]
 }
 local nge = 0
 forvalues k = 0/`=`H'-1' {
-    if abs(`bk`k'') >= abs(`true') - 1e-12 local ++nge
+    if abs(`bk`k'') >= abs(`bk0') - 1e-12 local ++nge
 }
-local ri_p = `nge' / `H'
-local placebo ""
-forvalues k = 1/`=`H'-1' {
-    local placebo "`placebo' `=string(`bk`k'',"%6.3f")'"
-}
-post_row U U3_ri y cu hijri "randomization inference over `H' schedule rotations" `true' . . . . RI shrine_month ///
-    "RI p=`=string(`ri_p',"%5.3f")' (`nge' of `H' as large); placebo b:`placebo'"
-drop donor sched cuk
-
-* ---- U4 heterogeneity ---------------------------------------------------------------------------
-foreach smp in day month cf {
-    if "`smp'" == "cf" local cond "if cf_mean >= 2"
-    else local cond `"if precision == "`smp'""'
-    quietly reghdfe y cu `cond', absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
-    post_row U U4_het y cu `smp' "Hijri shrines; `smp' subsample" _b[cu] _se[cu] `=e(df_r)' `=e(N)' `=e(r2)' ///
-        cluster_shrine shrine_month "`=e(N_clust)' shrines"
-}
+post_row U U3_ri y cu3 union_no_conflict "randomization inference over `H' schedule rotations" `bk0' . . . . RI ///
+    shrine_month "RI p=`=string(`nge'/`H',"%5.3f")' (`nge' of `H' rotations as large in absolute value)"
 
 postclose `h'
 use results/U_urs.dta, clear

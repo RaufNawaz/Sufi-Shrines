@@ -1,0 +1,51 @@
+kind,check,expected,observed,ok
+source,shrine_dbs/registers/punjab_auqaf_web/event-calendar.html: sha256 equals the one recorded in auqaf_urs_sources.csv,1,1,1
+source,shrine_dbs/registers/sindh_arazud/calendar-of-annual-urs-of-auqaf-department.html: sha256 equals the one recorded in auqaf_urs_sources.csv,1,1,1
+count,Punjab Data Darbar: entries parsed = <li> in raw HTML = expected,1,1 / 1,1
+count,Punjab Lahore Zone: entries parsed = <li> in raw HTML = expected,64,64 / 64,1
+count,Punjab Gujranwala Zone: entries parsed = <li> in raw HTML = expected,33,33 / 33,1
+count,Punjab Rawalpindi Zone: entries parsed = <li> in raw HTML = expected,10,10 / 10,1
+count,Punjab Faisalabad Zone: entries parsed = <li> in raw HTML = expected,13,13 / 13,1
+count,Punjab Sargodha Zone: entries parsed = <li> in raw HTML = expected,16,16 / 16,1
+count,Punjab Pakpattan Zone: entries parsed = <li> in raw HTML = expected,29,29 / 29,1
+count,Punjab Multan Zone: entries parsed = <li> in raw HTML = expected,17,17 / 17,1
+count,Punjab Bahawalpur Zone: entries parsed = <li> in raw HTML = expected,11,11 / 11,1
+count,Punjab Dera Ghazi Khan Zone: entries parsed = <li> in raw HTML = expected,18,18 / 18,1
+count,"Sindh: serials run 1..48 in order, once each; numbered <tr> in raw HTML",48,48 / 48,1
+count,Sindh division Karachi: entries,24,24,1
+count,Sindh division Hyderabad: entries,16,16,1
+count,Sindh division Sukkur: entries,5,5,1
+count,Sindh division Larkana: entries,2,2,1
+count,Sindh division (none: serial 36): entries,1,1,1
+parse,entries with at least one parsed row,260,260,1
+parse,observances left unparsed,0,0,1
+parse,Sindh: parsed months that differ from the page's month heading above them,0,0,1
+count,"observances: hijri, day precision",,106,1
+count,"observances: hijri, month precision",,8,1
+count,"observances: gregorian, day precision",,81,1
+count,"observances: gregorian, month precision",,9,1
+count,"observances: desi, day precision",,35,1
+count,"observances: desi, month precision",,24,1
+count,observances: rule_based,,33,1
+count,"rows with no date ('Urs not held', 'No Urs in this month')",,3,1
+invariant,"judgments: each names an existing place with a point (match/possible), a register row of the same province and unit, and never outranks the register's own verdict; problems",0,0,1
+spotcheck,spot-check file holds exactly the 25 sampled matches (seed 20261101),25,25,1
+spotcheck,"spot-check rows whose place differs from the current match, or with no note",0,0,1
+spotcheck,spot-checked matches confirmed by hand,25,25,1
+count,entries on an archive shrine: Auqaf and archive dates same_month,,4,1
+count,entries on an archive shrine: Auqaf and archive dates differ,,8,1
+count,entries on an archive shrine: Auqaf and archive dates archive_undated,,24,1
+count,entries on an archive shrine: Auqaf and archive dates auqaf_undated,,0,1
+windows,"Hijri observances with other than 14-15 windows in 2012-2025, Gregorian with other than 14, or windows that belong to nothing",0,0,1
+count,Punjab: entries,,212,1
+count,"Punjab: entries dated in the Hijri calendar only, at day or month precision",,67,1
+count,"Punjab: Hijri-dated entries, verdict match",,28,1
+count,"Punjab: Hijri-dated entries, verdict possible",,10,1
+count,"Punjab: Hijri-dated entries, verdict no_match",,29,1
+count,Sindh: entries,,48,1
+count,"Sindh: entries dated in the Hijri calendar only, at day or month precision",,45,1
+count,"Sindh: Hijri-dated entries, verdict match",,20,1
+count,"Sindh: Hijri-dated entries, verdict possible",,8,1
+count,"Sindh: Hijri-dated entries, verdict no_match",,17,1
+count,design sample: Hijri-only entries at day or month precision matched to a place with a point,,48,1
+count,design sample: distinct places,,48,1

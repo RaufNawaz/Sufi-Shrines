@@ -1,0 +1,37 @@
+entry_id,verdict,place_id,archive_id,auqaf_date_as_written,auqaf_parsed,archive_parsed,archive_events,comparison
+PB-DD-01,match,U00024,data-darbar,18 - 20 Safar-ul-Muzaffar,hijri 2 18-20,hijri 2 18-20,Annual urs (18-20 Safar); Thursday-evening qawwali and dhamal; daily langar,same_month
+PB-LHR-01,match,U00141,peer-makki,09 - 10 Rabi-ul-Awal,hijri 3 9-10,hijri 3 9-11,Annual urs (9-11 Rabi al-Awwal); Thursday-night gatherings; dhamal and qawwali,same_month
+PB-LHR-03,match,U00015,darbar-malik-ahmad-ayaz,19 - 18 Shaban,hijri 8 18-19,hijri 12 12-14,"*ʿurs*, annually on 12, 13 and 14 Zil Hajj (lamps lit, sheets changed, bathing, food eaten). Daily: five daily prayers at the adjacent mosque; daily offering of *diyas* and *prasād*.",differ
+PB-LHR-04,match,U00009,darbar-abul-muali-qadri,15 - 17 Shaban,hijri 8 15-17,hijri 3 15-17,"*ʿurs* 15–17 Rabi ul Awal (Chadar Poshi, Mela Chiraghan, *mehfil* of *naʿt*, dhol and dhamal, *qawwālī*, Ghusal, *langar*); weekly Thursday observance (drums, gatherings, lamp-lighting, *niyāz*); daily *naʿt* gathering and *langar*; five daily prayers",differ
+PB-LHR-08,match,U00120,shrine-of-baba-shah-chiragh,16 - 17 Rabi-ul-Sani,hijri 4 16-17,,No confirmed annual urs date documented,archive_undated
+PB-LHR-09,match,U00137,shrine-of-mauj-darya-bukhari,16 - 18 Rabi-ul-Sani,hijri 4 16-18,hijri 3 17-19,Annual urs (17-19 Rabi al-Awwal); weekly Thursday milad; Mela Chiraagha,differ
+PB-LHR-10,match,U00150,shrine-of-shah-inayat-qadiri,25 - 27 Jamadi-ul-Sani,hijri 6 25-27,,"Annual urs (25-27 Jamadi al-Thani / Jumāda al-Ākhira): zikr, qawwali and langar",archive_undated
+PB-LHR-13,match,U00123,bibi-pak-daman,06 - 08 Jamadi-ul-Sani,hijri 6 6-8,hijri 1,Annual urs; Thursday-night gathering; Muharram observances (peak attendance),differ
+PB-LHR-14,match,U00140,shrine-of-miran-hussain-zanjani-zanjani-sahib,24 - 25 Rabi-ul-Sani,hijri 4 24-25,,Annual urs (autumn),archive_undated
+PB-LHR-29,match,U00138,shrine-of-mian-mir,07 - 08 Rabi-ul-Awal,hijri 3 7-8,gregorian 2 7,Annual urs (7 February); Thursday-evening qawwali; daily langar,differ
+PB-LHR-31,match,U00127,madho-lal-hussain,Last Sat-Sun March,gregorian 3,hijri 10 9-11,"Mela Chiraghan / annual urs (9-11 Shawwal); Thursday-evening lamp-lighting, dhamal and qawwali",differ
+PB-LHR-41,match,U00151,shah-jamal,03 - 04 Rabi-ul-Awal,hijri 3 3-4,hijri 4 3-5,Annual urs (3-5 Rabi al-Thani); weekly Thursday-night dhamal,differ
+PB-LHR-42,match,U00121,shrine-of-baba-shah-kamal,Assu,desi 7,,Annual urs; weekly Thursday devotional gathering,archive_undated
+PB-LHR-49,match,U00146,shrine-of-pir-sher-muhammad,Ist Day of Rabi-ul-Awal,hijri 3 1,,Annual urs; naat and qawwali; daily langar,archive_undated
+PB-LHR-53,match,U00080,mausoleum-of-waris-shah,09 Sawan,desi 5 9,,Annual urs; Heer recitation and qawwali,archive_undated
+PB-LHR-55,match,U00081,mazar-of-bulleh-shah,10 - 12 Bhadon,desi 6 10-12,,Annual urs; kafi singing through the night,archive_undated
+PB-GUJ-14,match,U00131,shrine-of-imam-ali-ul-haq,05 - 08 Muharram-ul-Haram,hijri 1 5-8,,Annual urs; devotional music and langar,archive_undated
+PB-GUJ-22,possible,U00130,shrine-of-hazrat-shah-daula-daryai,2nd Thursday of Haar,desi 4,,Annual three-day urs (Auqaf-administered); langar,archive_undated
+PB-GUJ-30,possible,U00092,ranmal-sharif,2nd Thursday of Haar,desi 4,,Annual urs; qawwali and naat; langar,archive_undated
+PB-GUJ-31,possible,U00092,ranmal-sharif,2nd Thursday of Haar,desi 4,,Annual urs; qawwali and naat; langar,archive_undated
+PB-SGD-04,match,U00103,shah-yousuf,31 March - 01 April,gregorian 3 31-1,,Annual urs,archive_undated
+PB-PPT-01,match,U00124,shrine-of-fariduddin-ganjshakar,29 - 30 Haar,desi 4 29-30,hijri 1,Annual urs (Muharram) with the opening of the Bahishti Darwaza; qawwali; langar,differ
+PB-PPT-08,match,U00108,shergarh,13 - 15 March,gregorian 3 13-15,,Annual urs; qawwali; langar,archive_undated
+PB-MUL-01,match,U00153,shrine-of-shah-shams-ud-din-sabzwari,01 - 03 June,gregorian 6 1-3,,Annual urs; qawwali and langar,archive_undated
+PB-MUL-02,match,U00155,shrine-of-syed-musa-pak,21 - 23 Muharram-ul-Haram,hijri 1 21-23,,Annual urs; qawwali; langar,archive_undated
+PB-MUL-03,match,U00126,shrine-of-hafiz-muhammad-jamal-multani,03 - 05 Jamadi-ul-Awal,hijri 5 3-5,,Annual urs,archive_undated
+PB-MUL-08,match,U00122,shrine-of-bahauddin-zakariya,05 - 07 Safar-ul-Muzaffar,hijri 2 5-7,,Annual urs; qawwali; daily langar,archive_undated
+PB-MUL-09,match,U00152,shrine-of-shah-rukn-e-alam,05 - 07 Jamadi-ul-Awal,hijri 5 5-7,,Annual urs; qawwali; daily langar,archive_undated
+PB-DGK-01,match,U00095,sakhi-sarwar,15 February - 15 May,gregorian 2 15-15,,Annual urs and pilgrimage; seasonal banner processions,archive_undated
+SD-03,match,U00006,bhit-bhit-shah,"14, 15 & 16 Safar",hijri 2 14-16,hijri 2,Annual urs (Safar); nightly Shah jo Raag; daily langar,same_month
+SD-27,match,U00077,lal-shahbaz-qalandar,"18, 19 & 20 Shaban",hijri 8 18-20,hijri 8,Annual urs (Sha'ban); Thursday-evening dhamal and qawwali; daily langar,same_month
+SD-34,match,U00148,shrine-of-sachal-sarmast,"13, 14 & 15 Ramadan Sharif",hijri 9 13-15,,"Annual urs; poetry, music and dhamal",archive_undated
+SD-37,match,U00149,shrine-of-shah-abdul-karim-bulri,"14, 15 & 16 Zulqad",hijri 11 14-16,,Annual urs,archive_undated
+SD-38,match,U00116,shrine-of-abdullah-shah-ghazi,"20, 21 & 22 Zulhaj",hijri 12 20-22,,Annual urs; Thursday-evening qawwali and dhamal,archive_undated
+SD-39,match,U00136,shrine-of-makhdoom-nooh-hala,1st Monday of Zulhaj,hijri 12,,Annual urs,archive_undated
+SD-43,match,U00145,shrine-of-pir-mangho,"7, 8 & 9 Zulhaj",hijri 12 7-9,,"Annual urs; Sheedi Mela (drumming, dance, offerings to the crocodiles)",archive_undated

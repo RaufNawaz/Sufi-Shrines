@@ -46,13 +46,20 @@ top two.
   zone has its own seasonality and growth.
 - **Dates.** From the archive's Events texts, read by the site's own parser (`src/lib/data/ursDates.ts`) and
   projected with the Umm al-Qura calendar (`hijriCalendar.ts`).
-- **Result.**
-  - +0.155 asinh radiance, about 16%, in the urs month.
-  - Not significant on 18 Hijri-dated shrines: clustered p 0.16, wild bootstrap p 0.19, randomization inference
-    p 0.11.
-  - The leads are flat. Gregorian-dated urs are absorbed, as the design intends.
-- **Next.** The provincial Auqaf departments' published urs calendars are being transcribed and matched to places to
-  raise the sample (`urs/`, in progress).
+- **Dates, two published sources.**
+  - The archive's Events texts: 18 Hijri-dated shrines.
+  - The Punjab and Sindh Auqaf departments' published urs calendars: 48 Hijri-dated entries matched to a place with
+    a point (`urs/README_auqaf_urs.md`; 25 of 25 spot-checked).
+  - Where both date the same shrine they disagree on the month for 8 places. The main estimate sets those aside;
+    every other combination is estimated too.
+- **Result: null at monthly resolution.**
+  - On the main sample of 50 shrines, the urs month is no brighter at the shrine than in its town: +0.02 asinh
+    radiance, wild-bootstrap 95% CI −0.05 to +0.11, randomization inference p 0.48.
+  - Auqaf dates alone give +0.007. The archive-only +0.155 rests on few shrines and does not replicate.
+  - The event-time profile is flat. The answer does not depend on which source governs the conflicting dates.
+- **What the null means.** A two- or three-day festival averaged over a month's composite raises that month's light
+  at the shrine by less than about 11%. Daily night lights (NASA Black Marble VNP46A2, behind an Earthdata login)
+  would be the next test.
 
 ## 4. What round 2 changes in the overall picture
 
@@ -61,4 +68,4 @@ top two.
 - **D**, the partition legacy (Punjab districts with more Hindu temples read better), is not old towns. It is the
   strongest candidate for a causal design: the 1947 exodus, with 1931 census religious shares.
 - **B1**, landlessness, holds in direction and mostly in size. Its causal direction is still unknown.
-- **The festival economy (U)** is the one design here that is causal by construction. It needs more dated shrines.
+- **The festival economy (U)** is the one design here that is causal by construction. At monthly resolution it finds nothing, with a bound of about 11%; daily data would be needed to see a festival.

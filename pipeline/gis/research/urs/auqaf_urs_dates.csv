@@ -1,0 +1,267 @@
+entry_id,obs_no,date_as_written,calendar,month,month_name,day_start,month_end,day_end,rule_based,rule_as_written,precision,label,parse_note
+PB-DD-01,1,18 - 20 Safar-ul-Muzaffar,hijri,2,Safar,18,,20,0,,day,,
+PB-LHR-01,1,09 - 10 Rabi-ul-Awal,hijri,3,Rabi al-Awwal,9,,10,0,,day,,
+PB-LHR-02,1,05 Muharram-ul-Haram,hijri,1,Muharram,5,,,0,,day,,
+PB-LHR-03,1,19 - 18 Shaban,hijri,8,Shaban,18,,19,0,,day,,range written high to low ('19 - 18'); recorded as 18-19
+PB-LHR-04,1,15 - 17 Shaban,hijri,8,Shaban,15,,17,0,,day,,
+PB-LHR-05,1,05 - 06 September,gregorian,9,September,5,,6,0,,day,,
+PB-LHR-06,1,20 Zilhajj,hijri,12,Dhu al-Hijjah,20,,,0,,day,,
+PB-LHR-07,1,30 Vaisakh,desi,2,Vaisakh,30,,,0,,day,,
+PB-LHR-08,1,16 - 17 Rabi-ul-Sani,hijri,4,Rabi al-Thani,16,,17,0,,day,,
+PB-LHR-09,1,16 - 18 Rabi-ul-Sani,hijri,4,Rabi al-Thani,16,,18,0,,day,,
+PB-LHR-10,1,25 - 27 Jamadi-ul-Sani,hijri,6,Jumada al-Thani,25,,27,0,,day,,
+PB-LHR-11,1,03 - 04 February,gregorian,2,February,3,,4,0,,day,,
+PB-LHR-12,1,16 - 17 Jamadi-ul-Sani,hijri,6,Jumada al-Thani,16,,17,0,,day,,
+PB-LHR-13,1,06 - 08 Jamadi-ul-Sani,hijri,6,Jumada al-Thani,6,,8,0,,day,,
+PB-LHR-14,1,24 - 25 Rabi-ul-Sani,hijri,4,Rabi al-Thani,24,,25,0,,day,,
+PB-LHR-15,1,12 - 14 Shawwal,hijri,10,Shawwal,12,,14,0,,day,,
+PB-LHR-16,1,First Sunday of Chet,desi,1,Chet,,,,1,First Sunday of Chet,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-LHR-17,1,08 - 07 Shaban,hijri,8,Shaban,7,,8,0,,day,,range written high to low ('08 - 07'); recorded as 7-8
+PB-LHR-18,1,24 Zilhajj,hijri,12,Dhu al-Hijjah,24,,,0,,day,,
+PB-LHR-19,1,First Week of May,gregorian,5,May,,,,1,First Week of May,month,,"a week of the month; the month is recorded, the day is not"
+PB-LHR-20,1,11 Rajab,hijri,7,Rajab,11,,,0,,day,,
+PB-LHR-21,1,24 July,gregorian,7,July,24,,,0,,day,,
+PB-LHR-22,1,11 - 12 Rabi-ul-Awal,hijri,3,Rabi al-Awwal,11,,12,0,,day,,
+PB-LHR-23,1,06 - 08 Safar-ul-Muzaffar,hijri,2,Safar,6,,8,0,,day,,
+PB-LHR-24,1,Jamadi-ul-Awal,hijri,5,Jumada al-Awwal,,,,0,,month,,
+PB-LHR-25,1,14 - 15 Rajab,hijri,7,Rajab,14,,15,0,,day,,
+PB-LHR-26,1,16 - 18 Rajab,hijri,7,Rajab,16,,18,0,,day,,
+PB-LHR-27,1,15 - 17 Rabi-ul-Awal,hijri,3,Rabi al-Awwal,15,,17,0,,day,,
+PB-LHR-28,1,26 - 27 Shaban,hijri,8,Shaban,26,,27,0,,day,,
+PB-LHR-29,1,07 - 08 Rabi-ul-Awal,hijri,3,Rabi al-Awwal,7,,8,0,,day,,
+PB-LHR-30,1,24 Shawwal,hijri,10,Shawwal,24,,,0,,day,,
+PB-LHR-31,1,Last Sat-Sun March,gregorian,3,March,,,,1,Last Sat-Sun March,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-LHR-32,1,12 Rajab,hijri,7,Rajab,12,,,0,,day,,
+PB-LHR-33,1,"12 Zilhajj, Shaban 12, 02",hijri,12,Dhu al-Hijjah,12,,,0,,day,,
+PB-LHR-33,2,"12 Zilhajj, Shaban 12, 02",hijri,8,Shaban,,,,0,,month,,"'Shaban 12, 02': which day(s) is not clear, so month only"
+PB-LHR-34,1,Frist Saturday of Sawan,desi,5,Sawan,,,,1,Frist Saturday of Sawan,month,,"a weekday rule; the month is recorded, the day deliberately is not; 'Frist' read as 'First'"
+PB-LHR-35,1,26 - 27 Assu,desi,7,Assu,26,,27,0,,day,,
+PB-LHR-36,1,22 Zilhajj,hijri,12,Dhu al-Hijjah,22,,,0,,day,,
+PB-LHR-37,1,First Thursday of March,gregorian,3,March,,,,1,First Thursday of March,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-LHR-38,1,24 - 26 July,gregorian,7,July,24,,26,0,,day,,
+PB-LHR-39,1,19 - 21 August,gregorian,8,August,19,,21,0,,day,,
+PB-LHR-40,1,28 - 29 November,gregorian,11,November,28,,29,0,,day,,
+PB-LHR-41,1,03 - 04 Rabi-ul-Awal,hijri,3,Rabi al-Awwal,3,,4,0,,day,,
+PB-LHR-42,1,Assu,desi,7,Assu,,,,0,,month,,
+PB-LHR-43,1,01 Katak,desi,8,Katak,1,,,0,,day,,
+PB-LHR-44,1,22 - 23 August,gregorian,8,August,22,,23,0,,day,,
+PB-LHR-45,1,August,gregorian,8,August,,,,0,,month,,
+PB-LHR-46,1,17 Bhadon,desi,6,Bhadon,17,,,0,,day,,
+PB-LHR-47,1,2nd Thursday of Jeth,desi,3,Jeth,,,,1,2nd Thursday of Jeth,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-LHR-48,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-LHR-49,1,Ist Day of Rabi-ul-Awal,hijri,3,Rabi al-Awwal,1,,,0,,day,,'Ist Day of' read as day 1; 'Ist' read as '1st'
+PB-LHR-50,1,13 - 14 July,gregorian,7,July,13,,14,0,,day,,
+PB-LHR-51,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-LHR-52,1,25 Bhadon,desi,6,Bhadon,25,,,0,,day,,
+PB-LHR-53,1,09 Sawan,desi,5,Sawan,9,,,0,,day,,
+PB-LHR-54,1,31 May - 02 June,gregorian,5,May-June,31,6,2,0,,day,,
+PB-LHR-55,1,10 - 12 Bhadon,desi,6,Bhadon,10,,12,0,,day,,
+PB-LHR-56,1,23 - 25 July,gregorian,7,July,23,,25,0,,day,,
+PB-LHR-57,1,"29 - 31 Jun, 31 Oct, 01 Nov",gregorian,6,June,29,,31,0,,day,,June has 30 days; day 31 recorded as written
+PB-LHR-57,2,"29 - 31 Jun, 31 Oct, 01 Nov",gregorian,10,October,31,,,0,,day,,
+PB-LHR-57,3,"29 - 31 Jun, 31 Oct, 01 Nov",gregorian,11,November,1,,,0,,day,,
+PB-LHR-58,1,04 - 06 August,gregorian,8,August,4,,6,0,,day,,
+PB-LHR-59,1,06 - 08 September,gregorian,9,September,6,,8,0,,day,,
+PB-LHR-60,1,26 - 27 August,gregorian,8,August,26,,27,0,,day,,
+PB-LHR-61,1,11 - 12 Zilhajj,hijri,12,Dhu al-Hijjah,11,,12,0,,day,,
+PB-LHR-62,1,15 Katak,desi,8,Katak,15,,,0,,day,,
+PB-LHR-63,1,01 April,gregorian,4,April,1,,,0,,day,,
+PB-LHR-64,1,20 Haar,desi,4,Haar,20,,,0,,day,,
+PB-GUJ-01,1,12 October,gregorian,10,October,12,,,0,,day,,
+PB-GUJ-02,1,4th Thursday of Haar,desi,4,Haar,,,,1,4th Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-03,1,21 - 25 May,gregorian,5,May,21,,25,0,,day,,
+PB-GUJ-04,1,21 - 25 May,gregorian,5,May,21,,25,0,,day,,
+PB-GUJ-05,1,Ist Thursday of Haar,desi,4,Haar,,,,1,Ist Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not; 'Ist' read as '1st'"
+PB-GUJ-06,1,03 - 05 March,gregorian,3,March,3,,5,0,,day,,
+PB-GUJ-07,1,09 - 10 June,gregorian,6,June,9,,10,0,,day,,
+PB-GUJ-08,1,09 - 08 Muharam-ul-Haram,hijri,1,Muharram,8,,9,0,,day,,range written high to low ('09 - 08'); recorded as 8-9
+PB-GUJ-09,1,2nd Day of Eid-ul-Adha,hijri,12,Dhu al-Hijjah,11,,,0,,day,,"day 2 of Eid-ul-Adha = 11 Dhu al-Hijjah (Eid-ul-Adha is 10 Dhu al-Hijjah, Eid-ul-Fitr 1 Shawwal)"
+PB-GUJ-10,1,08 - 10 August,gregorian,8,August,8,,10,0,,day,,
+PB-GUJ-11,1,First Friday of Muharram-ul-Haram,hijri,1,Muharram,,,,1,First Friday of Muharram-ul-Haram,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-12,1,09 - 08 July,gregorian,7,July,8,,9,0,,day,,range written high to low ('09 - 08'); recorded as 8-9
+PB-GUJ-13,1,13 Sawan,desi,5,Sawan,13,,,0,,day,,
+PB-GUJ-14,1,05 - 08 Muharram-ul-Haram,hijri,1,Muharram,5,,8,0,,day,,
+PB-GUJ-15,1,Last Day of Jeth,desi,3,Jeth,,,,1,Last Day of Jeth,month,,'Last Day' of the month; not resolved to a day
+PB-GUJ-16,1,Ist Thursday of December,gregorian,12,December,,,,1,Ist Thursday of December,month,,"a weekday rule; the month is recorded, the day deliberately is not; 'Ist' read as '1st'"
+PB-GUJ-17,1,07 - 09 July,gregorian,7,July,7,,9,0,,day,,
+PB-GUJ-18,1,3rd Week of Bhadon,desi,6,Bhadon,,,,1,3rd Week of Bhadon,month,,"a week of the month; the month is recorded, the day is not"
+PB-GUJ-19,1,7th Day of Katak,desi,8,Katak,7,,,0,,day,,'7th Day of' read as day 7
+PB-GUJ-20,1,1st Week of October,gregorian,10,October,,,,1,1st Week of October,month,,"a week of the month; the month is recorded, the day is not"
+PB-GUJ-21,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-22,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-23,1,09 Zilhajj,hijri,12,Dhu al-Hijjah,9,,,0,,day,,
+PB-GUJ-24,1,3rd Thursday of Haar,desi,4,Haar,,,,1,3rd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-25,1,Ist Thursday of Haar,desi,4,Haar,,,,1,Ist Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not; 'Ist' read as '1st'"
+PB-GUJ-26,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-27,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-28,1,27 - 30 March,gregorian,3,March,27,,30,0,,day,,
+PB-GUJ-29,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-30,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-31,1,2nd Thursday of Haar,desi,4,Haar,,,,1,2nd Thursday of Haar,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-GUJ-32,1,25 Haar,desi,4,Haar,25,,,0,,day,,
+PB-GUJ-33,1,02 - 04 November,gregorian,11,November,2,,4,0,,day,,
+PB-RWP-01,1,24 - 26 June (Rabi-ul-Awal),gregorian,6,June,24,,26,0,,day,,this entry names more than one calendar; which one dates the urs is not stated
+PB-RWP-01,2,24 - 26 June (Rabi-ul-Awal),hijri,3,Rabi al-Awwal,,,,0,,month,,this entry names more than one calendar; which one dates the urs is not stated
+PB-RWP-02,1,17 - 19 August,gregorian,8,August,17,,19,0,,day,,
+PB-RWP-03,1,05 - 07 October,gregorian,10,October,5,,7,0,,day,,
+PB-RWP-04,1,12 - 13 April,gregorian,4,April,12,,13,0,,day,,
+PB-RWP-05,1,23 - 31 August,gregorian,8,August,23,,31,0,,day,,
+PB-RWP-06,1,07 - 09 April,gregorian,4,April,7,,9,0,,day,,
+PB-RWP-07,1,01 - 10 Muharram-ul-Haram,hijri,1,Muharram,1,,10,0,,day,,
+PB-RWP-08,1,14 - 16 April,gregorian,4,April,14,,16,0,,day,,
+PB-RWP-09,1,Last Thursday of Sawan,desi,5,Sawan,,,,1,Last Thursday of Sawan,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-RWP-10,1,20 - 22 May,gregorian,5,May,20,,22,0,,day,,
+PB-FSD-01,1,Ist Thursday of Sawan,desi,5,Sawan,,,,1,Ist Thursday of Sawan,month,,"a weekday rule; the month is recorded, the day deliberately is not; 'Ist' read as '1st'"
+PB-FSD-02,1,07 March,gregorian,3,March,7,,,0,,day,,
+PB-FSD-03,1,28 May,gregorian,5,May,28,,,0,,day,,
+PB-FSD-04,1,29 - 28 May,gregorian,5,May,28,,29,0,,day,,range written high to low ('29 - 28'); recorded as 28-29
+PB-FSD-05,1,23 July,gregorian,7,July,23,,,0,,day,,
+PB-FSD-06,1,28 July,gregorian,7,July,28,,,0,,day,,
+PB-FSD-07,1,28 - 30 June,gregorian,6,June,28,,30,0,,day,,
+PB-FSD-08,1,"29 - 31 March (Mela), 06 - 08 April (Urs)",gregorian,3,March,29,,31,0,,day,Mela,
+PB-FSD-08,2,"29 - 31 March (Mela), 06 - 08 April (Urs)",gregorian,4,April,6,,8,0,,day,Urs,
+PB-FSD-09,1,Muharram-ul-Haram,hijri,1,Muharram,,,,0,,month,,
+PB-FSD-10,1,22 - 23 June,gregorian,6,June,22,,23,0,,day,,
+PB-FSD-11,1,06 - 07 June,gregorian,6,June,6,,7,0,,day,,
+PB-FSD-12,1,28 - 30 March,gregorian,3,March,28,,30,0,,day,,
+PB-FSD-13,1,24 - 25 March,gregorian,3,March,24,,25,0,,day,,
+PB-SGD-01,1,25 - 30 Zilhajj,hijri,12,Dhu al-Hijjah,25,,30,0,,day,,
+PB-SGD-02,1,4th Sunday of Chet,desi,1,Chet,,,,1,4th Sunday of Chet,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-SGD-03,1,18 - 21 June,gregorian,6,June,18,,21,0,,day,,
+PB-SGD-04,1,31 March - 01 April,gregorian,3,March-April,31,4,1,0,,day,,
+PB-SGD-05,1,04 - 07 April,gregorian,4,April,4,,7,0,,day,,
+PB-SGD-06,1,04 - 07 April,gregorian,4,April,4,,7,0,,day,,
+PB-SGD-07,1,09 - 10 Muharram-ul-Haram,hijri,1,Muharram,9,,10,0,,day,,
+PB-SGD-08,1,04 - 05 Chet,desi,1,Chet,4,,5,0,,day,,
+PB-SGD-09,1,04 - 05 Safar,hijri,2,Safar,4,,5,0,,day,,
+PB-SGD-10,1,06 Muharram-ul-Haram,hijri,1,Muharram,6,,,0,,day,,
+PB-SGD-11,1,22 - 26 June,gregorian,6,June,22,,26,0,,day,,
+PB-SGD-12,1,12 Sawan,desi,5,Sawan,12,,,0,,day,,
+PB-SGD-13,1,09 - 10 October,gregorian,10,October,9,,10,0,,day,,
+PB-SGD-14,1,15 - 16 Haar,desi,4,Haar,15,,16,0,,day,,
+PB-SGD-15,1,09 - 10 Muharram-ul-Haram,hijri,1,Muharram,9,,10,0,,day,,
+PB-SGD-16,1,29 - 30 Haar,desi,4,Haar,29,,30,0,,day,,
+PB-PPT-01,1,29 - 30 Haar,desi,4,Haar,29,,30,0,,day,,
+PB-PPT-02,1,13 Sawan,desi,5,Sawan,13,,,0,,day,,
+PB-PPT-03,1,01 - 07 Jamadi-ul-Sani,hijri,6,Jumada al-Thani,1,,7,0,,day,,
+PB-PPT-04,1,03 - 05 April,gregorian,4,April,3,,5,0,,day,,
+PB-PPT-05,1,10 - 12 Haar,desi,4,Haar,10,,12,0,,day,,
+PB-PPT-06,1,01 Nau Chandi Thursday of Chiter,desi,1,Chet,,,,1,01 Nau Chandi Thursday of Chiter,month,,'Nau Chandi Thursday' is the first Thursday after the new moon: a lunar rule inside a solar month; not resolved; 'Chiter' read as Chet
+PB-PPT-07,1,01 Nau Chandi Thursday of Chiter,desi,1,Chet,,,,1,01 Nau Chandi Thursday of Chiter,month,,'Nau Chandi Thursday' is the first Thursday after the new moon: a lunar rule inside a solar month; not resolved; 'Chiter' read as Chet
+PB-PPT-08,1,13 - 15 March,gregorian,3,March,13,,15,0,,day,,
+PB-PPT-09,1,03 - 05 Sawan,desi,5,Sawan,3,,5,0,,day,,
+PB-PPT-10,1,29 - 31 July,gregorian,7,July,29,,31,0,,day,,
+PB-PPT-11,1,31 March - 02 April,gregorian,3,March-April,31,4,2,0,,day,,
+PB-PPT-12,1,31 March - 02 April,gregorian,3,March-April,31,4,2,0,,day,,
+PB-PPT-13,1,16 -18 July,gregorian,7,July,16,,18,0,,day,,
+PB-PPT-14,1,31 May - 03 June,gregorian,5,May-June,31,6,3,0,,day,,
+PB-PPT-15,1,30 Jul - 03 August,gregorian,7,July-August,30,8,3,0,,day,,
+PB-PPT-16,1,03 - 05 March,gregorian,3,March,3,,5,0,,day,,
+PB-PPT-17,1,20 - 22 Jun,gregorian,6,June,20,,22,0,,day,,
+PB-PPT-18,1,25 - 27 Haar,desi,4,Haar,25,,27,0,,day,,
+PB-PPT-19,1,25 - 27 Haar,desi,4,Haar,25,,27,0,,day,,
+PB-PPT-20,1,25 - 27 Haar,desi,4,Haar,25,,27,0,,day,,
+PB-PPT-21,1,25 - 27 Haar,desi,4,Haar,25,,27,0,,day,,
+PB-PPT-22,1,12 - 14 Sawan,desi,5,Sawan,12,,14,0,,day,,
+PB-PPT-23,1,15 - 17 Katak,desi,8,Katak,15,,17,0,,day,,
+PB-PPT-24,1,01 - 03 Sawan,desi,5,Sawan,1,,3,0,,day,,
+PB-PPT-25,1,07 - 10 Sawan,desi,5,Sawan,7,,10,0,,day,,
+PB-PPT-26,1,14 - 16 Chet,desi,1,Chet,14,,16,0,,day,,
+PB-PPT-27,1,02 - 05 Vaisakh,desi,2,Vaisakh,2,,5,0,,day,,
+PB-PPT-28,1,15 - 17 Decemeber,gregorian,12,December,15,,17,0,,day,,'Decemeber' read as December
+PB-PPT-29,1,01 - 10 Muharram-ul-Haram,hijri,1,Muharram,1,,10,0,,day,,
+PB-MUL-01,1,01 - 03 June,gregorian,6,June,1,,3,0,,day,,
+PB-MUL-02,1,21 - 23 Muharram-ul-Haram,hijri,1,Muharram,21,,23,0,,day,,
+PB-MUL-03,1,03 - 05 Jamadi-ul-Awal,hijri,5,Jumada al-Awwal,3,,5,0,,day,,
+PB-MUL-04,1,12 - 14 Shawwal,hijri,10,Shawwal,12,,14,0,,day,,
+PB-MUL-05,1,25 - 27 Rabi-ul-Awal (Last Week),hijri,3,Rabi al-Awwal,25,,27,0,,day,,'(Last Week)' as written
+PB-MUL-06,1,First Thursday of October,gregorian,10,October,,,,1,First Thursday of October,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+PB-MUL-07,1,25 - 26 Ramzan,hijri,9,Ramadan,25,,26,0,,day,,
+PB-MUL-08,1,05 - 07 Safar-ul-Muzaffar,hijri,2,Safar,5,,7,0,,day,,
+PB-MUL-09,1,05 - 07 Jamadi-ul-Awal,hijri,5,Jumada al-Awwal,5,,7,0,,day,,
+PB-MUL-10,1,04 Zilqad,hijri,11,Dhu al-Qadah,4,,,0,,day,,
+PB-MUL-11,1,25 - 29 Shaban,hijri,8,Shaban,25,,29,0,,day,,
+PB-MUL-12,1,02 March - 29 April,gregorian,3,March-April,2,4,29,0,,day,,
+PB-MUL-13,1,22 - 26 July,gregorian,7,July,22,,26,0,,day,,
+PB-MUL-14,1,15 June - 15 July,gregorian,6,June-July,15,7,15,0,,day,,
+PB-MUL-15,1,17 - 19 May,gregorian,5,May,17,,19,0,,day,,
+PB-MUL-16,1,09 - 11 Sawan,desi,5,Sawan,9,,11,0,,day,,
+PB-MUL-17,1,28 - 30 Haar,desi,4,Haar,28,,30,0,,day,,
+PB-BWP-01,1,02 - 05 Rabi-ul-Sani,hijri,4,Rabi al-Thani,2,,5,0,,day,,
+PB-BWP-02,1,11 February - 20 April,gregorian,2,February-April,11,4,20,0,,day,,
+PB-BWP-03,1,28 - 30 Muharam-ul-Haram,hijri,1,Muharram,28,,30,0,,day,,
+PB-BWP-04,1,01 - 03 Rabi-ul-Sani,hijri,4,Rabi al-Thani,1,,3,0,,day,,
+PB-BWP-05,1,15 - 17 Shaban,hijri,8,Shaban,15,,17,0,,day,,
+PB-BWP-06,1,21 Chet,desi,1,Chet,21,,,0,,day,,
+PB-BWP-07,1,10 -11 Chet / 24 - 23 April,desi,1,Chet,10,,11,0,,day,,this entry names more than one calendar; which one dates the urs is not stated
+PB-BWP-07,2,10 -11 Chet / 24 - 23 April,gregorian,4,April,23,,24,0,,day,,range written high to low ('24 - 23'); recorded as 23-24; this entry names more than one calendar; which one dates the urs is not stated
+PB-BWP-08,1,13-15 Shaban,hijri,8,Shaban,13,,15,0,,day,,
+PB-BWP-09,1,28 - 30 March,gregorian,3,March,28,,30,0,,day,,
+PB-BWP-10,1,27 - 29 August,gregorian,8,August,27,,29,0,,day,,
+PB-BWP-11,1,09 - 11 April,gregorian,4,April,9,,11,0,,day,,
+PB-DGK-01,1,15 February - 15 May,gregorian,2,February-May,15,5,15,0,,day,,
+PB-DGK-02,1,05 - 07 Rabi-ul-Sani,hijri,4,Rabi al-Thani,5,,7,0,,day,,
+PB-DGK-03,1,19 - 21 Chet,desi,1,Chet,19,,21,0,,day,,
+PB-DGK-04,1,01 - 04 March,gregorian,3,March,1,,4,0,,day,,
+PB-DGK-05,1,01 - 08 Safar-ul-Muzaffar,hijri,2,Safar,1,,8,0,,day,,
+PB-DGK-06,1,10 Shawwal,hijri,10,Shawwal,10,,,0,,day,,
+PB-DGK-07,1,01 - 02 Shawwal,hijri,10,Shawwal,1,,2,0,,day,,
+PB-DGK-08,1,April,gregorian,4,April,,,,0,,month,,
+PB-DGK-09,1,01 - 03 Shawwal,hijri,10,Shawwal,1,,3,0,,day,,
+PB-DGK-10,1,09 - 10 Muharam-ul-Haram,hijri,1,Muharram,9,,10,0,,day,,
+PB-DGK-11,1,21 - 23 Rajab,hijri,7,Rajab,21,,23,0,,day,,
+PB-DGK-12,1,13 - 14 April,gregorian,4,April,13,,14,0,,day,,
+PB-DGK-13,1,09 - 12 January,gregorian,1,January,9,,12,0,,day,,
+PB-DGK-14,1,03 - 04 Shaban,hijri,8,Shaban,3,,4,0,,day,,
+PB-DGK-15,1,15 March,gregorian,3,March,15,,,0,,day,,
+PB-DGK-16,1,21 - 23 March,gregorian,3,March,21,,23,0,,day,,
+PB-DGK-17,1,August - September,gregorian,8,August-September,,9,,0,,month,,a range of whole months
+PB-DGK-18,1,09 - 15 March,gregorian,3,March,9,,15,0,,day,,
+SD-01,1,"3, 4 & 5 Muharram",hijri,1,Muharram,3,,5,0,,day,,
+SD-02,1,"28, 29, 30 Moharram-ul-Haram",hijri,1,Muharram,28,,30,0,,day,,
+SD-03,1,"14, 15 & 16 Safar",hijri,2,Safar,14,,16,0,,day,,
+SD-04,1,"18, 19, 20 Safar",hijri,2,Safar,18,,20,0,,day,,
+SD-05,1,"20, 21, 22 Safar",hijri,2,Safar,20,,22,0,,day,,
+SD-06,1,"26, 27, 28 Safar",hijri,2,Safar,26,,28,0,,day,,
+SD-07,1,1st Monday of Rabiul Awal,hijri,3,Rabi al-Awwal,,,,1,1st Monday of Rabiul Awal,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+SD-08,1,"10, 11, 12 Rabiul Awal",hijri,3,Rabi al-Awwal,10,,12,0,,day,,
+SD-09,1,1st Wednesday after 12 Rabiul Awal,hijri,3,Rabi al-Awwal,,,,1,1st Wednesday after 12 Rabiul Awal,month,,"a weekday rule anchored on a day; the month is recorded, the day deliberately is not"
+SD-10,1,"10, 11, 12 & 13 Raibus Sani",hijri,4,Rabi al-Thani,10,,13,0,,day,,'Raibus' read as 'Rabius'
+SD-11,1,"11, 12 & 13 Rabius Sani",hijri,4,Rabi al-Thani,11,,13,0,,day,,
+SD-12,1,"14, 15, 16 Rabius Sani",hijri,4,Rabi al-Thani,14,,16,0,,day,,source remark: 'Permanent date not fixed'
+SD-13,1,"15, 16 & 17 Rabius Sani",hijri,4,Rabi al-Thani,15,,17,0,,day,,
+SD-14,1,"25, 26, 27 & 28 Raibus Sani",hijri,4,Rabi al-Thani,25,,28,0,,day,,'Raibus' read as 'Rabius'
+SD-15,1,"26, 27, 28 & 29 Rabius Sani",hijri,4,Rabi al-Thani,26,,29,0,,day,,
+SD-16,1,"13, 14 & 15 Jamadiul Awal",hijri,5,Jumada al-Awwal,13,,15,0,,day,,
+SD-17,1,"21, 22 & 23 Jamadiul Awal",hijri,5,Jumada al-Awwal,21,,23,0,,day,,
+SD-18,1,"8, 9 & 10 Jamadius Sani",hijri,6,Jumada al-Thani,8,,10,0,,day,,
+SD-19,1,"19, 20 & 21 Jamadius Sani",hijri,6,Jumada al-Thani,19,,21,0,,day,,
+SD-20,1,"23, 24 & 25 Jamadius Sani",hijri,6,Jumada al-Thani,23,,25,0,,day,,
+SD-21,1,"2, 3, 4 & 5 Rajab",hijri,7,Rajab,2,,5,0,,day,,
+SD-22,1,"3, 4 & 5 Rajab",hijri,7,Rajab,3,,5,0,,day,,
+SD-23,1,"7, 8 & 9 Rajab",hijri,7,Rajab,7,,9,0,,day,,
+SD-24,1,"12, 13 & 14 Rajab",hijri,7,Rajab,12,,14,0,,day,,
+SD-25,1,27th Rajab,hijri,7,Rajab,27,,,0,,day,,
+SD-26,1,"27, 28 & 29 Rajab",hijri,7,Rajab,27,,29,0,,day,,
+SD-27,1,"18, 19 & 20 Shaban",hijri,8,Shaban,18,,20,0,,day,,
+SD-28,1,14th Shaban,hijri,8,Shaban,14,,,0,,day,,
+SD-29,1,13 & 14 Shaban,hijri,8,Shaban,13,,14,0,,day,,
+SD-30,1,"13, 14 & 15 Shaban",hijri,8,Shaban,13,,15,0,,day,,
+SD-31,1,"5, 6, 7 & 8 Shaban",hijri,8,Shaban,5,,8,0,,day,,
+SD-32,1,13 & 14 Shaban,hijri,8,Shaban,13,,14,0,,day,,
+SD-33,1,"22, 23 & 24 Shaban",hijri,8,Shaban,22,,24,0,,day,,
+SD-34,1,"13, 14 & 15 Ramadan Sharif",hijri,9,Ramadan,13,,15,0,,day,,
+SD-35,1,26 & 27 Ramadan,hijri,9,Ramadan,26,,27,0,,day,,
+SD-36,1,,,,,,,,0,,none,,no date given (the row says 'No Urs in this month')
+SD-37,1,"14, 15 & 16 Zulqad",hijri,11,Dhu al-Qadah,14,,16,0,,day,,
+SD-38,1,"20, 21 & 22 Zulhaj",hijri,12,Dhu al-Hijjah,20,,22,0,,day,,
+SD-39,1,1st Monday of Zulhaj,hijri,12,Dhu al-Hijjah,,,,1,1st Monday of Zulhaj,month,,"a weekday rule; the month is recorded, the day deliberately is not"
+SD-40,1,"7, 8 & 9 Zulhaj",hijri,12,Dhu al-Hijjah,7,,9,0,,day,,
+SD-41,1,"7, 8 & 9 Zulhaj",hijri,12,Dhu al-Hijjah,7,,9,0,,day,,
+SD-42,1,"7, 8 & 9 Zulhaj",hijri,12,Dhu al-Hijjah,7,,9,0,,day,,
+SD-43,1,"7, 8 & 9 Zulhaj",hijri,12,Dhu al-Hijjah,7,,9,0,,day,,
+SD-44,1,"25, 26 & 27 Zulhaj",hijri,12,Dhu al-Hijjah,25,,27,0,,day,,
+SD-45,1,"26, 27 & 28 Zulhaj",hijri,12,Dhu al-Hijjah,26,,28,0,,day,,
+SD-46,1,"26, 27 & 28 Zulhaj",hijri,12,Dhu al-Hijjah,26,,28,0,,day,,
+SD-47,1,Urs not held,,,,,,,0,,none,,source says 'Urs not held'
+SD-48,1,Urs not held,,,,,,,0,,none,,source says 'Urs not held'

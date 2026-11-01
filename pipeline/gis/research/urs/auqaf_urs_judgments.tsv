@@ -1,0 +1,261 @@
+entry_id	verdict	route	register_row	place_id	alt_place_ids	no_point_place_id	reason
+PB-DD-01	match	register	479	U00917	U00024		register row 479 (Major Shrines list) is the same entry word for word; matched there to Data Darbar, Lahore (U00917 and U00024 are duplicates the database did not join)
+PB-LHR-01	match	register	0	U00141			register row 0 'Pir Makki Sahib', same zone; matched there to Shrine of Peer Makki, Lahore
+PB-LHR-02	no_match	none					no register row or place named Chilla Gah Baba Farid in the zone
+PB-LHR-03	match	register	2	U00015			register row 2 'Malik Ayaz Rang Mohal', same zone; matched there
+PB-LHR-04	match	register	1	U00009			register row 1 'Shah Abu-Ul-Muali', same zone (Ma'ali/Muali); matched there
+PB-LHR-05	no_match	register	5				register row 5 'Jamil Shah Bukhari', same zone, has no place in the database
+PB-LHR-06	no_match	register	6				register row 6 'Muzamil Hussain Nim Pir', same zone, has no place in the database
+PB-LHR-07	no_match	none					no register row or place with this name in the zone
+PB-LHR-08	match	register	11	U00120	U03322		register row 11 'Shah Charg', same zone; matched there to U00120 on the Mall, where the offices page puts it; U03322 (DOAM) is the same shrine 1.4 km away
+PB-LHR-09	match	register	12	U00137			register row 12 'Moj Darya Bukhari', same zone; matched there
+PB-LHR-10	match	register	18	U00150			register row 18 'Shah Anyat Qadri', same zone; matched there to Shrine of Shah Inayat Qadiri, Lahore
+PB-LHR-11	match	register	13	U00304			register row 13 'Shahab Din Panj Pir', same zone, same two names; matched there
+PB-LHR-12	match	register	19	U00944			register row 19 'Sakhi Turt Murad', same zone; matched there
+PB-LHR-13	match	register	24	U00123			register row 24 'Bibi Pak Daman', Lahore Zone (the Multan one is a separate entry); matched there
+PB-LHR-14	match	register	32	U00140			register row 32 'Mirran Hussan Zanjani', same zone; matched there
+PB-LHR-15	match	register	27	U00946			register row 27 'Shah Gada', same zone; matched there
+PB-LHR-16	no_match	register	31			archive:shaikh-ghulam-murtaza-qasuri	register row 31 'Khawaja Ghulam Murtaza', same zone, is only a possible identification, with an archive figure that has no point
+PB-LHR-17	possible	register	64	U00960			register rows 64 'Hazoori Shah' and 33 'Hazoori Shah Chahmiran' both fit; both were judged possible for U00960
+PB-LHR-18	no_match	none					no register row or place with this name in the zone
+PB-LHR-19	possible	register	22	U00952			register row 22 'Shah Shamas Qadri', same zone, matched there; but the calendar writes 'Qari', not 'Qadri'
+PB-LHR-20	possible	register	23	U03368			register row 23 'Muhammad Ismail Shah Bukhari', same zone; judged possible there (Bukhari vs Gilani)
+PB-LHR-21	possible	verified_db		U02693			no register row; one GeoNames point 'Darbar Sher Ali' in Sheikhupura; common name, no locality
+PB-LHR-22	no_match	register	21			archive:pir-hadi-rahnuma	register row 21 'Pir Hadi Rahanmuna', same zone, matched there to an archive entry that has no point
+PB-LHR-23	no_match	register	34				register row 34 'Said Musa Akram Road', same zone, has no place in the database
+PB-LHR-24	no_match	none					no register row or place with this name in the zone
+PB-LHR-25	no_match	none					no register row named Miran Badshah; no place with this name
+PB-LHR-26	no_match	none					no register row or place with this name in the zone
+PB-LHR-27	match	register	38	U00229			register row 38 'Shah Muhammad Ghaus', same zone (Goas/Ghaus); matched there
+PB-LHR-28	possible	register	39	U01079			register row 39 'Sher Shah Wali', same zone, judged possible there; a second row (76, 'Sher Shah Wali Kahna') has no place
+PB-LHR-29	match	register	43	U00138	U03313		register row 43 'Mian Mir', same zone; matched there (U03313 is a duplicate)
+PB-LHR-30	match	verified_db		U00938			no register row; 'Tomb of Bara Mian Sahib' also named 'Shrine of Bara Mian Daras Sahib' (OSM) in Lahore; distinctive name, the only candidate
+PB-LHR-31	match	register	44	U00127			register row 44 'Madho Lal Hussain', same zone; matched there
+PB-LHR-32	match	register	46	U00306			register row 46 'Ghorray Shah', same zone; matched there
+PB-LHR-33	match	register	45	U03309			register row 45 'Aishan Sahib', same zone (Eshan/Aishan); matched there
+PB-LHR-34	possible	register	49	U01576			register row 49 'Pir Ghohar Shah Mahmood Booti' is the only Gohar Shah in the zone's register, and was matched there; but the archive records a second Gohar Shah shrine in Lahore ('Darbar Hazrat Shah Gohar Peer', no pin, urs 19-21 Ramzan), and the entry gives no locality
+PB-LHR-35	no_match	register	50				register row 50 'Pir Karam Shah Wali', same zone, has no place in the database
+PB-LHR-36	match	register	52	U00924			register row 52 'Abdul Ghani Baghbanpura', same zone; matched there
+PB-LHR-37	no_match	register	54			archive:darbar-mian-qurban-ali-shah	register row 54 'Qurban Ali Shah', same zone, matched there to an archive entry that has no point
+PB-LHR-38	possible	register	55	U00967			register row 55 'Khawaja Bahari', same zone, matched there; but the calendar writes 'Bahadur', a different word
+PB-LHR-39	no_match	register	57				register row 57 'Shah Fakhir-Ud-Din Miran', same zone, has no place in the database
+PB-LHR-40	possible	register	58	U00961			register row 58 'Shah Baloor Alias Shah Balawal', same zone; judged possible there
+PB-LHR-41	match	register	59	U00151			register row 59 'Shah Jamal', same zone; matched there
+PB-LHR-42	match	register	60	U00121			register row 60 'Shah Kamal', same zone; matched there
+PB-LHR-43	match	register	79	U00276			register row 79 'Qutab Shah Firdous Market', the only Qutab Shah in the zone's register; matched there
+PB-LHR-44	no_match	register	61				register row 61 'Baba Akbar Shaheed', same zone, has no place in the database
+PB-LHR-45	no_match	register	63				register row 63 'Shah Noor Attari Saropa', same zone, has no place in the database
+PB-LHR-46	possible	register	74	U03325			register row 74 'Sikandar Shah', same zone; judged possible there (common name)
+PB-LHR-47	no_match	none					no register row 'Bahadar Shah' in the zone (row 80 is 'Bahar Shah'); two GeoNames points of the name in Lahore and Nankana, nothing to choose
+PB-LHR-48	no_match	register	81				register row 81 'Data Shah Jamal', same zone, has no place in the database
+PB-LHR-49	match	register	86	U00146			register row 86 'Mian Sher Muhammad Sharaq Pur Sharif', same zone, same name with 'Mian'; matched there
+PB-LHR-50	no_match	none					'Noor Shah' is a common name: several register rows and points in the zone, nothing to choose
+PB-LHR-51	possible	register	87	U02806			register row 87 'Baba Dargahi Shah', same zone; judged possible there
+PB-LHR-52	no_match	register	88				register row 88 'Pir Ghulam Ali Shah', same zone, has no place in the database
+PB-LHR-53	match	register	82	U00080			register row 82 'Syed Waris Shah', same zone; matched there to the Mausoleum of Waris Shah
+PB-LHR-54	no_match	none					no register row or place with this name in the zone
+PB-LHR-55	match	register	97	U00081			register row 97 'Baba Bulhay Shah', same zone; matched there
+PB-LHR-56	match	register	100	U00862			register row 100 'Kamal Chishti', same zone; matched there
+PB-LHR-57	possible	register	104	U02337			register row 104 'Baba Mithu Shah Laliani', same zone (Mitho/Mithu); judged possible there
+PB-LHR-58	no_match	register	101				register row 101 'Baba Rahmat Shah Raiwind', same zone, has no place in the database
+PB-LHR-59	no_match	register	102				register row 102 'Pir Abas Ali Shah Pattoki', same zone, has no place in the database
+PB-LHR-60	match	register	106	U01520			register row 106 'Baba Matu Shah Chunian', same zone (Matto/Matu); matched there
+PB-LHR-61	no_match	register	103			archive:shaikh-ilm-al-din-chuniwal	register row 103 'Sheikh Ilam Din', same zone, is only a possible identification, with an archive figure that has no point
+PB-LHR-62	possible	register	105	U02326			register row 105 'Baba Pannay Shah Bheela', same zone; judged possible there
+PB-LHR-63	no_match	none					no register row 'Abdul Haq' in the zone; no place with this name
+PB-LHR-64	no_match	none					'Bago Shah' could be register row 96 'Baggu Shah' (no place) or 16 'Bhag Shah'; nothing to choose
+PB-GUJ-01	no_match	register	122				register row 122 'Data Noor Shah Wali', same zone, has no place in the database
+PB-GUJ-02	possible	verified_db		U03164			no register row; DOAM 'Chillah-Gah of Hazarat Sakhi Sarwar' in Gujranwala; there are many chillagahs of Sakhi Sarwar, and the entry gives no locality
+PB-GUJ-03	possible	register	108	U03388			register row 108 'Shah Rehman', same zone, matched there; the calendar writes 'Shah Abdul Rehman'
+PB-GUJ-04	no_match	register	124				register row 124 'Mai Sahiba', same zone, has no place in the database
+PB-GUJ-05	no_match	register	114				register row 114 'Pir Godri Sharif', same zone, has no place in the database
+PB-GUJ-06	possible	register	120	U00360			register row 120 'M. Ismail Nanagey Shah', same zone; judged possible there
+PB-GUJ-07	no_match	register	115				register row 115 'Baba Gulab Shah', same zone, has no place in the database (row 134 is a second Gulab Shah)
+PB-GUJ-08	possible	register	110	U01676			register row 110 'Sabit Shah', same zone; judged possible there
+PB-GUJ-09	no_match	none					'Hussain Shah': two register rows of exactly this name in the zone (118, 127), each possible for a different point; nothing to choose
+PB-GUJ-10	no_match	none					no register row 'Bhula Shah' in the zone; no place with this name
+PB-GUJ-11	no_match	none					no register row 'Haji Yaqoob Shah' in the zone; the nearest point is 'Pir Yaqub Shah', a different title
+PB-GUJ-12	possible	register	130	U00881			register row 130 'Shah Behlol', same zone; judged possible there
+PB-GUJ-13	no_match	register	129				register row 129 'Khair Muhammad Faiz-e-Rasool Noon', same zone, has no place in the database
+PB-GUJ-14	match	register	132	U01063	U00131		register row 132 'Imam Ali ul-Haq', same zone; matched there to U01063 in Sialkot city; the archive's pin U00131 for the same shrine is 30 km away
+PB-GUJ-15	possible	register	145	U03308			register row 145 'Abdul Sallam Chishti', same zone, matched there; the calendar writes 'Abd-ul-Islam', a different word
+PB-GUJ-16	no_match	register	139				register row 139 'Pir Sabaz Headmirala', same zone, has no place in the database
+PB-GUJ-17	match	register	142	U03318			register row 142 'Pir Mallah Rahimpur Khichian', same zone (Malha/Mallah); matched there
+PB-GUJ-18	no_match	none					no register row 'Gaga Pir' in the zone; several 'Pir Gujja' points, a different name
+PB-GUJ-19	no_match	register	138				register row 138 'Mai Allah Rakhi, Pasroor', same zone, has no place in the database
+PB-GUJ-20	no_match	none					the entry names no saint ('Darbar Hazrat Shah')
+PB-GUJ-21	no_match	register	141				register row 141 'Baba Hussain Shah, Lahori Shah', same zone, has no place in the database
+PB-GUJ-22	possible	register	153	U00130	U01042		register row 153 'Shah Daula', same zone, matched there; the calendar writes 'Dulha', which may be a different name
+PB-GUJ-23	no_match	none					'Shah Hussain': two register rows 'Hussain Shah' in the zone (118, 127) and a third with a locality; nothing to choose
+PB-GUJ-24	match	register	166	U03329			register row 166 'Jatti Shah Rehman / Tawakal Shah', same zone; matched there to Shrine of Hazrat Tawakkal Shah Rehman
+PB-GUJ-25	match	register	155	U00359			register row 155 'Shah Jahangir', same zone; matched there
+PB-GUJ-26	no_match	register	163				register row 163 'Ali Shah', same zone, has no place in the database; a common name
+PB-GUJ-27	no_match	register	165				register row 165 'Khawaja Muhammad Ishaq', same zone, has no place in the database
+PB-GUJ-28	no_match	none					'Noor Shah' is a common name: two register rows with localities and several points in the zone, nothing to choose
+PB-GUJ-29	no_match	none					no register row or place with this name in the zone
+PB-GUJ-30	possible	verified_db		U00092			no register row with 'Ranamal'; the archive's 'Ranmal Sharif' (Mandi Bahauddin) is the place named in the entry, but it is a complex with several graves
+PB-GUJ-31	possible	verified_db		U00092			no register row with 'Ranamal'; the archive's 'Ranmal Sharif' (Mandi Bahauddin) is the place named in the entry, but it is a complex with several graves
+PB-GUJ-32	no_match	register	164				register row 164 'Bagh Ali Shah / Mithey Shah', same zone, has no place in the database
+PB-GUJ-33	no_match	register	179				register row 179 'Khuwaja Masoom Mohri Shareef', same zone, has no place in the database
+PB-RWP-01	possible	register	184	U02114			register row 184 'Baba Ghulam Mauza Nathay', same zone; judged possible there
+PB-RWP-02	no_match	register	212				register row 212 'Jee Baba Attock', same zone, has no place in the database
+PB-RWP-03	no_match	none					'Kolo Baba' could be register row 200 'Baba Khallu Khan' or 213 'Baba Kallu Shah'; nothing to choose
+PB-RWP-04	possible	register	239	U00627			register row 239 'Zinda Pir', same zone, matched there to Pind Savikka, Jhelum; but the calendar's name contains 'Attock', which that place is not in
+PB-RWP-05	no_match	register	223				register row 223 'Saien Hazir Hazoor Fateh Jang', same zone, has no place in the database
+PB-RWP-06	match	register	243	U03321			register row 243 'Sakhi Saidan Shah Sherazi', same zone; matched there (Choa Saidan Shah)
+PB-RWP-07	no_match	none					no register row or place with this name in the zone
+PB-RWP-08	match	register	233	U02052			register row 233 'Shah Safeer', same zone, the only one; matched there
+PB-RWP-09	match	register	230	U01039			register row 230 'Sakhi Suleman Paras', same zone; matched there
+PB-RWP-10	no_match	register	242				register row 242 'Shah Jehan Chishtee', same zone, has no place in the database
+PB-FSD-01	possible	verified_db		U00899			register row 252 'Baba Noor Shah Wali', same zone, has no place; one OSM point 'baba noor shah wali' in Toba Tek Singh; common name, no locality
+PB-FSD-02	possible	register	253	U02200			register row 253 'Lasoori Shah', same zone; judged possible there
+PB-FSD-03	no_match	register	275				register row 275 'Mai Doltay', same zone, has no place in the database
+PB-FSD-04	possible	register	273	U00277			register row 273 'Baba Farid', same zone; judged possible there (Darbar Baba Faryad Shah)
+PB-FSD-05	no_match	register	277				register row 277 'Jummay Shah', same zone, has no place in the database
+PB-FSD-06	no_match	register	274				register row 274 'Bijli Shah', same zone, has no place in the database
+PB-FSD-07	match	verified_db		U01411			no register row; GeoNames 'Pir Katora Shah Shrine' in Toba Tek Singh; distinctive name, the only candidate in the zone
+PB-FSD-08	possible	register	297	U03317			register row 297 'Pir Abdul Rahman', same zone; judged possible there
+PB-FSD-09	possible	verified_db		U00212			register row 291 'Mai Izat Bibi Alias Mai Heer', same zone, has no place; 'Heer and Ranjha's Tomb' in Jhang is in the zone, but that this Mai Heer is Heer of the romance is not stated
+PB-FSD-10	no_match	register	285				register row 285 'Nusrat Ali Alias Dhaji Pir', same zone, has no place in the database
+PB-FSD-11	no_match	register	294				register row 294 'Lakhi Shah Bhaun', same zone, has no place in the database
+PB-FSD-12	no_match	register	296				register row 296 'Sheikh Kabeer', same zone, has no place in the database
+PB-FSD-13	match	register	301	U02912			register row 301 'Abul Khair Nau Lakh Hazari', same zone (Nolakh/Nau Lakh); matched there
+PB-SGD-01	possible	register	315	U02540			register row 315 'Saien Jamal', same zone; judged possible there
+PB-SGD-02	no_match	register	312				register row 312 'Miran Shah Bherra', same zone, has no place in the database
+PB-SGD-03	no_match	register	313				register row 313 'Sakh Suleman old Bhalwal', same zone, has no place in the database
+PB-SGD-04	match	register	318	U00103			register row 318 'Shah Yousuf', same zone; matched there
+PB-SGD-05	possible	register	309	U02741			register row 309 'Shah Muhammad Shah', same zone; judged possible there
+PB-SGD-06	no_match	register	310				register row 310 'Shah Shamas Shirazi', same zone, has no place in the database
+PB-SGD-07	possible	verified_db		U01642			no register row; one GeoNames point 'Ziarat Sakhi Saiyid Maroof Shah' in Khushab; name agrees, single-source point, no locality
+PB-SGD-08	no_match	none					no register row or place with this name in the zone
+PB-SGD-09	no_match	register	332				register row 332 'Abdul Waheed Dist. Khoshan', same zone, has no place in the database
+PB-SGD-10	no_match	none					no register row or place with this name in the zone
+PB-SGD-11	no_match	register	328				register row 328 'Sultan Zikria', same zone, has no place in the database
+PB-SGD-12	no_match	none					no register row or place with this name in the zone
+PB-SGD-13	no_match	none					no register row or place with this name in the zone
+PB-SGD-14	no_match	none					no register row or place with this name in the zone
+PB-SGD-15	no_match	register	326				register row 326 'Hafiz Muhammad Azeem', same zone, has no place in the database
+PB-SGD-16	possible	register	323	U01948			register row 323 'Sakhi Abdul Wahab', same zone; judged possible there
+PB-PPT-01	match	register	333	U00124			register row 333 'Baba Farid-du-Din Masood Gunj Shakar', same zone; matched there
+PB-PPT-02	no_match	register	335				register row 335 'Khawaja Abdul Aziz Makki', same zone, has no place in the database
+PB-PPT-03	no_match	register	334				register row 334 'Badar-ud-Din Ishaq', same zone, has no place in the database
+PB-PPT-04	no_match	register	337				register row 337 'Khawaja Abdul Kareem Chak No. 34 S.P', same zone, has no place in the database
+PB-PPT-05	no_match	register	336				register row 336 'Syed Akhan Shah', same zone, has no place in the database
+PB-PPT-06	match	register	341	U02516			register row 341 'Muhammad Ghaus Bala Pir', same zone; matched there
+PB-PPT-07	no_match	register	343				register row 343 'Maulvi Nazam ud Din', same zone, has no place in the database
+PB-PPT-08	match	register	340	U00108			register row 340 'Dawood Bandgi Sher Garh', same zone; matched there
+PB-PPT-09	no_match	register	349				register row 349 'Suddhy Shah', same zone, has no place in the database
+PB-PPT-10	no_match	register	350				register row 350 'Baba Azeem', same zone, has no place in the database
+PB-PPT-11	no_match	register	351				register row 351 'Khawaja Muhammad Panah Kameer', same zone, has no place in the database
+PB-PPT-12	no_match	none					no register row or place with this name in the zone
+PB-PPT-13	no_match	register	354				register row 354 'Baba Mast Shah', same zone, has no place in the database
+PB-PPT-14	match	register	353	U02419			register row 353 'Hafiz Daim', same zone; matched there
+PB-PPT-15	no_match	none					'Lal Shah': two register rows of the name in the zone (348, 363), neither with a place; several points
+PB-PPT-16	no_match	none					no register row 'Nasir Shah Gillani' in the zone; one 'Nasir Shah' point, no locality
+PB-PPT-17	no_match	register	362				register row 362 is 'Fateh Shah Gillani', a different nisba from the calendar's 'Bukhari'; no place with both
+PB-PPT-18	match	register	369	U03311			register row 369 'Dewan Chawli Mashaikh', same zone; matched there
+PB-PPT-19	no_match	register	370				register row 370 'Shah Abdul Shakoor', same zone, has no place in the database
+PB-PPT-20	no_match	register	371				register row 371 'Sultan Falak Sher', same zone, has no place in the database
+PB-PPT-21	no_match	none					'Koinwa Baba Farid' (Baba Farid's well) is not the shrine at Pakpattan; no register row or place
+PB-PPT-22	no_match	register	381				register row 381 'Sheikh Muhammad Fazil', same zone, has no place in the database
+PB-PPT-23	no_match	none					no register row 'Noor Shah Ghazi' in the zone; several 'Nur Shah' points
+PB-PPT-24	no_match	register	375				register row 375 'Dana Ibrahim', same zone, has no place in the database
+PB-PPT-25	possible	register	384	U02461			register row 384 'Sakhi Ahmad Yar Almaroof Mian Pikhi', same zone; judged possible there
+PB-PPT-26	no_match	none					no register row or place with this name in the zone
+PB-PPT-27	match	register	372	U03139			register row 372 'Syed Abubakar Warak', same zone; matched there
+PB-PPT-28	match	register	380	U03240			register row 380 'Makhdoom Zikria Sultan', same zone; matched there
+PB-PPT-29	no_match	none					no register row 'Noor Shah Bukhari' in the zone; no place with this name
+PB-MUL-01	match	register	385	U00153			register row 385 'Shah Shamas Sabazwari', same zone; matched there
+PB-MUL-02	match	register	386	U00155			register row 386 'Moosa Pak Shaheed', same zone; matched there
+PB-MUL-03	match	register	393	U00126			register row 393 'Hafiz Jamal', same zone; matched there to Hafiz Muhammad Jamal Multani
+PB-MUL-04	match	register	389	U01052			register row 389 'Shah Dana Shaheed', same zone; matched there
+PB-MUL-05	no_match	register	387				register row 387 'Shah Behram', same zone, has no place in the database
+PB-MUL-06	no_match	register	391				register row 391 'Pir Mubarik Shah', same zone, has no place in the database
+PB-MUL-07	no_match	register	390				register row 390 'Muhammad Eisa alias Baba Talwar Shah', same zone, has no place in the database
+PB-MUL-08	match	register	394	U00122			register row 394 'Ghaus Baha-ul-Haq Zakria', same zone; matched there
+PB-MUL-09	match	register	395	U00152			register row 395 'Shah Rukan-I-Alam', same zone; matched there
+PB-MUL-10	match	register	396	U01056			register row 396 'Bibi Pak Daman', Multan Zone; matched there to the Multan tomb complex
+PB-MUL-11	possible	register	399	U00170			register row 399 'Sheedi Lal', same zone; judged possible there
+PB-MUL-12	match	register	401	U03333			register row 401 'Sultan Ahmad Qasttal Jalal Pur pirwal', same zone; matched there
+PB-MUL-13	match	register	403	U00607			register row 403 'Sakhi Zain-ul-Abadin Sarwar Shahkot', same zone; matched there
+PB-MUL-14	match	register	406	U02970			register row 406 'Makhdoom Rashid Haqani', same zone; matched there
+PB-MUL-15	no_match	register	402				register row 402 'Sheikh Ismail Jalal Pur Pirwala', same zone, has no place in the database
+PB-MUL-16	match	register	407	U00198	U01421		register row 407 'Mian Channu', same zone; matched there to two points 0.2 km apart; U00198 (OSM 'Darbar Baba Mian Channu') is used, because the duplicate U01421 is labelled a Hindu temple in the verified database
+PB-MUL-17	no_match	register	410				register row 410 'Noor Shah Bukhari Distt Khanewal', same zone, has no place in the database
+PB-BWP-01	no_match	register	444			archive:shaikh-muhkam-al-din-sahib-al-sair-uwaisi	register row 444 'Mohkam-Ud-Din Sirani', same zone, is only a possible identification, with an archive figure that has no point
+PB-BWP-02	match	register	445	U00340			register row 445 'Channan Pir', same zone (Chinan/Channan); matched there
+PB-BWP-03	no_match	register	446				register row 446 'Khawaja Khuda Bakhsh Khairpur Tamewal', same zone, has no place in the database
+PB-BWP-04	no_match	none					no register row or place with this name in the zone
+PB-BWP-05	no_match	register	478				register row 478 'Qazi Tahir Shaheed', same zone, has no place in the database
+PB-BWP-06	match	register	476	U00911			register row 476 'Jetha Bhuta Khanpur', same zone; matched there
+PB-BWP-07	no_match	register	475				register row 475 'Channan Punnan Chak', same zone, has no place in the database
+PB-BWP-08	no_match	none					no register row 'Zinda Pir' in the zone; 'Zinda Pir' recurs across zones
+PB-BWP-09	no_match	none					no register row or place with this name in the zone
+PB-BWP-10	no_match	none					no register row or place with this name in the zone
+PB-BWP-11	no_match	none					no register row or place with this name in the zone
+PB-DGK-01	match	register	432	U00095			register row 432 'Sakhi Sarwar', same zone; matched there
+PB-DGK-02	match	register	438	U03224			register row 438 'Khawaja Ghulam Farid', same zone; matched there (Kot Mithan, Rajanpur)
+PB-DGK-03	no_match	register	439				register row 439 'Atharan Imam Bukhari', same zone, has no place in the database
+PB-DGK-04	no_match	none					no register row 'Amir Hamza' in the zone (440 is 'Mir Hamza Sultan', no place)
+PB-DGK-05	no_match	register	441				register row 441 'Saeed Ahmed Shah Alais Abrang Sultan', same zone, has no place in the database
+PB-DGK-06	possible	register	442	U02825			register row 442 'Mubarak Shah', same zone; judged possible there
+PB-DGK-07	no_match	register	419				register row 419 'Faqir Muhib Ali Tehsil Ali Pur', same zone, has no place in the database
+PB-DGK-08	no_match	register	421				register row 421 'Ilam Din Bukhari Shehr Sultan', same zone, has no place in the database
+PB-DGK-09	possible	verified_db		U01686			no register row in the zone; one GeoNames point 'Ziarat Pir Jhanian' in Muzaffargarh; name agrees, single-source point
+PB-DGK-10	no_match	register	424				register row 424 'Muhammad Tahir Alias Bagga Sher', same zone, has no place in the database
+PB-DGK-11	no_match	register	422				register row 422 'Ghaus Hamza', same zone, has no place in the database
+PB-DGK-12	possible	register	420	U01484			register row 420 'Abdullah Shah Bukhari', same zone; judged possible there
+PB-DGK-13	match	register	423	U01659			register row 423 'Noor Shah Talai Qalandar', same zone; matched there
+PB-DGK-14	match	register	418	U03306			register row 418 'Abdul Wahab Bukhari Daira Din Panah', same zone; matched there
+PB-DGK-15	no_match	register	429				register row 429 'Sakhi Shah Habib Lyah', same zone, has no place in the database
+PB-DGK-16	match	register	428	U03251			register row 428 'Muhammad Ali Rajan Shah', same zone; matched there
+PB-DGK-17	possible	register	426	U03193			register row 426 'Lal Esan Karor', same zone, matched there; the calendar writes 'Lal Hussain', a different name at the same town
+PB-DGK-18	no_match	register	427				register row 427 'Inyat Shah Bukhari', same zone, has no place in the database
+SD-01	possible	register	532	U00994			register row 532 'Noor Ali Shah Teen Hatti', same locality; judged possible there
+SD-02	no_match	none					not in the Sindh register; no place with this name
+SD-03	match	register	495	U00006			register row 495 'Shah Abdul Latif Bhitai at Bhitshah'; matched there
+SD-04	no_match	register	488				register row 488 'Baba Salahuddin Kotri', same town, has no place in the database
+SD-05	possible	verified_db		U00422			register row 491 'Gul Shah Bukhari, Pinjrapol' was judged possible for U00430 'Baba Gul Shah'; OSM 'Shrine of Gulshah Bukhari' (U00422) in Hyderabad fits the full name; two points, neither confirmed
+SD-06	no_match	none					not in the Sindh register; no place with this name
+SD-07	no_match	register	513				register row 513 'Makhdoom Saeedi Moosani Nau Goth Mehar', same place, has no place in the database
+SD-08	match	register	543	U01025			register row 543 'Noor Shah Ghazi, Karachi'; matched there
+SD-09	match	register	555	U00978			register row 555 'Yousif Shah Manora Karachi', same locality; matched there
+SD-10	match	register	546	U01014			register row 546 'Bibi Miran Pir, Lea Market', same locality; matched there
+SD-11	no_match	none					not in the Sindh register; no place with this name
+SD-12	no_match	register	507				register row 507 'Saman Shah Sarkar Pangrio', same place, has no place in the database
+SD-13	match	verified_db		U00248			register row 551 'Muhammad Shah Dula Sabzwari Kharadar' has no place; OSM 'Mazaar Muhammad Shah Dulha Sabzwari Baba' lies in Kharadar, South Karachi; distinctive full name and the stated locality
+SD-14	match	register	540	U00990			register row 540 'Alam Shah Bukhari, Jamia Cloth Market'; matched there
+SD-15	match	register	480	U00264	U00263		register row 480 'Sakhi Abdul Wahab Shah Jeelani, Pakka Qila, Hyderabad'; matched there (U00263 a second point for it)
+SD-16	possible	register	547	U01032			register row 547 'Sakhi Sultan Kalapur Karachi' (Kalapul/Kalapur); judged possible there
+SD-17	possible	register	548	U00981			register row 548 'Zinda Shah, Akbar Road', same locality; judged possible there
+SD-18	possible	register	505	U01096			register row 505 'Shah Yakeek, Chohar Jamali'; judged possible there (Shah Aqeeq Bukhari)
+SD-19	possible	register	553	U00252			register row 553 'Masoom Shah Kharadar', same locality; judged possible there
+SD-20	no_match	none					not in the Sindh register; the only 'Ismail Shah Bukhari' point is in Korangi, not M.A. Jinnah Road
+SD-21	match	register	528	U03536			register row 528 'Jam Asghar Ali Jam Datar District Nawabshah'; matched there
+SD-22	possible	register	535	U00749			register row 535 'Bachal Shah near Guru Mander'; judged possible there; the calendar gives 'Nuzrat Road'
+SD-23	no_match	none					not in the Sindh register; no place with this name
+SD-24	match	register	550	U00257			register row 550 'Ali Shah Sarmast Maripur', same locality; matched there
+SD-25	no_match	none					not in the Sindh register; no 'Shah Kamal' point at Thatta
+SD-26	no_match	register	498				register row 498 'Umaid Ali Shah Khipro Road Mirpurkhas', same town, has no place in the database
+SD-27	match	register	512	U00077			register row 512 'Qalandar Lal Shahbaz Sehwan Sharif'; matched there
+SD-28	match	register	516	U03506			register row 516 'Masoom Shah Minara', Sukkur; matched there (Mir Masum's Minar and Tomb)
+SD-29	no_match	register	517				register row 517 'Shaikh Sheen Badshah, Sukkur', has no place in the database
+SD-30	possible	register	552	U01019			register row 552 'Chuttan Shah Kharadar', same locality; judged possible there
+SD-31	match	register	541	U01591			register row 541 'Pir Ghaib Shah, Kemari', same locality; matched there
+SD-32	no_match	register	501				register row 501 'Abdullah Shah Ashabi, Makli Thatta', has no place in the database
+SD-33	match	register	534	U00982			register row 534 'Jumman Shah Garden Karachi'; matched there; the calendar's 'Pakistan Quarters Nishter Road' is in the same area
+SD-34	match	register	529	U00148			register row 529 'Sachal Sarmast Daraza Sharif'; matched there
+SD-35	no_match	register	515				register row 515 'Khairuddin Shah Jeelani, Old Sukkur', has no place in the database
+SD-36	no_match	none					not a shrine: the row reads 'No Urs in this month'
+SD-37	match	register	508	U00149			register row 508 'Shah Abdul Karim Bulari, Bulari Sharif'; matched there
+SD-38	match	register	558	U00116			register row 558 'Abdullah Shah Ghazi, Clifton'; matched there
+SD-39	match	register	496	U00136			register row 496 'Makhdoom Nooh Hala'; matched there
+SD-40	match	register	481	U03437			register row 481 'Muhammad Shah Makki, Katcha Qila', same locality; matched there
+SD-41	no_match	register	489				register row 489 'Sarfaraz Khan Kalhoro, Sarfaraz Colony', has no place in the database
+SD-42	no_match	register	482				register row 482 'Mehmood Shah Bukhari Opp: Session Court', has no place in the database
+SD-43	match	register	537	U00145			register row 537 'Sakhi Sultan Manghopir'; matched there (Shrine of Pir Mangho)
+SD-44	match	register	559	U00220			register row 559 'Misri Shah Ghazi, Old Clifton'; matched there
+SD-45	no_match	register	554				register row 554 'Jamal Shah Kharadar', has no place in the database
+SD-46	no_match	register	545				register row 545 'Mastan Shah M.A.Jinnah Road', has no place in the database
+SD-47	no_match	register	518				register row 518 'Qaim Shah Bukhari Qaim Shah Road, Larkana', has no place in the database
+SD-48	match	register	519	U00538			register row 519 'Yousif Shah Jeelani Larkana'; matched there

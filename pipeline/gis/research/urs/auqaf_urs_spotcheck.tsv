@@ -1,0 +1,26 @@
+entry_id	result	place_id	note
+PB-BWP-02	confirmed	U00340	Channan Pir in Cholistan (OSM, also in the colonial gazetteer list), Bahawalpur district; the calendar's long window (11 February - 20 April) is the Channan Pir mela season; Chinan/Channan a spelling variant
+PB-DGK-01	confirmed	U00095	Sakhi Sarwar town, Dera Ghazi Khan (archive, DOAM, OSM); same name, same zone
+PB-DGK-13	confirmed	U01659	the calendar omits 'Talai', but register row 423 'Noor Shah Talai Qalandar' is the only Noor Shah Qalandar in the zone's register; GeoNames 'Ziarat Nur Shah Talai' in Muzaffargarh; single-source point
+PB-DGK-14	confirmed	U03306	DOAM 'Shrine of Abdul Wahab Bukhari' at Daira Din Panah (Muzaffargarh), the locality register row 418 names
+PB-DGK-16	confirmed	U03251	DOAM 'Muhammad Rajan Shah Tomb', Leiah; full name agrees
+PB-GUJ-17	confirmed	U03318	DOAM 'Pir Mallah Rahim Pur Kuchian', Sialkot, the locality register row 142 names; Malha/Mallah
+PB-LHR-01	confirmed	U00141	Pir Makki, Lahore (archive, DOAM, OSM); the archive's own urs (9-11 Rabi al-Awwal) agrees with the calendar (9-10 Rabi-ul-Awal)
+PB-LHR-04	confirmed	U00009	Shah Abul Maali, Lahore (archive, DOAM, OSM); identity sound, but the archive dates the urs 15-17 Rabi ul Awal and the calendar 15-17 Shaban (see auqaf_vs_archive_dates.csv)
+PB-LHR-08	confirmed	U00120	Shah Chiragh on the Mall by the High Court, where the department's offices page puts it; the DOAM point U03322 for the same shrine is 1.4 km away
+PB-LHR-09	confirmed	U00137	Mauj Darya Bukhari, Lahore (archive, DOAM, OSM); identity sound; archive month (Rabi al-Awwal) differs from the calendar's (Rabi-ul-Sani)
+PB-LHR-31	confirmed	U00127	Madho Lal Hussain, Baghbanpura, Lahore (archive, DOAM, OSM)
+PB-LHR-36	confirmed	U00924	DOAM/OSM 'Shah Abdul Ghani' in Baghbanpura (31.585, 74.377), the locality register row 52 names
+PB-LHR-49	confirmed	U00146	Mian Sher Muhammad at Sharaqpur (31.457, 74.093), the locality register row 86 names (archive, DOAM, GeoNames)
+PB-MUL-03	confirmed	U00126	Hafiz Muhammad Jamal Multani (Jamal-ullah), Multan (archive, DOAM)
+PB-MUL-09	confirmed	U00152	Shah Rukn-e-Alam, Multan (archive, DOAM, OSM)
+PB-MUL-14	confirmed	U02970	DOAM 'Shrine of Hazrat Makhdoom Rashid' at Makhdoom Rashid, Multan (also Wikidata and the colonial gazetteer list)
+PB-MUL-16	confirmed	U00198	Mian Channu (Khanewal): two points 0.2 km apart; U00198 (OSM 'Darbar Baba Mian Channu') is used; the duplicate U01421 is labelled hindu_temple_or_samadhi in the verified database, a kind error there
+PB-PPT-28	confirmed	U03240	DOAM 'Makhdoom Zikrya Tomb', Vehari (Pakpattan Zone), register row 380 'Makhdoom Zikria Sultan'
+PB-RWP-08	confirmed	U02052	uncommon name: register row 233 'Shah Safeer' is the only one in the zone, and GeoNames 'Ziarat Shah Safir' (Jhelum) the only point; the calendar's added 'Miana' is not explained by either
+SD-03	confirmed	U00006	Shah Abdul Latif Bhitai at Bhit Shah, Matiari (archive and others); the archive's urs month (Safar) agrees
+SD-14	confirmed	U00990	Alam Shah Bukhari, South Karachi; the register's 'Jamia Cloth Market' lies on the calendar's M.A. Jinnah Road
+SD-21	confirmed	U03536	DOAM 'Sakhi Jam Datar Asgher Ali Shrine', Shaheed Benazirabad (Nawabshah), as both the calendar and the register state
+SD-24	confirmed	U00257	OSM 'Dargah Ali Shah Sakhi sarmast' on Maripur Road, South Karachi, as stated
+SD-38	confirmed	U00116	Abdullah Shah Ghazi, Clifton, Karachi (archive, GeoNames, OSM)
+SD-48	confirmed	U00538	OSM 'Tomb of Yousif Shah Jeelani', Larkana; the calendar says 'Urs not held', so it adds nothing to the design

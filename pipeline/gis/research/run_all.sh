@@ -27,7 +27,8 @@ cd "$HERE"
 "$PY" explore_round2.py > /dev/null  # round 2 scan: satellite and election outcomes, new exposures
 "$PY" build_hex_history.py > /dev/null   # settlement history (GHSL observed epochs, DMSP 1992), uncapped VIIRS growth
 "$PY" urs/export_archive_events.py && (cd "$HERE/../../.." && npx vite-node pipeline/gis/research/urs/export_urs_windows.ts)
-"$PY" urs/build_urs_panel.py         # shrine x month VIIRS panel, core vs ring
+"$PY" urs/build_auqaf_urs.py > /dev/null && (cd "$HERE/../../.." && npx vite-node pipeline/gis/research/urs/export_auqaf_urs_windows.ts)
+"$PY" urs/build_urs_panel.py         # shrine x month VIIRS panel, core vs ring; archive and Auqaf urs dates
 "$PY" elections/verify_crosswalk.py > /dev/null   # crosswalk vs aiwan 2023 outlines and Gallup's districts
 "$PY" elections/form47/check_form47.py > /dev/null  # Form-47 PDFs: hashes, CSSR PDF = xlsx, tags
 

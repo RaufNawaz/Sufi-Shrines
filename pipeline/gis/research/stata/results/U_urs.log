@@ -3,7 +3,7 @@
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/U_urs.log
   log type:  text
- opened on:  31 Oct 2026, 22:46:58
+ opened on:  31 Oct 2026, 23:34:16
 
 . tempname h
 
@@ -17,7 +17,7 @@
 . 
 . import delimited using data/urs_panel.csv, clear asdouble case(preserve) stri
 > ngcols(1 2 3) encoding(utf-8)
-(15 vars, 10,112 obs)
+(23 vars, 22,436 obs)
 
 . encode id, gen(sid)
 
@@ -29,15 +29,47 @@
 
 . gen double y = asinh(rad_mean)
 
-. gen byte hijri = calendar == "hijri"
+. capture confirm string variable dates_compare
 
-. gen double cu = core * urs_share
+. if _rc tostring dates_compare, replace
 
-. * event-time indicators from the shrine's urs months (urs_any), by month offs
-> et
-. xtset, clear
+. replace dates_compare = "" if dates_compare == "."
+(0 real changes made)
 
-. egen long pz = group(sid zone)
+. gen byte conflict = dates_compare == "differ"
+
+. * the five variants: a schedule and a sample each
+. gen double u1 = urs_share_archive
+
+. gen byte s1 = archive_hijri == 1
+
+. gen double u2 = urs_share_auqaf
+
+. gen byte s2 = has_auqaf == 1
+
+. gen double u3 = cond(archive_hijri == 1, urs_share_archive, urs_share_auqaf)
+
+. gen byte s3 = (archive_hijri == 1 | has_auqaf == 1) & !conflict
+
+. gen double u4 = cond(has_auqaf == 1, urs_share_auqaf, urs_share_archive)
+
+. gen byte s4 = has_auqaf == 1 | (archive_hijri == 1 & !conflict)
+
+. gen double u5 = cond(archive_hijri == 1, urs_share_archive, urs_share_auqaf)
+
+. gen byte s5 = archive_hijri == 1 | has_auqaf == 1
+
+. local VNAME1 archive
+
+. local VNAME2 auqaf
+
+. local VNAME3 union_no_conflict
+
+. local VNAME4 union_auqaf_rules
+
+. local VNAME5 union_archive_rules
+
+. egen long pz = group(sid core)
 
 . xtset pz t
 
@@ -45,104 +77,130 @@ Panel variable: pz (strongly balanced)
  Time variable: t, 2012m1 to 2025m6, but with gaps
          Delta: 1 month
 
+. 
+. * ---- U1: every variant ----------------------------------------------------
+> -------------------------
+. forvalues v = 1/5 {
+  2.     gen double cu`v' = core * u`v'
+  3.     quietly reghdfe y cu`v' if s`v', absorb(sid#t sid#core#cal_month sid#c
+> ore#year) vce(cluster sid)
+  4.     post_row U U1_urs y cu`v' `VNAME`v'' "core x urs share; shrine-month, 
+> zone-calmonth, zone-year FE" ///
+>         _b[cu`v'] _se[cu`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrin
+> e_month "`=e(N_clust)' shrines"
+  5. }
+
+. * wild cluster bootstrap for the main variant and the two single-source ones
+. foreach v in 3 2 1 {
+  2.     quietly reghdfe y cu`v' i.sid#i.core#i.cal_month i.sid#i.core#i.year i
+> f s`v', absorb(sid#t) vce(cluster sid)
+  3.     local bb = _b[cu`v']
+  4.     local nn = e(N)
+  5.     boottest cu`v', reps(9999) weight(webb) seed(20261101) nograph
+  6.     post_row U U1_boot y cu`v' `VNAME`v'' "same model, wild cluster bootst
+> rap" `bb' . . `nn' . wild_webb_9999 ///
+>         shrine_month "boottest p=`=string(r(p),"%6.4f")'; CI [`=string(r(CI)[
+> 1,1],"%6.3f")', `=string(r(CI)[1,2],"%6.3f")']"
+  7. }
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by sid, Webb weights:
+  cu3
+
+                           t(49) =     0.6803
+                        Prob>|t| =     0.5399
+
+95% confidence set for null hypothesis expression: [−.05448, .1089]
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by sid, Webb weights:
+  cu2
+
+                           t(47) =     0.2364
+                        Prob>|t| =     0.8177
+
+95% confidence set for null hypothesis expression: [−.05428, .1277]
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by sid, Webb weights:
+  cu1
+
+                           t(17) =     1.4124
+                        Prob>|t| =     0.1870
+
+95% confidence set for null hypothesis expression: [−.08253, .6088]
+
+. 
+. * ---- U2 event time, main variant ------------------------------------------
+> -----------------------
+. gen byte ua3 = u3 > 0
+
 . foreach k in 1 2 3 {
-  2.     gen byte lead`k' = F`k'.urs_any
-  3.     gen byte lag`k' = L`k'.urs_any
+  2.     gen byte lead`k' = F`k'.ua3
+  3.     gen byte lag`k' = L`k'.ua3
   4.     replace lead`k' = 0 if missing(lead`k')
   5.     replace lag`k' = 0 if missing(lag`k')
   6.     gen double c_lead`k' = core * lead`k'
   7.     gen double c_lag`k' = core * lag`k'
   8. }
-(320 missing values generated)
-(320 missing values generated)
-(320 real changes made)
-(320 real changes made)
-(320 missing values generated)
-(320 missing values generated)
-(320 real changes made)
-(320 real changes made)
-(448 missing values generated)
-(448 missing values generated)
-(448 real changes made)
-(448 real changes made)
+(710 missing values generated)
+(710 missing values generated)
+(710 real changes made)
+(710 real changes made)
+(710 missing values generated)
+(710 missing values generated)
+(710 real changes made)
+(710 real changes made)
+(994 missing values generated)
+(994 missing values generated)
+(994 real changes made)
+(994 real changes made)
 
-. gen double c_urs0 = core * urs_any
+. gen double c_urs0 = core * ua3
 
-. summarize y urs_share urs_any cf_mean if core
-
-    Variable |        Obs        Mean    Std. dev.       Min        Max
--------------+---------------------------------------------------------
-           y |      5,056    3.206674    1.303987          0   5.035695
-   urs_share |      5,056    .0324885    .1525063          0          1
-     urs_any |      5,056     .106606    .3086422          0          1
-     cf_mean |      4,992    13.26045    3.757507          0         22
-
-. 
-. * ---- U1 -------------------------------------------------------------------
-> ---------------------
-. foreach smp in hijri all {
-  2.     local cond ""
-  3.     if "`smp'" == "hijri" local cond "if hijri"
-  4.     quietly reghdfe y cu `cond', absorb(sid#t sid#core#cal_month sid#core#
-> year) vce(cluster sid)
-  5.     local b = _b[cu]
-  6.     local s = _se[cu]
-  7.     local df = e(df_r)
-  8.     local N = e(N)
-  9.     local G = e(N_clust)
- 10.     post_row U U1_urs y cu `smp' "core x urs share; shrine-month, zone-cal
-> month, zone-year FE" `b' `s' `df' `N' ///
->         `=e(r2)' cluster_shrine shrine_month "`G' shrines; asinh radiance"
- 11. }
-
-. * wild cluster bootstrap on the Hijri sample (18 clusters); boottest needs on
-> e absorbed FE, so the shrine x month
-. * FE is absorbed and the others enter as dummies
-. quietly reghdfe y cu i.sid#i.core#i.cal_month i.sid#i.core#i.year if hijri, a
-> bsorb(sid#t) vce(cluster sid)
-
-. local bb = _b[cu]
-
-. local nn = e(N)
-
-. boottest cu, reps(9999) weight(webb) seed(20261101) nograph
-
-Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
-> ing by sid, Webb weights:
-  cu
-
-                           t(17) =     1.4124
-                        Prob>|t| =     0.1887
-
-95% confidence set for null hypothesis expression: [−.08522, .6112]
-
-. post_row U U1_boot y cu hijri "same model, wild cluster bootstrap" `bb' . . `
-> nn' . wild_webb_9999 shrine_month ///
->     "boottest p=`=string(r(p),"%6.4f")'; CI [`=string(r(CI)[1,1],"%6.3f")', `
-> =string(r(CI)[1,2],"%6.3f")']"
-
-. 
-. * ---- U2 event time --------------------------------------------------------
-> -----------------------
-. quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if hijr
-> i, ///
+. quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if s3, 
+> ///
 >     absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
 
 . foreach v in c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 {
-  2.     post_row U U2_event y `v' hijri "core x 1[urs month + k]; same FE" _b[
-> `v'] _se[`v'] `=e(df_r)' `=e(N)' ///
->         `=e(r2)' cluster_shrine shrine_month "k from the variable name"
+  2.     post_row U U2_event y `v' union_no_conflict "core x 1[urs month + k]; 
+> same FE" _b[`v'] _se[`v'] ///
+>         `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrine_month "k from the v
+> ariable name"
   3. }
 
 . 
-. * ---- U3 randomization inference: give each Hijri shrine another Hijri shrin
-> e's schedule --------------
+. * ---- U4 subsamples, main variant (before U3 changes the data) -------------
+> -------------------------
+. gen byte day_prec = precision == "day"
+
+. foreach smp in day month cf auqaf_only archive_dated {
+  2.     if "`smp'" == "day" local cond "if s3 & day_prec"
+  3.     if "`smp'" == "month" local cond "if s3 & !day_prec"
+  4.     if "`smp'" == "cf" local cond "if s3 & cf_mean >= 2"
+  5.     if "`smp'" == "auqaf_only" local cond "if s3 & archive_hijri == 0"
+  6.     if "`smp'" == "archive_dated" local cond "if s3 & archive_hijri == 1"
+  7.     capture quietly reghdfe y cu3 `cond', absorb(sid#t sid#core#cal_month 
+> sid#core#year) vce(cluster sid)
+  8.     if !_rc {
+  9.         post_row U U4_het y cu3 `smp' "main variant; `smp' subsample" _b[c
+> u3] _se[cu3] `=e(df_r)' `=e(N)' ///
+>             `=e(r2)' cluster_shrine shrine_month "`=e(N_clust)' shrines"
+ 10.     }
+ 11. }
+
+. 
+. * ---- U3 randomization inference, main variant: each shrine given another sh
+> rine's schedule ----------
+. keep if s3
+(6,636 observations deleted)
+
 . preserve
 
-. keep if hijri & core
-(7,268 observations deleted)
+. keep if core
+(7,900 observations deleted)
 
-. keep sid ym urs_share
+. keep sid ym u3
 
 . egen hid = group(sid)
 
@@ -152,21 +210,16 @@ Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 
 . drop sid
 
-. rename urs_share sched
+. rename u3 sched
 
 . tempfile sch
 
 . save `sch'
-file C:\Users\g16\AppData\Local\Temp\ST_1d5c_000002.tmp saved as .dta format
+file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
 . restore
 
-. keep if hijri
-(4,424 observations deleted)
-
 . egen hid = group(sid)
-
-. local true = .
 
 . forvalues k = 0/`=`H'-1' {
   2.     capture drop donor sched cuk
@@ -181,8 +234,39 @@ file C:\Users\g16\AppData\Local\Temp\ST_1d5c_000002.tmp saved as .dta format
  11.     quietly reghdfe y cuk, absorb(sid#t sid#core#cal_month sid#core#year) 
 > vce(cluster sid)
  12.     local bk`k' = _b[cuk]
- 13.     if `k' == 0 local true = _b[cuk]
- 14. }
+ 13. }
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
 (0 real changes made)
 (0 real changes made)
 (0 real changes made)
@@ -205,36 +289,13 @@ file C:\Users\g16\AppData\Local\Temp\ST_1d5c_000002.tmp saved as .dta format
 . local nge = 0
 
 . forvalues k = 0/`=`H'-1' {
-  2.     if abs(`bk`k'') >= abs(`true') - 1e-12 local ++nge
+  2.     if abs(`bk`k'') >= abs(`bk0') - 1e-12 local ++nge
   3. }
 
-. local ri_p = `nge' / `H'
-
-. local placebo ""
-
-. forvalues k = 1/`=`H'-1' {
-  2.     local placebo "`placebo' `=string(`bk`k'',"%6.3f")'"
-  3. }
-
-. post_row U U3_ri y cu hijri "randomization inference over `H' schedule rotati
-> ons" `true' . . . . RI shrine_month ///
->     "RI p=`=string(`ri_p',"%5.3f")' (`nge' of `H' as large); placebo b:`place
-> bo'"
-
-. drop donor sched cuk
-
-. 
-. * ---- U4 heterogeneity -----------------------------------------------------
-> ----------------------
-. foreach smp in day month cf {
-  2.     if "`smp'" == "cf" local cond "if cf_mean >= 2"
-  3.     else local cond `"if precision == "`smp'""'
-  4.     quietly reghdfe y cu `cond', absorb(sid#t sid#core#cal_month sid#core#
-> year) vce(cluster sid)
-  5.     post_row U U4_het y cu `smp' "Hijri shrines; `smp' subsample" _b[cu] _
-> se[cu] `=e(df_r)' `=e(N)' `=e(r2)' ///
->         cluster_shrine shrine_month "`=e(N_clust)' shrines"
-  6. }
+. post_row U U3_ri y cu3 union_no_conflict "randomization inference over `H' sc
+> hedule rotations" `bk0' . . . . RI ///
+>     shrine_month "RI p=`=string(`nge'/`H',"%5.3f")' (`nge' of `H' rotations a
+> s large in absolute value)"
 
 . 
 . postclose `h'
@@ -243,162 +304,301 @@ file C:\Users\g16\AppData\Local\Temp\ST_1d5c_000002.tmp saved as .dta format
 
 . list test source spec b se p n note, sep(0) abbreviate(16)
 
-     +------------------------------------------------------------------------+
-  1. |     test | source  |                                             spec  |
-     |   U1_urs |  hijri  | core x urs share; shrine-month, zone-calmonth, z  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .15509258     |    .10537443     |    .15933904     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | 18 shrines; asinh radiance                                             |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  1. |            test         |                      source         |
+     |          U1_urs         |                     archive         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | core x urs share; shrine-month, zone-calmonth, z |  .15509258 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .10537443      |      .15933904       |       5688       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  18 shrines   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  2. |     test | source  |                                             spec  |
-     |   U1_urs |    all  | core x urs share; shrine-month, zone-calmonth, z  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .15510035     |    .10404021     |    .14612719     |    10112     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | 32 shrines; asinh radiance                                             |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  2. |            test         |                      source         |
+     |          U1_urs         |                       auqaf         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | core x urs share; shrine-month, zone-calmonth, z |   .0072711 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .02951622      |      .80648994       |      15168       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  48 shrines   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  3. |     test | source  |                                             spec  |
-     |  U1_boot |  hijri  |               same model, wild cluster bootstrap  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .15509258     |            .     |            .     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | boottest p=0.1887; CI [-0.085, 0.611]                                  |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  3. |            test         |                      source         |
+     |          U1_urs         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | core x urs share; shrine-month, zone-calmonth, z |  .02248071 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |       .0317102      |      .48171975       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  50 shrines   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  4. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |    -.00917177     |    .01997418     |    .65192112     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  4. |            test         |                      source         |
+     |          U1_urs         |           union_auqaf_rules         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | core x urs share; shrine-month, zone-calmonth, z |  .01518084 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .02721095      |      .57918038       |      17696       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  56 shrines   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  5. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .01139799     |    .02479673     |    .65158629     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  5. |            test         |                      source         |
+     |          U1_urs         |         union_archive_rules         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | core x urs share; shrine-month, zone-calmonth, z |  .08918228 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .06519517      |      .17670363       |      18328       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  58 shrines   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  6. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |      .0180725     |    .03347733     |    .59630674     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  6. |            test         |                      source         |
+     |         U1_boot         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |               same model, wild cluster bootstrap |  .02248071 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |              .      |              .       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                       boottest p=0.5399; CI [-0.054, 0.109]   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  7. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .04229704     |    .03646011     |    .26204547     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  7. |            test         |                      source         |
+     |         U1_boot         |                       auqaf         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |               same model, wild cluster bootstrap |   .0072711 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |              .      |              .       |      15168       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                       boottest p=0.8177; CI [-0.054, 0.128]   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  8. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .02693574     |    .02577737     |    .31068368     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  8. |            test         |                      source         |
+     |         U1_boot         |                     archive         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |               same model, wild cluster bootstrap |  .15509258 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |              .      |              .       |       5688       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                       boottest p=0.1870; CI [-0.083, 0.609]   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
-  9. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .05353412     |    .02371856     |    .03745523     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+  9. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE |  -.0170716 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .00924113      |       .0707384       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
- 10. |     test | source  |                                             spec  |
-     | U2_event |  hijri  |                 core x 1[urs month + k]; same FE  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .00686164     |    .01230989     |    .58451346     |     5688     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | k from the variable name                                               |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+ 10. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE |  .00485023 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |        .013313      |      .71718446       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
- 11. |     test | source  |                                             spec  |
-     |    U3_ri |  hijri  | randomization inference over 18 schedule rotatio  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .15509258     |            .     |            .     |        .     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | RI p=0.111 (2 of 18 as large); placebo b: 0.037 0.072 -0.050 0.026 -.. |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+ 11. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE |  .01014519 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .01176807      |      .39283502       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
- 12. |     test | source  |                                             spec  |
-     |   U4_het |    day  |                     Hijri shrines; day subsample  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |    -.18778119     |    .24569207     |    .45945716     |     4108     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | 13 shrines                                                             |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+ 12. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE |  .00599018 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .01257301      |      .63588482       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
- 13. |     test | source  |                                             spec  |
-     |   U4_het |  month  |                   Hijri shrines; month subsample  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .16727963     |    .11848609     |    .23085522     |     1580     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | 5 shrines                                                              |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+ 13. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE | -.00167604 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .01098098      |      .87931584       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
 
-     +------------------------------------------------------------------------+
- 14. |     test | source  |                                             spec  |
-     |   U4_het |     cf  |                      Hijri shrines; cf subsample  |
-     |------------------------------------------------------------------------|
-     |             b     |           se     |            p     |        n     |
-     |     .14643494     |    .10598396     |    .18496231     |     5660     |
-     |------------------------------------------------------------------------|
-     | note                                                                   |
-     | 18 shrines                                                             |
-     +------------------------------------------------------------------------+
+     +---------------------------------------------------------------+
+ 14. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE |  .01141995 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .00929087      |      .22488239       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 15. |            test         |                      source         |
+     |        U2_event         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                 core x 1[urs month + k]; same FE | -.00476434 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .00808388      |      .55832544       |      15800       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                    k from the variable name   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 16. |            test         |                      source         |
+     |          U4_het         |                         day         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                      main variant; day subsample | -.03881872 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .04693568      |      .41266489       |      14220       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  45 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 17. |            test         |                      source         |
+     |          U4_het         |                       month         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                    main variant; month subsample |  .04248161 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .03951181      |      .34283159       |       1580       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                   5 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 18. |            test         |                      source         |
+     |          U4_het         |                          cf         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                       main variant; cf subsample |  .05359504 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .03693066      |      .15308712       |      15656       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  50 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 19. |            test         |                      source         |
+     |          U4_het         |                  auqaf_only         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |               main variant; auqaf_only subsample |  .00097474 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |       .0295592      |      .97386634       |      12324       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  39 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 20. |            test         |                      source         |
+     |          U4_het         |               archive_dated         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |            main variant; archive_dated subsample |  .04723622 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .05610009      |       .4194694       |       3476       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  11 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 21. |            test         |                      source         |
+     |           U3_ri         |           union_no_conflict         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | randomization inference over 50 schedule rotatio |  .02248071 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |              .      |              .       |          .       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |  RI p=0.480 (24 of 50 rotations as large in absolute value)   |
+     +---------------------------------------------------------------+
 
 . export delimited using results/U_urs.csv, replace
-(file results/U_urs.csv not found)
 file results/U_urs.csv saved
 
 . log close
@@ -406,5 +606,5 @@ file results/U_urs.csv saved
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/U_urs.log
   log type:  text
- closed on:  31 Oct 2026, 22:47:18
+ closed on:  31 Oct 2026, 23:39:11
 -------------------------------------------------------------------------------
