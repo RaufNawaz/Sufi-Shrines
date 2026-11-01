@@ -107,3 +107,4 @@ pipeline/gis/viewer/vendor/
 # byte-stable with the generators
 pipeline/gis/research/findings/
 pipeline/gis/research/viewer/
+pipeline/gis/research/urs/archive_events.json

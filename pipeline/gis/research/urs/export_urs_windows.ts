@@ -11,7 +11,11 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseObservances } from '../../../../src/lib/data/ursDates';
-import { buildHijriIndex, hijriDayRangeWindows, hijriMonthWindows } from '../../../../src/lib/data/hijriCalendar';
+import {
+  buildHijriIndex,
+  hijriDayRangeWindows,
+  hijriMonthWindows,
+} from '../../../../src/lib/data/hijriCalendar';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const rows: { id: string; name: string; events: string }[] = JSON.parse(
@@ -22,7 +26,9 @@ const days = Math.round((Date.UTC(2026, 0, 31) - start.getTime()) / 86400000);
 const index = buildHijriIndex(start, days);
 const iso = (d: Date) => d.toISOString().slice(0, 10);
 const q = (s: string) => '"' + s.replace(/"/g, '""').replace(/\s+/g, ' ') + '"';
-const out = ['id,name,calendar,precision,month,day_start,day_end,rule_based,window_start,window_end,approximate,source_text'];
+const out = [
+  'id,name,calendar,precision,month,day_start,day_end,rule_based,window_start,window_end,approximate,source_text',
+];
 let n = 0;
 for (const r of rows) {
   for (const o of parseObservances(r.events)) {
@@ -47,8 +53,20 @@ for (const r of rows) {
     for (const w of wins) {
       if (w.start.getUTCFullYear() < 2012 || w.start.getUTCFullYear() > 2025) continue;
       out.push(
-        [r.id, q(r.name), o.calendar, o.precision, o.month, o.dayStart ?? '', o.dayEnd ?? '', o.ruleBased ? 1 : 0,
-          iso(w.start), iso(w.end), o.calendar === 'hijri' ? 1 : 0, q(o.sourceText)].join(','),
+        [
+          r.id,
+          q(r.name),
+          o.calendar,
+          o.precision,
+          o.month,
+          o.dayStart ?? '',
+          o.dayEnd ?? '',
+          o.ruleBased ? 1 : 0,
+          iso(w.start),
+          iso(w.end),
+          o.calendar === 'hijri' ? 1 : 0,
+          q(o.sourceText),
+        ].join(','),
       );
       n++;
     }
