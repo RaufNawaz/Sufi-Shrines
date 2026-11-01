@@ -141,6 +141,17 @@ if ep.exists():
         "Sajjada, Gaddi Nashin or Pirzada, averaged over 1993-2024. Names are the only evidence: 'Pir' is also a "
         "first name.", "district", s)
 
+# ---------------- settlement history (round 2) ----------------
+hh = D / "hex_history.csv"
+if hh.exists():
+    hist = pd.read_csv(hh, dtype={"h3_id": str}).set_index("h3_id")
+    add("rs_built_1975", "Built-up share 1975 (GHSL, observed epoch)", None,
+        "Share of the cell built up in 1975, from the JRC's Global Human Settlement Layer R2023A (Landsat, an observed "
+        "epoch). Shrine cells were already more built up then: the local premium is old settlement (finding A).",
+        "hex", hist.built_1975)
+    add("rs_dn_1992", "Night lights 1992 (DMSP, harmonized)", None,
+        "Mean DN in 1992, Li et al. (2020) harmonized series (DMSP-OLS; capped at 63).", "hex", hist.dn_1992)
+
 # ---------------- 2024: Form 47 against the revised count ----------------
 fp = D / "form47_seats.csv"
 if fp.exists():

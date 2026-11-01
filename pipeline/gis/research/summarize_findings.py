@@ -118,24 +118,24 @@ if len(auq):
     a_tables["Auqaf minus other (F test p in note)"] = [
         x for x in [pick(f"{LABEL[y]}", test="A5_auqaf_minus_indep", outcome=y) for y in HEXY] if x]
 findings.append(dict(
-    id="A", design="A", title="The local shrine premium",
+    id="A", design="A", title="The local shrine premium is old settlement",
     question="Within the same district, are places with a shrine better off than places without, and is that the shrine?",
-    unit="hex", verdict="partly stands", verdict_class="partial",
+    unit="hex", verdict="settlement history, not the shrine", verdict_class="null",
     summary=("An H3 cell (about 36 km2) holding a shrine is brighter at night, wealthier on Meta's index, more "
              "literate among women and has more private clinics than other cells of its district at equal "
-             "population. The sign holds in every source, including GeoNames, whose coverage leans to poor places, "
-             "and with spatial standard errors. But about half of it goes when an OSM mosque in the cell is "
-             "controlled: shrines mark old settlements. What remains is concentrated in the shrine's own cell for "
-             "wealth and fades with distance for light. It is a level, not growth: shrine cells did not brighten "
-             "faster from 2013 to 2023. Oster's delta is below 1 for light and wealth, so selection on unobserved "
-             "settlement history as strong as the controls would remove it. Cells with an Auqaf-administered "
-             "shrine carry a larger premium than cells with other Muslim shrines (significantly so for private "
-             "clinics) although they lie farther from cities: the state took over the larger shrines, so this "
-             "is selection into administration, not an effect of it. The specification curve keeps the sign in "
-             "every one of its 42 specifications per outcome."),
-    reading="Correlation that survives the documentation-bias test; not causal.",
+             "population, in every source including GeoNames. Round 2's satellite history explains it. Shrine "
+             "cells were already more built-up in 1975 and 1990, more populous in 1975 and brighter in 1992 (GHSL "
+             "observed epochs; DMSP), in every source. Holding those three pre-existing measures fixed, the premium "
+             "in light, literacy and clinics falls by 75-90% and is no longer significant; a small wealth-index "
+             "residual remains. Shrines mark old towns. Nor do shrine cells grow differently: on uncapped VIIRS "
+             "radiance (2013-14 to 2023-24) there is no slowdown (the capped series had suggested one), and "
+             "faster GHS population growth 1975-90 is smaller than a mosque cell's. Auqaf-administered cells "
+             "carry a larger premium because the state took the larger, older shrines."),
+    reading="A real correlation that settlement history explains: not an effect of the shrine.",
     tables=a_tables,
-    views=[dict(label="Shrines and night lights (compare)", unit="hex", mode="compare",
+    views=[dict(label="Shrines and built-up 1975: the premium is old settlement", unit="hex", mode="compare",
+                indicators=["rs_any_shrine_muslim", "rs_built_1975"]),
+           dict(label="Shrines and night lights (compare)", unit="hex", mode="compare",
                 indicators=["rs_any_shrine_muslim", "ntl_2023_popw"]),
            dict(label="Night lights unexplained by population, district and mosques", unit="hex", mode="single",
                 indicators=["rs_resid_ntl"]),
@@ -320,6 +320,63 @@ if len(vp):
                     for y in ["ntl_2023_popw", "rwi_popw", "dhsms_women_literate"]
                     for t, lab in [("V1_conley_own", "Conley 50 km, own code"), ("V1_conley_acreg", "Conley 50 km, acreg"),
                                    ("V2_oster", "Oster delta, psacalc")]] if x]
+
+# ---- round 2: settlement history (R2_settlement.do) and the urs (U_urs.do) ------------------------------
+LABEL.update({"b75": "Built-up share 1975 (asinh)", "b90": "Built-up share 1990 (asinh)", "d92": "Night lights 1992 (asinh DN)",
+              "lp75": "GHS population 1975 (log)", "g_viirs": "VIIRS radiance growth 2013-14 to 2023-24",
+              "g_dmsp": "DMSP growth 1992-2012 (uncapped cells)", "g_pop7500": "GHS population growth 1975-2000",
+              "g_pop7590": "GHS population growth 1975-1990", "g_pop9000": "GHS population growth 1990-2000",
+              "g_built7500": "Built-up growth 1975-2000 (observed)", "y": "Radiance at the shrine vs its town (asinh)"})
+if (res.design == "R2").any():
+    byid = {f["id"]: f for f in findings}
+    SR = ["main_muslim", "archive_muslim_t", "doam_muslim_t", "osm_muslim_t", "geonames_muslim_t"]
+    byid["A"]["tables"] = {
+        "Settlement before the outcomes: shrine cells in 1975-1992 (district FE)":
+            rows("H1_history", ["b75", "b90", "lp75", "d92"], SR),
+        "Today's premium without and with settlement history (built-up 1975, GHS population 1975, DMSP 1992)":
+            [x for x in [pick(f"{LABEL[y]} - {lab}", test=t, outcome=y, source="main_muslim", setype="cluster_district")
+                         for y in HEXY for t, lab in [("H2_base", "as before"), ("H2_history", "+ history"),
+                                                      ("H2_history_mosque", "+ history + mosque")]] if x],
+        "With history, every source": rows("H2_history", HEXY, SR[1:], setype="cluster_district"),
+        "Growth, conditional on the starting level": rows("H3_growth_cond", ["g_viirs", "g_dmsp", "g_pop7500"], SR),
+        "Population growth against the mosque placebo": rows("H4_mosque", ["g_pop7590", "g_pop9000", "g_built7500"],
+                                                             ["main_muslim"]),
+        **byid["A"]["tables"]}
+    byid["B1"]["tables"]["With settlement history (district built-up 1975, GHS population 1975, DMSP 1992)"] = [
+        x for x in [pick(f"{LABEL.get(y, y)} - {SOURCE.get(src, src)} - {sp}", test=f"H5_B1_{sp}", outcome=y, source=src)
+                    for y in LAND for src in SR for sp in ["base", "history"]] if x]
+    byid["D"]["tables"]["With settlement history (district built-up 1975, GHS population 1975, DMSP 1992)"] = [
+        x for x in [pick(f"{LABEL.get(y, y)} - {sp}", test=f"H5_D_{sp}", outcome=y)
+                    for y in ["literacy", "mics_reading_skills", "girls_15_19_ever_married"] for sp in ["base", "history"]] if x]
+    byid["D"]["summary"] += (" Round 2: the pattern survives the district's settlement history (built-up 1975, GHS "
+                             "population 1975, light 1992) unchanged, so temple density is not simply old towns.")
+    byid["B1"]["summary"] += (" Round 2: with the district's settlement history held fixed the main estimate "
+                              "attenuates by about a quarter (p = 0.07); the archive's count is unchanged and every "
+                              "source keeps the sign.")
+if (res.design == "U").any():
+    findings.append(dict(
+        id="U", design="U", title="Does the urs light up the shrine? (Hijri drift, monthly VIIRS)",
+        question=("An urs dated in the Hijri calendar moves about 11 days a year through the seasons. In the month "
+                  "it falls in, is the shrine brighter than its own town?"),
+        unit="district", verdict="suggestive, not established", verdict_class="partial",
+        summary=("Monthly VIIRS radiance 2012-2025 within 1 km of each shrine, against a ring 3-6 km out in the "
+                 "same town, with shrine x month fixed effects (season, Ramadan, Muharram, Mawlid illuminations, "
+                 "sensor changes all cancel), each zone's own seasonality and growth. Urs dates from the archive's "
+                 "Events texts, read by the site's own parser and projected with the Umm al-Qura calendar. The "
+                 "festival month is about 16% brighter at the shrine than in its town, but the estimate rests on 18 "
+                 "Hijri-dated shrines and is not significant (clustered p 0.16; wild bootstrap 0.19; randomization "
+                 "inference 0.11). Gregorian-dated urs cannot identify anything here and are absorbed, as designed. "
+                 "The provincial Auqaf urs calendars, being added, should raise the sample several-fold."),
+        reading="The causal design works mechanically; it needs more dated shrines.",
+        tables={"Core x urs share (asinh radiance)": [x for x in [pick(f"{s}", test="U1_urs", source=s) for s in ["hijri", "all"]]
+                                                      + [pick("wild bootstrap", test="U1_boot"), pick("randomization inference", test="U3_ri")] if x],
+                "Event time (months from the urs)": [x for x in [pick(v, test="U2_event", regressor=v) for v in
+                                                                 ["c_lead3", "c_lead2", "c_lead1", "c_urs0", "c_lag1", "c_lag2", "c_lag3"]] if x],
+                "Subsamples": [x for x in [pick(s, test="U4_het", source=s) for s in ["day", "month", "cf"]] if x]},
+        views=[dict(label="Night lights 1992 and shrines", unit="hex", mode="compare",
+                    indicators=["rs_any_shrine_muslim", "rs_dn_1992"])],
+        files=["pipeline/gis/research/stata/U_urs.do", "pipeline/gis/research/urs/build_urs_panel.py",
+               "pipeline/gis/research/urs/export_urs_windows.ts"]))
 
 # ---- every judgment layer removed (S_strict.do; build_strict_inputs.py) -------------------------------
 STRICT_T = "With every judgment layer removed (as built vs strict)"

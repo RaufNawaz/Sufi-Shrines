@@ -1,0 +1,302 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/R2_settlement.log
+  log type:  text
+ opened on:  31 Oct 2026, 22:52:41
+
+. tempname h
+
+. postfile `h' str12 design str24 test str32 outcome str32 regressor str20 sour
+> ce str48 spec ///
+>     double(b se p ci_lo ci_hi n r2) str24 setype str16 fe str120 note ///
+>     using results/R2_settlement.dta, replace
+
+. global RESULTS `h'
+
+. 
+. import delimited using data/hex_history.csv, clear asdouble case(preserve) st
+> ringcols(1) encoding(utf-8)
+(14 vars, 19,197 obs)
+
+. tempfile hh
+
+. save `hh'
+file C:\Users\g16\AppData\Local\Temp\ST_afb0_000001.tmp saved as .dta format
+
+. import delimited using data/hex.csv, clear asdouble case(preserve) stringcols
+> (1 2 3 4) encoding(utf-8)
+(79 vars, 22,982 obs)
+
+. keep if pop_kontur_2023 > 0 & !missing(pop_kontur_2023) & district_code != ""
+(3,785 observations deleted)
+
+. merge 1:1 h3_id using `hh', nogen keep(match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                            19,197  
+    -----------------------------------------
+
+. encode district_code, gen(dist)
+
+. gen double lpop = ln(pop_kontur_2023)
+
+. gen double lmosq = ln(1 + n_osm_mosque)
+
+. gen byte any_mosque = n_osm_mosque > 0
+
+. foreach s in main_muslim archive_muslim_t doam_muslim_t osm_muslim_t geonames
+> _muslim_t main_hindu main_saint {
+  2.     gen byte any_`s' = n_`s' > 0
+  3. }
+
+. gen byte any_auqaf = n_auqaf > 0
+
+. gen byte any_other = any_main_muslim & !any_auqaf
+
+. gen double b75 = asinh(built_1975)
+
+. gen double b90 = asinh(built_1990)
+
+. gen double lp75 = ln(1 + popghs_1975)
+
+. gen double d92 = asinh(dn_1992)
+
+. gen double r1314 = asinh(rad_1314)
+
+. gen double g_viirs = asinh(rad_2324) - asinh(rad_1314)
+
+. gen double g_dmsp = asinh(dn_2012) - asinh(dn_1992) if dmsp_uncapped
+(229 missing values generated)
+
+. gen double g_pop7500 = ln(1 + popghs_2000) - ln(1 + popghs_1975)
+
+. local SRC main_muslim archive_muslim_t doam_muslim_t osm_muslim_t geonames_mu
+> slim_t
+
+. local HIST b75 lp75 d92
+
+. 
+. * ---- H1 -------------------------------------------------------------------
+> ---------------------
+. foreach y in b75 b90 d92 lp75 {
+  2.     foreach s of local SRC {
+  3.         quietly reghdfe `y' any_`s' lpop, absorb(dist) vce(cluster dist)
+  4.         post_row R2 H1_history `y' any_`s' `s' "district FE + log pop 2023
+> " _b[any_`s'] _se[any_`s'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district "settlement
+>  before the outcomes"
+  5.     }
+  6. }
+
+. 
+. * ---- H2 -------------------------------------------------------------------
+> ---------------------
+. foreach y in ntl_2023_popw rwi_popw dhsms_women_literate private_facilities_p
+> er_100k {
+  2.     foreach s of local SRC {
+  3.         quietly reghdfe `y' any_`s' lpop, absorb(dist) vce(cluster dist)
+  4.         post_row R2 H2_base `y' any_`s' `s' "district FE + log pop" _b[any
+> _`s'] _se[any_`s'] `=e(df_r)' `=e(N)' ///
+>             `=e(r2)' cluster_district district ""
+  5.         quietly reghdfe `y' any_`s' lpop `HIST', absorb(dist) vce(cluster 
+> dist)
+  6.         post_row R2 H2_history `y' any_`s' `s' "+ built 1975, GHS pop 1975
+> , DMSP 1992" _b[any_`s'] _se[any_`s'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district ""
+  7.         quietly reghdfe `y' any_`s' any_mosque lpop `HIST', absorb(dist) v
+> ce(cluster dist)
+  8.         post_row R2 H2_history_mosque `y' any_`s' `s' "+ history + OSM mos
+> que in cell" _b[any_`s'] _se[any_`s'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district ""
+  9.     }
+ 10.     conley_fe `y' any_main_muslim lpop `HIST', fe(dist) xc(cx_m) yc(cy_m) 
+> cutoff(50)
+ 11.     matrix b = r(b)
+ 12.     matrix V = r(V)
+ 13.     post_row R2 H2_history `y' any_main_muslim main_muslim "+ history; Con
+> ley 50 km" `=b[1,1]' `=sqrt(V[1,1])' ///
+>         . `=r(N)' . conley_50km district ""
+ 14.     oster_delta `y' any_main_muslim, short(lpop) long(lpop `HIST' lmosq) a
+> bsorb(dist)
+ 15.     post_row R2 H2_oster `y' any_main_muslim main_muslim "short lpop; long
+>  + history + mosques" `=r(b_long)' ///
+>         . . . `=r(r_long)' oster_delta district "delta=`=string(r(delta_exact
+> ),"%6.2f")' (psacalc exact)"
+ 16. }
+
+. 
+. * ---- H3 -------------------------------------------------------------------
+> ---------------------
+. foreach y in g_viirs g_dmsp g_pop7500 {
+  2.     local start ""
+  3.     if "`y'" == "g_viirs" local start r1314
+  4.     if "`y'" == "g_dmsp" local start d92
+  5.     if "`y'" == "g_pop7500" local start lp75
+  6.     foreach s of local SRC {
+  7.         quietly reghdfe `y' any_`s' lpop, absorb(dist) vce(cluster dist)
+  8.         post_row R2 H3_growth `y' any_`s' `s' "district FE + log pop" _b[a
+> ny_`s'] _se[any_`s'] `=e(df_r)' ///
+>             `=e(N)' `=e(r2)' cluster_district district "unconditional"
+  9.         quietly reghdfe `y' any_`s' `start' lpop b75, absorb(dist) vce(clu
+> ster dist)
+ 10.         post_row R2 H3_growth_cond `y' any_`s' `s' "+ starting level + bui
+> lt 1975" _b[any_`s'] _se[any_`s'] ///
+>             `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district "conditiona
+> l on the start"
+ 11.     }
+ 12.     quietly reghdfe `y' any_auqaf any_other `start' lpop b75, absorb(dist)
+>  vce(cluster dist)
+ 13.     foreach v in any_auqaf any_other {
+ 14.         post_row R2 H3_auqaf `y' `v' main_muslim "Auqaf vs other Muslim sh
+> rines; + start + built 1975" _b[`v'] ///
+>             _se[`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district district ""
+ 15.     }
+ 16.     quietly test any_auqaf = any_other
+ 17.     post_row R2 H3_auqaf_minus `y' diff main_muslim "Auqaf minus other, F 
+> test" `=_b[any_auqaf]-_b[any_other]' ///
+>         . . `=e(N)' . F district "p = `=string(r(p),"%6.4f")'"
+ 18. }
+
+. 
+. * ---- H4: shrine cells' population grew faster 1975 -> 2000 given their star
+> t (H3); is it the shrine? -----
+. * Placebo: a mosque in the cell (every old settlement node has one); tehsil F
+> E; Conley; the two observed
+. * sub-periods 1975-1990 and 1990-2000; GHS-POP is the JRC's census-based disa
+> ggregation onto built-up, so the
+. * built-up change itself (observed, Landsat) is the check that does not rest 
+> on that modelling.
+. gen double g_pop7590 = ln(1 + popghs_1990) - ln(1 + popghs_1975)
+
+. gen double g_pop9000 = ln(1 + popghs_2000) - ln(1 + popghs_1990)
+
+. gen double g_built7500 = asinh(built_2000) - asinh(built_1975)
+
+. encode tehsil_code, gen(teh)
+
+. foreach y in g_pop7500 g_pop7590 g_pop9000 g_built7500 {
+  2.     local st lp75
+  3.     if "`y'" == "g_pop9000" local st "lp75 lp90"
+  4.     if "`y'" == "g_built7500" local st b75
+  5.     capture gen double lp90 = ln(1 + popghs_1990)
+  6.     foreach s of local SRC {
+  7.         quietly reghdfe `y' any_`s' any_mosque `st' b75 lpop, absorb(dist)
+>  vce(cluster dist)
+  8.         post_row R2 H4_mosque `y' any_`s' `s' "+ start + built 1975 + OSM 
+> mosque; district FE" _b[any_`s'] ///
+>             _se[any_`s'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_district distric
+> t "mosque b=`=string(_b[any_mosque],"%6.3f")'"
+  9.     }
+ 10.     quietly reghdfe `y' any_main_muslim any_mosque `st' b75 lpop, absorb(t
+> eh) vce(cluster dist)
+ 11.     post_row R2 H4_tehsil `y' any_main_muslim main_muslim "+ start + built
+>  1975 + mosque; tehsil FE" ///
+>         _b[any_main_muslim] _se[any_main_muslim] `=e(df_r)' `=e(N)' `=e(r2)' 
+> cluster_district tehsil ""
+ 12.     conley_fe `y' any_main_muslim any_mosque `st' b75 lpop, fe(dist) xc(cx
+> _m) yc(cy_m) cutoff(50)
+ 13.     matrix b = r(b)
+ 14.     matrix V = r(V)
+ 15.     post_row R2 H4_conley `y' any_main_muslim main_muslim "+ start + built
+>  1975 + mosque; Conley 50 km" ///
+>         `=b[1,1]' `=sqrt(V[1,1])' . `=r(N)' . conley_50km district ""
+ 16. }
+
+. 
+. * ---- H5: are B1 (landlessness) and D (Punjab temples) settlement history to
+> o? (district level) ------------
+. import delimited using data/district_history.csv, clear asdouble case(preserv
+> e) stringcols(1) encoding(utf-8)
+(5 vars, 160 obs)
+
+. tempfile dh
+
+. save `dh'
+file C:\Users\g16\AppData\Local\Temp\ST_afb0_000002.tmp saved as .dta format
+
+. import delimited using data/district.csv, clear asdouble case(preserve) strin
+> gcols(1 2 3) encoding(utf-8)
+(422 vars, 160 obs)
+
+. merge 1:1 district_code using `dh', nogen keep(master match)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                               160  
+    -----------------------------------------
+
+. encode province_code, gen(prov)
+
+. gen double lpop = ln(pop_used)
+
+. gen double larea = ln(area_km2)
+
+. gen double b75 = asinh(built_1975)
+
+. gen double lp75 = ln(popghs_1975)
+
+. gen double d92 = asinh(dn_1992)
+
+. local DH b75 lp75 d92
+
+. foreach s in main_muslim main_hindu main_sikh osm_muslim_t geonames_muslim_t 
+> archive_muslim_t doam_muslim_t {
+  2.     gen double lx_`s' = ln(1 + n_`s')
+  3. }
+
+. foreach y in pslm_hh_own_agri_land pslm_rural_hh_own_agri_land {
+  2.     foreach s in main_muslim archive_muslim_t doam_muslim_t osm_muslim_t g
+> eonames_muslim_t {
+  3.         foreach spec in base history {
+  4.             local c "lpop larea urban_share"
+  5.             if "`spec'" == "history" local c "lpop larea urban_share `DH'"
+  6.             quietly regress `y' lx_`s' `c' i.prov, vce(robust)
+  7.             quietly summarize lx_`s' if e(sample)
+  8.             local sx = r(sd)
+  9.             quietly summarize `y' if e(sample)
+ 10.             local sy = r(sd)
+ 11.             quietly regress `y' lx_`s' `c' i.prov, vce(robust)
+ 12.             post_row R2 H5_B1_`spec' `y' lx_`s' `s' "province FE + lpop la
+> rea urban`=cond("`spec'"=="history"," + built75 pop75 dn92","")'" ///
+>                 `=_b[lx_`s']*`sx'/`sy'' `=_se[lx_`s']*`sx'/`sy'' `=e(df_r)' `
+> =e(N)' `=e(r2)' HC1 province "SD units"
+ 13.         }
+ 14.     }
+ 15. }
+
+. foreach y in literacy mics_reading_skills girls_15_19_ever_married {
+  2.     foreach spec in base history {
+  3.         local c "lpop larea urban_share"
+  4.         if "`spec'" == "history" local c "lpop larea urban_share `DH'"
+  5.         quietly regress `y' lx_main_hindu lx_main_sikh lx_main_muslim `c' 
+> if province_code == "PK6", vce(robust)
+  6.         quietly summarize lx_main_hindu if e(sample)
+  7.         local sx = r(sd)
+  8.         quietly summarize `y' if e(sample)
+  9.         local sy = r(sd)
+ 10.         post_row R2 H5_D_`spec' `y' lx_main_hindu main_hindu "Punjab; join
+> t`=cond("`spec'"=="history"," + built75 pop75 dn92","")'" ///
+>             `=_b[lx_main_hindu]*`sx'/`sy'' `=_se[lx_main_hindu]*`sx'/`sy'' `=
+> e(df_r)' `=e(N)' `=e(r2)' HC1 none "SD units"
+ 11.     }
+ 12. }
+
+. 
+. postclose `h'
+
+. use results/R2_settlement.dta, clear
+
+. export delimited using results/R2_settlement.csv, replace
+file results/R2_settlement.csv saved
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
+> esults/R2_settlement.log
+  log type:  text
+ closed on:  31 Oct 2026, 22:54:07
+-------------------------------------------------------------------------------

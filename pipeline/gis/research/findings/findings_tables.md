@@ -1,8 +1,99 @@
 # Findings tables (generated 2026-10-31 from `research/stata/results/`)
 
-## A. The local shrine premium — partly stands
+## A. The local shrine premium is old settlement — settlement history, not the shrine
 
-An H3 cell (about 36 km2) holding a shrine is brighter at night, wealthier on Meta's index, more literate among women and has more private clinics than other cells of its district at equal population. The sign holds in every source, including GeoNames, whose coverage leans to poor places, and with spatial standard errors. But about half of it goes when an OSM mosque in the cell is controlled: shrines mark old settlements. What remains is concentrated in the shrine's own cell for wealth and fades with distance for light. It is a level, not growth: shrine cells did not brighten faster from 2013 to 2023. Oster's delta is below 1 for light and wealth, so selection on unobserved settlement history as strong as the controls would remove it. Cells with an Auqaf-administered shrine carry a larger premium than cells with other Muslim shrines (significantly so for private clinics) although they lie farther from cities: the state took over the larger shrines, so this is selection into administration, not an effect of it. The specification curve keeps the sign in every one of its 42 specifications per outcome.
+An H3 cell (about 36 km2) holding a shrine is brighter at night, wealthier on Meta's index, more literate among women and has more private clinics than other cells of its district at equal population, in every source including GeoNames. Round 2's satellite history explains it. Shrine cells were already more built-up in 1975 and 1990, more populous in 1975 and brighter in 1992 (GHSL observed epochs; DMSP), in every source. Holding those three pre-existing measures fixed, the premium in light, literacy and clinics falls by 75-90% and is no longer significant; a small wealth-index residual remains. Shrines mark old towns. Nor do shrine cells grow differently: on uncapped VIIRS radiance (2013-14 to 2023-24) there is no slowdown (the capped series had suggested one), and faster GHS population growth 1975-90 is smaller than a mosque cell's. Auqaf-administered cells carry a larger premium because the state took the larger, older shrines.
+
+**Settlement before the outcomes: shrine cells in 1975-1992 (district FE)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Built-up share 1975 (asinh) - Main set (archive + DOAM), Muslim | Built-up share 1975 (asinh) | Main set (archive + DOAM), Muslim | 0.291 | 0.058 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1975 (asinh) - Archive only | Built-up share 1975 (asinh) | Archive only | 0.756 | 0.239 | 0.002 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1975 (asinh) - DOAM only | Built-up share 1975 (asinh) | DOAM only | 0.271 | 0.055 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1975 (asinh) - OpenStreetMap | Built-up share 1975 (asinh) | OpenStreetMap | 0.372 | 0.059 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1975 (asinh) - GeoNames | Built-up share 1975 (asinh) | GeoNames | 0.118 | 0.031 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1990 (asinh) - Main set (archive + DOAM), Muslim | Built-up share 1990 (asinh) | Main set (archive + DOAM), Muslim | 0.354 | 0.055 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1990 (asinh) - Archive only | Built-up share 1990 (asinh) | Archive only | 0.787 | 0.199 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1990 (asinh) - DOAM only | Built-up share 1990 (asinh) | DOAM only | 0.337 | 0.053 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1990 (asinh) - OpenStreetMap | Built-up share 1990 (asinh) | OpenStreetMap | 0.432 | 0.057 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Built-up share 1990 (asinh) - GeoNames | Built-up share 1990 (asinh) | GeoNames | 0.146 | 0.030 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| GHS population 1975 (log) - Main set (archive + DOAM), Muslim | GHS population 1975 (log) | Main set (archive + DOAM), Muslim | 0.568 | 0.082 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| GHS population 1975 (log) - Archive only | GHS population 1975 (log) | Archive only | 0.918 | 0.192 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| GHS population 1975 (log) - DOAM only | GHS population 1975 (log) | DOAM only | 0.549 | 0.083 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| GHS population 1975 (log) - OpenStreetMap | GHS population 1975 (log) | OpenStreetMap | 0.427 | 0.076 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| GHS population 1975 (log) - GeoNames | GHS population 1975 (log) | GeoNames | 0.165 | 0.048 | 0.001 | 19197 | cluster_district | settlement before the outcomes |
+| Night lights 1992 (asinh DN) - Main set (archive + DOAM), Muslim | Night lights 1992 (asinh DN) | Main set (archive + DOAM), Muslim | 0.503 | 0.068 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Night lights 1992 (asinh DN) - Archive only | Night lights 1992 (asinh DN) | Archive only | 0.633 | 0.124 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Night lights 1992 (asinh DN) - DOAM only | Night lights 1992 (asinh DN) | DOAM only | 0.508 | 0.071 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Night lights 1992 (asinh DN) - OpenStreetMap | Night lights 1992 (asinh DN) | OpenStreetMap | 0.531 | 0.061 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+| Night lights 1992 (asinh DN) - GeoNames | Night lights 1992 (asinh DN) | GeoNames | 0.223 | 0.043 | 0.000 | 19197 | cluster_district | settlement before the outcomes |
+
+**Today's premium without and with settlement history (built-up 1975, GHS population 1975, DMSP 1992)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Night lights 2023 - as before | Night lights 2023 | Main set (archive + DOAM), Muslim | 4.507 | 0.645 | 0.000 | 19197 | cluster_district |  |
+| Night lights 2023 - + history | Night lights 2023 | Main set (archive + DOAM), Muslim | 0.453 | 0.411 | 0.272 | 19197 | cluster_district |  |
+| Night lights 2023 - + history + mosque | Night lights 2023 | Main set (archive + DOAM), Muslim | 0.142 | 0.405 | 0.726 | 19197 | cluster_district |  |
+| Relative Wealth Index - as before | Relative Wealth Index | Main set (archive + DOAM), Muslim | 0.153 | 0.018 | 0.000 | 14974 | cluster_district |  |
+| Relative Wealth Index - + history | Relative Wealth Index | Main set (archive + DOAM), Muslim | 0.033 | 0.014 | 0.018 | 14974 | cluster_district |  |
+| Relative Wealth Index - + history + mosque | Relative Wealth Index | Main set (archive + DOAM), Muslim | 0.024 | 0.013 | 0.071 | 14974 | cluster_district |  |
+| Women literate (DHS surface) - as before | Women literate (DHS surface) | Main set (archive + DOAM), Muslim | 3.757 | 0.773 | 0.000 | 19184 | cluster_district |  |
+| Women literate (DHS surface) - + history | Women literate (DHS surface) | Main set (archive + DOAM), Muslim | 0.373 | 0.599 | 0.534 | 19184 | cluster_district |  |
+| Women literate (DHS surface) - + history + mosque | Women literate (DHS surface) | Main set (archive + DOAM), Muslim | 0.203 | 0.607 | 0.739 | 19184 | cluster_district |  |
+| Private health facilities per 100k - as before | Private health facilities per 100k | Main set (archive + DOAM), Muslim | 3.952 | 0.714 | 0.000 | 19197 | cluster_district |  |
+| Private health facilities per 100k - + history | Private health facilities per 100k | Main set (archive + DOAM), Muslim | 0.946 | 0.760 | 0.215 | 19197 | cluster_district |  |
+| Private health facilities per 100k - + history + mosque | Private health facilities per 100k | Main set (archive + DOAM), Muslim | 0.708 | 0.815 | 0.386 | 19197 | cluster_district |  |
+
+**With history, every source**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Night lights 2023 - Archive only | Night lights 2023 | Archive only | 0.435 | 1.607 | 0.787 | 19197 | cluster_district |  |
+| Night lights 2023 - DOAM only | Night lights 2023 | DOAM only | 0.505 | 0.416 | 0.227 | 19197 | cluster_district |  |
+| Night lights 2023 - OpenStreetMap | Night lights 2023 | OpenStreetMap | 1.274 | 0.650 | 0.052 | 19197 | cluster_district |  |
+| Night lights 2023 - GeoNames | Night lights 2023 | GeoNames | 0.186 | 0.287 | 0.518 | 19197 | cluster_district |  |
+| Relative Wealth Index - Archive only | Relative Wealth Index | Archive only | 0.047 | 0.050 | 0.350 | 14974 | cluster_district |  |
+| Relative Wealth Index - DOAM only | Relative Wealth Index | DOAM only | 0.032 | 0.014 | 0.029 | 14974 | cluster_district |  |
+| Relative Wealth Index - OpenStreetMap | Relative Wealth Index | OpenStreetMap | 0.048 | 0.016 | 0.004 | 14974 | cluster_district |  |
+| Relative Wealth Index - GeoNames | Relative Wealth Index | GeoNames | 0.019 | 0.009 | 0.042 | 14974 | cluster_district |  |
+| Women literate (DHS surface) - Archive only | Women literate (DHS surface) | Archive only | 0.810 | 1.312 | 0.538 | 19184 | cluster_district |  |
+| Women literate (DHS surface) - DOAM only | Women literate (DHS surface) | DOAM only | 0.247 | 0.625 | 0.693 | 19184 | cluster_district |  |
+| Women literate (DHS surface) - OpenStreetMap | Women literate (DHS surface) | OpenStreetMap | 0.374 | 0.483 | 0.440 | 19184 | cluster_district |  |
+| Women literate (DHS surface) - GeoNames | Women literate (DHS surface) | GeoNames | 0.122 | 0.325 | 0.707 | 19184 | cluster_district |  |
+| Private health facilities per 100k - Archive only | Private health facilities per 100k | Archive only | 3.280 | 2.226 | 0.143 | 19197 | cluster_district |  |
+| Private health facilities per 100k - DOAM only | Private health facilities per 100k | DOAM only | 0.897 | 0.724 | 0.217 | 19197 | cluster_district |  |
+| Private health facilities per 100k - OpenStreetMap | Private health facilities per 100k | OpenStreetMap | 0.461 | 0.953 | 0.629 | 19197 | cluster_district |  |
+| Private health facilities per 100k - GeoNames | Private health facilities per 100k | GeoNames | 0.615 | 0.829 | 0.459 | 19197 | cluster_district |  |
+
+**Growth, conditional on the starting level**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| VIIRS radiance growth 2013-14 to 2023-24 - Main set (archive + DOAM), Muslim | VIIRS radiance growth 2013-14 to 2023-24 | Main set (archive + DOAM), Muslim | -0.017 | 0.013 | 0.193 | 19197 | cluster_district | conditional on the start |
+| VIIRS radiance growth 2013-14 to 2023-24 - Archive only | VIIRS radiance growth 2013-14 to 2023-24 | Archive only | -0.061 | 0.040 | 0.127 | 19197 | cluster_district | conditional on the start |
+| VIIRS radiance growth 2013-14 to 2023-24 - DOAM only | VIIRS radiance growth 2013-14 to 2023-24 | DOAM only | -0.016 | 0.013 | 0.211 | 19197 | cluster_district | conditional on the start |
+| VIIRS radiance growth 2013-14 to 2023-24 - OpenStreetMap | VIIRS radiance growth 2013-14 to 2023-24 | OpenStreetMap | -0.004 | 0.016 | 0.798 | 19197 | cluster_district | conditional on the start |
+| VIIRS radiance growth 2013-14 to 2023-24 - GeoNames | VIIRS radiance growth 2013-14 to 2023-24 | GeoNames | -0.004 | 0.008 | 0.669 | 19197 | cluster_district | conditional on the start |
+| DMSP growth 1992-2012 (uncapped cells) - Main set (archive + DOAM), Muslim | DMSP growth 1992-2012 (uncapped cells) | Main set (archive + DOAM), Muslim | -0.016 | 0.031 | 0.611 | 18967 | cluster_district | conditional on the start |
+| DMSP growth 1992-2012 (uncapped cells) - Archive only | DMSP growth 1992-2012 (uncapped cells) | Archive only | 0.116 | 0.079 | 0.145 | 18967 | cluster_district | conditional on the start |
+| DMSP growth 1992-2012 (uncapped cells) - DOAM only | DMSP growth 1992-2012 (uncapped cells) | DOAM only | -0.020 | 0.033 | 0.549 | 18967 | cluster_district | conditional on the start |
+| DMSP growth 1992-2012 (uncapped cells) - OpenStreetMap | DMSP growth 1992-2012 (uncapped cells) | OpenStreetMap | -0.034 | 0.026 | 0.204 | 18967 | cluster_district | conditional on the start |
+| DMSP growth 1992-2012 (uncapped cells) - GeoNames | DMSP growth 1992-2012 (uncapped cells) | GeoNames | 0.005 | 0.024 | 0.837 | 18967 | cluster_district | conditional on the start |
+| GHS population growth 1975-2000 - Main set (archive + DOAM), Muslim | GHS population growth 1975-2000 | Main set (archive + DOAM), Muslim | 0.049 | 0.019 | 0.011 | 19197 | cluster_district | conditional on the start |
+| GHS population growth 1975-2000 - Archive only | GHS population growth 1975-2000 | Archive only | 0.116 | 0.056 | 0.040 | 19197 | cluster_district | conditional on the start |
+| GHS population growth 1975-2000 - DOAM only | GHS population growth 1975-2000 | DOAM only | 0.046 | 0.019 | 0.019 | 19197 | cluster_district | conditional on the start |
+| GHS population growth 1975-2000 - OpenStreetMap | GHS population growth 1975-2000 | OpenStreetMap | 0.063 | 0.019 | 0.001 | 19197 | cluster_district | conditional on the start |
+| GHS population growth 1975-2000 - GeoNames | GHS population growth 1975-2000 | GeoNames | 0.037 | 0.013 | 0.004 | 19197 | cluster_district | conditional on the start |
+
+**Population growth against the mosque placebo**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| GHS population growth 1975-1990 - Main set (archive + DOAM), Muslim | GHS population growth 1975-1990 | Main set (archive + DOAM), Muslim | 0.028 | 0.013 | 0.034 | 19197 | cluster_district | mosque b=0.050 |
+| GHS population growth 1990-2000 - Main set (archive + DOAM), Muslim | GHS population growth 1990-2000 | Main set (archive + DOAM), Muslim | 0.009 | 0.009 | 0.327 | 19197 | cluster_district | mosque b=0.035 |
+| Built-up growth 1975-2000 (observed) - Main set (archive + DOAM), Muslim | Built-up growth 1975-2000 (observed) | Main set (archive + DOAM), Muslim | 0.027 | 0.022 | 0.213 | 19197 | cluster_district | mosque b=0.090 |
 
 **The premium, every source (district FE, SEs clustered by district)**
 
@@ -144,7 +235,7 @@ An H3 cell (about 36 km2) holding a shrine is brighter at night, wealthier on Me
 
 ## B1. Shrines and landlessness — stands (correlation)
 
-A standard deviation more Muslim shrines goes with about 0.1-0.2 SD fewer households owning agricultural land (PSLM 2019-20), with province fixed effects and population, area and urban share held fixed. It holds in the archive, DOAM and OSM, and GeoNames has the same sign; spatial standard errors barely change it, and adding urbanisation, mosques and geography leaves it as large (Oster's delta far above 1). Across 128 specifications none is significantly positive. It fits Malik and Mirza's account of shrine families as landed elites. It is a district-level association: which way it runs (shrines in unequal places, or shrine families acquiring land) this data cannot say.
+A standard deviation more Muslim shrines goes with about 0.1-0.2 SD fewer households owning agricultural land (PSLM 2019-20), with province fixed effects and population, area and urban share held fixed. It holds in the archive, DOAM and OSM, and GeoNames has the same sign; spatial standard errors barely change it, and adding urbanisation, mosques and geography leaves it as large (Oster's delta far above 1). Across 128 specifications none is significantly positive. It fits Malik and Mirza's account of shrine families as landed elites. It is a district-level association: which way it runs (shrines in unequal places, or shrine families acquiring land) this data cannot say. Round 2: with the district's settlement history held fixed the main estimate attenuates by about a quarter (p = 0.07); the archive's count is unchanged and every source keeps the sign.
 
 **Every source (SD units; HC1)**
 
@@ -199,6 +290,31 @@ A standard deviation more Muslim shrines goes with about 0.1-0.2 SD fewer househ
 | Rural households owning farmland (%) - Oster delta, psacalc | Rural households owning farmland (%) | Main set (archive + DOAM), Muslim | 7.083 |  |  |  | psacalc | psacalc delta=7.083; own approx=10.565; Rmax=0.735 |
 | Rural households owning farmland (%) - bias-adjusted beta at delta = 1 | Rural households owning farmland (%) | Main set (archive + DOAM), Muslim | -1.704 |  |  |  | psacalc | bias-adjusted beta at delta=1, raw units |
 
+**With settlement history (district built-up 1975, GHS population 1975, DMSP 1992)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Households owning farmland (%) - Main set (archive + DOAM), Muslim - base | Households owning farmland (%) | Main set (archive + DOAM), Muslim | -0.154 | 0.065 | 0.020 | 129 | HC1 | SD units |
+| Households owning farmland (%) - Main set (archive + DOAM), Muslim - history | Households owning farmland (%) | Main set (archive + DOAM), Muslim | -0.113 | 0.063 | 0.074 | 129 | HC1 | SD units |
+| Households owning farmland (%) - Archive only - base | Households owning farmland (%) | Archive only | -0.123 | 0.046 | 0.009 | 129 | HC1 | SD units |
+| Households owning farmland (%) - Archive only - history | Households owning farmland (%) | Archive only | -0.146 | 0.039 | 0.000 | 129 | HC1 | SD units |
+| Households owning farmland (%) - DOAM only - base | Households owning farmland (%) | DOAM only | -0.122 | 0.062 | 0.052 | 129 | HC1 | SD units |
+| Households owning farmland (%) - DOAM only - history | Households owning farmland (%) | DOAM only | -0.080 | 0.060 | 0.185 | 129 | HC1 | SD units |
+| Households owning farmland (%) - OpenStreetMap - base | Households owning farmland (%) | OpenStreetMap | -0.182 | 0.076 | 0.018 | 129 | HC1 | SD units |
+| Households owning farmland (%) - OpenStreetMap - history | Households owning farmland (%) | OpenStreetMap | -0.148 | 0.079 | 0.065 | 129 | HC1 | SD units |
+| Households owning farmland (%) - GeoNames - base | Households owning farmland (%) | GeoNames | -0.105 | 0.102 | 0.302 | 129 | HC1 | SD units |
+| Households owning farmland (%) - GeoNames - history | Households owning farmland (%) | GeoNames | -0.090 | 0.098 | 0.361 | 129 | HC1 | SD units |
+| Rural households owning farmland (%) - Main set (archive + DOAM), Muslim - base | Rural households owning farmland (%) | Main set (archive + DOAM), Muslim | -0.112 | 0.076 | 0.141 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - Main set (archive + DOAM), Muslim - history | Rural households owning farmland (%) | Main set (archive + DOAM), Muslim | -0.090 | 0.072 | 0.211 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - Archive only - base | Rural households owning farmland (%) | Archive only | -0.133 | 0.049 | 0.007 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - Archive only - history | Rural households owning farmland (%) | Archive only | -0.138 | 0.043 | 0.002 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - DOAM only - base | Rural households owning farmland (%) | DOAM only | -0.075 | 0.071 | 0.291 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - DOAM only - history | Rural households owning farmland (%) | DOAM only | -0.054 | 0.067 | 0.423 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - OpenStreetMap - base | Rural households owning farmland (%) | OpenStreetMap | -0.155 | 0.093 | 0.098 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - OpenStreetMap - history | Rural households owning farmland (%) | OpenStreetMap | -0.137 | 0.091 | 0.136 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - GeoNames - base | Rural households owning farmland (%) | GeoNames | -0.070 | 0.109 | 0.520 | 124 | HC1 | SD units |
+| Rural households owning farmland (%) - GeoNames - history | Rural households owning farmland (%) | GeoNames | -0.104 | 0.104 | 0.319 | 124 | HC1 | SD units |
+
 **With every judgment layer removed (as built vs strict)**
 
 | Row | Outcome | Source | b | SE | p | N | SE type | Note |
@@ -234,7 +350,7 @@ Using the 142 gazetteer shrines Malik and Mirza published, per 100k people today
 
 ## D. The partition legacy: Hindu temples and literacy in Punjab — reading skills stand; literacy is fragile
 
-Holding Muslim shrines, Sikh gurdwaras, population, area and urban share fixed, Punjab districts with more Hindu temples have higher literacy and children's reading skills and fewer early marriages, and the temple counts from the archive, DOAM and OSM agree in sign. Adding the district's location, Saraiki and Punjabi shares and geography (12 controls on 36 districts) takes literacy below significance; children's reading skills and early marriage hold. Temple density is a trace of the pre-1947 Hindu commercial towns. Within districts the sign turns slightly negative, so this is about which districts, not which tehsils. Testing it as the partition shock needs the 1931 census religious shares, which are not in the repository.
+Holding Muslim shrines, Sikh gurdwaras, population, area and urban share fixed, Punjab districts with more Hindu temples have higher literacy and children's reading skills and fewer early marriages, and the temple counts from the archive, DOAM and OSM agree in sign. Adding the district's location, Saraiki and Punjabi shares and geography (12 controls on 36 districts) takes literacy below significance; children's reading skills and early marriage hold. Temple density is a trace of the pre-1947 Hindu commercial towns. Within districts the sign turns slightly negative, so this is about which districts, not which tehsils. Testing it as the partition shock needs the 1931 census religious shares, which are not in the repository. Round 2: the pattern survives the district's settlement history (built-up 1975, GHS population 1975, light 1992) unchanged, so temple density is not simply old towns.
 
 **Punjab districts, joint model (SD units)**
 
@@ -281,6 +397,17 @@ Holding Muslim shrines, Sikh gurdwaras, population, area and urban share fixed, 
 | Literacy - Main set (archive + DOAM), Muslim | Literacy | Main set (archive + DOAM), Muslim | 0.005 | 0.030 | 0.854 | 293 | cluster_district | SD units |
 | Female literacy - Hindu temples | Female literacy | Hindu temples | -0.043 | 0.023 | 0.062 | 293 | cluster_district | SD units |
 | Female literacy - Main set (archive + DOAM), Muslim | Female literacy | Main set (archive + DOAM), Muslim | 0.009 | 0.028 | 0.738 | 293 | cluster_district | SD units |
+
+**With settlement history (district built-up 1975, GHS population 1975, DMSP 1992)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| Literacy - base | Literacy | Hindu temples | 0.444 | 0.106 | 0.000 | 36 | HC1 | SD units |
+| Literacy - history | Literacy | Hindu temples | 0.426 | 0.097 | 0.000 | 36 | HC1 | SD units |
+| Children's reading skills (MICS) - base | Children's reading skills (MICS) | Hindu temples | 0.659 | 0.119 | 0.000 | 36 | HC1 | SD units |
+| Children's reading skills (MICS) - history | Children's reading skills (MICS) | Hindu temples | 0.663 | 0.141 | 0.000 | 36 | HC1 | SD units |
+| Girls 15-19 ever married - base | Girls 15-19 ever married | Hindu temples | -0.401 | 0.110 | 0.001 | 36 | HC1 | SD units |
+| Girls 15-19 ever married - history | Girls 15-19 ever married | Hindu temples | -0.376 | 0.089 | 0.000 | 36 | HC1 | SD units |
 
 **With every judgment layer removed (as built vs strict)**
 
@@ -436,3 +563,36 @@ Form 47 gives the winner's and runner-up's votes in 265 seats; the revised count
 | Change in the leading margin | d_lead_strict | cssr_only | -0.018 | 0.047 | 0.702 | 262 | cluster_group | CSSR Form 47 vs revised top two, no name matching |
 | Size of that change | abs_d_lead_strict | cssr_only | -0.070 | 0.056 | 0.217 | 262 | cluster_group | CSSR Form 47 vs revised top two, no name matching |
 | Change in the top two's votes | d_top2_strict | cssr_only | -0.003 | 0.115 | 0.978 | 262 | cluster_group | CSSR Form 47 vs revised top two, no name matching |
+
+## U. Does the urs light up the shrine? (Hijri drift, monthly VIIRS) — suggestive, not established
+
+Monthly VIIRS radiance 2012-2025 within 1 km of each shrine, against a ring 3-6 km out in the same town, with shrine x month fixed effects (season, Ramadan, Muharram, Mawlid illuminations, sensor changes all cancel), each zone's own seasonality and growth. Urs dates from the archive's Events texts, read by the site's own parser and projected with the Umm al-Qura calendar. The festival month is about 16% brighter at the shrine than in its town, but the estimate rests on 18 Hijri-dated shrines and is not significant (clustered p 0.16; wild bootstrap 0.19; randomization inference 0.11). Gregorian-dated urs cannot identify anything here and are absorbed, as designed. The provincial Auqaf urs calendars, being added, should raise the sample several-fold.
+
+**Core x urs share (asinh radiance)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| hijri | Radiance at the shrine vs its town (asinh) | hijri | 0.155 | 0.105 | 0.159 | 5688 | cluster_shrine | 18 shrines; asinh radiance |
+| all | Radiance at the shrine vs its town (asinh) | all | 0.155 | 0.104 | 0.146 | 10112 | cluster_shrine | 32 shrines; asinh radiance |
+| wild bootstrap | Radiance at the shrine vs its town (asinh) | hijri | 0.155 |  |  | 5688 | wild_webb_9999 | boottest p=0.1887; CI [-0.085, 0.611] |
+| randomization inference | Radiance at the shrine vs its town (asinh) | hijri | 0.155 |  |  |  | RI | RI p=0.111 (2 of 18 as large); placebo b: 0.037 0.072 -0.050 0.026 -0.009 0.026 0.090 -0.012 0.182 0.043 0.036 0.039 0.0 |
+
+**Event time (months from the urs)**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| c_lead3 | Radiance at the shrine vs its town (asinh) | hijri | -0.009 | 0.020 | 0.652 | 5688 | cluster_shrine | k from the variable name |
+| c_lead2 | Radiance at the shrine vs its town (asinh) | hijri | 0.011 | 0.025 | 0.652 | 5688 | cluster_shrine | k from the variable name |
+| c_lead1 | Radiance at the shrine vs its town (asinh) | hijri | 0.018 | 0.033 | 0.596 | 5688 | cluster_shrine | k from the variable name |
+| c_urs0 | Radiance at the shrine vs its town (asinh) | hijri | 0.042 | 0.036 | 0.262 | 5688 | cluster_shrine | k from the variable name |
+| c_lag1 | Radiance at the shrine vs its town (asinh) | hijri | 0.027 | 0.026 | 0.311 | 5688 | cluster_shrine | k from the variable name |
+| c_lag2 | Radiance at the shrine vs its town (asinh) | hijri | 0.054 | 0.024 | 0.037 | 5688 | cluster_shrine | k from the variable name |
+| c_lag3 | Radiance at the shrine vs its town (asinh) | hijri | 0.007 | 0.012 | 0.585 | 5688 | cluster_shrine | k from the variable name |
+
+**Subsamples**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| day | Radiance at the shrine vs its town (asinh) | day | -0.188 | 0.246 | 0.459 | 4108 | cluster_shrine | 13 shrines |
+| month | Radiance at the shrine vs its town (asinh) | month | 0.167 | 0.118 | 0.231 | 1580 | cluster_shrine | 5 shrines |
+| cf | Radiance at the shrine vs its town (asinh) | cf | 0.146 | 0.106 | 0.185 | 5660 | cluster_shrine | 18 shrines |

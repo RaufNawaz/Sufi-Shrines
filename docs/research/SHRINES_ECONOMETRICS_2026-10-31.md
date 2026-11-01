@@ -5,6 +5,9 @@ shrine databases and the welfare atlas: find correlations, test the ones that ho
 designs (diff-in-diff, IV, elections, in the spirit of Malik and Mirza and of Mehmood and Seror), check them
 against OSM, GeoNames and Wikidata, write the Stata code, and put the results on the map._
 
+**Round 2** (`docs/research/SHRINE_CORRELATIONS_ROUND2.md`, 1 Nov 2026): the satellite history explains A; D survives it;
+B1 mostly does; the urs × Hijri-drift design is built and needs more dated shrines.
+
 **Data provenance:** `docs/research/DATA_PROVENANCE_2026-10-31.md` says where every input comes from, how each was
 verified against its publisher, and what changes when every judgment layer and substitution is removed (nothing that
 matters: §3 there).
@@ -17,7 +20,7 @@ viewer's **Research findings** drawer (`pipeline/gis/viewer/index.html`).
 
 | | Finding | Verdict |
 |---|---|---|
-| A | **The local shrine premium.** Within a district, a hexagon holding a shrine has more light at night, a higher wealth index, more literate women and more private clinics. | **Correlation that survives every source; not causal.** About half of it is settlement (the OSM-mosque placebo). It is a level, not growth. Oster's δ ≈ 0.3. |
+| A | **The local shrine premium.** Within a district, a hexagon holding a shrine has more light at night, a higher wealth index, more literate women and more private clinics. | **Old settlement, not the shrine** (round 2). It survives every source, but shrine cells were already more built-up in 1975 and brighter in 1992; with that history controlled, the premium in light, literacy and clinics falls 75-90% and is not significant. |
 | B1 | **Shrines and landlessness.** Districts with more Muslim shrines have fewer households owning farmland. | **The most robust pattern:** archive, DOAM, OSM, saints-only all agree; GeoNames has the same sign; Conley SEs (own code and `acreg` agree); Oster's δ ≈ 10 (exact root, `psacalc`); 0 of 128 specifications significantly positive; −0.19 SD with every judgment layer and substitution removed. Direction of causation unknown. |
 | D | **The partition legacy.** Punjab districts with more Hindu temples (congregations gone since 1947) have better children's reading skills and fewer early marriages. | **Reading skills stand** (81% of 32 specifications significant). Literacy becomes fragile once location, language and geography are controlled on 36 districts. A regional pattern, not a local one. |
 | B2 | Malik–Mirza: colonial gazetteer shrines and literacy today. | **Null** with the public gazetteer list and today's outcomes (within-district interval ≈ ±0.1 SD). Not a refutation: their 598-shrine database and 1931 denominators are not public. |

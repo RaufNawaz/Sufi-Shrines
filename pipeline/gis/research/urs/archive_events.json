@@ -1,0 +1,852 @@
+[
+{
+"id": "allo-mahar",
+"name": "Allo Mahar",
+"events": "Annual urs"
+},
+{
+"id": "amb-temples-amb-sharif",
+"name": "Amb Temples (Amb Sharif)",
+"events": "None - abandoned; heritage visitation"
+},
+{
+"id": "bari-imam",
+"name": "Bari Imam",
+"events": "Annual urs (spring); daily langar"
+},
+{
+"id": "bhagnari-mandir",
+"name": "Bhagnari Mandir",
+"events": "Community worship; no fixed public festival documented"
+},
+{
+"id": "bhai-sant-thawan-das-mandir",
+"name": "Bhai Sant Thawan Das Mandir",
+"events": "Not documented"
+},
+{
+"id": "bhai-waliram-darbar",
+"name": "Bhai Waliram Darbar",
+"events": "Not documented"
+},
+{
+"id": "bhit-bhit-shah",
+"name": "Bhit (Bhit Shah)",
+"events": "Annual urs (Safar); nightly Shah jo Raag; daily langar"
+},
+{
+"id": "chandragup-baba-chandragup",
+"name": "Chandragup (Baba Chandragup)",
+"events": "Hinglaj Yatra halt (April, four days)"
+},
+{
+"id": "churrio-jabal-durga-mata-temple",
+"name": "Churrio Jabal Durga Mata Temple",
+"events": "Maha Shivratri (spring); ash-immersion rites year-round"
+},
+{
+"id": "darbar-abul-muali-qadri",
+"name": "Darbar Abul Muali Qadri",
+"events": "*ʿurs* 15–17 Rabi ul Awal (Chadar Poshi, Mela Chiraghan, *mehfil* of *naʿt*, dhol and dhamal, *qawwālī*, Ghusal, *langar*); weekly Thursday observance (drums, gatherings, lamp-lighting, *niyāz*); daily *naʿt* gathering and *langar*; five daily prayers"
+},
+{
+"id": "darbar-ghamkol-sharif-zinda-pir",
+"name": "Darbar Ghamkol Sharif (Zinda Pir)",
+"events": "Annual urs; large annual gathering"
+},
+{
+"id": "ghazi-ilm-din-shaheed",
+"name": "Darbar Ghazi Ilm Din Shaheed",
+"events": "Annual urs (31 October: chadar-changing, gusal, Mehfil-e-Naat, langar, collective prayer); Thursday-night Mehfil; daily lamp-lighting and vow-making"
+},
+{
+"id": "khawaja-feroz-ud-din-gharib-nawaz",
+"name": "Darbar Hazrat Khawaja Feroz-ud-Din Gharib Nawaz Chishti Nizami",
+"events": "Annual urs (date not stated in the survey); recurring mehfil (zikr-e-Ilahi and Naat-e-Rasool) every few days; Thursday lamp-lighting (diyas) and vow-making (manatein)"
+},
+{
+"id": "darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a",
+"name": "Darbar Hazrat Khawaja Shah Muhammad Sulaiman Taunsvi (R.A)",
+"events": "Annual urs; qawwali and naat; daily langar"
+},
+{
+"id": "darbar-hazrat-shah-gohar-peer",
+"name": "Darbar Hazrat Shah Gohar Peer",
+"events": "*ʿUrs*, 19–21 Ramzan, with a fair; weekly Thursday *mehfil* with *langar*, *naʿt*, *qawwālī* and lamps; five daily prayers and Friday prayer at the adjoining mosque"
+},
+{
+"id": "tahir-bandagi-qadri",
+"name": "Darbar Hazrat Tahir Bandagi Qadri",
+"events": "Annual Urs (7th-9th Muharram): Mehfil-e-Naat and langar, deliberately without dhol or dhamal per the current custodians' account of the saint's own wishes. Weekly Mehfil-e-Naat and langar on Thursday nights and Fridays."
+},
+{
+"id": "darbar-malik-ahmad-ayaz",
+"name": "Darbar Malik Ahmad Ayaz",
+"events": "*ʿurs*, annually on 12, 13 and 14 Zil Hajj (lamps lit, sheets changed, bathing, food eaten). Daily: five daily prayers at the adjacent mosque; daily offering of *diyas* and *prasād*."
+},
+{
+"id": "darbar-mian-qurban-ali-shah",
+"name": "Darbar Mian Qurban Ali Shah",
+"events": "*ʿurs* on 24, 25 and 26 Rabīʿ al-Thānī (dhol, changing of the chadar, *ghusl*, *langar*); weekly Thursday public gathering with *dhikr*, *naʿt* and *langar*; five daily prayers in the courtyard mosque; large door open Thursday, Friday and Sunday"
+},
+{
+"id": "darbar-sakhi-shah-chan-charagh",
+"name": "Darbar Sakhi Shah Chan Charagh",
+"events": "Annual urs; Muharram tazia procession (9 Muharram); commemorative mach bonfire"
+},
+{
+"id": "wasif-ali-wasif",
+"name": "Darbar Wasif Ali Wasif",
+"events": "Annual Urs (12-14 January): chadar tabdeeli, ghusl, chiraghan, Mehfil-e-Naat Shareef, Mehfil-e-Mushaira"
+},
+{
+"id": "dargah-roza-sufi-shah-inayat-shaheed",
+"name": "Dargah / Roza Sufi Shah Inayat Shaheed",
+"events": "Annual urs; Sufi music and remembrance"
+},
+{
+"id": "dargah-fateh-pur-sharif",
+"name": "Dargah Fateh Pur Sharif",
+"events": "Annual urs"
+},
+{
+"id": "dargah-of-khwaja-muhammad-zaman-luari-sharif",
+"name": "Dargah of Khwaja Muhammad Zaman (Luari Sharif)",
+"events": "Annual urs"
+},
+{
+"id": "dargah-of-pir-muhammad-rashid-roze-dhani-pir-jo-goth",
+"name": "Dargah of Pir Muhammad Rashid (Roze Dhani), Pir Jo Goth",
+"events": "Hur gatherings on 27 Rajab and at fixed times; no public urs observed"
+},
+{
+"id": "dargah-pir-ratan-nath-jee",
+"name": "Dargah Pir Ratan Nath Jee",
+"events": "Maha Shivratri"
+},
+{
+"id": "darya-lal-mandir-darya-lal-sankat-mochan-mandir",
+"name": "Darya Lal Mandir (Darya Lal Sankat Mochan Mandir)",
+"events": "Cheti Chand (spring)"
+},
+{
+"id": "data-darbar",
+"name": "Data Darbar",
+"events": "Annual urs (18-20 Safar); Thursday-evening qawwali and dhamal; daily langar"
+},
+{
+"id": "eidgah-sharif",
+"name": "Eidgah Sharif",
+"events": "Annual urs; Eid Milad-un-Nabi (principal gathering); langar"
+},
+{
+"id": "garh-maharaja-shorkot",
+"name": "Garh Maharaja (Shorkot)",
+"events": "Annual urs (spring); abyat singing; qawwali; langar"
+},
+{
+"id": "golra-sharif",
+"name": "Golra Sharif",
+"events": "Annual urs; naat and qawwali; daily langar"
+},
+{
+"id": "gorakhnath-goraknath-temple",
+"name": "Gorakhnath (Goraknath) Temple",
+"events": "Diwali (principal annual opening)"
+},
+{
+"id": "gori-temple-gori-jo-mandar",
+"name": "Gori Temple (Gori jo Mandar)",
+"events": "Heritage site; occasional Jain/Hindu pilgrimage"
+},
+{
+"id": "gurdas-ram-mandir",
+"name": "Gurdas Ram Mandir",
+"events": "Not documented"
+},
+{
+"id": "gurdwara-babay-de-ber",
+"name": "Gurdwara Babay De Ber",
+"events": "Sikh pilgrimage; Guru Nanak Gurpurab"
+},
+{
+"id": "gurdwara-babay-nanki",
+"name": "Gurdwara Babay Nanki",
+"events": "Occasional pilgrimage; Bebe Nanaki commemoration"
+},
+{
+"id": "gurdwara-balila-sahib-bal-lila-sahib",
+"name": "Gurdwara Balila Sahib (Bal Lila Sahib)",
+"events": "Guru Nanak Gurpurab (November)"
+},
+{
+"id": "gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore",
+"name": "Gurdwara Baoli Sahib (Guru Arjan Dev Ji), Lahore",
+"events": "Sikh anniversaries; martyrdom commemoration of Guru Arjan Dev"
+},
+{
+"id": "gurdwara-bhai-beba-singh",
+"name": "Gurdwara Bhai Beba Singh",
+"events": "Daily prakash; major Sikh anniversaries"
+},
+{
+"id": "gurdwara-bhai-joga-singh",
+"name": "Gurdwara Bhai Joga Singh",
+"events": "Daily prakash; morning and evening worship"
+},
+{
+"id": "gurdwara-chakki-sahib",
+"name": "Gurdwara Chakki Sahib",
+"events": "Sikh pilgrimage, especially Guru Nanak's Gurpurab"
+},
+{
+"id": "gurdwara-chhevin-patshahi-chitti-gatti",
+"name": "Gurdwara Chhevin Patshahi, Chitti Gatti",
+"events": "Historically a Vaisakhi fair; not currently observed"
+},
+{
+"id": "gurdwara-chhevin-patshahi-jhalian-jhalian-dhilwan",
+"name": "Gurdwara Chhevin Patshahi, Jhalian (Jhalian Dhilwan)",
+"events": "Historically an annual fair; not in regular worship"
+},
+{
+"id": "gurdwara-chhevin-patshahi-mozang",
+"name": "Gurdwara Chhevin Patshahi, Mozang",
+"events": "Annual Akhand Path around Guru Hargobind's Gurpurb (historic)"
+},
+{
+"id": "gurdwara-choa-sahib",
+"name": "Gurdwara Choa Sahib",
+"events": "Reopened for pilgrims; Guru Nanak anniversaries"
+},
+{
+"id": "gurdwara-chowmala-sahib",
+"name": "Gurdwara Chowmala Sahib",
+"events": "Historically an annual fair at Basant Panchami; continuation uncertain"
+},
+{
+"id": "gurdwara-darbar-sahib-kartarpur",
+"name": "Gurdwara Darbar Sahib Kartarpur",
+"events": "Guru Nanak anniversaries; daily visa-free pilgrimage via the Kartarpur Corridor"
+},
+{
+"id": "gurdwara-dash-mesh-pita",
+"name": "Gurdwara Dash Mesh Pita",
+"events": "Not documented"
+},
+{
+"id": "gurdwara-dera-sahib",
+"name": "Gurdwara Dera Sahib",
+"events": "Martyrdom anniversary of Guru Arjan Dev (Jeth, May-June)"
+},
+{
+"id": "gurdwara-guru-ram-das-ji",
+"name": "Gurdwara Guru Ram Das Ji",
+"events": "Guru Ram Das birth anniversary"
+},
+{
+"id": "gurdwara-khoohi-bhai-lalo-bhai-lalo-di-khooi",
+"name": "Gurdwara Khoohi Bhai Lalo (Bhai Lalo di Khooi)",
+"events": "Sikh pilgrimage, especially Guru Nanak's Gurpurab"
+},
+{
+"id": "gurdwara-malji-sahib",
+"name": "Gurdwara Malji Sahib",
+"events": "Sikh pilgrimage, especially Guru Nanak's Gurpurab"
+},
+{
+"id": "gurdwara-panja-sahib",
+"name": "Gurdwara Panja Sahib",
+"events": "Vaisakhi (principal jatha pilgrimage); Saka Panja Sahib commemoration"
+},
+{
+"id": "gurdwara-panjvi-chati-patshahi",
+"name": "Gurdwara Panjvi Chati Patshahi",
+"events": "Occasional pilgrimage; historically a Gur Mela"
+},
+{
+"id": "gurdwara-patshahi-chhevin-hadiara-lahore",
+"name": "Gurdwara Patshahi Chhevin (Hadiara), Lahore",
+"events": "Historically an annual Maghi fair"
+},
+{
+"id": "gurdwara-patti-sahib",
+"name": "Gurdwara Patti Sahib",
+"events": "Guru Nanak Gurpurab"
+},
+{
+"id": "gurdwara-pehli-patshahi-jind-pir-sukkur",
+"name": "Gurdwara Pehli Patshahi (Jind Pir), Sukkur",
+"events": "Gurpurabs; daily prakash of the Guru Granth Sahib"
+},
+{
+"id": "gurdwara-rori-sahib",
+"name": "Gurdwara Rori Sahib",
+"events": "Guru Nanak Gurpurab; jatha pilgrimage"
+},
+{
+"id": "gurdwara-sach-khand-sahib",
+"name": "Gurdwara Sach Khand Sahib",
+"events": "Daily prakash; continuous langar"
+},
+{
+"id": "gurdwara-sacha-sauda",
+"name": "Gurdwara Sacha Sauda",
+"events": "Guru Nanak anniversaries; organised jatha pilgrimage"
+},
+{
+"id": "gurdwara-sahib-saidpur-guru-nanak-dev-ji",
+"name": "Gurdwara Sahib Saidpur (Guru Nanak Dev Ji)",
+"events": "Preserved as a heritage site; no regular events"
+},
+{
+"id": "gurdwara-shaheed-bhai-taru-singh",
+"name": "Gurdwara Shaheed Bhai Taru Singh",
+"events": "Martyrdom commemoration (1 July)"
+},
+{
+"id": "gurdwara-shaheed-ganj-singh-singhnian",
+"name": "Gurdwara Shaheed Ganj Singh Singhnian",
+"events": "Martyrdom commemoration; pilgrim visits"
+},
+{
+"id": "gurdwara-singh-sabha",
+"name": "Gurdwara Singh Sabha",
+"events": "Daily worship; Sikh anniversaries"
+},
+{
+"id": "gurdwara-sri-kiara-sahib",
+"name": "Gurdwara Sri Kiara Sahib",
+"events": "Guru Nanak Gurpurab"
+},
+{
+"id": "gurdwara-sri-tilganji-sahib",
+"name": "Gurdwara Sri Tilganji Sahib",
+"events": "Daily worship; Sikh anniversaries"
+},
+{
+"id": "gurdwara-tambo-sahib",
+"name": "Gurdwara Tambo Sahib",
+"events": "Guru Nanak Gurpurab"
+},
+{
+"id": "guru-gurpat-mandir-db-80-sirey-ghat",
+"name": "Guru Gurpat Mandir (DB-80 Sirey Ghat)",
+"events": "Community worship; langar-adjacent hospitality"
+},
+{
+"id": "gurudwara-janam-asthan-nankana-sahib",
+"name": "Gurudwara Janam Asthan Nankana Sahib",
+"events": "Guru Nanak Gurpurab (principal Sikh pilgrimage in Pakistan)"
+},
+{
+"id": "jagannath-temple-sialkot",
+"name": "Jagannath Temple, Sialkot",
+"events": "Community worship; no fixed festival documented"
+},
+{
+"id": "jain-mandir-lahore",
+"name": "Jain Mandir, Lahore",
+"events": "Reopened for active worship 2022; no fixed public festival calendar"
+},
+{
+"id": "jhollay-lal-mandir",
+"name": "Jhollay Lal Mandir",
+"events": "Cheti Chand"
+},
+{
+"id": "kalat-kali-temple",
+"name": "Kalat Kali Temple",
+"events": "Annual three-day Kali festival (January)"
+},
+{
+"id": "kali-bari-mandir",
+"name": "Kali Bari Mandir",
+"events": "Durga Puja; daily worship"
+},
+{
+"id": "kalka-cave-temple-asthan-of-kalka-devi",
+"name": "Kalka Cave Temple (Asthan of Kalka Devi)",
+"events": "First Monday of each month; major goddess festivals"
+},
+{
+"id": "katas-raj-temples",
+"name": "Katas Raj Temples",
+"events": "Maha Shivratri; periodic cross-border pilgrimage"
+},
+{
+"id": "khatwari-darbar-shikarpur",
+"name": "Khatwari Darbar, Shikarpur",
+"events": "Sikh and Nanakpanthi festivals"
+},
+{
+"id": "krishna-mandir-kabari-bazar",
+"name": "Krishna Mandir (Kabari Bazar)",
+"events": "Holi; Diwali; Janmashtami"
+},
+{
+"id": "krishna-mandir-ravi-road",
+"name": "Krishna Mandir (Ravi Road)",
+"events": "Janmashtami; Holi; Diwali"
+},
+{
+"id": "lal-kurti-temple-balmiki-mandir-rawalpindi",
+"name": "Lal Kurti Temple (Balmiki Mandir), Rawalpindi",
+"events": "Diwali; Holi; Raksha Bandhan; daily worship"
+},
+{
+"id": "lal-shahbaz-qalandar",
+"name": "Lal Shahbaz Qalandar",
+"events": "Annual urs (Sha'ban); Thursday-evening dhamal and qawwali; daily langar"
+},
+{
+"id": "langer-makhdoom",
+"name": "Langer Makhdoom",
+"events": "Annual urs (16-18 March); Friday gatherings at the tomb"
+},
+{
+"id": "loh-temple-lava-temple",
+"name": "Loh Temple (Lava Temple)",
+"events": "Recently restored and reopened to visitors; no congregational worship"
+},
+{
+"id": "mausoleum-of-waris-shah",
+"name": "Mausoleum of Waris Shah",
+"events": "Annual urs; Heer recitation and qawwali"
+},
+{
+"id": "mazar-of-bulleh-shah",
+"name": "Mazar of Bulleh Shah",
+"events": "Annual urs; kafi singing through the night"
+},
+{
+"id": "mithankot-kot-mithan",
+"name": "Mithankot (Kot Mithan)",
+"events": "Annual urs; kafi singing; qawwali; langar"
+},
+{
+"id": "mohra-sharif-khanqah",
+"name": "Mohra Sharif (Khanqah)",
+"events": "Annual urs"
+},
+{
+"id": "nagarparkar-jain-temples-nagarparkar-cultural-landscape",
+"name": "Nagarparkar Jain Temples (Nagarparkar Cultural Landscape)",
+"events": "None - abandoned; heritage visitation"
+},
+{
+"id": "panj-tirath",
+"name": "Panj Tirath",
+"events": "Historically Kartik bathing; not currently observed"
+},
+{
+"id": "parnami-mandir",
+"name": "Parnami Mandir",
+"events": "Historically an annual mela in Chaitra; not currently observed"
+},
+{
+"id": "prahladpuri-temple",
+"name": "Prahladpuri Temple",
+"events": "None - destroyed 1992"
+},
+{
+"id": "purana-bhalwal",
+"name": "Purana Bhalwal",
+"events": "Annual urs; qawwali; langar"
+},
+{
+"id": "rahman-baba-mausoleum-rehman-baba-shrine",
+"name": "Rahman Baba Mausoleum (Rehman Baba Shrine)",
+"events": "Annual urs with mushaira (poetic assembly); rabab recitals"
+},
+{
+"id": "ram-mandir-saidpur-ram-kund-mandir",
+"name": "Ram Mandir, Saidpur (Ram Kund Mandir)",
+"events": "Heritage/tourist site; regular worship discontinued"
+},
+{
+"id": "ramapir-temple-tando-allahyar",
+"name": "Ramapir Temple, Tando Allahyar",
+"events": "Ramapir Mela (1 Bhadva, three days)"
+},
+{
+"id": "ranmal-sharif",
+"name": "Ranmal Sharif",
+"events": "Annual urs; qawwali and naat; langar"
+},
+{
+"id": "sadh-belo-sadh-belo-island-temple",
+"name": "Sadh Belo (Sadh Belo Island Temple)",
+"events": "Annual festival (boat pilgrimage to the island)"
+},
+{
+"id": "sain-vali-vilayat-rai-darbar-kambar",
+"name": "Sain Vali Vilayat Rai Darbar, Kambar",
+"events": "Commemoration of Sain Vali Vilayat Rai; Nanakpanthi worship"
+},
+{
+"id": "sakhi-sarwar",
+"name": "Sakhi Sarwar",
+"events": "Annual urs and pilgrimage; seasonal banner processions"
+},
+{
+"id": "samadhi-of-maharaja-ranjit-singh",
+"name": "Samadhi of Maharaja Ranjit Singh",
+"events": "Death anniversary commemoration (27 June); Vaisakhi pilgrimage season"
+},
+{
+"id": "sant-baba-asudaram-darbar-panno-aqil",
+"name": "Sant Baba Asudaram Darbar (Panno Aqil)",
+"events": "Annual death anniversary (Anant Chaturdashi); continuous sadavrat"
+},
+{
+"id": "sant-baba-bhagat-ram-darbar-mandir",
+"name": "Sant Baba Bhagat Ram Darbar Mandir",
+"events": "Not documented"
+},
+{
+"id": "sant-bhagat-kanwar-ram-temple-chak",
+"name": "Sant Bhagat Kanwar Ram Temple (Chak)",
+"events": "Annual commemoration (2 November)"
+},
+{
+"id": "sant-satram-dham-raharki-sacho-satram-devri-sahib",
+"name": "Sant Satram Dham, Raharki (Sacho Satram / Devri Sahib)",
+"events": "Annual birth-anniversary celebrations (October)"
+},
+{
+"id": "sevapanthi-darbar-bhai-gurdas-gandava",
+"name": "Sevapanthi Darbar (Bhai Gurdas), Gandava",
+"events": "No regular events documented"
+},
+{
+"id": "shah-noorani-shrine-syed-bilawal-shah-noorani",
+"name": "Shah Noorani Shrine (Syed Bilawal Shah Noorani)",
+"events": "Annual urs; evening dhamal; qawwali and langar"
+},
+{
+"id": "shah-yousuf",
+"name": "Shah Yousuf",
+"events": "Annual urs"
+},
+{
+"id": "shahwala-teja-singh-mandir",
+"name": "Shahwala Teja Singh Mandir",
+"events": "Maha Shivratri"
+},
+{
+"id": "shamsabad",
+"name": "Shamsabad",
+"events": "Two annual urs observances (15 March and 6 September)"
+},
+{
+"id": "sharada-peeth",
+"name": "Sharada Peeth",
+"events": "None - ruin; access restricted near the Line of Control"
+},
+{
+"id": "shergarh",
+"name": "Shergarh",
+"events": "Annual urs; qawwali; langar"
+},
+{
+"id": "shiv-mandir-chiti-ghati",
+"name": "Shiv Mandir Chiti Ghati",
+"events": "Maha Shivratri (late winter)"
+},
+{
+"id": "shree-ratneshwar-mahadev-temple-karachi",
+"name": "Shree Ratneshwar Mahadev Temple, Karachi",
+"events": "Maha Shivratri (principal festival)"
+},
+{
+"id": "shri-laxmi-narayan-mandir-native-jetty-bridge",
+"name": "Shri Laxmi Narayan Mandir (Native Jetty Bridge)",
+"events": "Ganesh Chaturthi; Holi; Raksha Bandhan; asthi visarjan rites"
+},
+{
+"id": "shri-panchmukhi-hanuman-mandir-karachi",
+"name": "Shri Panchmukhi Hanuman Mandir (Karachi)",
+"events": "Hanuman Jayanti; Holi; Diwali"
+},
+{
+"id": "shri-swaminarayan-mandir-karachi",
+"name": "Shri Swaminarayan Mandir, Karachi",
+"events": "Janmashtami; Holi; Diwali"
+},
+{
+"id": "shri-varun-dev-mandir",
+"name": "Shri Varun Dev Mandir",
+"events": "None - derelict; conservation appeals ongoing"
+},
+{
+"id": "shrine-at-odero-lal-udero-lal-teerath-asthan",
+"name": "Shrine at Odero Lal (Udero Lal Teerath Asthan)",
+"events": "Cheti Chand; shared Hindu and Muslim observance year-round"
+},
+{
+"id": "shrine-of-abdullah-shah-ghazi",
+"name": "Shrine of Abdullah Shah Ghazi",
+"events": "Annual urs; Thursday-evening qawwali and dhamal"
+},
+{
+"id": "abul-faiz-qalander-ali-suharwardi",
+"name": "Shrine of Abul Faiz Qalander Ali Suharwardi",
+"events": "Annual urs (11-12 Rabi al-Awwal); weekly Sunday milad; daily langar"
+},
+{
+"id": "shrine-of-akhund-darweza-baba",
+"name": "Shrine of Akhund Darweza Baba",
+"events": "Pilgrimage to the tomb; visited year-round"
+},
+{
+"id": "shrine-of-akhund-panju-baba",
+"name": "Shrine of Akhund Panju Baba",
+"events": "Annual urs; large gatherings of devotees"
+},
+{
+"id": "shrine-of-baba-shah-chiragh",
+"name": "Shrine of Baba Shah Chiragh",
+"events": "No confirmed annual urs date documented"
+},
+{
+"id": "shrine-of-baba-shah-kamal",
+"name": "Shrine of Baba Shah Kamal",
+"events": "Annual urs; weekly Thursday devotional gathering"
+},
+{
+"id": "shrine-of-bahauddin-zakariya",
+"name": "Shrine of Bahauddin Zakariya",
+"events": "Annual urs; qawwali; daily langar"
+},
+{
+"id": "bibi-pak-daman",
+"name": "Shrine of Bibi Pak Daman",
+"events": "Annual urs; Thursday-night gathering; Muharram observances (peak attendance)"
+},
+{
+"id": "shrine-of-fariduddin-ganjshakar",
+"name": "Shrine of Fariduddin Ganjshakar",
+"events": "Annual urs (Muharram) with the opening of the Bahishti Darwaza; qawwali; langar"
+},
+{
+"id": "ganj-e-inayat-sarkar",
+"name": "Shrine of Ganj e Inayat Sarkar",
+"events": "Annual urs (27-28 Sha'ban); weekly Saturday gathering; langar"
+},
+{
+"id": "shrine-of-hafiz-muhammad-jamal-multani",
+"name": "Shrine of Hafiz Muhammad Jamal Multani",
+"events": "Annual urs"
+},
+{
+"id": "madho-lal-hussain",
+"name": "Shrine of Hazrat Madho Lal Hussain (Shah Hussain Darbar)",
+"events": "Mela Chiraghan / annual urs (9-11 Shawwal); Thursday-evening lamp-lighting, dhamal and qawwali"
+},
+{
+"id": "shrine-of-hazrat-muhammad-ayub-shah-bukhari",
+"name": "Shrine of Hazrat Muhammad Ayub Shah Bukhari",
+"events": "Annual urs"
+},
+{
+"id": "shrine-of-hazrat-shah-ali-akbar-shah-ali-akbar-shamsi",
+"name": "Shrine of Hazrat Shah Ali Akbar (Shah Ali Akbar Shamsi)",
+"events": "Annual urs"
+},
+{
+"id": "shrine-of-hazrat-shah-daula-daryai",
+"name": "Shrine of Hazrat Shah Daula Daryai",
+"events": "Annual three-day urs (Auqaf-administered); langar"
+},
+{
+"id": "shrine-of-imam-ali-ul-haq",
+"name": "Shrine of Imam Ali-ul-Haq",
+"events": "Annual urs; devotional music and langar"
+},
+{
+"id": "shrine-of-jalaluddin-surkh-posh-bukhari-jalaluddin-bukhari",
+"name": "Shrine of Jalaluddin Surkh-Posh Bukhari (Jalaluddin Bukhari)",
+"events": "Annual urs; qawwali; langar"
+},
+{
+"id": "shrine-of-lakhi-shah-saddar",
+"name": "Shrine of Lakhi Shah Saddar",
+"events": "Annual urs; ritual bathing in the Laki hot springs"
+},
+{
+"id": "shrine-of-makhdoom-abdul-rahim-girhori",
+"name": "Shrine of Makhdoom Abdul Rahim Girhori",
+"events": "Annual urs; visited by both Muslims and Hindus"
+},
+{
+"id": "shrine-of-makhdoom-jahaniyan-jahangasht",
+"name": "Shrine of Makhdoom Jahaniyan Jahangasht",
+"events": "Annual urs; qawwali; langar"
+},
+{
+"id": "shrine-of-makhdoom-nooh-hala",
+"name": "Shrine of Makhdoom Nooh (Hala)",
+"events": "Annual urs"
+},
+{
+"id": "shrine-of-mauj-darya-bukhari",
+"name": "Shrine of Mauj Darya Bukhari",
+"events": "Annual urs (17-19 Rabi al-Awwal); weekly Thursday milad; Mela Chiraagha"
+},
+{
+"id": "shrine-of-mian-mir",
+"name": "Shrine of Mian Mir",
+"events": "Annual urs (7 February); Thursday-evening qawwali; daily langar"
+},
+{
+"id": "shrine-of-mian-umar-baba-chamkani",
+"name": "Shrine of Mian Umar Baba (Chamkani)",
+"events": "Annual urs (first Wednesday and Thursday of Rajab); langar"
+},
+{
+"id": "shrine-of-miran-hussain-zanjani-zanjani-sahib",
+"name": "Shrine of Miran Hussain Zanjani (Zanjani Sahib)",
+"events": "Annual urs (autumn)"
+},
+{
+"id": "peer-makki",
+"name": "Shrine of Peer Makki",
+"events": "Annual urs (9-11 Rabi al-Awwal); Thursday-night gatherings; dhamal and qawwali"
+},
+{
+"id": "shrine-of-pir-baba-syed-ali-tirmizi",
+"name": "Shrine of Pir Baba (Syed Ali Tirmizi)",
+"events": "Annual urs (24-26 Rajab)"
+},
+{
+"id": "shrine-of-pir-chhatal-shah-noorani",
+"name": "Shrine of Pir Chhatal Shah Noorani",
+"events": "Visited year-round by Muslim and Hindu pilgrims; no fixed urs recorded"
+},
+{
+"id": "shrine-of-pir-lakha-aab-e-shifa-jhal-magsi",
+"name": "Shrine of Pir Lakha (Aab-e-Shifa), Jhal Magsi",
+"events": "Year-round pilgrimage; ritual bathing in the hot springs"
+},
+{
+"id": "shrine-of-pir-mangho",
+"name": "Shrine of Pir Mangho",
+"events": "Annual urs; Sheedi Mela (drumming, dance, offerings to the crocodiles)"
+},
+{
+"id": "shrine-of-pir-sher-muhammad",
+"name": "Shrine of Pir Sher Muhammad",
+"events": "Annual urs; naat and qawwali; daily langar"
+},
+{
+"id": "shrine-of-qalandar-baba-auliya",
+"name": "Shrine of Qalandar Baba Auliya",
+"events": "Annual urs"
+},
+{
+"id": "shrine-of-sachal-sarmast",
+"name": "Shrine of Sachal Sarmast",
+"events": "Annual urs; poetry, music and dhamal"
+},
+{
+"id": "shrine-of-shah-abdul-karim-bulri",
+"name": "Shrine of Shah Abdul Karim Bulri",
+"events": "Annual urs"
+},
+{
+"id": "shrine-of-shah-inayat-qadiri",
+"name": "Shrine of Shah Inayat Qadiri",
+"events": "Annual urs (25-27 Jamadi al-Thani / Jumāda al-Ākhira): zikr, qawwali and langar"
+},
+{
+"id": "shah-jamal",
+"name": "Shrine of Shah Jamal",
+"events": "Annual urs (3-5 Rabi al-Thani); weekly Thursday-night dhamal"
+},
+{
+"id": "shrine-of-shah-rukn-e-alam",
+"name": "Shrine of Shah Rukn-e-Alam",
+"events": "Annual urs; qawwali; daily langar"
+},
+{
+"id": "shrine-of-shah-shams-ud-din-sabzwari",
+"name": "Shrine of Shah Shams-ud-Din Sabzwari",
+"events": "Annual urs; qawwali and langar"
+},
+{
+"id": "shrine-of-shah-yusaf-gardez",
+"name": "Shrine of Shah Yusaf Gardez",
+"events": "Annual urs"
+},
+{
+"id": "shrine-of-syed-musa-pak",
+"name": "Shrine of Syed Musa Pak",
+"events": "Annual urs; qawwali; langar"
+},
+{
+"id": "sial-sharif",
+"name": "Sial Sharif",
+"events": "Annual urs; naat and qawwali; daily langar"
+},
+{
+"id": "swami-dharmdas-darbar-larkana-kennedy-market",
+"name": "Swami Dharmdas Darbar, Larkana (Kennedy Market)",
+"events": "No events documented"
+},
+{
+"id": "tilla-jogian",
+"name": "Tilla Jogian",
+"events": "None - abandoned since 1947"
+},
+{
+"id": "mazar-e-iqbal",
+"name": "Tomb of Allama Iqbal (Mazar-e-Iqbal)",
+"events": "Iqbal Day (9 November); death anniversary (21 April); daily changing of the guard"
+},
+{
+"id": "tomb-of-baha-al-halim-uch-sharif",
+"name": "Tomb of Baha'al-Halim (Uch Sharif)",
+"events": "Annual urs"
+},
+{
+"id": "tomb-of-javindi-bibi",
+"name": "Tomb of Javindi Bibi",
+"events": "Annual urs"
+},
+{
+"id": "tomb-of-qutbuddin-aibak",
+"name": "Tomb of Qutbuddin Aibak",
+"events": "None - heritage site, no devotional programme"
+},
+{
+"id": "tomb-of-ustad-nuriya",
+"name": "Tomb of Ustad Nuriya",
+"events": "None - heritage site, no devotional programme"
+},
+{
+"id": "umarkot-amarkot-shiv-mandir",
+"name": "Umarkot (Amarkot) Shiv Mandir",
+"events": "Maha Shivratri (three-day festival)"
+},
+{
+"id": "valmik-mandir-naqi-road",
+"name": "Valmik Mandir (Naqi Road)",
+"events": "Holi; Diwali; Valmiki Jayanti"
+},
+{
+"id": "valmiki-swamiji-mandir-gracy-lines-rawalpindi",
+"name": "Valmiki Swamiji Mandir (Gracy Lines), Rawalpindi",
+"events": "Diwali; Holi"
+},
+{
+"id": "wadpagga-sharif",
+"name": "Wadpagga Sharif",
+"events": "Annual urs"
+},
+{
+"id": "ziarat-kaka-sahib",
+"name": "Ziarat Kaka Sahib",
+"events": "Annual urs; regular pilgrimage"
+}
+]
