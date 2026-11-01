@@ -23,7 +23,10 @@ list them, matched by hand; registers/README_academic.md). A `match` counts as a
 31 October 2026); a `possible` is recorded only. Likewise registers/political_shrines_malik_mirza.csv with
 registers/political_shrine_match_verdicts.tsv (shrines whose families entered politics, Malik and Mirza 2022,
 online appendix), whose matches count as the source malik_mirza_politics; registers/literature_places.csv holds
-the shrines that table names and no other source records, added as places without a point. Nothing is invented (RULE 2): names, points and
+the shrines that table names and no other source records, added as places without a point. And the provincial
+Auqaf departments' registers (research/auqaf/auqaf_match_verdicts.tsv, each register row judged by hand against
+this file's places): a `match` counts as the source auqaf_register (Rauf, 31 October 2026, after a spot check
+found 25 of 25 random matches correct). Nothing is invented (RULE 2): names, points and
 links are the source records' own; no point is averaged or moved.
 
 Writes shrines_verified.csv, shrines_verified.geojson (in_final = yes, with a point),
@@ -45,6 +48,8 @@ SS = HERE.parent
 DC = SS / "district_counts"
 RES = SS / "existence_checks" / "results"
 REG = SS / "registers"
+AUQAF_VERDICTS = SS.parent / "research" / "auqaf" / "auqaf_match_verdicts.tsv"
+AUQ = {}  # place_id -> the Auqaf register rows matched to it, filled in main()
 ROOT = SS.parents[2]
 
 LINK = {"osm": "https://www.openstreetmap.org/{}", "doam": "https://doam.gov.pk/public/{}",
@@ -78,7 +83,7 @@ MULTI_SOURCE_PLACES_31_OCT = 208
 COLUMNS = ["place_id", "name", "other_names", "tradition", "kind", "lat", "lon", "coord_source",
            "district_code", "province", "tier", "n_independent_sources", "sources", "source_record_ids",
            "source_urls", "archive_id", "archive_support_level", "web_verdict", "web_evidence_urls",
-           "web_evidence_quotes", "colonial_gazetteer", "malik_mirza_politics", "in_final", "note"]
+           "web_evidence_quotes", "colonial_gazetteer", "malik_mirza_politics", "auqaf_register", "in_final", "note"]
 CODEBOOK = [
     ("place_id", "The place's id in district_counts/sites.csv (`place`); `archive:<id>` for an archive row with no pin, which sites.csv does not hold.", "sites.csv; data/shrines.csv"),
     ("name", "The name of the most authoritative record: archive, then Wikidata, OSM (tier A, B, C), DOAM, GeoNames.", "sites.csv name; data/shrines.csv Name"),
@@ -91,7 +96,7 @@ CODEBOOK = [
     ("district_code", "District code of the point's record.", "sites.csv district_code"),
     ("province", "Province of that district.", "district_counts.csv province_name"),
     ("tier", "verified / archive_documented / doam_documented / web_confirmed / plausible / unconfirmed / contradicted; rules in README.md.", "derived"),
-    ("n_independent_sources", "Number of distinct sources among archive, doam, osm, wikidata, geonames, colonial_gazetteer and malik_mirza_politics (OSM tiers count once; the last two only for a hand-judged `match`).", "derived from sources"),
+    ("n_independent_sources", "Number of distinct sources among archive, doam, osm, wikidata, geonames, colonial_gazetteer, malik_mirza_politics and auqaf_register (OSM tiers count once; the last three only for a hand-judged `match`).", "derived from sources"),
     ("sources", "Those sources, `; ` separated.", "sites.csv source"),
     ("source_record_ids", "Every record as `source:id`, OSM with its tier in brackets.", "sites.csv source_id, tier"),
     ("source_urls", "Each non-archive record's own page.", "built from source_id"),
@@ -102,6 +107,7 @@ CODEBOOK = [
     ("web_evidence_quotes", "Word-for-word quotes from those pages' titles or snippets, ` | ` separated.", "existence_results.csv evidence_quotes"),
     ("colonial_gazetteer", "Shrines the colonial Punjab District Gazetteers name (1880s-1930s), as listed in Malik and Mirza (2015), Appendix 1, matched to this place by hand: `match` or `possible`, the appendix row, name, colonial district/tehsil and fair attendance as printed. ` | ` separated. A `match` counts as the source colonial_gazetteer; a `possible` is recorded only.", "registers/gazetteer_shrines_malik_mirza.csv; registers/gazetteer_match_verdicts.tsv"),
     ("malik_mirza_politics", "Shrines whose families were elected to the assemblies, in Malik and Mirza (2022), online appendix, Table A.1 (rows P1-P11) and Figure A.2 (rows F1-F8), matched by hand: `match` or `possible`, the row and the shrine as printed. A `match` counts as the source malik_mirza_politics; a `possible` is recorded only.", "registers/political_shrines_malik_mirza.csv; registers/political_shrine_match_verdicts.tsv"),
+    ("auqaf_register", "Rows of the provincial Auqaf departments' registers (Punjab zones, Sindh circles) matched to this place by hand: the register row, zone or circle, and the entry as written, ` | ` separated. Each counts as the source auqaf_register (Rauf, 31 October 2026).", "research/auqaf/auqaf_match_verdicts.tsv"),
     ("in_final", "yes when tier is verified, archive_documented, doam_documented or web_confirmed and kind is not secular_tomb_or_memorial, mosque_only, graveyard or buddhist_or_christian_out_of_scope.", "derived"),
     ("note", "Where kind came from, and anything a reader must know about the row.", "derived"),
 ]
@@ -130,6 +136,7 @@ def main():
 
     gaz = gazetteer()
     pol = political()
+    AUQ.update(auqaf())
 
     places = collections.OrderedDict()
     for r in sites:
@@ -203,6 +210,7 @@ def main():
             "web_verdict": verdict, "web_evidence_urls": w.get("evidence_urls", ""),
             "web_evidence_quotes": w.get("evidence_quotes", ""),
             "colonial_gazetteer": gaz.get(pid, ""), "malik_mirza_politics": pol.get(pid, ""),
+            "auqaf_register": AUQ.get(pid, ""),
             "in_final": "yes" if tier in FINAL_TIERS and kind not in NOT_SHRINE else "no",
             "note": "; ".join(notes),
         })
@@ -226,6 +234,7 @@ def main():
             "archive_support_level": a["support_level"], "web_verdict": "", "web_evidence_urls": "",
             "web_evidence_quotes": "", "colonial_gazetteer": gaz.get(f"archive:{aid}", ""),
             "malik_mirza_politics": pol.get(f"archive:{aid}", ""),
+            "auqaf_register": AUQ.get(f"archive:{aid}", ""),
             "in_final": "yes" if tier in FINAL_TIERS and kind not in NOT_SHRINE else "no",
             "note": "kind from the archive's category and site_type; archive row without a pin, so not in sites.csv "
                     "and not placed (no lat/lon)" + ("; verified with a published study's record as its second source"
@@ -244,6 +253,7 @@ def main():
             "sources": "; ".join(lit), "source_record_ids": "", "source_urls": "", "archive_id": "",
             "archive_support_level": "", "web_verdict": "", "web_evidence_urls": "", "web_evidence_quotes": "",
             "colonial_gazetteer": gaz.get(lp["place_id"], ""), "malik_mirza_politics": pol.get(lp["place_id"], ""),
+            "auqaf_register": AUQ.get(lp["place_id"], ""),
             "in_final": "yes" if tier in FINAL_TIERS and kind not in NOT_SHRINE else "no",
             "note": "a shrine of a family Malik and Mirza record in politics ('Shrine/Gaddi'), so kind "
                     "sufi_shrine_or_saints_tomb; in no source of sites.csv; no point, because no record of the shrine "
@@ -261,9 +271,25 @@ def main():
 
 
 def literature_sources(pid, gaz, pol):
-    """The published-study sources a place has a hand-judged `match` in (Rauf, 31 October 2026: they count)."""
-    return [name for name, cells in (("colonial_gazetteer", gaz), ("malik_mirza_politics", pol))
+    """The published-study and register sources a place has a hand-judged `match` in (Rauf, 31 October 2026: they
+    count)."""
+    return [name for name, cells in (("colonial_gazetteer", gaz), ("malik_mirza_politics", pol), ("auqaf_register", AUQ))
             if "match:" in cells.get(pid, "")]
+
+
+def auqaf():
+    """place_id -> the Auqaf register rows judged a `match` to it, as one cell."""
+    if not AUQAF_VERDICTS.exists():
+        return {}
+    out = collections.defaultdict(list)
+    with open(AUQAF_VERDICTS, encoding="utf-8", newline="") as fh:
+        for v in csv.DictReader(fh, delimiter="	", quoting=csv.QUOTE_NONE):
+            if v["verdict"] == "match":
+                if not v["candidate_place_id"]:
+                    sys.exit(f"auqaf_match_verdicts.tsv: a match with no place, row {v['register_row']}")
+                out[v["candidate_place_id"]].append(
+                    f"match: row {v['register_row']} {v['province']}/{v['zone_or_circle']}: {v['name_as_written']}")
+    return {k: " | ".join(x) for k, x in out.items()}
 
 
 def political():
@@ -318,6 +344,8 @@ def summarise(rows):
                                                              for r in gz)))
     pl = [r for r in rows if r["malik_mirza_politics"]]
     print("malik_mirza_politics:", len(pl), "places;", dict(c(r["tier"] for r in pl)))
+    aq = [r for r in rows if r["auqaf_register"]]
+    print("auqaf_register:", len(aq), "places;", dict(c(r["tier"] for r in aq)))
     print("web verdict by source:", {s: dict(c(r["web_verdict"] for r in one_source_checked if r["sources"] == s))
                                      for s in sorted({r["sources"] for r in one_source_checked})})
 
@@ -386,9 +414,10 @@ def run_checks(rows, places, sites, archive, web, cited, gaz, pol):
           "means sites.csv has been rebuilt)", len(multi), MULTI_SOURCE_PLACES_31_OCT, len(multi) == MULTI_SOURCE_PLACES_31_OCT)
     by_id = {r["place_id"]: r for r in rows}
     doam_only = [p for p, recs in places.items() if {r["source"] for r in recs} == {"doam"}
-                 and "match:" not in gaz.get(p, "")]
+                 and "match:" not in gaz.get(p, "") and "match:" not in AUQ.get(p, "")]
     doam_bad = [p for p in doam_only if by_id[p]["tier"] not in ("doam_documented", "web_confirmed", "contradicted")]
-    check("every DOAM-only place without a gazetteer match is doam_documented, web_confirmed or contradicted", len(doam_bad), 0, not doam_bad)
+    check("every DOAM-only place without a gazetteer or Auqaf register match is doam_documented, web_confirmed or "
+          "contradicted", len(doam_bad), 0, not doam_bad)
     misplaced = [r["place_id"] for r in rows if r["tier"] == "doam_documented" and r["sources"] != "doam"]
     check("doam_documented rows are DOAM-only places", len(misplaced), 0, not misplaced)
     not_verified = [p for p in multi if by_id[p]["tier"] != "verified"]
@@ -398,7 +427,10 @@ def run_checks(rows, places, sites, archive, web, cited, gaz, pol):
     check("every colonial-gazetteer match names a place of this file", len(unknown_gaz), 0, not unknown_gaz)
     unknown_pol = sorted(set(pol) - set(by_id))
     check("every political-shrines match names a place of this file", len(unknown_pol), 0, not unknown_pol)
-    lit_bad = [p for p, r in by_id.items() for name, cells in (("colonial_gazetteer", gaz), ("malik_mirza_politics", pol))
+    unknown_auq = sorted(set(AUQ) - set(by_id))
+    check("every Auqaf register match names a place of this file", len(unknown_auq), 0, not unknown_auq)
+    lit_bad = [p for p, r in by_id.items() for name, cells in (("colonial_gazetteer", gaz), ("malik_mirza_politics", pol),
+                                                               ("auqaf_register", AUQ))
                if ("match:" in cells.get(p, "")) != (name in r["sources"].split("; "))]
     check("a published study is a source exactly where one of its rows is a `match`", len(lit_bad), 0, not lit_bad)
     lit_rows = [r for r in rows if r["place_id"].startswith("lit:")]
