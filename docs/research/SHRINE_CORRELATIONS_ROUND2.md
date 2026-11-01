@@ -52,13 +52,16 @@ top two.
     a point (`urs/README_auqaf_urs.md`; 25 of 25 spot-checked).
   - Where both date the same shrine they disagree on the month for 8 places. The main estimate sets those aside;
     every other combination is estimated too.
+- **Ruling.** Where the archive and the Auqaf calendar disagree (8 shrines), the Auqaf calendar governs (Rauf,
+  1 November 2026).
 - **Result: null at monthly resolution.**
-  - On the main sample of 50 shrines, the urs month is no brighter at the shrine than in its town: +0.02 asinh
-    radiance, wild-bootstrap 95% CI −0.05 to +0.11, randomization inference p 0.48.
-  - Auqaf dates alone give +0.007. The archive-only +0.155 rests on few shrines and does not replicate.
-  - The event-time profile is flat. The answer does not depend on which source governs the conflicting dates.
+  - On 56 Hijri-dated shrines, the urs month is no brighter at the shrine than in its town: +0.015 asinh
+    radiance, wild-bootstrap 95% CI −0.05 to +0.08, randomization inference p 0.71.
+  - Auqaf dates alone give +0.007; with the conflicting shrines dropped, +0.02. The archive-only +0.155 rests on
+    few shrines and does not replicate.
+  - The event-time profile is flat.
 - **What the null means.** A two- or three-day festival averaged over a month's composite raises that month's light
-  at the shrine by less than about 11%. Daily night lights (NASA Black Marble VNP46A2, behind an Earthdata login)
+  at the shrine by less than about 8%. Daily night lights (NASA Black Marble VNP46A2, behind an Earthdata login)
   would be the next test.
 
 ## 3b. The partition design for D
@@ -87,4 +90,4 @@ top two.
   is not the 1947 exodus either. Temples do not track who left, and who left does not predict schooling. A robust
   correlation whose meaning is open.
 - **B1**, landlessness, holds in direction and mostly in size. Its causal direction is still unknown.
-- **The festival economy (U)** is the one design here that is causal by construction. At monthly resolution it finds nothing, with a bound of about 11%; daily data would be needed to see a festival.
+- **The festival economy (U)** is the one design here that is causal by construction. At monthly resolution it finds nothing, with a bound of about 8%; daily data would be needed to see a festival.

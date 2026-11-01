@@ -363,19 +363,20 @@ if (res.design == "U").any():
                  "same town, with shrine x month fixed effects (season, Ramadan, Muharram, Mawlid illuminations, "
                  "sensor changes all cancel) and each zone's own seasonality and growth. Urs dates from two "
                  "published sources: the archive's Events texts and the Punjab and Sindh Auqaf departments' urs "
-                 "calendars, 50 Hijri-dated shrines once the 8 where the two disagree are set aside. The festival "
-                 "month is no brighter at the shrine than in its town (+0.02 asinh; wild-bootstrap 95% CI -0.05 to "
-                 "0.11; randomization inference p 0.48), whichever source governs the conflicting dates. A two- or "
+                 "calendars, 56 Hijri-dated shrines, with the Auqaf calendar governing where the two disagree (Rauf, 1 "
+                 "November 2026). The festival month is no brighter at the shrine than in its town (+0.015 asinh; "
+                 "wild-bootstrap 95% CI -0.05 to 0.08; randomization inference p 0.71), and no other choice of dates "
+                 "changes that. A two- or "
                  "three-day festival averaged over a month may simply be too small to see: daily night lights "
                  "(NASA Black Marble, behind an Earthdata login) would be the next test."),
-        reading="A null with a bound: an urs raises its month's light at the shrine by less than about 11%.",
+        reading="A null with a bound: an urs raises its month's light at the shrine by less than about 8%.",
         tables={"Core x urs share (asinh radiance), every date source": [x for x in [pick(v, test="U1_urs", source=v) for v in
-                    ["union_no_conflict", "archive", "auqaf", "union_auqaf_rules", "union_archive_rules"]] if x]
-                + [x for x in [pick(f"wild bootstrap - {v}", test="U1_boot", source=v) for v in ["union_no_conflict", "auqaf", "archive"]] if x]
+                    ["union_auqaf_rules", "union_no_conflict", "archive", "auqaf", "union_archive_rules"]] if x]
+                + [x for x in [pick(f"wild bootstrap - {v}", test="U1_boot", source=v) for v in ["union_auqaf_rules", "union_no_conflict", "auqaf", "archive"]] if x]
                 + [x for x in [pick("randomization inference", test="U3_ri")] if x],
-                "Event time (months from the urs), main variant": [x for x in [pick(v, test="U2_event", regressor=v) for v in
+                "Event time (months from the urs), Auqaf dates governing": [x for x in [pick(v, test="U2_event", regressor=v) for v in
                     ["c_lead3", "c_lead2", "c_lead1", "c_urs0", "c_lag1", "c_lag2", "c_lag3"]] if x],
-                "Subsamples, main variant": [x for x in [pick(v, test="U4_het", source=v) for v in
+                "Subsamples, Auqaf dates governing": [x for x in [pick(v, test="U4_het", source=v) for v in
                     ["day", "month", "cf", "auqaf_only", "archive_dated"]] if x]},
         views=[dict(label="Night lights 1992 and shrines", unit="hex", mode="compare",
                     indicators=["rs_any_shrine_muslim", "rs_dn_1992"])],

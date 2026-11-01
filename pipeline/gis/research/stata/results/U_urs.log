@@ -3,7 +3,7 @@
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/U_urs.log
   log type:  text
- opened on:  31 Oct 2026, 23:34:16
+ opened on:   1 Nov 2026, 00:05:15
 
 . tempname h
 
@@ -90,8 +90,9 @@ Panel variable: pz (strongly balanced)
 > e_month "`=e(N_clust)' shrines"
   5. }
 
-. * wild cluster bootstrap for the main variant and the two single-source ones
-. foreach v in 3 2 1 {
+. * wild cluster bootstrap for the main variant (V4), V3 and the two single-sou
+> rce ones
+. foreach v in 4 3 2 1 {
   2.     quietly reghdfe y cu`v' i.sid#i.core#i.cal_month i.sid#i.core#i.year i
 > f s`v', absorb(sid#t) vce(cluster sid)
   3.     local bb = _b[cu`v']
@@ -102,6 +103,15 @@ Panel variable: pz (strongly balanced)
 >         shrine_month "boottest p=`=string(r(p),"%6.4f")'; CI [`=string(r(CI)[
 > 1,1],"%6.3f")', `=string(r(CI)[1,2],"%6.3f")']"
   7. }
+
+Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
+> ing by sid, Webb weights:
+  cu4
+
+                           t(55) =     0.5354
+                        Prob>|t| =     0.5994
+
+95% confidence set for null hypothesis expression: [−.05214, .08052]
 
 Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 > ing by sid, Webb weights:
@@ -133,11 +143,11 @@ Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 . 
 . * ---- U2 event time, main variant ------------------------------------------
 > -----------------------
-. gen byte ua3 = u3 > 0
+. gen byte ua4 = u4 > 0
 
 . foreach k in 1 2 3 {
-  2.     gen byte lead`k' = F`k'.ua3
-  3.     gen byte lag`k' = L`k'.ua3
+  2.     gen byte lead`k' = F`k'.ua4
+  3.     gen byte lag`k' = L`k'.ua4
   4.     replace lead`k' = 0 if missing(lead`k')
   5.     replace lag`k' = 0 if missing(lag`k')
   6.     gen double c_lead`k' = core * lead`k'
@@ -156,14 +166,14 @@ Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 (994 real changes made)
 (994 real changes made)
 
-. gen double c_urs0 = core * ua3
+. gen double c_urs0 = core * ua4
 
-. quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if s3, 
+. quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if s4, 
 > ///
 >     absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
 
 . foreach v in c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 {
-  2.     post_row U U2_event y `v' union_no_conflict "core x 1[urs month + k]; 
+  2.     post_row U U2_event y `v' union_auqaf_rules "core x 1[urs month + k]; 
 > same FE" _b[`v'] _se[`v'] ///
 >         `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrine_month "k from the v
 > ariable name"
@@ -175,16 +185,16 @@ Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 . gen byte day_prec = precision == "day"
 
 . foreach smp in day month cf auqaf_only archive_dated {
-  2.     if "`smp'" == "day" local cond "if s3 & day_prec"
-  3.     if "`smp'" == "month" local cond "if s3 & !day_prec"
-  4.     if "`smp'" == "cf" local cond "if s3 & cf_mean >= 2"
-  5.     if "`smp'" == "auqaf_only" local cond "if s3 & archive_hijri == 0"
-  6.     if "`smp'" == "archive_dated" local cond "if s3 & archive_hijri == 1"
-  7.     capture quietly reghdfe y cu3 `cond', absorb(sid#t sid#core#cal_month 
+  2.     if "`smp'" == "day" local cond "if s4 & day_prec"
+  3.     if "`smp'" == "month" local cond "if s4 & !day_prec"
+  4.     if "`smp'" == "cf" local cond "if s4 & cf_mean >= 2"
+  5.     if "`smp'" == "auqaf_only" local cond "if s4 & archive_hijri == 0"
+  6.     if "`smp'" == "archive_dated" local cond "if s4 & archive_hijri == 1"
+  7.     capture quietly reghdfe y cu4 `cond', absorb(sid#t sid#core#cal_month 
 > sid#core#year) vce(cluster sid)
   8.     if !_rc {
-  9.         post_row U U4_het y cu3 `smp' "main variant; `smp' subsample" _b[c
-> u3] _se[cu3] `=e(df_r)' `=e(N)' ///
+  9.         post_row U U4_het y cu4 `smp' "main variant; `smp' subsample" _b[c
+> u4] _se[cu4] `=e(df_r)' `=e(N)' ///
 >             `=e(r2)' cluster_shrine shrine_month "`=e(N_clust)' shrines"
  10.     }
  11. }
@@ -192,15 +202,15 @@ Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 . 
 . * ---- U3 randomization inference, main variant: each shrine given another sh
 > rine's schedule ----------
-. keep if s3
-(6,636 observations deleted)
+. keep if s4
+(4,740 observations deleted)
 
 . preserve
 
 . keep if core
-(7,900 observations deleted)
+(8,848 observations deleted)
 
-. keep sid ym u3
+. keep sid ym u4
 
 . egen hid = group(sid)
 
@@ -210,12 +220,12 @@ Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 
 . drop sid
 
-. rename u3 sched
+. rename u4 sched
 
 . tempfile sch
 
 . save `sch'
-file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
+file C:\Users\g16\AppData\Local\Temp\ST_8134_000002.tmp saved as .dta format
 
 . restore
 
@@ -285,6 +295,12 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 (0 real changes made)
 (0 real changes made)
 (0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
 
 . local nge = 0
 
@@ -292,7 +308,7 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
   2.     if abs(`bk`k'') >= abs(`bk0') - 1e-12 local ++nge
   3. }
 
-. post_row U U3_ri y cu3 union_no_conflict "randomization inference over `H' sc
+. post_row U U3_ri y cu4 union_auqaf_rules "randomization inference over `H' sc
 > hedule rotations" `bk0' . . . . RI ///
 >     shrine_month "RI p=`=string(`nge'/`H',"%5.3f")' (`nge' of `H' rotations a
 > s large in absolute value)"
@@ -376,6 +392,20 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
   6. |            test         |                      source         |
+     |         U1_boot         |           union_auqaf_rules         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |               same model, wild cluster bootstrap |  .01518084 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |              .      |              .       |      17696       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                       boottest p=0.5994; CI [-0.052, 0.081]   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+  7. |            test         |                      source         |
      |         U1_boot         |           union_no_conflict         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
@@ -389,7 +419,7 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
-  7. |            test         |                      source         |
+  8. |            test         |                      source         |
      |         U1_boot         |                       auqaf         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
@@ -403,7 +433,7 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
-  8. |            test         |                      source         |
+  9. |            test         |                      source         |
      |         U1_boot         |                     archive         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
@@ -417,28 +447,14 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
-  9. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
-     |---------------------------------------------------------------|
-     |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE |  -.0170716 |
-     |---------------------------------------------------------------|
-     |             se      |              p       |          n       |
-     |      .00924113      |       .0707384       |      15800       |
-     |---------------------------------------------------------------|
-     |                                                        note   |
-     |                                    k from the variable name   |
-     +---------------------------------------------------------------+
-
-     +---------------------------------------------------------------+
  10. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE |  .00485023 |
+     |                 core x 1[urs month + k]; same FE | -.01605464 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |        .013313      |      .71718446       |      15800       |
+     |       .0090332      |      .08104967       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                    k from the variable name   |
@@ -446,13 +462,13 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
  11. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE |  .01014519 |
+     |                 core x 1[urs month + k]; same FE |  .00289697 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .01176807      |      .39283502       |      15800       |
+     |      .01209998      |      .81167063       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                    k from the variable name   |
@@ -460,13 +476,13 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
  12. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE |  .00599018 |
+     |                 core x 1[urs month + k]; same FE |  .01200005 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .01257301      |      .63588482       |      15800       |
+     |      .00936779      |      .20557211       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                    k from the variable name   |
@@ -474,13 +490,13 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
  13. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE | -.00167604 |
+     |                 core x 1[urs month + k]; same FE |  .00607527 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .01098098      |      .87931584       |      15800       |
+     |      .01079296      |      .57579598       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                    k from the variable name   |
@@ -488,13 +504,13 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
  14. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE |  .01141995 |
+     |                 core x 1[urs month + k]; same FE | -.00019618 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .00929087      |      .22488239       |      15800       |
+     |      .00961799      |      .98380004       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                    k from the variable name   |
@@ -502,13 +518,13 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
  15. |            test         |                      source         |
-     |        U2_event         |           union_no_conflict         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                 core x 1[urs month + k]; same FE | -.00476434 |
+     |                 core x 1[urs month + k]; same FE |  .00858126 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .00808388      |      .55832544       |      15800       |
+     |      .00938324      |      .36443001       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                    k from the variable name   |
@@ -516,86 +532,100 @@ file C:\Users\g16\AppData\Local\Temp\ST_521c_000002.tmp saved as .dta format
 
      +---------------------------------------------------------------+
  16. |            test         |                      source         |
-     |          U4_het         |                         day         |
+     |        U2_event         |           union_auqaf_rules         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                      main variant; day subsample | -.03881872 |
+     |                 core x 1[urs month + k]; same FE | -.00613722 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .04693568      |      .41266489       |      14220       |
+     |      .00909395      |      .50258657       |      17696       |
      |---------------------------------------------------------------|
      |                                                        note   |
-     |                                                  45 shrines   |
+     |                                    k from the variable name   |
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
  17. |            test         |                      source         |
-     |          U4_het         |                       month         |
+     |          U4_het         |                         day         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |                    main variant; month subsample |  .04248161 |
+     |                      main variant; day subsample | -.03708305 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .03951181      |      .34283159       |       1580       |
-     |---------------------------------------------------------------|
-     |                                                        note   |
-     |                                                   5 shrines   |
-     +---------------------------------------------------------------+
-
-     +---------------------------------------------------------------+
- 18. |            test         |                      source         |
-     |          U4_het         |                          cf         |
-     |---------------------------------------------------------------|
-     |                                             spec |          b |
-     |                       main variant; cf subsample |  .05359504 |
-     |---------------------------------------------------------------|
-     |             se      |              p       |          n       |
-     |      .03693066      |      .15308712       |      15656       |
+     |      .04597492      |      .42379864       |      15800       |
      |---------------------------------------------------------------|
      |                                                        note   |
      |                                                  50 shrines   |
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
- 19. |            test         |                      source         |
-     |          U4_het         |                  auqaf_only         |
+ 18. |            test         |                      source         |
+     |          U4_het         |                       month         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |               main variant; auqaf_only subsample |  .00097474 |
+     |                    main variant; month subsample |  .04357181 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |       .0295592      |      .97386634       |      12324       |
+     |        .026609      |      .16245572       |       1896       |
      |---------------------------------------------------------------|
      |                                                        note   |
-     |                                                  39 shrines   |
+     |                                                   6 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 19. |            test         |                      source         |
+     |          U4_het         |                          cf         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     |                       main variant; cf subsample |  .06410658 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .03238543      |      .05277484       |      17546       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  56 shrines   |
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
  20. |            test         |                      source         |
-     |          U4_het         |               archive_dated         |
+     |          U4_het         |                  auqaf_only         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     |            main variant; archive_dated subsample |  .04723622 |
+     |               main variant; auqaf_only subsample |  .00142635 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
-     |      .05610009      |       .4194694       |       3476       |
+     |      .02951313      |      .96170051       |      12640       |
      |---------------------------------------------------------------|
      |                                                        note   |
-     |                                                  11 shrines   |
+     |                                                  40 shrines   |
      +---------------------------------------------------------------+
 
      +---------------------------------------------------------------+
  21. |            test         |                      source         |
-     |           U3_ri         |           union_no_conflict         |
+     |          U4_het         |               archive_dated         |
      |---------------------------------------------------------------|
      |                                             spec |          b |
-     | randomization inference over 50 schedule rotatio |  .02248071 |
+     |            main variant; archive_dated subsample |   .0555131 |
+     |---------------------------------------------------------------|
+     |             se      |              p       |          n       |
+     |      .03020086      |      .08592869       |       5056       |
+     |---------------------------------------------------------------|
+     |                                                        note   |
+     |                                                  16 shrines   |
+     +---------------------------------------------------------------+
+
+     +---------------------------------------------------------------+
+ 22. |            test         |                      source         |
+     |           U3_ri         |           union_auqaf_rules         |
+     |---------------------------------------------------------------|
+     |                                             spec |          b |
+     | randomization inference over 56 schedule rotatio |  .01518084 |
      |---------------------------------------------------------------|
      |             se      |              p       |          n       |
      |              .      |              .       |          .       |
      |---------------------------------------------------------------|
      |                                                        note   |
-     |  RI p=0.480 (24 of 50 rotations as large in absolute value)   |
+     |  RI p=0.714 (40 of 56 rotations as large in absolute value)   |
      +---------------------------------------------------------------+
 
 . export delimited using results/U_urs.csv, replace
@@ -606,5 +636,5 @@ file results/U_urs.csv saved
        log:  C:\Users\g16\Desktop\Shrines Project\pipeline\gis\research\stata\r
 > esults/U_urs.log
   log type:  text
- closed on:  31 Oct 2026, 23:39:11
+ closed on:   1 Nov 2026, 00:13:36
 -------------------------------------------------------------------------------

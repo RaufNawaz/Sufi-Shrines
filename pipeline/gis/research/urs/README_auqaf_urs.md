@@ -195,3 +195,10 @@ the sample drawn from the current matches is not the one in the file, so a chang
   fail on any judgment that no longer holds.
 - The zone and division groupings that rank candidates are the analyst's, not a source's. No district is assigned
   from them.
+
+## Ruling on conflicting dates
+
+Where the Auqaf calendar and the archive's Events text give different urs dates for the same shrine
+(`auqaf_vs_archive_dates.csv`, 8 shrines in the design), **the Auqaf calendar governs** (Rauf, 1 November 2026).
+`stata/U_urs.do` uses that as its main specification (V4, `union_auqaf_rules`) and keeps every other combination as
+a check.

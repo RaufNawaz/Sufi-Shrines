@@ -15,11 +15,11 @@
 * SEs clustered by shrine; wild cluster bootstrap; randomization inference over schedule rotations.
 *
 * Where both sources date the same shrine they disagree on the month for 8 places (auqaf_vs_archive_dates.csv), a
-* question for Rauf. Every combination is estimated:
+* question Rauf ruled on 1 November 2026: the Auqaf calendar governs. Every combination is still estimated:
 *   V1 archive dates only (18 Hijri)        V2 Auqaf dates only (48)
-*   V3 union, the 8 conflicting shrines dropped (main; it does not depend on the ruling)
-*   V4 union, the Auqaf date governing       V5 union, the archive date governing
-* U2 event time, U3 randomization inference and U4 subsamples are on V3.
+*   V3 union, the 8 conflicting shrines dropped
+*   V4 union, the Auqaf date governing (MAIN, Rauf's ruling)       V5 union, the archive date governing
+* U2 event time, U3 randomization inference and U4 subsamples are on V4.
 
 version 17
 clear all
@@ -69,8 +69,8 @@ forvalues v = 1/5 {
     post_row U U1_urs y cu`v' `VNAME`v'' "core x urs share; shrine-month, zone-calmonth, zone-year FE" ///
         _b[cu`v'] _se[cu`v'] `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrine_month "`=e(N_clust)' shrines"
 }
-* wild cluster bootstrap for the main variant and the two single-source ones
-foreach v in 3 2 1 {
+* wild cluster bootstrap for the main variant (V4), V3 and the two single-source ones
+foreach v in 4 3 2 1 {
     quietly reghdfe y cu`v' i.sid#i.core#i.cal_month i.sid#i.core#i.year if s`v', absorb(sid#t) vce(cluster sid)
     local bb = _b[cu`v']
     local nn = e(N)
@@ -80,48 +80,48 @@ foreach v in 3 2 1 {
 }
 
 * ---- U2 event time, main variant -----------------------------------------------------------------
-gen byte ua3 = u3 > 0
+gen byte ua4 = u4 > 0
 foreach k in 1 2 3 {
-    gen byte lead`k' = F`k'.ua3
-    gen byte lag`k' = L`k'.ua3
+    gen byte lead`k' = F`k'.ua4
+    gen byte lag`k' = L`k'.ua4
     replace lead`k' = 0 if missing(lead`k')
     replace lag`k' = 0 if missing(lag`k')
     gen double c_lead`k' = core * lead`k'
     gen double c_lag`k' = core * lag`k'
 }
-gen double c_urs0 = core * ua3
-quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if s3, ///
+gen double c_urs0 = core * ua4
+quietly reghdfe y c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 if s4, ///
     absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
 foreach v in c_lead3 c_lead2 c_lead1 c_urs0 c_lag1 c_lag2 c_lag3 {
-    post_row U U2_event y `v' union_no_conflict "core x 1[urs month + k]; same FE" _b[`v'] _se[`v'] ///
+    post_row U U2_event y `v' union_auqaf_rules "core x 1[urs month + k]; same FE" _b[`v'] _se[`v'] ///
         `=e(df_r)' `=e(N)' `=e(r2)' cluster_shrine shrine_month "k from the variable name"
 }
 
 * ---- U4 subsamples, main variant (before U3 changes the data) --------------------------------------
 gen byte day_prec = precision == "day"
 foreach smp in day month cf auqaf_only archive_dated {
-    if "`smp'" == "day" local cond "if s3 & day_prec"
-    if "`smp'" == "month" local cond "if s3 & !day_prec"
-    if "`smp'" == "cf" local cond "if s3 & cf_mean >= 2"
-    if "`smp'" == "auqaf_only" local cond "if s3 & archive_hijri == 0"
-    if "`smp'" == "archive_dated" local cond "if s3 & archive_hijri == 1"
-    capture quietly reghdfe y cu3 `cond', absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
+    if "`smp'" == "day" local cond "if s4 & day_prec"
+    if "`smp'" == "month" local cond "if s4 & !day_prec"
+    if "`smp'" == "cf" local cond "if s4 & cf_mean >= 2"
+    if "`smp'" == "auqaf_only" local cond "if s4 & archive_hijri == 0"
+    if "`smp'" == "archive_dated" local cond "if s4 & archive_hijri == 1"
+    capture quietly reghdfe y cu4 `cond', absorb(sid#t sid#core#cal_month sid#core#year) vce(cluster sid)
     if !_rc {
-        post_row U U4_het y cu3 `smp' "main variant; `smp' subsample" _b[cu3] _se[cu3] `=e(df_r)' `=e(N)' ///
+        post_row U U4_het y cu4 `smp' "main variant; `smp' subsample" _b[cu4] _se[cu4] `=e(df_r)' `=e(N)' ///
             `=e(r2)' cluster_shrine shrine_month "`=e(N_clust)' shrines"
     }
 }
 
 * ---- U3 randomization inference, main variant: each shrine given another shrine's schedule ----------
-keep if s3
+keep if s4
 preserve
 keep if core
-keep sid ym u3
+keep sid ym u4
 egen hid = group(sid)
 quietly summarize hid
 local H = r(max)
 drop sid
-rename u3 sched
+rename u4 sched
 tempfile sch
 save `sch'
 restore
@@ -143,7 +143,7 @@ local nge = 0
 forvalues k = 0/`=`H'-1' {
     if abs(`bk`k'') >= abs(`bk0') - 1e-12 local ++nge
 }
-post_row U U3_ri y cu3 union_no_conflict "randomization inference over `H' schedule rotations" `bk0' . . . . RI ///
+post_row U U3_ri y cu4 union_auqaf_rules "randomization inference over `H' schedule rotations" `bk0' . . . . RI ///
     shrine_month "RI p=`=string(`nge'/`H',"%5.3f")' (`nge' of `H' rotations as large in absolute value)"
 
 postclose `h'

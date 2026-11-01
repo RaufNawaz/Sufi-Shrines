@@ -23332,3 +23332,11 @@ For Finding D (the partition legacy). Everything is in `pipeline/gis/research/pa
   31124) settled three digits. The PDF page offset of the Punjab volume changes between tables (6 at Table XVI, 4 at
   Provincial Table I). archive.org labels the Punjab Tables volume "Pt.2 Report". The NWFP agency rows are "population
   of posts only" and must not be used as shares.
+
+### 9.469, 1 November 2026 (Windows PC): the Auqaf urs calendar governs conflicting urs dates
+
+Rauf ruled that where the provincial Auqaf urs calendar and the archive's Events text give different urs dates for
+the same shrine, the Auqaf calendar governs (8 shrines in the urs design; `research/urs/auqaf_vs_archive_dates.csv`).
+`stata/U_urs.do` now takes that variant (V4, `union_auqaf_rules`, 56 shrines) as its main specification: +0.015 asinh
+radiance, CI −0.05 to 0.08, randomization-inference p 0.71. The archive's Events texts themselves are unchanged; the
+ruling applies to the research.

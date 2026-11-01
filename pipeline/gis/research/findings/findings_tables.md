@@ -1,4 +1,4 @@
-# Findings tables (generated 2026-10-31 from `research/stata/results/`)
+# Findings tables (generated 2026-11-01 from `research/stata/results/`)
 
 ## A. The local shrine premium is old settlement — settlement history, not the shrine
 
@@ -614,40 +614,41 @@ Form 47 gives the winner's and runner-up's votes in 265 seats; the revised count
 
 ## U. Does the urs light up the shrine? (Hijri drift, monthly VIIRS) — null at monthly resolution
 
-Monthly VIIRS radiance 2012-2025 within 1 km of each shrine, against a ring 3-6 km out in the same town, with shrine x month fixed effects (season, Ramadan, Muharram, Mawlid illuminations, sensor changes all cancel) and each zone's own seasonality and growth. Urs dates from two published sources: the archive's Events texts and the Punjab and Sindh Auqaf departments' urs calendars, 50 Hijri-dated shrines once the 8 where the two disagree are set aside. The festival month is no brighter at the shrine than in its town (+0.02 asinh; wild-bootstrap 95% CI -0.05 to 0.11; randomization inference p 0.48), whichever source governs the conflicting dates. A two- or three-day festival averaged over a month may simply be too small to see: daily night lights (NASA Black Marble, behind an Earthdata login) would be the next test.
+Monthly VIIRS radiance 2012-2025 within 1 km of each shrine, against a ring 3-6 km out in the same town, with shrine x month fixed effects (season, Ramadan, Muharram, Mawlid illuminations, sensor changes all cancel) and each zone's own seasonality and growth. Urs dates from two published sources: the archive's Events texts and the Punjab and Sindh Auqaf departments' urs calendars, 56 Hijri-dated shrines, with the Auqaf calendar governing where the two disagree (Rauf, 1 November 2026). The festival month is no brighter at the shrine than in its town (+0.015 asinh; wild-bootstrap 95% CI -0.05 to 0.08; randomization inference p 0.71), and no other choice of dates changes that. A two- or three-day festival averaged over a month may simply be too small to see: daily night lights (NASA Black Marble, behind an Earthdata login) would be the next test.
 
 **Core x urs share (asinh radiance), every date source**
 
 | Row | Outcome | Source | b | SE | p | N | SE type | Note |
 |---|---|---|---:|---:|---:|---:|---|---|
+| union_auqaf_rules | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.015 | 0.027 | 0.579 | 17696 | cluster_shrine | 56 shrines |
 | union_no_conflict | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.022 | 0.032 | 0.482 | 15800 | cluster_shrine | 50 shrines |
 | archive | Radiance at the shrine vs its town (asinh) | archive | 0.155 | 0.105 | 0.159 | 5688 | cluster_shrine | 18 shrines |
 | auqaf | Radiance at the shrine vs its town (asinh) | Auqaf-administered places | 0.007 | 0.030 | 0.806 | 15168 | cluster_shrine | 48 shrines |
-| union_auqaf_rules | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.015 | 0.027 | 0.579 | 17696 | cluster_shrine | 56 shrines |
 | union_archive_rules | Radiance at the shrine vs its town (asinh) | union_archive_rules | 0.089 | 0.065 | 0.177 | 18328 | cluster_shrine | 58 shrines |
+| wild bootstrap - union_auqaf_rules | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.015 |  |  | 17696 | wild_webb_9999 | boottest p=0.5994; CI [-0.052, 0.081] |
 | wild bootstrap - union_no_conflict | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.022 |  |  | 15800 | wild_webb_9999 | boottest p=0.5399; CI [-0.054, 0.109] |
 | wild bootstrap - auqaf | Radiance at the shrine vs its town (asinh) | Auqaf-administered places | 0.007 |  |  | 15168 | wild_webb_9999 | boottest p=0.8177; CI [-0.054, 0.128] |
 | wild bootstrap - archive | Radiance at the shrine vs its town (asinh) | archive | 0.155 |  |  | 5688 | wild_webb_9999 | boottest p=0.1870; CI [-0.083, 0.609] |
-| randomization inference | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.022 |  |  |  | RI | RI p=0.480 (24 of 50 rotations as large in absolute value) |
+| randomization inference | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.015 |  |  |  | RI | RI p=0.714 (40 of 56 rotations as large in absolute value) |
 
-**Event time (months from the urs), main variant**
-
-| Row | Outcome | Source | b | SE | p | N | SE type | Note |
-|---|---|---|---:|---:|---:|---:|---|---|
-| c_lead3 | Radiance at the shrine vs its town (asinh) | union_no_conflict | -0.017 | 0.009 | 0.071 | 15800 | cluster_shrine | k from the variable name |
-| c_lead2 | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.005 | 0.013 | 0.717 | 15800 | cluster_shrine | k from the variable name |
-| c_lead1 | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.010 | 0.012 | 0.393 | 15800 | cluster_shrine | k from the variable name |
-| c_urs0 | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.006 | 0.013 | 0.636 | 15800 | cluster_shrine | k from the variable name |
-| c_lag1 | Radiance at the shrine vs its town (asinh) | union_no_conflict | -0.002 | 0.011 | 0.879 | 15800 | cluster_shrine | k from the variable name |
-| c_lag2 | Radiance at the shrine vs its town (asinh) | union_no_conflict | 0.011 | 0.009 | 0.225 | 15800 | cluster_shrine | k from the variable name |
-| c_lag3 | Radiance at the shrine vs its town (asinh) | union_no_conflict | -0.005 | 0.008 | 0.558 | 15800 | cluster_shrine | k from the variable name |
-
-**Subsamples, main variant**
+**Event time (months from the urs), Auqaf dates governing**
 
 | Row | Outcome | Source | b | SE | p | N | SE type | Note |
 |---|---|---|---:|---:|---:|---:|---|---|
-| day | Radiance at the shrine vs its town (asinh) | day | -0.039 | 0.047 | 0.413 | 14220 | cluster_shrine | 45 shrines |
-| month | Radiance at the shrine vs its town (asinh) | month | 0.042 | 0.040 | 0.343 | 1580 | cluster_shrine | 5 shrines |
-| cf | Radiance at the shrine vs its town (asinh) | cf | 0.054 | 0.037 | 0.153 | 15656 | cluster_shrine | 50 shrines |
-| auqaf_only | Radiance at the shrine vs its town (asinh) | auqaf_only | 0.001 | 0.030 | 0.974 | 12324 | cluster_shrine | 39 shrines |
-| archive_dated | Radiance at the shrine vs its town (asinh) | archive_dated | 0.047 | 0.056 | 0.419 | 3476 | cluster_shrine | 11 shrines |
+| c_lead3 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | -0.016 | 0.009 | 0.081 | 17696 | cluster_shrine | k from the variable name |
+| c_lead2 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.003 | 0.012 | 0.812 | 17696 | cluster_shrine | k from the variable name |
+| c_lead1 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.012 | 0.009 | 0.206 | 17696 | cluster_shrine | k from the variable name |
+| c_urs0 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.006 | 0.011 | 0.576 | 17696 | cluster_shrine | k from the variable name |
+| c_lag1 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | -0.000 | 0.010 | 0.984 | 17696 | cluster_shrine | k from the variable name |
+| c_lag2 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | 0.009 | 0.009 | 0.364 | 17696 | cluster_shrine | k from the variable name |
+| c_lag3 | Radiance at the shrine vs its town (asinh) | union_auqaf_rules | -0.006 | 0.009 | 0.503 | 17696 | cluster_shrine | k from the variable name |
+
+**Subsamples, Auqaf dates governing**
+
+| Row | Outcome | Source | b | SE | p | N | SE type | Note |
+|---|---|---|---:|---:|---:|---:|---|---|
+| day | Radiance at the shrine vs its town (asinh) | day | -0.037 | 0.046 | 0.424 | 15800 | cluster_shrine | 50 shrines |
+| month | Radiance at the shrine vs its town (asinh) | month | 0.044 | 0.027 | 0.162 | 1896 | cluster_shrine | 6 shrines |
+| cf | Radiance at the shrine vs its town (asinh) | cf | 0.064 | 0.032 | 0.053 | 17546 | cluster_shrine | 56 shrines |
+| auqaf_only | Radiance at the shrine vs its town (asinh) | auqaf_only | 0.001 | 0.030 | 0.962 | 12640 | cluster_shrine | 40 shrines |
+| archive_dated | Radiance at the shrine vs its town (asinh) | archive_dated | 0.056 | 0.030 | 0.086 | 5056 | cluster_shrine | 16 shrines |
