@@ -23146,3 +23146,146 @@ method and choices. Gotchas worth not rediscovering:
 - **Reba et al.'s historical cities** (doi:10.7927/H4ZG6QBX) now need an Earthdata login: the SEDAC host
   is gone. **Canal colonies** are sourced only to colonial districts, and the **GT Road** only to scanned
   maps. None of the three was built.
+
+### 9.463, 31 October 2026 (Windows PC): satellite panels over time for the shrines x welfare designs
+
+`pipeline/gis/research/satellite/` now holds long-format panels for the 22,982 H3 r6 hexagons, 577
+tehsils and 160 districts: harmonized night lights every year 1992-2024 (`ntl_annual_*`), VIIRS night
+lights every month (`ntl_monthly_*`, 158 months 2012-01 to 2025-06) and GHSL built-up surface and population every five
+years 1975-2030 (`ghsl_*`). The build is `build_satellite.py` (fetch, then build; idempotent by clip
+hash), with 128 checks in `checks.csv`, all passing; hexagon files are gzipped to stay under 50 MB. The README
+has method and caveats. Findings worth not rediscovering:
+
+- **No login was needed for any of it.** The monthly composites that EOG puts behind a sign-in
+  (`eogauth.mines.edu`) are mirrored in the World Bank's anonymous bucket, `s3://globalnightlight`, under
+  `composites/npp_YYYYMM_{rp2,ops}/` as 4 GB tiled GeoTIFFs with overviews; a `/vsicurl/` window read of
+  Pakistan takes about 5 s. Black Marble VNP46A3 lists openly on LAADS but each file download `303`s to an
+  Earthdata Login. Reba et al. (2016) is still Earthdata-only: every Wayback capture of the SEDAC file is
+  the login redirect. Either would take a NASA Earthdata token, supplied as `EARTHDATA_TOKEN`, never a file.
+- **The atlas's `ntl_2013_popw` comes from the 2020 overlap file `DN_NTL_2013_simVIIRS.tif`**, not from the
+  2013 DMSP file, and figshare v9 (2025) re-issued every simVIIRS year from 2014 but not that file. So
+  `ntl_change_13_23` spans two conversion vintages. Measured on 2014, the one year in both issues:
+  national population-weighted DN 18.78 (v8) against 16.85 (v10), districts r = 0.996.
+- **2009-2011 calDMSP sit half a pixel south-east of every other year**, in the data and not only the
+  header (alignment measured by lagged correlation). Read each file on its own georeference.
+- **Reproduction is exact.** Rebuilt with the welfare layers' Kontur-carrier method, 2013, 2023 and 2024
+  match every stored decimal of `ntl_*_popw` and `share_pop_lit_at_night*` in `stata/data/`.
+- **The series has steps besides the seam**: 2013->14 -4.36 DN nationally (DMSP to VIIRS), 1994->95 +3.69
+  (F10 to F12), and 2016->17 +3.41 inside the VIIRS years, unexplained. Use year fixed effects.
+- **`grid_h3_r6` does not cover all of Pakistan**: 480 border slivers, 6,321 km² (0.72%), lie in no
+  research hexagon. Hexagon totals are therefore 99.0-99.9% of district totals; tehsils add up exactly.
+- **GHSL has sea inside the boundary polygons**: 912 NoData 100 m pixels in two Indus-delta tehsils
+  (PK72204, PK72703) and 2 at 1 km on the Karachi coast; counted as zero, as GHS-POP itself does.
+  GHSL built-up never falls from one epoch to the next in any unit, as its method guarantees.
+- **The World Bank bucket's listing changed shape in 2025**: newer objects carry `<ChecksumAlgorithm>` and
+  `<ChecksumType>` between `<ETag>` and `<Size>`, and a fixed-order regex silently dropped every month from
+  2024-12. The fetch now parses each `<Contents>` block field by field and fails if a month in the bucket
+  has no recognised pair. The same invariant found 2017-10 and 2017-11 with no `n_cf` layer, and 2024-10
+  named `ecmslcfg` instead of `ecm-slcorr`. Four months are absent outright (2014-03, 2021-08, 2022-06,
+  2022-08).
+- **Disk**: the clips kept under `sources/satellite/` total 6.4 GB, 6.1 GB of it the monthly windows
+  (float32 radiance does not compress). Deleting them only means a re-fetch.
+- **A gzip output was once written short with every check passing**: `ntl_annual_hex.csv.gz` from one
+  full run held 564,797 of 804,371 lines (no gzip trailer). The cause was not pinned down (a second
+  process writing the same path is the likeliest). Outputs are now written to a temporary name, renamed,
+  and read back; `checks.csv` has a `reads back whole` row per file.
+
+### 9.464, 31 October 2026 (Windows PC): every 2024 Form-47 number tagged with the PDF it comes from
+
+Rauf: "tag the form 47 numbers from pdfs and then have a database of all the pdfs you use to extract
+that data". Done in `pipeline/gis/research/elections/form47/` (read `form47_pdf_index_README.md`;
+re-verify with `python -I check_form47.py`, which exits 1 on any mismatch).
+
+- **The ECP's own Form-47 PDFs are downloadable, not from ecp.gov.pk but from the results portal.**
+  <https://www.elections.gov.pk/national-assembly> embeds a published Google Sheet whose seat numbers
+  hyperlink to Google Drive files, one Form 47 per seat. Exported with hyperlinks as xlsx, it gave 269
+  links; 254 PDFs downloaded (113 MB, gitignored under `sources/elections/form47_pdfs/`). The dead links
+  are exactly aiwan-e-jamhoor's 12 missing seats (NA-1, 2, 4, 7, 8, 12, 14, 16, 19, 20, 21, 22).
+  `ecp.gov.pk/form4546474849` answers with a firewall "Attack ID" block page; Wayback has no capture.
+- **aiwan's "user-provided" folder is this set**: Adaad published the sha256 of aiwan's copies of
+  NA-59, NA-186 and NA-236, and all three equal the portal's files byte for byte.
+- **CSSR's PDF and xlsx are identical in all 3,192 cells.** But 58 registered-total and 55 polled-total
+  cells in the xlsx are formulas (women + men), not typed totals; NA-81's CSSR "polled" 278,271 is such
+  a sum, while the form prints 273,724.
+- **aiwan and CSSR differ in 14 numbers; the scans side with aiwan in 13.** The exception is NA-5,
+  where aiwan's runner-up (Najmuddin Khan, 37,615) is the third-placed candidate and the form's
+  runner-up is Sahibzada Tariqullah (JI) with 48,246. `form47_roles` in `build_elections.py` takes
+  aiwan's runner-up, so NA-5's `form47_role`/`votes_form47` are wrong until that is handled.
+- **NA-204's runner-up is ambiguous on the form itself**: the vote column's rows are taller than the
+  name column's, so 87,501 (GDA) prints level with Mehreen Razzaq Bhutto but is Moazzam Ali Khan's in
+  cell order. Cell order agrees with the revised count.
+- NA-261 (a reversal seat) and NA-190 print an extra line: results from 248 of 255 and 433 of 434
+  polling stations. Those Form 47s are incomplete by their own account.
+- `research/elections/sources.tsv` now has a row for the CSSR PDF, **but `build_elections.py`
+  regenerates that file from its `FETCH` dict and will drop the row** until the PDF is added there.
+
+### 9.465, 31 October 2026 (Windows PC): Census 2023 and MICS checked against the publishers; four census units and four MICS values corrected
+
+Rauf's standard for the thesis: the core data must match the verified publisher. The PakPC2023
+package we read the census through was compared with PBS's own district tables, and Punjab MICS with
+the Bureau of Statistics Punjab's files (`pipeline/gis/research/provenance/official/`, README there;
+re-run `verify_official.py`, which exits 1 on any undiagnosed difference). What it found, and what
+was fixed in `outcomes/build_census_outcomes.py` (`package_table()`), with PBS's tables cited in the code:
+
+- **Tando Muhammad Khan (PK725):** the package's Table 1 has no Tando Muhammad Khan taluka. Population
+  was 453,692 instead of PBS's 726,119; urban share 10.52 instead of 22.33; literacy 28.54 instead of 34.02.
+  The taluka is now supplied cell by cell from PBS Table 1 (`outcomes/census_pbs_supplement.csv`, written
+  by `outcomes/extract_pbs_census.py`, with file, page and sha256).
+- **Muzaffargarh (PK623):** PBS wraps CHOWK SARWAR SHAHEED over three lines and the package labelled its
+  rows ALIPUR and SHAHEED, so the tehsil fell out of every table but Table 1. Literacy was 47.27 (PBS 47.99);
+  share_muslim was 91.40 (99.54). The rows are relabelled by matching the values PBS prints for that tehsil.
+  Muzaffargarh leaves the tehsil layer: its new tehsil has no OCHA boundary, so the district is no longer
+  "clean". Before, its people sat inside OCHA Alipur.
+- **Batagram (PK504):** PBS Table 1 itself says "AI", every other table "ALLAI", and the 0.6 fuzzy cutoff
+  missed it (an explicit alias now; the cutoff is unchanged). Literacy was 41.20 (PBS 39.09); share_muslim
+  was 60.44 (99.62).
+- **Quetta (PK226), Table 9 only:** the package put four sub-divisions' names in ADMIN_UNIT, so they
+  fell out of the religion shares. share_muslim was 42.99; it is 86.27.
+- **Islamabad:** the package's Table 13A has no Islamabad. Youth literacy 15-24 (88.68) is now supplied
+  from PBS Table 13(a).
+- **New hard checks:** no unit of any table is lost in the matching (`outcomes/census_unit_matching.csv`:
+  40 lost and 41 unfilled before, 0 and 0 after). Each census district's tehsils sum to PBS Table 1's
+  total and urban total (135 of 135). The outcome districts hold all 241,499,431 people.
+- **MICS** (`outcomes/build_mics_district.py`, `short_row()`): SE rows with blank columns were skipped.
+  Four values are now read: Jhelum PR.4a 0.0, Gujranwala and Hafizabad LN.22d 0.0 (Vol. II prints the same),
+  and Sukkur's ECDI 61.77. Punjab Vol. II is sha256-identical to the Bureau's file; Vol. III's district
+  values agree with Vol. II's.
+- **Not yet in the real GeoPackage.** The census, census-extended, MICS and atlas builders were run
+  against a scratch copy of `shrines_foundation.gpkg`; the tracked CSVs they write (`outcomes/*.csv`,
+  `atlas/*.csv`) are current. `rebuild.sh` without `--full` would rebuild the atlas from the old
+  `outcomes_district` layer and undo this. Run
+  `build_census_outcomes.py --census … --gpkg pipeline/gis/shrines_foundation.gpkg` first, then
+  `rebuild.sh`. Layers that weight by census population (welfare, DHS regions) are stale for these
+  districts until then.
+
+### 9.466, 1 November 2026 (Windows PC): Rauf's rulings applied, and the research data made verifiable end to end
+
+Rauf ruled on 31 October:
+- SSC packages allowed.
+- An Auqaf register match counts as a source.
+- Pre-1990 lineage links stand.
+- Form 47 is the 2024 result of record, and the revised count is the post-change result.
+- Pirzada is a strict title.
+- Get the satellite data.
+
+He then asked that every input be verifiable published data, taken as it is (thesis use).
+`docs/research/DATA_PROVENANCE_2026-10-31.md` is the result. What would cost the next person an hour:
+
+- **The exact Oster root differs from the approximation.** For B1, `psacalc` gives δ ≈ 10 where the first-order
+  approximation gave 30-68. Part of the gap is that the two `reghdfe` calls in the approximation need not share a
+  sample. `oster_delta` now returns `delta_exact`, using FE dummies in both regressions. With `areg`, psacalc treats
+  absorbed FE as unobserved and gives a third number (2.2); do not use that.
+- **Form-47 roles need token matching, not SequenceMatcher.** "Ali Muhammad" scores nearer "Zar Muhammad" than
+  "Ali Muhammad Khan". `form47_roles` uses token cover plus vote proximity, and a hard check requires its reversals
+  to equal aiwan's five. NA-5's runner-up comes from the scan (aiwan took the third-placed candidate). NA-204's
+  runner-up is ambiguous on the form itself.
+- **`build_viewer.py` rebuilds `index.html` from scratch** and drops the layers `rebuild_from_embedded.py` adds.
+  After it, re-run `--leads`, then `--places ... --verified ...`, then `--cities`, then `--research`; the
+  places-filter tests catch the omission. `--precise pipeline/gis/atlas` now refuses on a fresh page, because the
+  page carries `n_ext_*` and `rs_*` columns the atlas CSVs do not.
+- **The colonial gazetteer mapping is a reviewed table** (`research/exposure/gazetteer_mapping_reviewed.csv`), no
+  longer a fuzzy match. The matcher had sent Khaipur's 11 shrines to Khanpur and could not reach Islamabad.
+- **Strict variants exist for every headline** (`build_strict_inputs.py`, `S_strict.do`). Nothing that matters
+  changes without the judgment layers and substitutions. Run them after any change to the inputs.
+- **A test hard-codes a data value.** `test_review_fixes.cjs` #5 encodes the Lahore leverage case to three decimals;
+  the census correction moved 2.65x to 2.661. Such tests move when verified data is corrected; the flag is the point.

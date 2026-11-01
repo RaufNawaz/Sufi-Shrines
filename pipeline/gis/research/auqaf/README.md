@@ -68,7 +68,7 @@ The schedules were not used to assign districts.
 `analyst` means the locality is not in the dictionary or GeoNames cities1000 and the district comes from
 the analyst's knowledge (Hall Road in Lahore; Head Marala; Mohri Sharif;
 Dhamial, Pirwadhai, Chaklala and Lal Kurti in Rawalpindi; Rokhri; Tulamba). **11 rows rest on this**;
-drop them (`checks.csv` lists them) for a strict version. Where a match and a quoted locality both
+Rauf let them stand on 31 October 2026. Drop them (`checks.csv` lists them) for a strict version. Where a match and a quoted locality both
 exist, the script checks they agree; they all do.
 
 Road names are not localities: "Vehari Road", "Chakwal Road", "Sajawal Road", "Khipro Road" assign
@@ -89,8 +89,11 @@ Multan 13/20 of 32, Dera Ghazi Khan 7/10 of 27, Bahawalpur 7/11 of 35, Data Darb
 **140 distinct places are matched, 93 of them `in_final == yes`**; 87 register rows match at least
 one `in_final` place. By tier: verified 67, unconfirmed 46, DOAM-documented 13, web-confirmed 10,
 archive-documented 3, plausible 1. The 46 unconfirmed matches (mostly single-source GeoNames and OSM
-points) are places the register now independently names. Whether a register match should count as a
-source for the tiers is a decision, not made here.
+points) are places the register now independently names. **A register match counts as a source**
+(`auqaf_register`) in the verified database since 31 October 2026 (Rauf's ruling, after the 25-of-25
+spot check): those 46, and 27 more one-source places, are now `verified`. The tiers above are the ones
+the matching saw (`candidate_tier`); `shrine_sources/verified_db/` holds the current ones. Do not re-run
+`match_auqaf.py` expecting identical `candidate_tier` values: it reads the database it now feeds.
 
 Five matched rows have no district: four archive rows without a pin (rows 21, 25, 54, 68) and Yusuf
 Shah Ghazi at Manora (row 555), whose point lies outside every district polygon.

@@ -5,6 +5,10 @@ shrine databases and the welfare atlas: find correlations, test the ones that ho
 designs (diff-in-diff, IV, elections, in the spirit of Malik and Mirza and of Mehmood and Seror), check them
 against OSM, GeoNames and Wikidata, write the Stata code, and put the results on the map._
 
+**Data provenance:** `docs/research/DATA_PROVENANCE_2026-10-31.md` says where every input comes from, how each was
+verified against its publisher, and what changes when every judgment layer and substitution is removed (nothing that
+matters: §3 there).
+
 **Read with:** `docs/research/SHRINE_CORRELATIONS_ROUND1.md` (the exploratory list),
 `pipeline/gis/research/findings/findings_tables.md` (every number, generated from Stata's output), and the
 viewer's **Research findings** drawer (`pipeline/gis/viewer/index.html`).
@@ -14,10 +18,11 @@ viewer's **Research findings** drawer (`pipeline/gis/viewer/index.html`).
 | | Finding | Verdict |
 |---|---|---|
 | A | **The local shrine premium.** Within a district, a hexagon holding a shrine has more light at night, a higher wealth index, more literate women and more private clinics. | **Correlation that survives every source; not causal.** About half of it is settlement (the OSM-mosque placebo). It is a level, not growth. Oster's δ ≈ 0.3. |
-| B1 | **Shrines and landlessness.** Districts with more Muslim shrines have fewer households owning farmland. | **The most robust pattern:** archive, DOAM, OSM, saints-only all agree; GeoNames has the same sign; Conley SEs; Oster's δ far above 1; 0 of 128 specifications significantly positive. Direction of causation unknown. |
+| B1 | **Shrines and landlessness.** Districts with more Muslim shrines have fewer households owning farmland. | **The most robust pattern:** archive, DOAM, OSM, saints-only all agree; GeoNames has the same sign; Conley SEs (own code and `acreg` agree); Oster's δ ≈ 10 (exact root, `psacalc`); 0 of 128 specifications significantly positive; −0.19 SD with every judgment layer and substitution removed. Direction of causation unknown. |
 | D | **The partition legacy.** Punjab districts with more Hindu temples (congregations gone since 1947) have better children's reading skills and fewer early marriages. | **Reading skills stand** (81% of 32 specifications significant). Literacy becomes fragile once location, language and geography are controlled on 36 districts. A regional pattern, not a local one. |
 | B2 | Malik–Mirza: colonial gazetteer shrines and literacy today. | **Null** with the public gazetteer list and today's outcomes (within-district interval ≈ ±0.1 SD). Not a refutation: their 598-shrine database and 1931 denominators are not public. |
 | C | Shrines and votes: Barelvi/Deobandi shares, spiritual-title winners, the 2002–08 BA rule. | **Null.** The BA-rule diff-in-diff fails its pre-trend (1993 coefficient as large as 2002's); wild-bootstrap p ≈ 0.10. |
+| E | 2024: Form 47 (the result of record) against the revised count. | **Null.** The revision is unrelated to shrine density in any source, to Auqaf shrines, to titled candidates within a seat, or to TLP's pivotal seats (adaad.org's file). Holds on CSSR's typed figures alone. |
 | — | Shrines in floodplains (religion as insurance, Ager & Ciccone). | **Null locally**: shrines sit in flood-prone regions but on drier ground within them. |
 
 **The methodological finding may matter most.** The sign of a shrine–welfare correlation at district level
@@ -52,7 +57,7 @@ used here: keep a correlation only if it holds in sources whose biases run oppos
 
 Every design is a do-file in `pipeline/gis/research/stata/`, writing `results/<design>.csv`, `.dta` and `.log`.
 Shared programs (`_programs.do`): a Mata **Conley** SE (Bartlett kernel, projected metres, x-sorted window);
-**Oster δ** (first-order approximation, Rmax = 1.3 R²); a common results row.
+**Oster δ** (the exact root from `psacalc`, with the first-order approximation alongside; Rmax = 1.3 R²); a common results row.
 
 **A. Local premium** (`A_local_premium.do`; hexagons, district FE, clustered by district)
 - A1, source by source:
@@ -89,6 +94,27 @@ higher literacy, net of today's Hindu population share. Within districts the sig
 **Spec curves** (`spec_curve.py` → `research/robustness/`): every combination of source, transform,
 controls and fixed effects, after Simonsohn, Simmons and Nelson (2020).
 
+**E. Form 47 against the revised count** (`F_form47.do`, `build_form47_panel.py`; added 31 Oct 2026, Rauf: Form 47
+is the result of record)
+- **Data.** 265 seats with Form-47 figures. The winner and runner-up's Form-47 votes come from the ECP's scanned
+  forms (254 PDFs, each hashed; `research/elections/form47/`) and CSSR's compilation.
+- **What changed.** The revised count changed the top two's votes in 227 seats. Five changed winner: NA-79, NA-81
+  and NA-154 (PTI-backed to PML-N), NA-251 and NA-261 (to JUI-F).
+- **Test.** Seat-level revision measures regressed on shrine density by source, with province FE, controls, SEs
+  clustered by election unit and a wild bootstrap:
+  - 1 of 100 tests significant at 5%; minimum BH q 0.87.
+  - Within seat (seat FE), titled candidates gained no more than their rivals.
+  - TLP's vote share and its pivotal seats (adaad.org, 14 Oct 2026) do not follow shrine density except in OSM.
+
+**V. Package cross-checks** (`V_packages.do`; SSC packages allowed 31 Oct)
+- `acreg` reproduces our Conley SEs to three decimals.
+- `psacalc`'s exact Oster root matches our approximation for the hexagon designs. For B1 the approximation
+  overstated δ (30 against 10), and every Oster row now reports the exact root.
+- `ivreghdfe` gives a Kleibergen-Paap F of 3.3 for B3, confirming that design is a diagnostic only.
+
+**S. Strict re-estimation** (`S_strict.do`): every headline result without the judgment layers and substitutions.
+See the provenance document, §3-4.
+
 ## 4. What is causal here
 
 Nothing yet, and the text says so wherever a number appears. The designs that could get there:
@@ -118,6 +144,5 @@ python pipeline/gis/viewer/rebuild_from_embedded.py --research pipeline/gis/rese
 - The Stata inputs are committed (`research/stata/data/*.csv`), so the do-files run from a clone without the
   GeoPackage.
 - Stata from Git Bash needs `MSYS_NO_PATHCONV=1`.
-- Only reghdfe, ftools, boottest, ppmlhdfe and coefplot are installed. SSC installs (ivreg2, ivreghdfe,
-  acreg, psacalc, estout) were refused by the permission system on 31 Oct, so Conley and Oster are our own
-  code.
+- Packages: reghdfe, ftools, boottest, ppmlhdfe, coefplot, and since 31 Oct ivreg2, ivreghdfe, acreg, psacalc,
+  estout (Rauf allowed them). `V_packages.do` checks our own Conley and Oster code against acreg and psacalc.
