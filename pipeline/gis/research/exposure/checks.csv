@@ -1,7 +1,9 @@
 check,pass,detail
 every pinned place falls in a tehsil,True,7 outside
 db district equals point-in-polygon district,True,25 disagree of 3689
-gazetteer rows mapped to a district,True,0 unmapped of 142
+reviewed gazetteer mapping covers every gazetteer row exactly once,True,142 rows
+every reviewed tehsil code exists in the boundaries,True,
+only the documented ambiguous row is left unplaced,True,1
 district: n_main sums to the places assigned,True,923
 tehsil: n_main sums to the places assigned,True,923
 archive pinned sites in scope ~169,True,166

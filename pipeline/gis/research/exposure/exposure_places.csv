@@ -5,25 +5,25 @@ U00002,Bari Imam,muslim,sufi_shrine_or_saints_tomb,33.74499,73.110982,PK40101,PK
 U00003,Bhagnari Mandir,hindu,hindu_temple_or_samadhi,24.8571,66.9997,PK72102,PK721,PK7,archive; osm,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
 U00004,Bhai Sant Thawan Das Mandir,sikh,nanakpanthi_udasi_darbar,27.1781,67.8225,PK70304,PK703,PK7,archive,unconfirmed,no,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00005,Bhai Waliram Darbar,sikh,nanakpanthi_udasi_darbar,27.8806,68.1483,PK70906,PK709,PK7,archive,unconfirmed,no,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00006,Bhit (Bhit Shah),muslim,sufi_shrine_or_saints_tomb,25.80649,68.49105,PK71502,PK715,PK7,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00006,Bhit (Bhit Shah),muslim,sufi_shrine_or_saints_tomb,25.80649,68.49105,PK71502,PK715,PK7,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00007,Chandragup (Baba Chandragup),hindu,hindu_temple_or_samadhi,25.4453,65.8656,PK21709,PK217,PK2,archive; osm,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
 U00008,Churrio Jabal Durga Mata Temple,hindu,hindu_temple_or_samadhi,24.399917,71.064944,PK72606,PK726,PK7,archive; wikidata,verified,yes,1,0,0,1,0,1,1,0,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
-U00009,Darbar Abul Muali Qadri,muslim,sufi_shrine_or_saints_tomb,31.569969,74.326019,PK61701,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00009,Darbar Abul Muali Qadri,muslim,sufi_shrine_or_saints_tomb,31.569969,74.326019,PK61701,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00010,Darbar Ghamkol Sharif (Zinda Pir),muslim,sufi_shrine_or_saints_tomb,33.6284,71.4381,PK51401,PK514,PK5,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00011,Darbar Ghazi Ilm Din Shaheed,muslim,sufi_shrine_or_saints_tomb,31.552534,74.308545,PK61701,PK617,PK6,archive; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00012,Darbar Hazrat Khawaja Feroz-ud-Din Gharib Nawaz Chishti Nizami,muslim,sufi_shrine_or_saints_tomb,31.5498,74.317,PK61701,PK617,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00013,Darbar Hazrat Khawaja Shah Muhammad Sulaiman Taunsvi (R.A),muslim,sufi_shrine_or_saints_tomb,30.701264,70.648049,PK60704,PK607,PK6,archive; doam; osm; malik_mirza_politics,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00014,Darbar Hazrat Tahir Bandagi Qadri,muslim,sufi_shrine_or_saints_tomb,31.549197,74.308437,PK61701,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00015,Darbar Malik Ahmad Ayaz,muslim,sufi_shrine_or_saints_tomb,31.582455,74.318469,PK61702,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00016,Darbar Sakhi Shah Chan Charagh,muslim,sufi_shrine_or_saints_tomb,33.6153,73.0574,PK63006,PK630,PK6,archive; colonial_gazetteer,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00015,Darbar Malik Ahmad Ayaz,muslim,sufi_shrine_or_saints_tomb,31.582455,74.318469,PK61702,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00016,Darbar Sakhi Shah Chan Charagh,muslim,sufi_shrine_or_saints_tomb,33.6153,73.0574,PK63006,PK630,PK6,archive; colonial_gazetteer; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00017,Darbar Wasif Ali Wasif,muslim,sufi_shrine_or_saints_tomb,31.549851,74.310982,PK61701,PK617,PK6,archive; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00018,Dargah / Roza Sufi Shah Inayat Shaheed,muslim,sufi_shrine_or_saints_tomb,24.814839,68.314803,PK72501,PK725,PK7,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00019,Dargah Fateh Pur Sharif,muslim,sufi_shrine_or_saints_tomb,28.56978,67.49652,PK20801,PK208,PK2,archive; wikidata,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,1,0,0
-U00020,Dargah of Khwaja Muhammad Zaman (Luari Sharif),muslim,sufi_shrine_or_saints_tomb,24.5612,68.9011,PK70101,PK701,PK7,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00020,Dargah of Khwaja Muhammad Zaman (Luari Sharif),muslim,sufi_shrine_or_saints_tomb,24.5612,68.9011,PK70101,PK701,PK7,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00021,"Dargah of Pir Muhammad Rashid (Roze Dhani), Pir Jo Goth",muslim,sufi_shrine_or_saints_tomb,27.5918,68.6185,PK71104,PK711,PK7,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00022,Dargah Pir Ratan Nath Jee,hindu,hindu_temple_or_samadhi,34.011583,71.578861,PK52801,PK528,PK5,archive; doam; wikidata,verified,yes,1,0,0,1,0,1,1,1,0,0,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
 U00023,Darya Lal Mandir (Darya Lal Sankat Mochan Mandir),hindu,hindu_temple_or_samadhi,24.84889,66.99111,PK72102,PK721,PK7,archive; osm,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
-U00024,Data Darbar,muslim,sufi_shrine_or_saints_tomb,31.57803,74.307,PK61702,PK617,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00024,Data Darbar,muslim,sufi_shrine_or_saints_tomb,31.57803,74.307,PK61702,PK617,PK6,archive; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00025,Eidgah Sharif,muslim,sufi_shrine_or_saints_tomb,33.628145,73.055823,PK63006,PK630,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00026,Garh Maharaja (Shorkot),muslim,sufi_shrine_or_saints_tomb,30.8169,71.8651,PK61201,PK612,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00027,Golra Sharif,muslim,sufi_shrine_or_saints_tomb,33.691377,72.97507,PK40101,PK401,PK4,archive; doam; geonames; osm; wikidata; malik_mirza_politics,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0
@@ -76,11 +76,11 @@ U00073,"Khatwari Darbar, Shikarpur",sikh,nanakpanthi_udasi_darbar,27.9556,68.638
 U00074,Krishna Mandir (Kabari Bazar),hindu,hindu_temple_or_samadhi,33.6017,73.0525,PK63006,PK630,PK6,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U00075,Krishna Mandir (Ravi Road),hindu,hindu_temple_or_samadhi,31.5995,74.2975,PK61702,PK617,PK6,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U00076,"Lal Kurti Temple (Balmiki Mandir), Rawalpindi",hindu,hindu_temple_or_samadhi,33.5833,73.0667,PK63006,PK630,PK6,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-U00077,Lal Shahbaz Qalandar,muslim,sufi_shrine_or_saints_tomb,26.42839,67.862471,PK70803,PK708,PK7,archive; doam; geonames; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0
+U00077,Lal Shahbaz Qalandar,muslim,sufi_shrine_or_saints_tomb,26.42839,67.862471,PK70803,PK708,PK7,archive; doam; geonames; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0
 U00078,Langer Makhdoom,muslim,sufi_shrine_or_saints_tomb,31.92275,73.07259,PK60603,PK606,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00079,Loh Temple (Lava Temple),hindu,hindu_temple_or_samadhi,31.5903,74.3097,PK61702,PK617,PK6,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-U00080,Mausoleum of Waris Shah,muslim,sufi_shrine_or_saints_tomb,31.817313,73.916507,PK63305,PK633,PK6,archive; geonames; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
-U00081,Mazar of Bulleh Shah,muslim,sufi_shrine_or_saints_tomb,31.121329,74.448182,PK61402,PK614,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00080,Mausoleum of Waris Shah,muslim,sufi_shrine_or_saints_tomb,31.817313,73.916507,PK63305,PK633,PK6,archive; geonames; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
+U00081,Mazar of Bulleh Shah,muslim,sufi_shrine_or_saints_tomb,31.121329,74.448182,PK61402,PK614,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00082,Mithankot (Kot Mithan),muslim,sufi_shrine_or_saints_tomb,28.959118,70.368832,PK62902,PK629,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00083,Mohra Sharif (Khanqah),muslim,sufi_shrine_or_saints_tomb,33.9833,73.5,PK63005,PK630,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00084,Nagarparkar Jain Temples (Nagarparkar Cultural Landscape),jain,jain_temple,24.35583,70.75444,PK72606,PK726,PK7,archive,archive_documented,yes,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -94,7 +94,7 @@ U00091,"Ramapir Temple, Tando Allahyar",hindu,hindu_temple_or_samadhi,25.457722,
 U00092,Ranmal Sharif,muslim,sufi_shrine_or_saints_tomb,32.43472,73.732328,PK62003,PK620,PK6,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00093,Sadh Belo (Sadh Belo Island Temple),sikh,nanakpanthi_udasi_darbar,27.693778,68.87875,PK72305,PK723,PK7,archive,archive_documented,yes,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U00094,"Sain Vali Vilayat Rai Darbar, Kambar",sikh,nanakpanthi_udasi_darbar,27.5868,68.001,PK70903,PK709,PK7,archive,unconfirmed,no,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00095,Sakhi Sarwar,muslim,sufi_shrine_or_saints_tomb,29.986519,70.302609,PK60703,PK607,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00095,Sakhi Sarwar,muslim,sufi_shrine_or_saints_tomb,29.986519,70.302609,PK60703,PK607,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00096,Samadhi of Maharaja Ranjit Singh,secular,secular_tomb_or_memorial,31.589295,74.311296,PK61702,PK617,PK6,archive; doam; geonames; osm; wikidata,verified,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00097,Sant Baba Asudaram Darbar (Panno Aqil),sikh,nanakpanthi_udasi_darbar,27.857,69.111,PK72302,PK723,PK7,archive,unconfirmed,no,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00098,Sant Baba Bhagat Ram Darbar Mandir,sikh,nanakpanthi_udasi_darbar,26.7354,67.7792,PK70301,PK703,PK7,archive,archive_documented,yes,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
@@ -102,12 +102,12 @@ U00099,Sant Bhagat Kanwar Ram Temple (Chak),sikh,nanakpanthi_udasi_darbar,27.857
 U00100,"Sant Satram Dham, Raharki (Sacho Satram / Devri Sahib)",sikh,nanakpanthi_udasi_darbar,28.3,69.39,PK71002,PK710,PK7,archive,archive_documented,yes,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U00101,"Sevapanthi Darbar (Bhai Gurdas), Gandava",sikh,nanakpanthi_udasi_darbar,28.617,67.483,PK20801,PK208,PK2,archive,archive_documented,yes,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U00102,Shah Noorani Shrine (Syed Bilawal Shah Noorani),muslim,sufi_shrine_or_saints_tomb,25.77296,67.01538,PK21304,PK213,PK2,archive; geonames,verified,yes,1,1,1,0,0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0
-U00103,Shah Yousuf,muslim,sufi_shrine_or_saints_tomb,32.19864,72.38978,PK63205,PK632,PK6,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00103,Shah Yousuf,muslim,sufi_shrine_or_saints_tomb,32.19864,72.38978,PK63205,PK632,PK6,archive; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00104,Shahwala Teja Singh Mandir,hindu,hindu_temple_or_samadhi,32.4908,74.5449,PK63404,PK634,PK6,archive; osm; wikidata,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
 U00105,Shaktipeeth Shri Hinglaj Mata Mandir,hindu,hindu_temple_or_samadhi,25.514672,65.518726,PK21709,PK217,PK2,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U00106,Shamsabad,muslim,sufi_shrine_or_saints_tomb,30.80917,73.45361,PK62602,PK626,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00107,Sharada Peeth,hindu,hindu_temple_or_samadhi,34.79194,74.19,PK10802,PK108,PK1,archive; doam; wikidata,verified,yes,1,0,0,1,0,1,1,1,0,0,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
-U00108,Shergarh,muslim,sufi_shrine_or_saints_tomb,30.82922,73.73882,PK62601,PK626,PK6,archive; doam; geonames; malik_mirza_politics,verified,yes,1,1,1,0,0,0,1,1,1,0,0,1,0,1,1,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0
+U00108,Shergarh,muslim,sufi_shrine_or_saints_tomb,30.82922,73.73882,PK62601,PK626,PK6,archive; doam; geonames; malik_mirza_politics; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,0,0,1,0,1,1,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0
 U00109,Shiv Mandir Chiti Ghati,hindu,hindu_temple_or_samadhi,34.3944,73.2153,PK52204,PK522,PK5,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U00110,"Shree Ratneshwar Mahadev Temple, Karachi",hindu,hindu_temple_or_samadhi,24.81275,67.026667,PK72103,PK721,PK7,archive; osm; wikidata,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
 U00111,Shri Laxmi Narayan Mandir (Native Jetty Bridge),hindu,hindu_temple_or_samadhi,24.844444,66.991167,PK72102,PK721,PK7,archive,archive_documented,yes,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -115,46 +115,46 @@ U00112,Shri Panchmukhi Hanuman Mandir (Karachi),hindu,hindu_temple_or_samadhi,24
 U00113,"Shri Swaminarayan Mandir, Karachi",hindu,hindu_temple_or_samadhi,24.854361,67.007972,PK72102,PK721,PK7,archive; doam; osm; wikidata,verified,yes,1,0,0,1,0,1,1,1,0,1,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
 U00114,Shri Varun Dev Mandir,hindu,hindu_temple_or_samadhi,24.797583,66.970806,PK72101,PK721,PK7,archive; osm; wikidata,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
 U00115,Shrine at Odero Lal (Udero Lal Teerath Asthan),hindu,hindu_temple_or_samadhi,25.701335,68.561438,PK71502,PK715,PK7,archive; osm; wikidata,verified,yes,1,0,0,1,0,1,1,0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
-U00116,Shrine of Abdullah Shah Ghazi,muslim,sufi_shrine_or_saints_tomb,24.8107,67.03023,PK72103,PK721,PK7,archive; geonames; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
+U00116,Shrine of Abdullah Shah Ghazi,muslim,sufi_shrine_or_saints_tomb,24.8107,67.03023,PK72103,PK721,PK7,archive; geonames; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
 U00117,Shrine of Abul Faiz Qalander Ali Suharwardi,muslim,sufi_shrine_or_saints_tomb,31.54972,74.34361,PK61701,PK617,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00118,Shrine of Akhund Darweza Baba,muslim,sufi_shrine_or_saints_tomb,33.999437,71.591427,PK52801,PK528,PK5,archive; geonames; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
 U00119,Shrine of Akhund Panju Baba,muslim,sufi_shrine_or_saints_tomb,34.0385,71.7228,PK52602,PK526,PK5,archive; doam; geonames,verified,yes,1,1,1,0,0,0,1,1,1,0,0,1,0,1,1,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0
-U00120,Shrine of Baba Shah Chiragh,muslim,sufi_shrine_or_saints_tomb,31.564,74.3146,PK61701,PK617,PK6,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00121,Shrine of Baba Shah Kamal,muslim,sufi_shrine_or_saints_tomb,31.5235,74.3092,PK61701,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00122,Shrine of Bahauddin Zakariya,muslim,sufi_shrine_or_saints_tomb,30.20061,71.47652,PK62202,PK622,PK6,archive; doam; osm; wikidata,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0
-U00123,Shrine of Bibi Pak Daman,muslim,sufi_shrine_or_saints_tomb,31.564283,74.339948,PK61701,PK617,PK6,archive; doam; osm; wikidata,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0
-U00124,Shrine of Fariduddin Ganjshakar,muslim,sufi_shrine_or_saints_tomb,30.3412,73.38775,PK62702,PK627,PK6,archive; doam; geonames; osm; colonial_gazetteer; malik_mirza_politics,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,0,1,1,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0
+U00120,Shrine of Baba Shah Chiragh,muslim,sufi_shrine_or_saints_tomb,31.564,74.3146,PK61701,PK617,PK6,archive; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00121,Shrine of Baba Shah Kamal,muslim,sufi_shrine_or_saints_tomb,31.5235,74.3092,PK61701,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00122,Shrine of Bahauddin Zakariya,muslim,sufi_shrine_or_saints_tomb,30.20061,71.47652,PK62202,PK622,PK6,archive; doam; osm; wikidata; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0
+U00123,Shrine of Bibi Pak Daman,muslim,sufi_shrine_or_saints_tomb,31.564283,74.339948,PK61701,PK617,PK6,archive; doam; osm; wikidata; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0
+U00124,Shrine of Fariduddin Ganjshakar,muslim,sufi_shrine_or_saints_tomb,30.3412,73.38775,PK62702,PK627,PK6,archive; doam; geonames; osm; colonial_gazetteer; malik_mirza_politics; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,0,1,1,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0
 U00125,Shrine of Ganj e Inayat Sarkar,muslim,sufi_shrine_or_saints_tomb,31.53172,74.35803,PK61701,PK617,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
-U00126,Shrine of Hafiz Muhammad Jamal Multani,muslim,sufi_shrine_or_saints_tomb,30.195406,71.485303,PK62202,PK622,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00127,Shrine of Hazrat Madho Lal Hussain (Shah Hussain Darbar),muslim,sufi_shrine_or_saints_tomb,31.585654,74.374797,PK61701,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00126,Shrine of Hafiz Muhammad Jamal Multani,muslim,sufi_shrine_or_saints_tomb,30.195406,71.485303,PK62202,PK622,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00127,Shrine of Hazrat Madho Lal Hussain (Shah Hussain Darbar),muslim,sufi_shrine_or_saints_tomb,31.585654,74.374797,PK61701,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00128,Shrine of Hazrat Muhammad Ayub Shah Bukhari,muslim,sufi_shrine_or_saints_tomb,28.617,67.483,PK20801,PK208,PK2,archive; geonames,verified,yes,1,1,1,0,0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0
 U00129,Shrine of Hazrat Shah Ali Akbar (Shah Ali Akbar Shamsi),muslim,sufi_shrine_or_saints_tomb,30.217833,71.437914,PK62202,PK622,PK6,archive; doam; osm; wikidata,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,0,0
-U00130,Shrine of Hazrat Shah Daula Daryai,muslim,sufi_shrine_or_saints_tomb,32.57183,74.084384,PK61001,PK610,PK6,archive; doam; colonial_gazetteer,verified,yes,1,1,1,0,0,0,1,1,1,0,0,0,0,1,1,1,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
-U00131,Shrine of Imam Ali-ul-Haq,muslim,sufi_shrine_or_saints_tomb,32.29178,74.32166,PK63401,PK634,PK6,archive; colonial_gazetteer,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00130,Shrine of Hazrat Shah Daula Daryai,muslim,sufi_shrine_or_saints_tomb,32.57183,74.084384,PK61001,PK610,PK6,archive; doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,0,0,0,0,1,1,1,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00131,Shrine of Imam Ali-ul-Haq,muslim,sufi_shrine_or_saints_tomb,32.29178,74.32166,PK63401,PK634,PK6,archive; colonial_gazetteer; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00132,Shrine of Jalaluddin Surkh-Posh Bukhari (Jalaluddin Bukhari),muslim,sufi_shrine_or_saints_tomb,29.240139,71.052861,PK60301,PK603,PK6,archive; doam; wikidata; colonial_gazetteer,verified,yes,1,1,1,0,0,0,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,0,0
 U00133,Shrine of Lakhi Shah Saddar,muslim,sufi_shrine_or_saints_tomb,26.267225,67.902592,PK70802,PK708,PK7,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00134,Shrine of Makhdoom Abdul Rahim Girhori,muslim,sufi_shrine_or_saints_tomb,25.51,69.29,PK72802,PK728,PK7,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
-U00135,Shrine of Makhdoom Jahaniyan Jahangasht,muslim,sufi_shrine_or_saints_tomb,29.242889,71.055361,PK60301,PK603,PK6,archive; doam; wikidata; colonial_gazetteer,verified,yes,1,1,1,0,0,0,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,0,0
-U00136,Shrine of Makhdoom Nooh (Hala),muslim,sufi_shrine_or_saints_tomb,25.811,68.423,PK71501,PK715,PK7,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00137,Shrine of Mauj Darya Bukhari,muslim,sufi_shrine_or_saints_tomb,31.565,74.31,PK61701,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00138,Shrine of Mian Mir,muslim,sufi_shrine_or_saints_tomb,31.548375,74.360031,PK61701,PK617,PK6,archive; geonames; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
+U00135,Shrine of Makhdoom Jahaniyan Jahangasht,muslim,sufi_shrine_or_saints_tomb,29.242889,71.055361,PK60301,PK603,PK6,archive; doam; wikidata; colonial_gazetteer; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,0,0
+U00136,Shrine of Makhdoom Nooh (Hala),muslim,sufi_shrine_or_saints_tomb,25.811,68.423,PK71501,PK715,PK7,archive; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00137,Shrine of Mauj Darya Bukhari,muslim,sufi_shrine_or_saints_tomb,31.565,74.31,PK61701,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00138,Shrine of Mian Mir,muslim,sufi_shrine_or_saints_tomb,31.548375,74.360031,PK61701,PK617,PK6,archive; geonames; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0
 U00139,Shrine of Mian Umar Baba (Chamkani),muslim,sufi_shrine_or_saints_tomb,34.03,71.628,PK52802,PK528,PK5,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00140,Shrine of Miran Hussain Zanjani (Zanjani Sahib),muslim,sufi_shrine_or_saints_tomb,31.586364,74.344531,PK61701,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00141,Shrine of Peer Makki,muslim,sufi_shrine_or_saints_tomb,31.58286,74.30479,PK61702,PK617,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00140,Shrine of Miran Hussain Zanjani (Zanjani Sahib),muslim,sufi_shrine_or_saints_tomb,31.586364,74.344531,PK61701,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00141,Shrine of Peer Makki,muslim,sufi_shrine_or_saints_tomb,31.58286,74.30479,PK61702,PK617,PK6,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00142,Shrine of Pir Baba (Syed Ali Tirmizi),muslim,sufi_shrine_or_saints_tomb,34.6008,72.4581,PK50501,PK505,PK5,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00143,Shrine of Pir Chhatal Shah Noorani,muslim,sufi_shrine_or_saints_tomb,28.66,67.35,PK20801,PK208,PK2,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U00144,"Shrine of Pir Lakha (Aab-e-Shifa), Jhal Magsi",muslim,sufi_shrine_or_saints_tomb,28.63,67.37,PK20801,PK208,PK2,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00145,Shrine of Pir Mangho,muslim,sufi_shrine_or_saints_tomb,24.980369,67.034959,PK72902,PK729,PK7,archive; doam; geonames; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0
-U00146,Shrine of Pir Sher Muhammad,muslim,sufi_shrine_or_saints_tomb,31.45717,74.0925,PK63304,PK633,PK6,archive; doam; geonames,verified,yes,1,1,1,0,0,0,1,1,1,0,0,1,0,1,1,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0
+U00145,Shrine of Pir Mangho,muslim,sufi_shrine_or_saints_tomb,24.980369,67.034959,PK72902,PK729,PK7,archive; doam; geonames; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,1,0
+U00146,Shrine of Pir Sher Muhammad,muslim,sufi_shrine_or_saints_tomb,31.45717,74.0925,PK63304,PK633,PK6,archive; doam; geonames; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,0,0,1,0,1,1,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0
 U00147,Shrine of Qalandar Baba Auliya,muslim,sufi_shrine_or_saints_tomb,24.95986,67.056731,PK70203,PK702,PK7,archive; osm,verified,yes,1,1,1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00148,Shrine of Sachal Sarmast,muslim,sufi_shrine_or_saints_tomb,27.305874,68.512516,PK71102,PK711,PK7,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00149,Shrine of Shah Abdul Karim Bulri,muslim,sufi_shrine_or_saints_tomb,24.878,68.252,PK72203,PK722,PK7,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00150,Shrine of Shah Inayat Qadiri,muslim,sufi_shrine_or_saints_tomb,31.5425,74.309,PK61701,PK617,PK6,archive,archive_documented,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
-U00151,Shrine of Shah Jamal,muslim,sufi_shrine_or_saints_tomb,31.52822,74.329,PK61701,PK617,PK6,archive; geonames; osm; wikidata,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0
-U00152,Shrine of Shah Rukn-e-Alam,muslim,sufi_shrine_or_saints_tomb,30.19913,71.47181,PK62202,PK622,PK6,archive; doam; geonames; osm; wikidata; malik_mirza_politics,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0
-U00153,Shrine of Shah Shams-ud-Din Sabzwari,muslim,sufi_shrine_or_saints_tomb,30.200818,71.484105,PK62202,PK622,PK6,archive; doam; geonames; osm; wikidata; colonial_gazetteer,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0
+U00148,Shrine of Sachal Sarmast,muslim,sufi_shrine_or_saints_tomb,27.305874,68.512516,PK71102,PK711,PK7,archive; doam; osm; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00149,Shrine of Shah Abdul Karim Bulri,muslim,sufi_shrine_or_saints_tomb,24.878,68.252,PK72203,PK722,PK7,archive; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00150,Shrine of Shah Inayat Qadiri,muslim,sufi_shrine_or_saints_tomb,31.5425,74.309,PK61701,PK617,PK6,archive; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U00151,Shrine of Shah Jamal,muslim,sufi_shrine_or_saints_tomb,31.52822,74.329,PK61701,PK617,PK6,archive; geonames; osm; wikidata; auqaf_register,verified,yes,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0
+U00152,Shrine of Shah Rukn-e-Alam,muslim,sufi_shrine_or_saints_tomb,30.19913,71.47181,PK62202,PK622,PK6,archive; doam; geonames; osm; wikidata; malik_mirza_politics; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0
+U00153,Shrine of Shah Shams-ud-Din Sabzwari,muslim,sufi_shrine_or_saints_tomb,30.200818,71.484105,PK62202,PK622,PK6,archive; doam; geonames; osm; wikidata; colonial_gazetteer; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0
 U00154,Shrine of Shah Yusaf Gardez,muslim,sufi_shrine_or_saints_tomb,30.19479,71.46649,PK62202,PK622,PK6,archive; doam; osm,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00155,Shrine of Syed Musa Pak,muslim,sufi_shrine_or_saints_tomb,30.19025,71.47156,PK62202,PK622,PK6,archive; doam; osm; malik_mirza_politics,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00155,Shrine of Syed Musa Pak,muslim,sufi_shrine_or_saints_tomb,30.19025,71.47156,PK62202,PK622,PK6,archive; doam; osm; malik_mirza_politics; auqaf_register,verified,yes,1,1,1,0,0,0,1,1,1,1,1,0,0,1,1,0,1,0,0,1,1,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00156,Sial Sharif,muslim,sufi_shrine_or_saints_tomb,31.90946,72.30276,PK63203,PK632,PK6,archive,unconfirmed,no,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00157,"Swami Dharmdas Darbar, Larkana (Kennedy Market)",sikh,nanakpanthi_udasi_darbar,27.559,68.212,PK71303,PK713,PK7,archive,unconfirmed,no,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00158,Tilla Jogian,hindu,hindu_temple_or_samadhi,32.860583,73.440343,PK61302,PK613,PK6,archive; doam,verified,yes,1,0,0,1,0,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -197,7 +197,7 @@ U00194,Hindu Temple,hindu,hindu_temple_or_samadhi,32.590967,73.042345,PK61303,PK
 U00195,جواجہ غلام فرید کا دربار,muslim,sufi_shrine_or_saints_tomb,28.960239,70.368501,PK62902,PK629,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00196,خانقاہِ چقچن,muslim,mosque_only,35.155998,76.330344,PK30302,PK303,PK3,osm,web_confirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00197,Baba Sain Korra Darbar,muslim,muslim_tomb_or_shrine,33.028984,73.789705,PK10602,PK106,PK1,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00198,Darbar Baba Mian Channu,muslim,muslim_tomb_or_shrine,30.4471,72.349128,PK61504,PK615,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00198,Darbar Baba Mian Channu,muslim,muslim_tomb_or_shrine,30.4471,72.349128,PK61504,PK615,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00199,Hinglaj Mata,hindu,hindu_temple_or_samadhi,25.513889,65.515278,PK21709,PK217,PK2,doam; osm; wikidata,verified,yes,1,0,0,1,0,1,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
 U00200,DARBAR 34 B Block B Faisal Garden Johar Town Lahore,muslim,muslim_tomb_or_shrine,31.453201,74.294531,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00201,Kali Mata Mandir,hindu,hindu_temple_or_samadhi,25.367932,68.388293,PK70602,PK706,PK7,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -219,16 +219,16 @@ U00216,Darbar e Aliya,muslim,muslim_tomb_or_shrine,24.886686,67.151061,PK70401,P
 U00217,Malir Mandir,hindu,hindu_temple_or_samadhi,24.875471,67.193331,PK71403,PK714,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U00218,Darbar E Alia,muslim,muslim_tomb_or_shrine,32.2908,71.374179,PK62103,PK621,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00219,Dargah Qazi Syed Turab Ali Nizami,muslim,muslim_tomb_or_shrine,24.884069,67.202035,PK71403,PK714,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00220,Shrine of Misri Shah Ghazi,muslim,muslim_tomb_or_shrine,24.799217,67.069692,PK72103,PK721,PK7,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00220,Shrine of Misri Shah Ghazi,muslim,muslim_tomb_or_shrine,24.799217,67.069692,PK72103,PK721,PK7,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00221,The Hanuman Temple,hindu,hindu_temple_or_samadhi,25.366411,68.316426,PK70602,PK706,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U00222,Shiait Shrine,muslim,muslim_tomb_or_shrine,33.692234,73.044985,PK40101,PK401,PK4,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00223,Shrine of Peer Muradia,muslim,muslim_tomb_or_shrine,32.494767,74.54195,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00223,Shrine of Peer Muradia,muslim,muslim_tomb_or_shrine,32.494767,74.54195,PK63404,PK634,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00224,Old Raghunath Temple,hindu,hindu_temple_or_samadhi,32.490484,74.537584,PK63404,PK634,PK6,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U00225,Samadhi of Atmaramji,muslim,muslim_tomb_or_shrine,32.156667,74.19,PK60901,PK609,PK6,doam; osm; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0
 U00226,Peer Shah Khaki Diwaan Darbar,muslim,muslim_tomb_or_shrine,31.738328,74.262303,PK63301,PK633,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00227,Darbar-e-Waris,muslim,muslim_tomb_or_shrine,31.59038,74.303644,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00228,بلیوں والی سرکار,muslim,muslim_tomb_or_shrine,31.578745,74.308617,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00229,Shrine of Shah Muhammad Ghous,muslim,muslim_tomb_or_shrine,31.580285,74.326206,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00229,Shrine of Shah Muhammad Ghous,muslim,muslim_tomb_or_shrine,31.580285,74.326206,PK61701,PK617,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00230,Sufi Shrine,muslim,muslim_tomb_or_shrine,31.568015,74.385659,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00231,ہندو مندر,hindu,hindu_temple_or_samadhi,33.72297,73.107262,PK40101,PK401,PK4,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U00232,Darbar E Alia - Shrine,muslim,muslim_tomb_or_shrine,33.691873,72.9903,PK40101,PK401,PK4,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -256,14 +256,14 @@ U00253,Jamia Masjid Khanqah Jalilia,muslim,muslim_tomb_or_shrine,25.015562,67.05
 U00254,Shrine of Sakhi Hassan,muslim,graveyard,24.951869,67.057025,PK70204,PK702,PK7,osm,plausible,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00255,Shrine Jallali Baba,muslim,muslim_tomb_or_shrine,24.859028,67.33644,PK71401,PK714,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00256,مکلی مندر,hindu,hindu_temple_or_samadhi,24.75195,67.900653,PK72704,PK727,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-U00257,Dargah Ali Shah Sakhi sarmast,muslim,muslim_tomb_or_shrine,24.872203,66.973997,PK72101,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00257,Dargah Ali Shah Sakhi sarmast,muslim,muslim_tomb_or_shrine,24.872203,66.973997,PK72101,PK721,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00258,Dargah Hazrat Muhammad Ali Shah Bukhari,muslim,muslim_tomb_or_shrine,24.910365,67.250576,PK71402,PK714,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00259,Tomb of Fazlur Rehman Qureshi-Ul-Azeemi,muslim,muslim_tomb_or_shrine,24.95788,67.055912,PK70204,PK702,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00260,Shrine of Behzad Luckhnavi,muslim,muslim_tomb_or_shrine,24.954959,67.057081,PK70204,PK702,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00261,Shrine of Mufti Mahmood Alwari,muslim,muslim_tomb_or_shrine,25.418042,68.349608,PK70602,PK706,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00262,Tomb of Jeewhan Shah,muslim,muslim_tomb_or_shrine,25.415337,68.360371,PK70602,PK706,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00263,Tomb of Wahab Shah,muslim,muslim_tomb_or_shrine,25.384727,68.373512,PK70602,PK706,PK7,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
-U00264,Shrine of Abdul Wahab Shah Jilani,muslim,sufi_shrine_or_saints_tomb,25.384696,68.370952,PK70602,PK706,PK7,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+U00263,Tomb of Wahab Shah,muslim,muslim_tomb_or_shrine,25.384727,68.373512,PK70602,PK706,PK7,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00264,Shrine of Abdul Wahab Shah Jilani,muslim,sufi_shrine_or_saints_tomb,25.384696,68.370952,PK70602,PK706,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U00265,Hazrat Miyan Nabi Ahmed Sehrwordi Mazar,muslim,muslim_tomb_or_shrine,26.489817,67.979975,PK71901,PK719,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00266,Shrine of Misri Shah Bukhari,muslim,muslim_tomb_or_shrine,25.388804,68.378562,PK70602,PK706,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00267,Dargah Shareef Makhdoom,muslim,muslim_tomb_or_shrine,26.640675,67.994627,PK71704,PK717,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -272,10 +272,10 @@ U00269,Dargah Syed Baqir Ali Shah,muslim,muslim_tomb_or_shrine,27.25156,68.45471
 U00270,Sajan Shah Mazar,muslim,muslim_tomb_or_shrine,27.286522,68.505955,PK71107,PK711,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00271,Hajna Shah Bodla Mazar,muslim,muslim_tomb_or_shrine,27.289419,68.506279,PK71107,PK711,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00272,Dargah Ghousia Hazrat Muhammad Shah Baghdadi,muslim,muslim_tomb_or_shrine,27.347168,68.518305,PK71102,PK711,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00273,Darbar Baba Jalvi,muslim,muslim_tomb_or_shrine,31.404585,73.125959,PK60802,PK608,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00273,Darbar Baba Jalvi,muslim,muslim_tomb_or_shrine,31.404585,73.125959,PK60802,PK608,PK6,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00274,Krishna Mandir,hindu,hindu_temple_or_samadhi,24.861564,67.338801,PK71401,PK714,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U00275,Mandir Sita Ram,hindu,hindu_temple_or_samadhi,31.413935,73.074895,PK60802,PK608,PK6,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-U00276,Baba Qutab Shah Mazar,muslim,muslim_tomb_or_shrine,31.501983,74.348995,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00276,Baba Qutab Shah Mazar,muslim,muslim_tomb_or_shrine,31.501983,74.348995,PK61701,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00277,Darbar Baba Faryad Shah,muslim,muslim_tomb_or_shrine,31.403362,73.140874,PK60802,PK608,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00278,Darbar Ghosia,muslim,muslim_tomb_or_shrine,31.40559,73.116276,PK60802,PK608,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00279,Mazar Sharif Hazrat Qibla Sufi Miyan Majid Ali Hasani,muslim,muslim_tomb_or_shrine,24.904019,67.10746,PK70402,PK704,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -288,7 +288,7 @@ U00285,Hindu Temple,hindu,hindu_temple_or_samadhi,26.848494,68.124701,PK71705,PK
 U00286,Dargha Hazrat Syed Jeyal Shah Jilani,muslim,muslim_tomb_or_shrine,24.933631,67.054341,PK70204,PK702,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00287,Muhammad Shah Dargah,muslim,muslim_tomb_or_shrine,25.590234,68.438425,PK71502,PK715,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00288,Khanqah Imdadia Ashrafia Gulshan-e-Iqbal Karachi,muslim,muslim_tomb_or_shrine,24.922875,67.088696,PK70402,PK704,PK7,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00289,Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar,muslim,muslim_tomb_or_shrine,27.697218,68.889927,PK72305,PK723,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00289,Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar,muslim,muslim_tomb_or_shrine,27.697218,68.889927,PK72305,PK723,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00290,Tiba Muhammad Saee,unknown,unclear,32.348284,73.170215,PK62001,PK620,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00291,Dargah Cheeho Sharif,muslim,muslim_tomb_or_shrine,26.786763,68.263886,PK71705,PK717,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00292,Dargah Pir Lakyari,muslim,muslim_tomb_or_shrine,27.086721,68.318671,PK71703,PK717,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -303,10 +303,10 @@ U00300,Lucky Shah Sadar,muslim,muslim_tomb_or_shrine,26.263598,67.904626,PK70802
 U00301,Tomb of Syed Yaqub Ali Shah,muslim,muslim_tomb_or_shrine,31.552231,74.308536,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00302,Valmiki Temple,hindu,hindu_temple_or_samadhi,31.549722,74.343611,PK61701,PK617,PK6,osm; wikidata,verified,yes,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
 U00303,Shrine of Sheikh Saadu,muslim,muslim_tomb_or_shrine,31.583114,74.309457,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00304,Shrine of Shahabuddin Shah Bukhari Punj Pir,muslim,muslim_tomb_or_shrine,31.571796,74.309407,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00304,Shrine of Shahabuddin Shah Bukhari Punj Pir,muslim,muslim_tomb_or_shrine,31.571796,74.309407,PK61702,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00305,Old Lal Temple,hindu,hindu_temple_or_samadhi,31.59792,74.318895,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-U00306,Shrine of Ghoray Shah,muslim,sufi_shrine_or_saints_tomb,31.583524,74.349638,PK61701,PK617,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00307,Shrine of Rasul Shahiyun,muslim,muslim_tomb_or_shrine,31.584619,74.364216,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00306,Shrine of Ghoray Shah,muslim,sufi_shrine_or_saints_tomb,31.583524,74.349638,PK61701,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U00307,Shrine of Rasul Shahiyun,muslim,muslim_tomb_or_shrine,31.584619,74.364216,PK61701,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00308,Shrine of Syed Shah Shahab ul din Nehra,muslim,muslim_tomb_or_shrine,31.585562,74.366553,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00309,Shrine of Shah Muhammad,muslim,muslim_tomb_or_shrine,31.547514,74.35542,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00310,Shrine of Syed Yaqub Zanjani,muslim,muslim_tomb_or_shrine,31.573857,74.315857,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -339,7 +339,7 @@ U00336,Khanqa Oliya Rashidia,muslim,muslim_tomb_or_shrine,24.981747,67.052904,PK
 U00337,Shah Hassan Mazar,muslim,muslim_tomb_or_shrine,24.778168,67.409646,PK71401,PK714,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00338,پموال داس شیو مندر,hindu,hindu_temple_or_samadhi,24.856584,66.997921,PK72102,PK721,PK7,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
 U00339,Radha Gokul Anand Temple,hindu,hindu_temple_or_samadhi,24.870463,66.994089,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-U00340,Channan Peer Cholistan  چنن پیر چولستان,muslim,muslim_tomb_or_shrine,28.975396,71.661569,PK60305,PK603,PK6,osm; colonial_gazetteer,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00340,Channan Peer Cholistan  چنن پیر چولستان,muslim,muslim_tomb_or_shrine,28.975396,71.661569,PK60305,PK603,PK6,osm; colonial_gazetteer; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00341,Mazaar,muslim,muslim_tomb_or_shrine,34.562125,71.929642,PK52101,PK521,PK5,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00342,Darbar Dar-e-ul Ehsan,muslim,muslim_tomb_or_shrine,31.668647,73.275732,PK60801,PK608,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00343,Lakkan Shrine,muslim,muslim_tomb_or_shrine,31.607719,74.513525,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -358,7 +358,7 @@ U00355,Shrine of Sufi Abdul Sittar,muslim,muslim_tomb_or_shrine,24.932994,66.989
 U00356,Shrine of Syed Nobat Shah Wali,muslim,muslim_tomb_or_shrine,24.931376,66.988373,PK72902,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00357,مزار ابو الاثر حفیظ جالندھری,muslim,muslim_tomb_or_shrine,31.592553,74.313626,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00358,,sikh,sikh_gurdwara_or_samadhi,32.156931,74.189049,PK60901,PK609,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-U00359,Shah Jahangir Tomb,muslim,muslim_tomb_or_shrine,32.579956,74.098167,PK61001,PK610,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00359,Shah Jahangir Tomb,muslim,muslim_tomb_or_shrine,32.579956,74.098167,PK61001,PK610,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00360,Darbar Nangay Shah,muslim,muslim_tomb_or_shrine,32.570937,74.087586,PK61001,PK610,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00361,Madanpura Temple,hindu,hindu_temple_or_samadhi,33.605755,73.056386,PK63006,PK630,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U00362,SHRINE OF SYED SHAIR ALI SHAH KIRMANI,muslim,muslim_tomb_or_shrine,32.657672,73.276822,PK61303,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -507,7 +507,7 @@ U00504,مزار,muslim,muslim_tomb_or_shrine,31.053014,74.442939,PK61402,PK614,P
 U00505,Shrine of Sahari Shah,muslim,muslim_tomb_or_shrine,31.102771,74.361693,PK61402,PK614,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00506,Tomb of Dolay Shah,muslim,muslim_tomb_or_shrine,31.060411,74.3335,PK61402,PK614,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00507,Tomb of Baba Mola Shah,muslim,muslim_tomb_or_shrine,31.06594,74.334783,PK61402,PK614,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00508,Shrine of Khawaja Maqbool,muslim,muslim_tomb_or_shrine,33.022058,73.595268,PK61301,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00508,Shrine of Khawaja Maqbool,muslim,muslim_tomb_or_shrine,33.022058,73.595268,PK61301,PK613,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00509,Tomb of Baba Dewan Badshah,muslim,muslim_tomb_or_shrine,32.988663,73.67223,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00510,مزار,muslim,muslim_tomb_or_shrine,33.006847,73.695573,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00511,مزار,muslim,muslim_tomb_or_shrine,33.006295,73.696192,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -537,7 +537,7 @@ U00534,مزار حضرت سید مسکین شاہ,muslim,muslim_tomb_or_shrine,2
 U00535,Shrine of Sain Chengal Shah Faizal Shah Lakiyari,muslim,muslim_tomb_or_shrine,27.179116,67.913116,PK70304,PK703,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00536,Shrine of Mitho Jhatial,muslim,muslim_tomb_or_shrine,27.182274,67.904385,PK70304,PK703,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00537,Shrine of Sain Faqeer Muhammad Brohi,muslim,muslim_tomb_or_shrine,27.198746,67.934054,PK70304,PK703,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00538,Tomb of Yousif Shah Jeelani,muslim,muslim_tomb_or_shrine,27.201117,67.950923,PK71302,PK713,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00538,Tomb of Yousif Shah Jeelani,muslim,muslim_tomb_or_shrine,27.201117,67.950923,PK71302,PK713,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00539,مزار,muslim,muslim_tomb_or_shrine,30.700334,73.697195,PK62601,PK626,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00540,Bakhu Shah Shrine,muslim,muslim_tomb_or_shrine,30.677843,73.713118,PK62601,PK626,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00541,Tomb of Baba Bulha,muslim,muslim_tomb_or_shrine,30.696035,73.629185,PK62601,PK626,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -549,7 +549,7 @@ U00546,Shrine of Hazrat Muhammad Shareef Wakeel Sahib,muslim,muslim_tomb_or_shri
 U00547,Gurdwara Baba Bhuman Shah,sikh,sikh_gurdwara_or_samadhi,30.530201,73.656593,PK62601,PK626,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0
 U00548,دربار حضرت خواجہ محمد اکبار غریب نواز,muslim,muslim_tomb_or_shrine,30.578697,73.837473,PK62601,PK626,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00549,Shrine of Hazrat Fazal Mohyuddin Gillani,muslim,muslim_tomb_or_shrine,31.646773,74.415973,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00550,Hazrat Hassan Shah shrine,muslim,muslim_tomb_or_shrine,31.645237,74.310345,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00550,Hazrat Hassan Shah shrine,muslim,muslim_tomb_or_shrine,31.645237,74.310345,PK61702,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00551,مزار مبارک پیر سید صادق علی شاہ بخاری صعب,muslim,muslim_tomb_or_shrine,31.742996,74.382849,PK63301,PK633,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00552,Darbar Sharif Alhaj Pir Mohammad Ramzan,muslim,muslim_tomb_or_shrine,31.657681,74.305777,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00553,Baba Qazi Shah Darbar,muslim,muslim_tomb_or_shrine,31.581946,74.460192,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -606,7 +606,7 @@ U00603,Darbar Shahanshah Wali,muslim,muslim_tomb_or_shrine,31.530395,74.314438,P
 U00604,Shrine of Khajoor Wali Sarkar,muslim,muslim_tomb_or_shrine,31.529449,74.304896,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00605,Shrine of Hazrat Shakhu Mastan,muslim,muslim_tomb_or_shrine,31.643117,74.071989,PK63305,PK633,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00606,سخی گلزار قلندر کے مزار,muslim,muslim_tomb_or_shrine,31.075798,74.559847,PK61402,PK614,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00607,Shrine of Sakhi Zain ul Abideen,muslim,muslim_tomb_or_shrine,29.994879,71.482589,PK62203,PK622,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00607,Shrine of Sakhi Zain ul Abideen,muslim,muslim_tomb_or_shrine,29.994879,71.482589,PK62203,PK622,PK6,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00608,دربار پیر سید محمودالحسن گیلانی پٹی شریف,muslim,muslim_tomb_or_shrine,31.042543,73.995153,PK61401,PK614,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00609,دربار پیر سید خادم حسین گیلانی پٹی شریف,muslim,muslim_tomb_or_shrine,31.043015,73.995274,PK61401,PK614,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00610,پیر سید عالم علی شاہ گیلانی مزار,muslim,muslim_tomb_or_shrine,31.042286,73.996276,PK61401,PK614,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -623,10 +623,10 @@ U00620,دربار حضرت پیر ميراں غلام شاه,muslim,muslim_tomb_
 U00621,پیرغوث شاہ,muslim,muslim_tomb_or_shrine,32.678121,73.371987,PK61303,PK613,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00622,Syed Fateh Ali Shah Naqvi Al Bukhari Al Fatami Shrine,muslim,muslim_tomb_or_shrine,32.819692,73.516455,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00623,دربار شاہ بخاری,muslim,muslim_tomb_or_shrine,32.803491,73.396846,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00624,Pir Baba Ashiq Shah,muslim,muslim_tomb_or_shrine,32.777527,73.363939,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00624,Pir Baba Ashiq Shah,muslim,muslim_tomb_or_shrine,32.777527,73.363939,PK61302,PK613,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00625,پیر بابا احمد شاہ,muslim,muslim_tomb_or_shrine,32.754482,73.354423,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00626,بابا احمد علی شاہ سانپوں والی سرکار,muslim,sufi_shrine_or_saints_tomb,32.756774,73.357371,PK61302,PK613,PK6,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
-U00627,Pir Baba Zinda Shah,muslim,muslim_tomb_or_shrine,32.766671,73.366934,PK61302,PK613,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00627,Pir Baba Zinda Shah,muslim,muslim_tomb_or_shrine,32.766671,73.366934,PK61302,PK613,PK6,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00628,Pir Syed Gulab Shah Bukhari,muslim,muslim_tomb_or_shrine,32.769891,73.465199,PK61302,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00629,دربار سید پیر سمندر شاہ بُخاری گکھڑ,muslim,muslim_tomb_or_shrine,33.642905,72.607494,PK60102,PK601,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00630,Gul Daud Shah Qalandar Shrine,muslim,muslim_tomb_or_shrine,33.52949,72.975075,PK63006,PK630,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -678,7 +678,7 @@ U00675,Syed Murad Shah Mazaar,muslim,muslim_tomb_or_shrine,25.373248,68.508581,P
 U00676,درگاه پاک سنگهار,muslim,muslim_tomb_or_shrine,25.436229,68.791281,PK72403,PK724,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00677,کامارو شريف درگاہ,muslim,muslim_tomb_or_shrine,25.450538,68.825559,PK72403,PK724,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00678,Little Karim Tomb,muslim,muslim_tomb_or_shrine,35.450369,76.362245,PK30303,PK303,PK3,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00679,Shrine of Shaikh Bhirkio,muslim,muslim_tomb_or_shrine,25.261506,68.660357,PK72503,PK725,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00679,Shrine of Shaikh Bhirkio,muslim,muslim_tomb_or_shrine,25.261506,68.660357,PK72503,PK725,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00680,Shrine of Sakhi Mahawali,muslim,muslim_tomb_or_shrine,25.251813,68.550284,PK70601,PK706,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00681,Shah Abdul Latif Bhittai Takia,muslim,muslim_tomb_or_shrine,27.751891,68.421796,PK72001,PK720,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00682,درگاہ سائين عبدالطيف شاہ بخاری پنجوديرو,muslim,muslim_tomb_or_shrine,27.696489,68.364926,PK71304,PK713,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -861,7 +861,7 @@ U00858,Gurdwara Panja Sahib,sikh,sikh_gurdwara_or_samadhi,33.819444,72.688889,PK
 U00859,Darbar Hazrat BaBa Pir Naseer,muslim,muslim_tomb_or_shrine,31.561844,74.433459,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00860,مقبرہ نورجہاں,muslim,muslim_tomb_or_shrine,31.620918,74.294759,PK61702,PK617,PK6,doam; geonames; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00861,Tomb of Jahangir,muslim,muslim_tomb_or_shrine,31.6225,74.303056,PK61702,PK617,PK6,doam; geonames; osm; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0
-U00862,Darbar Baba Kamal Chishti (R.A),muslim,muslim_tomb_or_shrine,31.108668,74.468769,PK61402,PK614,PK6,doam; geonames; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00862,Darbar Baba Kamal Chishti (R.A),muslim,muslim_tomb_or_shrine,31.108668,74.468769,PK61402,PK614,PK6,doam; geonames; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00863,Darbar jindar sharif,muslim,muslim_tomb_or_shrine,32.729863,74.261805,PK61001,PK610,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00864,Darbar Barilla Sharif,muslim,muslim_tomb_or_shrine,32.74447,74.393196,PK61001,PK610,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00865,Tomb,muslim,muslim_tomb_or_shrine,33.613622,71.453062,PK51401,PK514,PK5,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -886,7 +886,7 @@ U00883,Darbar,muslim,muslim_tomb_or_shrine,32.509428,74.511778,PK63404,PK634,PK6
 U00884,Naushahi Darbar Shrine,muslim,muslim_tomb_or_shrine,32.482291,74.511548,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00885,Chitti Khanqah,muslim,sufi_shrine_or_saints_tomb,32.487429,74.534446,PK63404,PK634,PK6,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
 U00886,Darbar Haji Sahib,muslim,muslim_tomb_or_shrine,32.479472,74.550978,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00887,Tomb Muhammad Shah Rangeela,muslim,muslim_tomb_or_shrine,29.689416,72.534725,PK60303,PK603,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00887,Tomb Muhammad Shah Rangeela,muslim,muslim_tomb_or_shrine,29.689416,72.534725,PK60303,PK603,PK6,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00888,Mehmood Shah Bukhari and Shair Shah Bukhari Tomb,muslim,muslim_tomb_or_shrine,30.501245,72.236461,PK61504,PK615,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00889,darbar bala bam,muslim,muslim_tomb_or_shrine,30.514636,72.292268,PK61504,PK615,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00890,Tomb of Haji Hunbal Baba,muslim,muslim_tomb_or_shrine,29.550002,67.865297,PK22801,PK228,PK2,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -910,20 +910,20 @@ U00907,Mazar Hazrat Pirbaba Ali Tirmizi,muslim,sufi_shrine_or_saints_tomb,34.602
 U00908,Gurduwara Pacha Kalay Buner,sikh,sikh_gurdwara_or_samadhi,34.596771,72.452493,PK50501,PK505,PK5,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
 U00909,Shrine of Abba Ji,muslim,muslim_tomb_or_shrine,24.885589,67.014936,PK72903,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00910,Shrine of Shah Miskin,muslim,muslim_tomb_or_shrine,31.520338,74.368232,PK61701,PK617,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
-U00911,Darbar Jetha Butha,muslim,muslim_tomb_or_shrine,28.666727,70.696091,PK62801,PK628,PK6,osm; colonial_gazetteer,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00911,Darbar Jetha Butha,muslim,muslim_tomb_or_shrine,28.666727,70.696091,PK62801,PK628,PK6,osm; colonial_gazetteer; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00912,Darbar,muslim,muslim_tomb_or_shrine,33.697592,72.987033,PK40101,PK401,PK4,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00913,Darbar,muslim,muslim_tomb_or_shrine,33.686311,72.990147,PK40101,PK401,PK4,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00914,Dargah Flag,muslim,muslim_tomb_or_shrine,33.686775,72.989396,PK40101,PK401,PK4,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00915,مسجد خانقاہ فکر آخرت,muslim,muslim_tomb_or_shrine,29.459338,73.149046,PK60204,PK602,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00916,Dargah Rahmatpur Sharif,muslim,sufi_shrine_or_saints_tomb,27.544329,68.20484,PK71303,PK713,PK7,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
-U00917,Data Durbar Complex,muslim,muslim_tomb_or_shrine,31.579,74.3047,PK61702,PK617,PK6,doam; geonames; osm; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0
+U00917,Data Durbar Complex,muslim,muslim_tomb_or_shrine,31.579,74.3047,PK61702,PK617,PK6,doam; geonames; osm; wikidata; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0
 U00918,Tomb of Sir Ganga Ram,muslim,muslim_tomb_or_shrine,31.590357,74.304227,PK61702,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00919,Samadhi of Ganga Ram,unknown,unclear,31.590291,74.304252,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00920,Cypress Tomb,muslim,muslim_tomb_or_shrine,31.580898,74.364056,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00921,Khwaja Mahmood Tomb,muslim,muslim_tomb_or_shrine,31.580564,74.360911,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00922,Tomb of Dai Anga,muslim,muslim_tomb_or_shrine,31.579171,74.364093,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00923,Tomb of Nadira Begum,muslim,muslim_tomb_or_shrine,31.548384,74.362026,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
-U00924,Shah Abdul Ghani,muslim,muslim_tomb_or_shrine,31.584798,74.37749,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00924,Shah Abdul Ghani,muslim,muslim_tomb_or_shrine,31.584798,74.37749,PK61701,PK617,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00925,Tomb of Jani Khan,muslim,muslim_tomb_or_shrine,31.5818,74.3705,PK61701,PK617,PK6,doam; osm; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0
 U00926,Buddhu's Tomb,muslim,muslim_tomb_or_shrine,31.576202,74.3559,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00927,Ali Mardan Khan,unknown,secular_tomb_or_memorial,31.57381,74.363306,PK61701,PK617,PK6,osm,web_confirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -936,25 +936,25 @@ U00933,Tomb of Anarkali,muslim,secular_tomb_or_memorial,31.567431,74.300629,PK61
 U00934,Shrine of Pir Muhammad Abdul Latif Qadri Noshahi,muslim,muslim_tomb_or_shrine,31.589438,74.391334,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00935,Ali Muhammad Shrine,muslim,muslim_tomb_or_shrine,31.560712,74.407792,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00936,Tomb of Ali Muhammad,muslim,muslim_tomb_or_shrine,31.560829,74.407818,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00937,Tomb of Gujja Peer,muslim,muslim_tomb_or_shrine,31.562459,74.410541,PK61701,PK617,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
+U00937,Tomb of Gujja Peer,muslim,muslim_tomb_or_shrine,31.562459,74.410541,PK61701,PK617,PK6,geonames; osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U00938,Tomb of Bara Mian Sahib,muslim,muslim_tomb_or_shrine,31.570621,74.377689,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00939,Tomb Khwaja Muhammad Shafi Nizami,muslim,muslim_tomb_or_shrine,31.561992,74.387517,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00940,Shrine of Hamza Shah,muslim,muslim_tomb_or_shrine,31.561983,74.384738,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00941,Shrine of Shadi Shah,muslim,muslim_tomb_or_shrine,31.557187,74.297179,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00942,Shrine of Abu Ishaq,muslim,muslim_tomb_or_shrine,31.555368,74.315306,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00943,Shrine of Gondi Pir,muslim,muslim_tomb_or_shrine,31.560577,74.353459,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00944,Tomb of Sakhi Turt Murad Shah,muslim,muslim_tomb_or_shrine,31.555238,74.327485,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
-U00945,Tomb of Jan Muhammad Hazoori,muslim,muslim_tomb_or_shrine,31.563916,74.344461,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
-U00946,Shrine of Shah Gada,muslim,muslim_tomb_or_shrine,31.56804,74.345132,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00944,Tomb of Sakhi Turt Murad Shah,muslim,muslim_tomb_or_shrine,31.555238,74.327485,PK61701,PK617,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00945,Tomb of Jan Muhammad Hazoori,muslim,muslim_tomb_or_shrine,31.563916,74.344461,PK61701,PK617,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00946,Shrine of Shah Gada,muslim,muslim_tomb_or_shrine,31.56804,74.345132,PK61701,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00947,Tomb of Mai Dai,muslim,muslim_tomb_or_shrine,31.592696,74.354735,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00948,Kaku Shah Chishti,muslim,sufi_shrine_or_saints_tomb,31.57913,74.331991,PK61701,PK617,PK6,osm,plausible,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
 U00949,Shrine of Khaki Shah,muslim,muslim_tomb_or_shrine,31.424081,74.284691,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00950,Tibbah of Baba Fareed Ganj Shakar,muslim,muslim_tomb_or_shrine,31.574021,74.304011,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00951,Shrine of Bagh-e-Shah,muslim,muslim_tomb_or_shrine,31.55855,74.346872,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00952,Shrine of Shah Shams-ud-Din Qadri,muslim,muslim_tomb_or_shrine,31.548543,74.338917,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00952,Shrine of Shah Shams-ud-Din Qadri,muslim,muslim_tomb_or_shrine,31.548543,74.338917,PK61701,PK617,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00953,Shrine of Waan Peer,muslim,muslim_tomb_or_shrine,31.563942,74.3502,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00954,Tomb of One Peer,muslim,muslim_tomb_or_shrine,31.563909,74.350191,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00955,Shrine of Baba Syed Mehmood Shah Wali Bukhari,muslim,muslim_tomb_or_shrine,31.563729,74.284944,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00955,Shrine of Baba Syed Mehmood Shah Wali Bukhari,muslim,muslim_tomb_or_shrine,31.563729,74.284944,PK61702,PK617,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00956,Panj Pir Shrine,muslim,muslim_tomb_or_shrine,31.555321,74.285961,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00957,Shrine of Bari Pir,muslim,muslim_tomb_or_shrine,31.556437,74.286977,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00958,Shrine of Joy Shah,muslim,muslim_tomb_or_shrine,31.556365,74.289883,PK61702,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -966,7 +966,7 @@ U00963,Shrine of Pir Shah,muslim,muslim_tomb_or_shrine,31.586297,74.371685,PK617
 U00964,Shrine of Shah Bukhari,muslim,muslim_tomb_or_shrine,31.581858,74.371368,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00965,Shah Bukhari Tomb,muslim,muslim_tomb_or_shrine,31.581732,74.371236,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00966,Kuri Bagh Tomb,muslim,secular_tomb_or_memorial,31.564217,74.309365,PK61701,PK617,PK6,osm,web_confirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00967,Shrine of Khwaja Bihari,muslim,muslim_tomb_or_shrine,31.546945,74.358279,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U00967,Shrine of Khwaja Bihari,muslim,muslim_tomb_or_shrine,31.546945,74.358279,PK61701,PK617,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00968,Tomb of Shah Muhammad,muslim,muslim_tomb_or_shrine,31.547018,74.358317,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00969,Shrine of Sheikh Musa Ahangar,muslim,muslim_tomb_or_shrine,31.571252,74.330704,PK61701,PK617,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00970,"Darbar, Baba Shaheed R.A",muslim,muslim_tomb_or_shrine,33.596573,73.065365,PK63006,PK630,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -977,19 +977,19 @@ U00974,Mazar Sharif of Hazrat Syed Shah Ismail Sherazi,muslim,muslim_tomb_or_shr
 U00975,Shrine of Ghulam Ali Shah,muslim,muslim_tomb_or_shrine,24.868074,67.00412,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00976,Shrine of Bibi Sathi,muslim,muslim_tomb_or_shrine,24.869703,67.003159,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00977,Mari Mata Temple,hindu,hindu_temple_or_samadhi,24.87475,67.029641,PK70402,PK704,PK7,osm,contradicted,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-U00978,Shrine of Yusuf Shah Ghazi,muslim,muslim_tomb_or_shrine,24.794406,66.97623,PK72101,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00978,Shrine of Yusuf Shah Ghazi,muslim,muslim_tomb_or_shrine,24.794406,66.97623,PK72101,PK721,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00979,Shrine of Taj ul-Awliyah,muslim,muslim_tomb_or_shrine,24.886066,67.011045,PK72903,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00980,Shrine of Sain Dada Mian,muslim,muslim_tomb_or_shrine,24.887059,67.002742,PK72903,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00981,Shrine of Zinda Shah,muslim,muslim_tomb_or_shrine,24.851134,66.996686,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00982,Shrine of Juman Shah Bukhari,muslim,muslim_tomb_or_shrine,24.879857,67.0237,PK70402,PK704,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00982,Shrine of Juman Shah Bukhari,muslim,muslim_tomb_or_shrine,24.879857,67.0237,PK70402,PK704,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00983,Shrine of Allama Shah Turab ul Haq Qadri,muslim,muslim_tomb_or_shrine,24.853885,67.003164,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00984,Shrine of Syed Mehmood Shah Bukhari,muslim,muslim_tomb_or_shrine,24.850604,67.057994,PK72103,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00984,Shrine of Syed Mehmood Shah Bukhari,muslim,muslim_tomb_or_shrine,24.850604,67.057994,PK72103,PK721,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00985,Shrine of Masoon Shah Bukari,muslim,muslim_tomb_or_shrine,24.85059,67.057944,PK72103,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00986,Shrine of Sakhi Zinda Peer,muslim,muslim_tomb_or_shrine,24.844635,67.048579,PK72103,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00987,,unknown,unclear,24.877189,67.101611,PK70402,PK704,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00988,Shrine of Syed Wilayat Ali Shah,muslim,muslim_tomb_or_shrine,24.95017,66.930235,PK72101,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00989,Shrine of Syed Wilayat Ali Shah,muslim,muslim_tomb_or_shrine,24.823193,66.977979,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U00990,Shah Alam Bukhari Dargah,muslim,muslim_tomb_or_shrine,24.859238,67.01452,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U00990,Shah Alam Bukhari Dargah,muslim,muslim_tomb_or_shrine,24.859238,67.01452,PK72102,PK721,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U00991,Shrine of Syed Ahmed Ashraf,muslim,muslim_tomb_or_shrine,24.89698,67.034532,PK70202,PK702,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00992,Shrine of Rehmat Ullah Abbasi Chishti Sabri Qadri,muslim,muslim_tomb_or_shrine,24.927768,67.021593,PK72903,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U00993,Shrine of Hazrat Syed Wahid Ali Shah,muslim,muslim_tomb_or_shrine,24.955139,67.057832,PK70204,PK702,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1013,7 +1013,7 @@ U01010,Shrine of Baba Majidullah Shah Iftekhari,muslim,muslim_tomb_or_shrine,24.
 U01011,Markazi Aastana-e-Aalia Saifia,muslim,muslim_tomb_or_shrine,31.61165,74.407499,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01012,Baba Ameer Shah Darbar,muslim,muslim_tomb_or_shrine,31.594475,74.421406,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01013,Darbar Peer Abdur Rehman Shah,muslim,muslim_tomb_or_shrine,32.423027,74.52824,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01014,Shrine of Syeda Meeran PIr,muslim,muslim_tomb_or_shrine,24.858862,66.998531,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U01014,Shrine of Syeda Meeran PIr,muslim,muslim_tomb_or_shrine,24.858862,66.998531,PK72102,PK721,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01015,Chaman Shah Dargah,muslim,muslim_tomb_or_shrine,24.866081,67.009704,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01016,Chilla Gah,muslim,muslim_tomb_or_shrine,24.860463,67.023201,PK72103,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01017,Hazrat Usman Ghani,muslim,muslim_tomb_or_shrine,24.812978,67.008611,PK72103,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1024,7 +1024,7 @@ U01021,Manuhar Temple,hindu,hindu_temple_or_samadhi,24.86496,67.011575,PK72102,P
 U01022,Ram Dev Gujarati Temple,hindu,hindu_temple_or_samadhi,24.864249,67.011593,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U01023,پرانا شیرانوالہ مندر,hindu,hindu_temple_or_samadhi,24.854096,66.998646,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U01024,Acchee Qabr,unknown,unclear,24.853753,67.001218,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01025,Shrine of Syed Noor Shah Ghazi,muslim,muslim_tomb_or_shrine,24.853735,67.001189,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+U01025,Shrine of Syed Noor Shah Ghazi,muslim,muslim_tomb_or_shrine,24.853735,67.001189,PK72102,PK721,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01026,Shrine of Syed Miskeen Shah Gazi,muslim,muslim_tomb_or_shrine,24.854528,67.000516,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01027,Mahavir Hanuman Temple,hindu,hindu_temple_or_samadhi,24.859386,67.022548,PK72103,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U01028,Shrine of Pir Abdul Rehman,muslim,muslim_tomb_or_shrine,31.576077,74.390308,PK61701,PK617,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1037,11 +1037,11 @@ U01034,Hazrat Bilal,muslim,muslim_tomb_or_shrine,24.815219,67.009896,PK72103,PK7
 U01035,Darbar,muslim,muslim_tomb_or_shrine,30.861529,73.516317,PK62602,PK626,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01036,Shrine of Hazrat Jan Muhammad Shah Bukhari,muslim,muslim_tomb_or_shrine,24.907645,66.967884,PK72901,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01037,Kalyan Das Temple,hindu,hindu_temple_or_samadhi,33.622012,73.063272,PK63006,PK630,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
-U01038,Shrine of Syed Umed Ali Shah,muslim,muslim_tomb_or_shrine,24.883964,66.995624,PK72903,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01039,Baba Paras Darbar,muslim,muslim_tomb_or_shrine,32.922574,73.729325,PK61302,PK613,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U01038,Shrine of Syed Umed Ali Shah,muslim,muslim_tomb_or_shrine,24.883964,66.995624,PK72903,PK729,PK7,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U01039,Baba Paras Darbar,muslim,muslim_tomb_or_shrine,32.922574,73.729325,PK61302,PK613,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01040,Darbar Mahal,muslim,muslim_tomb_or_shrine,29.397169,71.699844,PK60302,PK603,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01041,Shrine of Bhaiji Bhai,muslim,muslim_tomb_or_shrine,24.862126,67.014372,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01042,Shahdoula Darbar,muslim,sufi_shrine_or_saints_tomb,32.571725,74.084606,PK61001,PK610,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+U01042,Shahdoula Darbar,muslim,sufi_shrine_or_saints_tomb,32.571725,74.084606,PK61001,PK610,PK6,osm; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
 U01043,Astana Aliah Qadriah Pinanwal,muslim,muslim_tomb_or_shrine,32.657713,73.276778,PK61303,PK613,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01044,Kohistani Abbae Ziarat,muslim,muslim_tomb_or_shrine,34.888762,72.768322,PK52901,PK529,PK5,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01045,گرو کھنڈا صاحب,sikh,sikh_gurdwara_or_samadhi,32.085253,75.017105,PK62502,PK625,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
@@ -1051,18 +1051,18 @@ U01048,,hindu,hindu_temple_or_samadhi,24.721575,70.328875,PK72604,PK726,PK7,osm,
 U01049,Shaheedano baba Janazgah,muslim,muslim_tomb_or_shrine,34.592073,72.451009,PK50501,PK505,PK5,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01050,مزار,muslim,muslim_tomb_or_shrine,24.884626,67.006908,PK72903,PK729,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01051,tomb of Mian Ghulam Kalhoro,muslim,muslim_tomb_or_shrine,25.414167,68.363056,PK70602,PK706,PK7,doam; geonames; osm; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0
-U01052,Tomb of Shah Dana Shaheed,muslim,muslim_tomb_or_shrine,30.192873,71.477242,PK62202,PK622,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U01052,Tomb of Shah Dana Shaheed,muslim,muslim_tomb_or_shrine,30.192873,71.477242,PK62202,PK622,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01053,Sawi Tomb,muslim,muslim_tomb_or_shrine,30.204086,71.464244,PK62202,PK622,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01054,Tomb of Khawaja Awais Kagha,muslim,muslim_tomb_or_shrine,30.179331,71.460308,PK62202,PK622,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01055,Tomb of Pir Hamid Shah Gilani,muslim,muslim_tomb_or_shrine,30.190186,71.47124,PK62202,PK622,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
-U01056,Tomb Complex of Bibi Pak Daman,muslim,muslim_tomb_or_shrine,30.178661,71.464151,PK62202,PK622,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U01056,Tomb Complex of Bibi Pak Daman,muslim,muslim_tomb_or_shrine,30.178661,71.464151,PK62202,PK622,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01057,Tomb of Allah Dad Ghurmani,muslim,muslim_tomb_or_shrine,30.186709,71.465617,PK62202,PK622,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01058,Shrine of Sakhi Yahya Nawab,muslim,muslim_tomb_or_shrine,30.189648,71.471167,PK62202,PK622,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01059,Shrine of Ghaus Pak Noorani,muslim,muslim_tomb_or_shrine,30.199827,71.474122,PK62202,PK622,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01060,Tomb of Allama Abdul Hakeem,muslim,muslim_tomb_or_shrine,32.492314,74.529652,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01061,Shah Syedan,muslim,muslim_tomb_or_shrine,32.491027,74.536068,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01062,Shrine of Shah Hussain,muslim,muslim_tomb_or_shrine,32.501604,74.5347,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01063,Shrine of Imam Ali-ul-Haq Sahib,muslim,muslim_tomb_or_shrine,32.488115,74.53807,PK63404,PK634,PK6,doam; osm; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U01063,Shrine of Imam Ali-ul-Haq Sahib,muslim,muslim_tomb_or_shrine,32.488115,74.53807,PK63404,PK634,PK6,doam; osm; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01064,Shrine of Shah Moongan Wali,muslim,muslim_tomb_or_shrine,32.489817,74.532341,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01065,Tomb of Sakhi Shah Chanan Sarkar,muslim,muslim_tomb_or_shrine,32.496021,74.543703,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01066,مزار,muslim,muslim_tomb_or_shrine,32.497195,74.546028,PK63404,PK634,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1091,7 +1091,7 @@ U01088,Sarang Khan Gakhar,unknown,secular_tomb_or_memorial,33.498316,73.193945,P
 U01089,Devi Temple,hindu,hindu_temple_or_samadhi,24.853501,67.001122,PK72102,PK721,PK7,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 U01090,Shrine of Shaikh Ismail Bukhari,muslim,muslim_tomb_or_shrine,31.712721,72.976393,PK60602,PK606,PK6,osm; malik_mirza_politics,verified,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01091,Panj Peer Shrine,muslim,muslim_tomb_or_shrine,31.751631,72.9638,PK60602,PK606,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01092,Tomb of Shah Burhan,muslim,muslim_tomb_or_shrine,31.716113,72.974151,PK60602,PK606,PK6,doam; osm,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+U01092,Tomb of Shah Burhan,muslim,muslim_tomb_or_shrine,31.716113,72.974151,PK60602,PK606,PK6,doam; osm; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
 U01093,Chillahgah. Bu Ali Shah Qalandar,muslim,muslim_tomb_or_shrine,31.757214,72.951899,PK60603,PK606,PK6,osm,unconfirmed,no,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01094,Shrine of Wadi Aziz Shareef,muslim,muslim_tomb_or_shrine,31.75277,72.952732,PK60603,PK606,PK6,geonames; osm,verified,yes,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01095,Shrine of Saeen Sukh,muslim,sufi_shrine_or_saints_tomb,31.727204,72.971565,PK60602,PK606,PK6,osm,web_confirmed,yes,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0
@@ -1383,7 +1383,7 @@ U01380,Dadi Shahid Ziarat,muslim,muslim_tomb_or_shrine,34.25561,72.90856,PK52202
 U01381,Sakhi Hiyatulmir Ziarat,muslim,muslim_tomb_or_shrine,34.34563,72.97091,PK52203,PK522,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01382,Pir Sahib Ziarat,muslim,muslim_tomb_or_shrine,34.02672,72.94147,PK51102,PK511,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01383,Shah Baba Ziarat,unknown,unclear,34.01088,72.9339,PK51102,PK511,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01384,Raaza Haji Shaikh Ahmad,muslim,muslim_tomb_or_shrine,32.55855,73.21082,PK62001,PK620,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+U01384,Raaza Haji Shaikh Ahmad,muslim,muslim_tomb_or_shrine,32.55855,73.21082,PK62001,PK620,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01385,Shaikh Raju Ali,muslim,muslim_tomb_or_shrine,32.40167,73.00856,PK63201,PK632,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01386,Ziarat Amir Shah,muslim,muslim_tomb_or_shrine,32.35829,73.43187,PK62002,PK620,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01387,Ziarat Haji Murad Shah,unknown,unclear,32.04879,73.31072,PK61102,PK611,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1420,7 +1420,7 @@ U01417,Ziarat Chinaban,muslim,muslim_tomb_or_shrine,34.07917,72.46111,PK53102,PK
 U01418,Ziarat Jiwan Shah,muslim,muslim_tomb_or_shrine,34.07083,72.4375,PK53102,PK531,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01419,Ziarat Pir Bukhari,muslim,muslim_tomb_or_shrine,32.57081,74.44826,PK63404,PK634,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01420,Khanqah Mian Mibna,hindu,hindu_temple_or_samadhi,30.25556,72.37361,PK61504,PK615,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-U01421,Khanqah Mian Channun Sahib,hindu,hindu_temple_or_samadhi,30.44861,72.35,PK61504,PK615,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+U01421,Khanqah Mian Channun Sahib,hindu,hindu_temple_or_samadhi,30.44861,72.35,PK61504,PK615,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
 U01422,Khanqah Jhang Sakhi SiraI,muslim,muslim_tomb_or_shrine,30.45139,72.45278,PK63101,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01423,Ziarat Shahabal Shah,muslim,muslim_tomb_or_shrine,30.61804,72.53995,PK63502,PK635,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01424,Ziarat Sheikh Tayyab,muslim,muslim_tomb_or_shrine,30.56389,72.63889,PK63101,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1430,7 +1430,7 @@ U01427,Ziarat Shah Hussain,muslim,muslim_tomb_or_shrine,30.28035,72.53655,PK6310
 U01428,Ziarat Pir Jatti Shah,muslim,muslim_tomb_or_shrine,30.25336,72.58118,PK63101,PK631,PK6,geonames; colonial_gazetteer,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01429,Ziarat Mian Jiwan,muslim,muslim_tomb_or_shrine,30.36264,72.6101,PK63101,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01430,Ziarat Baba Jamal Kamal,unknown,unclear,30.01715,72.5666,PK63603,PK636,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01431,Khanqah Mamu Kanjan,muslim,muslim_tomb_or_shrine,30.825,72.79167,PK60806,PK608,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+U01431,Khanqah Mamu Kanjan,muslim,muslim_tomb_or_shrine,30.825,72.79167,PK60806,PK608,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01432,Khanqah Salahuddin,muslim,muslim_tomb_or_shrine,30.75556,72.86944,PK60806,PK608,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01433,Ziarat Mian Wazir,muslim,muslim_tomb_or_shrine,30.9513,72.85104,PK60805,PK608,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01434,Ziarat Ke Fattana,muslim,muslim_tomb_or_shrine,30.80229,72.97898,PK60806,PK608,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1505,7 +1505,7 @@ U01502,Ziarat Pir Kamal Chishtianwala,muslim,muslim_tomb_or_shrine,30.99818,71.2
 U01503,Tomb of Hazrat Sheikh Sadan Shaheed,muslim,muslim_tomb_or_shrine,30.329167,71.366667,PK62304,PK623,PK6,doam; geonames,verified,yes,1,1,0,0,0,0,0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01504,Isa Massa,muslim,muslim_tomb_or_shrine,30.06808,71.39639,PK62203,PK622,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01505,Qubba Isa Khan,unknown,unclear,28.30694,67.96944,PK22203,PK222,PK2,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01506,Ziarat Hasan Darya,muslim,sufi_shrine_or_saints_tomb,29.23731,71.07984,PK60301,PK603,PK6,geonames; colonial_gazetteer,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0
+U01506,Ziarat Hasan Darya,muslim,sufi_shrine_or_saints_tomb,29.23731,71.07984,PK60301,PK603,PK6,geonames; colonial_gazetteer; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0
 U01507,Qubba Arab,unknown,unclear,27.3557,68.47917,PK71102,PK711,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01508,Ziarat Baba Rode Shah,unknown,unclear,32.41857,74.07264,PK60904,PK609,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01509,Musawali Ziarat,muslim,muslim_tomb_or_shrine,32.80173,74.28307,PK61001,PK610,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1519,7 +1519,7 @@ U01516,Ziarat Saiyid Abdul Qadir,muslim,muslim_tomb_or_shrine,25.41958,68.37247,
 U01517,Qubba Qadam Moula Ali,unknown,unclear,25.28731,68.40921,PK70603,PK706,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01518,Pir Goda,unknown,unclear,30.58472,73.61528,PK62601,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01519,Shah Jagdir,muslim,muslim_tomb_or_shrine,30.74583,73.50278,PK62602,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-U01520,Ziarat Matta Shah,unknown,unclear,30.96992,73.98158,PK61401,PK614,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U01520,Ziarat Matta Shah,unknown,unclear,30.96992,73.98158,PK61401,PK614,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01521,Ziarat Baba Qutib-ud-Din Chishty,unknown,unclear,30.5562,73.78097,PK62601,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01522,Ziarat Nanag Shah,muslim,muslim_tomb_or_shrine,29.92882,71.99919,PK63602,PK636,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01523,Ziarat Zauir Pir,muslim,muslim_tomb_or_shrine,29.16529,71.85155,PK60305,PK603,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1575,7 +1575,7 @@ U01572,Ziarat Baba Mandi Aziz Baig,muslim,muslim_tomb_or_shrine,31.6095,74.4039,
 U01573,Baradari,unknown,unclear,31.6073,74.2935,PK61702,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01574,Guru Mangat,hindu,jain_temple,31.5182,74.3574,PK61701,PK617,PK6,geonames,web_confirmed,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
 U01575,Ziarat Baba,muslim,muslim_tomb_or_shrine,31.5354,74.3167,PK61701,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-U01576,Ziarat Pir Gauhar Shah,muslim,muslim_tomb_or_shrine,31.6014,74.3962,PK61701,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+U01576,Ziarat Pir Gauhar Shah,muslim,muslim_tomb_or_shrine,31.6014,74.3962,PK61701,PK617,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01577,Ziarat Mian Mir,muslim,muslim_tomb_or_shrine,31.5981,74.3829,PK61701,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01578,Mahmud Shah Ghazni Tomb,unknown,unclear,31.5713,74.3785,PK61701,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01579,Thekri Pir,muslim,muslim_tomb_or_shrine,31.4984,74.3933,PK61701,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1590,7 +1590,7 @@ U01587,Tomb Saiyid Sattar Shah,unknown,unclear,31.5695,74.3663,PK61701,PK617,PK6
 U01588,Shahan Shahi Ziarat,muslim,muslim_tomb_or_shrine,31.5008,74.2737,PK61702,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01589,Tomb Bahadar Shah,unknown,unclear,31.5589,74.3698,PK61701,PK617,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01590,Junibi Mai,unknown,unclear,24.9391,66.9459,PK72901,PK729,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01591,Ghayab Shah Tomb,unknown,unclear,24.8225,66.9839,PK72102,PK721,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U01591,Ghayab Shah Tomb,unknown,unclear,24.8225,66.9839,PK72102,PK721,PK7,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01592,Shakh Zaid Islamic Centre,unknown,unclear,24.9351,67.1306,PK70402,PK704,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01593,Ziarat Pir Bukhari,unknown,unclear,24.87748,67.10209,PK70402,PK704,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01594,Ziarat Saiyid Masum Shah,unknown,unclear,24.8863,67.1246,PK70402,PK704,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1658,7 +1658,7 @@ U01655,Darbar Chan Pir,unknown,unclear,32.47594,73.98264,PK61001,PK610,PK6,geona
 U01656,Darbar Budhe Shah,muslim,muslim_tomb_or_shrine,32.49392,73.94687,PK61001,PK610,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01657,Darbar Riaz Shah,muslim,muslim_tomb_or_shrine,32.48814,73.97794,PK61001,PK610,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01658,Ziarat Baba Mastan Shah,muslim,muslim_tomb_or_shrine,32.48907,73.98115,PK61001,PK610,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-U01659,Ziarat Nur Shah Talai,muslim,muslim_tomb_or_shrine,30.48189,71.07542,PK62303,PK623,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+U01659,Ziarat Nur Shah Talai,muslim,muslim_tomb_or_shrine,30.48189,71.07542,PK62303,PK623,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01660,Ziarat Husan Faqir,muslim,muslim_tomb_or_shrine,29.14043,70.32264,PK62902,PK629,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01661,Ziarat Hasan Shah,muslim,muslim_tomb_or_shrine,29.01516,70.32871,PK62902,PK629,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01662,Kuba Nauroz Khan,unknown,unclear,28.509,65.44046,PK21203,PK212,PK2,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1739,7 +1739,7 @@ U01736,Ziarat Saiyid Kabir,muslim,muslim_tomb_or_shrine,29.8717,71.88,PK61901,PK
 U01737,Ziarat Baba Bani Sultan,muslim,muslim_tomb_or_shrine,30.56878,71.45388,PK62303,PK623,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01738,Kangan Shahid,muslim,muslim_tomb_or_shrine,31.88685,72.21223,PK61603,PK616,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01739,Ziarat Pir Fateh Shahid,unknown,unclear,31.25543,72.19261,PK61202,PK612,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01740,Ziarat Baba Durki Shah,muslim,muslim_tomb_or_shrine,31.0465,72.24604,PK61203,PK612,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+U01740,Ziarat Baba Durki Shah,muslim,muslim_tomb_or_shrine,31.0465,72.24604,PK61203,PK612,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U01741,Ziarat Tufail Muhiuddin,unknown,unclear,30.78824,72.14493,PK61203,PK612,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01742,Ziarat Pir Dastagir,muslim,muslim_tomb_or_shrine,30.78466,72.15104,PK61203,PK612,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01743,Ziarat Mian Athara Kakki,unknown,unclear,30.86303,72.20946,PK61203,PK612,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1861,7 +1861,7 @@ U01858,Ziarat Nur Shah,unknown,unclear,28.09825,69.79502,PK70505,PK705,PK7,geona
 U01859,Ziarat Hasir Pir,unknown,unclear,28.06853,69.77107,PK70505,PK705,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01860,Ziarat Zorawar Shah,unknown,unclear,28.15922,69.82826,PK70505,PK705,PK7,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01861,Ziarat Haji Arif Olia,unknown,unclear,28.23524,69.97636,PK62804,PK628,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U01862,Ziarat Musa Nawab,unknown,unclear,28.24216,69.9702,PK62804,PK628,PK6,geonames; colonial_gazetteer,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U01862,Ziarat Musa Nawab,unknown,unclear,28.24216,69.9702,PK62804,PK628,PK6,geonames; colonial_gazetteer; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U01863,Ziarat Shan Mukhtiar,muslim,muslim_tomb_or_shrine,32.22936,72.18846,PK61601,PK616,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01864,Ziarat Nusrat Shah,muslim,muslim_tomb_or_shrine,28.47249,70.29401,PK62803,PK628,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U01865,Ziarat Shah Ali Shah,muslim,muslim_tomb_or_shrine,28.49764,70.51805,PK62803,PK628,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2030,7 +2030,7 @@ U02027,Baba,unknown,unclear,33.88346,72.54669,PK60104,PK601,PK6,geonames,unconfi
 U02028,Abdullah Baba Ziarat,unknown,unclear,34.64602,72.47441,PK50501,PK505,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02029,Ghumti Sharif Ziarat,unknown,unclear,32.76001,72.58846,PK60503,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02030,Ziarat Ghous-ul-Azam,unknown,unclear,32.76887,72.69678,PK60503,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U02031,Ziarat Kalianwali Sarkar,unknown,unclear,32.81032,72.73204,PK60503,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U02031,Ziarat Kalianwali Sarkar,unknown,unclear,32.81032,72.73204,PK60503,PK605,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02032,Baba Pindwala,muslim,muslim_tomb_or_shrine,32.87374,72.73497,PK60503,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02033,Ziarat Saiyed Ahmad Shah,unknown,unclear,32.96426,72.64478,PK60501,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02034,Ziarat Palai Baba,muslim,muslim_tomb_or_shrine,34.2391,72.30421,PK53104,PK531,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2051,8 +2051,8 @@ U02048,Ziarat Ajab Gul Sain,muslim,muslim_tomb_or_shrine,34.08666,73.01804,PK511
 U02049,Ziarat Shah Ji,muslim,muslim_tomb_or_shrine,34.16971,73.11351,PK50104,PK501,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02050,Ziarat Chui Wala Baba,muslim,muslim_tomb_or_shrine,34.02906,73.10647,PK50102,PK501,PK5,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02051,Panjpir Ziyarat,muslim,muslim_tomb_or_shrine,34.14299,73.21054,PK50101,PK501,PK5,doam; geonames,verified,yes,1,1,0,0,0,0,0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
-U02052,Ziarat Shah Safir,muslim,muslim_tomb_or_shrine,33.06067,73.29868,PK61304,PK613,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-U02053,Ziarat Abdullah Shah Biabani,unknown,unclear,33.72686,73.25813,PK40101,PK401,PK4,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U02052,Ziarat Shah Safir,muslim,muslim_tomb_or_shrine,33.06067,73.29868,PK61304,PK613,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+U02053,Ziarat Abdullah Shah Biabani,unknown,unclear,33.72686,73.25813,PK40101,PK401,PK4,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02054,Ziarat Pir Shah Jatal,muslim,muslim_tomb_or_shrine,32.70085,73.18071,PK61303,PK613,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02055,Ziarat Pir Chambal,muslim,muslim_tomb_or_shrine,32.70288,73.11336,PK61303,PK613,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02056,Ziarat Dada Dhrian,muslim,muslim_tomb_or_shrine,32.66338,73.1084,PK61303,PK613,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2418,7 +2418,7 @@ U02415,Ziarat Pir Murad Ali Shah,unknown,sufi_shrine_or_saints_tomb,30.55129,73.
 U02416,Darbah Baba Hussain Most,unknown,unclear,30.62747,73.12041,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02417,Ziarat Pir Ghulam Rasul,unknown,unclear,30.53343,73.19904,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02418,Ziarat Pir Ghoranwala,unknown,unclear,30.56584,73.22645,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U02419,Ziarat Pir Hafiz Daim Sahib,unknown,unclear,30.57093,73.2285,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+U02419,Ziarat Pir Hafiz Daim Sahib,unknown,unclear,30.57093,73.2285,PK63102,PK631,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02420,Ziarat Pir Sarwar Hussain Shah,muslim,muslim_tomb_or_shrine,30.66488,73.19973,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02421,Ziarat Baba Komliwala,unknown,unclear,30.62021,73.1928,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02422,Ziarat Ghaus Pak,unknown,unclear,30.33247,73.11388,PK62701,PK627,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2503,7 +2503,7 @@ U02500,Ziarat Sain Sher Pak,unknown,unclear,30.95525,73.28762,PK62602,PK626,PK6,
 U02501,Ziarat Lal Badshah,unknown,unclear,30.96796,73.30666,PK62602,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02502,Ziarat Masum Shah,unknown,unclear,30.63996,73.29455,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02503,Ziarat Bame Yar,muslim,muslim_tomb_or_shrine,30.61167,73.25972,PK63102,PK631,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-U02504,Darbar Ismail Sedharan,muslim,muslim_tomb_or_shrine,30.60787,73.37456,PK62602,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+U02504,Darbar Ismail Sedharan,muslim,muslim_tomb_or_shrine,30.60787,73.37456,PK62602,PK626,PK6,geonames; auqaf_register,verified,yes,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U02505,Darbar Quranwala,unknown,unclear,30.6491,73.3922,PK62602,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02506,Ziarat Baba Shah,unknown,unclear,30.47087,73.27485,PK62702,PK627,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02507,Ziarat Saydan Shah,unknown,unclear,30.47794,73.34188,PK62702,PK627,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2515,7 +2515,7 @@ U02512,Ziarat Pir Macki Shah,unknown,unclear,30.34145,73.37155,PK62702,PK627,PK6
 U02513,Ziarat Chan Pir,unknown,unclear,30.31161,73.41702,PK62702,PK627,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02514,Ziarat Baba Jamal Shah,unknown,unclear,30.33847,73.40251,PK62702,PK627,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02515,Ziarat Raiz Hussain,unknown,unclear,30.42239,73.30579,PK62702,PK627,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-U02516,Tomb of Hazrat Ghous Muhammad Bala Pir,muslim,muslim_tomb_or_shrine,30.952602,73.53861,PK62602,PK626,PK6,doam; geonames; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,1,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+U02516,Tomb of Hazrat Ghous Muhammad Bala Pir,muslim,muslim_tomb_or_shrine,30.952602,73.53861,PK62602,PK626,PK6,doam; geonames; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,1,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U02517,Darbar Fatule Shah,unknown,unclear,30.82841,73.51898,PK62602,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02518,Ziarat Baba Jatti Shahbaz Qalandar,unknown,unclear,30.76778,73.50448,PK62602,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02519,Ziarat Zinda Pir,unknown,unclear,30.79059,73.62355,PK62603,PK626,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2911,7 +2911,7 @@ U02908,Ziarat Pir Sabah Sadiq,muslim,muslim_tomb_or_shrine,30.10306,72.22013,PK6
 U02909,Ziarat Pir Ahmad Shah,muslim,muslim_tomb_or_shrine,30.02661,72.24592,PK63603,PK636,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02910,Dhok Wazir,muslim,muslim_tomb_or_shrine,32.99354,72.10226,PK60504,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02911,Ziarat Baba Ghulam Chishti,muslim,muslim_tomb_or_shrine,31.73946,73.26182,PK60801,PK608,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-U02912,Shrine of Hazrat Abul Khair Nau Lakh Hazari,muslim,muslim_tomb_or_shrine,31.573725,73.473317,PK62403,PK624,PK6,doam; geonames,verified,yes,1,1,0,0,0,0,0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+U02912,Shrine of Hazrat Abul Khair Nau Lakh Hazari,muslim,muslim_tomb_or_shrine,31.573725,73.473317,PK62403,PK624,PK6,doam; geonames; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
 U02913,Ziarat Chariwala Sarkar,muslim,muslim_tomb_or_shrine,32.72063,72.6582,PK60503,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 U02914,Ziarat Pir Karam Shah,unknown,unclear,32.64646,72.73873,PK61303,PK613,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02915,Darbar Hazrat Saiyid Sijjad Sain,muslim,muslim_tomb_or_shrine,32.67903,72.68517,PK60503,PK605,PK6,geonames,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2969,7 +2969,7 @@ U02966,"National Marian Shrine, Mariamabad",muslim,buddhist_or_christian_out_of_
 U02967,Buddhist Monastery Mohra Moradu,hindu,buddhist_or_christian_out_of_scope,33.760838,72.860924,PK63007,PK630,PK6,wikidata,web_confirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02968,"Apsidal Temple, Taxila",hindu,hindu_temple_or_samadhi,33.756599,72.829895,PK63007,PK630,PK6,wikidata,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 U02969,Mansehra Shiva Temple,hindu,hindu_temple_or_samadhi,34.397639,73.218694,PK52204,PK522,PK5,wikidata,unconfirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-U02970,Shrine of Hazrat Makhdoom Rashid,muslim,muslim_tomb_or_shrine,30.0867,71.6539,PK62203,PK622,PK6,doam; wikidata; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+U02970,Shrine of Hazrat Makhdoom Rashid,muslim,muslim_tomb_or_shrine,30.0867,71.6539,PK62203,PK622,PK6,doam; wikidata; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
 U02971,Taxila - Jaulian,hindu,buddhist_or_christian_out_of_scope,33.76482,72.874939,PK51103,PK511,PK5,wikidata,web_confirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U02972,Hakimon ka Maqbara,muslim,muslim_tomb_or_shrine,33.8212,72.6908,PK60103,PK601,PK6,doam; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
 U02973,Tomb of Lala Rukh,muslim,muslim_tomb_or_shrine,33.8209,72.6905,PK60103,PK601,PK6,doam; wikidata,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
@@ -3138,7 +3138,7 @@ U03135,Zinda Baba Wali Baithik,muslim,muslim_tomb_or_shrine,34.3594,73.0966,PK52
 U03136,Zinda Pir Baithak,muslim,muslim_tomb_or_shrine,34.3269,73.1,PK52202,PK522,PK5,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03137,60-10 R (Tomb),muslim,muslim_tomb_or_shrine,30.119444,71.979722,PK61503,PK615,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03138,Abu Bakar Sher Tomb,muslim,muslim_tomb_or_shrine,29.733333,71.991667,PK63602,PK636,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03139,Abu Bakar Waraq Tomb,muslim,muslim_tomb_or_shrine,29.833333,72.297222,PK63602,PK636,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03139,Abu Bakar Waraq Tomb,muslim,muslim_tomb_or_shrine,29.833333,72.297222,PK63602,PK636,PK6,doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03140,Allamabad Temple (Dhang Deo Siran),hindu,hindu_temple_or_samadhi,33.262124,73.396263,PK63001,PK630,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03141,Ambardaran Temple,hindu,hindu_temple_or_samadhi,33.615094,73.059163,PK63006,PK630,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03142,Attock Tomb,muslim,muslim_tomb_or_shrine,33.898105,72.25285,PK60104,PK601,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3170,10 +3170,10 @@ U03167,Darbar Sakhi Sultan,muslim,muslim_tomb_or_shrine,33.896463,72.259485,PK60
 U03168,Daultala Gurdwara,sikh,sikh_gurdwara_or_samadhi,33.3608,73.227471,PK63001,PK630,PK6,doam,doam_documented,yes,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U03169,Dera Chahl Gurduara,sikh,sikh_gurdwara_or_samadhi,31.443889,74.472222,PK61701,PK617,PK6,doam,doam_documented,yes,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U03170,Doberan Kalan Gurdwara,sikh,sikh_gurdwara_or_samadhi,33.442891,73.543345,PK63003,PK630,PK6,doam,doam_documented,yes,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-U03171,Fazaluddin Ladla Bukhari Tomb,muslim,muslim_tomb_or_shrine,29.242792,71.055672,PK60301,PK603,PK6,doam,web_confirmed,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03171,Fazaluddin Ladla Bukhari Tomb,muslim,muslim_tomb_or_shrine,29.242792,71.055672,PK60301,PK603,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03172,"Fortified Complex, Syed Shaikh Ahmed (Attock Khurd)",muslim,muslim_tomb_or_shrine,33.897398,72.24867,PK60104,PK601,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03173,Ghawindi Gurdwara,sikh,sikh_gurdwara_or_samadhi,31.404167,74.583333,PK61701,PK617,PK6,doam,doam_documented,yes,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-U03174,Ghazi Pir Tomb,muslim,sufi_shrine_or_saints_tomb,30.830556,72.079167,PK61203,PK612,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U03174,Ghazi Pir Tomb,muslim,sufi_shrine_or_saints_tomb,30.830556,72.079167,PK61203,PK612,PK6,doam; auqaf_register,verified,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03175,Gugera Khas Smadh,unknown,unclear,30.963889,73.3,PK62602,PK626,PK6,doam,doam_documented,yes,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U03176,Gujar Khan Temple,hindu,hindu_temple_or_samadhi,33.285834,73.172816,PK63001,PK630,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03177,Gulyana Temple-I,hindu,hindu_temple_or_samadhi,33.297996,73.388273,PK63001,PK630,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -3192,7 +3192,7 @@ U03189,Haryal Temple,hindu,hindu_temple_or_samadhi,33.286575,73.310226,PK63001,P
 U03190,Hassan Shah Tomb,muslim,muslim_tomb_or_shrine,29.9,72.398611,PK63603,PK636,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03191,Hazrat Ala-ud-Din Mauj Darya,muslim,muslim_tomb_or_shrine,30.347222,73.3875,PK62702,PK627,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03192,"Mausoleum of Syed Daud Gardezi, Adam Wahan",muslim,muslim_tomb_or_shrine,29.46771,71.64846,PK60302,PK603,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03193,Hazrat La'l Eisan Tomb,muslim,muslim_tomb_or_shrine,31.233333,70.952778,PK61802,PK618,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03193,Hazrat La'l Eisan Tomb,muslim,muslim_tomb_or_shrine,31.233333,70.952778,PK61802,PK618,PK6,doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03194,Hazrat Mullah Shah Badakhshi Tomb,muslim,muslim_tomb_or_shrine,31.54867,74.360949,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03195,Hindu Temple B (Kaitlay Mandir),hindu,hindu_temple_or_samadhi,33.897349,72.250929,PK60104,PK601,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03196,Hindu Temple A (Narowal),hindu,hindu_temple_or_samadhi,32.095833,74.869444,PK62501,PK625,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -3223,7 +3223,7 @@ U03220,Kattha Sagral Temple,hindu,hindu_temple_or_samadhi,32.505115,72.444881,PK
 U03221,Khalid Walid Tomb,muslim,sufi_shrine_or_saints_tomb,30.475,71.723611,PK61502,PK615,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03222,Khanqah-Muhammad Panah,muslim,muslim_tomb_or_shrine,29.7,72.591667,PK60303,PK603,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03223,Khanqah Pir Abdul Khaliq,muslim,muslim_tomb_or_shrine,29.775,72.708333,PK60202,PK602,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03224,Khawaja Ghulam Farid Tomb,muslim,sufi_shrine_or_saints_tomb,28.963889,70.375,PK62902,PK629,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U03224,Khawaja Ghulam Farid Tomb,muslim,sufi_shrine_or_saints_tomb,28.963889,70.375,PK62902,PK629,PK6,doam; auqaf_register,verified,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03225,Khwaja Karmal Tomb,muslim,muslim_tomb_or_shrine,30.225,70.733333,PK60702,PK607,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03226,Khwaja Muhammad Hussain,muslim,muslim_tomb_or_shrine,30.195833,71.008333,PK62303,PK623,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03227,Koat Temple,hindu,hindu_temple_or_samadhi,32.860278,72.760278,PK60503,PK605,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -3239,7 +3239,7 @@ U03236,Mahan Singh Samadhi,unknown,sikh_gurdwara_or_samadhi,32.156487,74.188782,
 U03237,Mahboob Khan Tomb,muslim,muslim_tomb_or_shrine,30.302778,70.936111,PK62303,PK623,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03238,Makewali Gurdwara,sikh,sikh_gurdwara_or_samadhi,32.141667,73.897222,PK60903,PK609,PK6,doam,doam_documented,yes,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U03239,Shrine of Hazrat Ali Sarwar,muslim,sufi_shrine_or_saints_tomb,29.622216,71.91545,PK61902,PK619,PK6,doam,doam_documented,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
-U03240,Makhdoom Zikrya Tomb,muslim,muslim_tomb_or_shrine,29.880556,72.361111,PK63602,PK636,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03240,Makhdoom Zikrya Tomb,muslim,muslim_tomb_or_shrine,29.880556,72.361111,PK63602,PK636,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03241,Malapdas Smadh,unknown,unclear,30.426389,73.272222,PK62702,PK627,PK6,doam,doam_documented,yes,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U03242,Malot Temple,hindu,hindu_temple_or_samadhi,32.684535,72.799589,PK60503,PK605,PK6,doam,web_confirmed,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03243,Maqbara Joiwan Da,muslim,muslim_tomb_or_shrine,29.670833,72.141667,PK63602,PK636,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3250,7 +3250,7 @@ U03247,Mausoleum of Syed Qambar Shah,muslim,muslim_tomb_or_shrine,30.341212,73.3
 U03248,Mian Jan Muhammad Tomb,muslim,muslim_tomb_or_shrine,32.018056,73.783333,PK61101,PK611,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03249,Mitranwali Hindu Temple A,hindu,hindu_temple_or_samadhi,32.498611,74.241667,PK63403,PK634,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03250,Mitranwali Hindu Temple B,hindu,hindu_temple_or_samadhi,32.381944,74.241667,PK63401,PK634,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-U03251,Muhammad Rajan Shah Tomb,muslim,muslim_tomb_or_shrine,31.143056,70.929167,PK61802,PK618,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03251,Muhammad Rajan Shah Tomb,muslim,muslim_tomb_or_shrine,31.143056,70.929167,PK61802,PK618,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03252,Murrhi Temple,hindu,hindu_temple_or_samadhi,32.927814,72.4162,PK60504,PK605,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03253,Nakkah Temple,hindu,hindu_temple_or_samadhi,32.85513,72.751633,PK60503,PK605,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03254,Narshingh Phur,hindu,hindu_temple_or_samadhi,32.579222,72.384828,PK61602,PK616,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -3263,7 +3263,7 @@ U03260,Pakka Gurduara Gru Nanak,sikh,sikh_gurdwara_or_samadhi,30.056944,72.76944
 U03261,Pakka Sidhar Smadh,unknown,unclear,30.325,73.277778,PK62702,PK627,PK6,doam,doam_documented,yes,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U03262,Perhalad Temple,hindu,hindu_temple_or_samadhi,30.201133,71.470886,PK62202,PK622,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03263,Pid Temple,hindu,hindu_temple_or_samadhi,32.679444,72.97,PK60502,PK605,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-U03264,Pir Adil Tomb,muslim,sufi_shrine_or_saints_tomb,30.180556,70.733333,PK60702,PK607,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U03264,Pir Adil Tomb,muslim,sufi_shrine_or_saints_tomb,30.180556,70.733333,PK60702,PK607,PK6,doam; auqaf_register,verified,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03265,Pir Charage Shah,muslim,muslim_tomb_or_shrine,30.45,71.813889,PK61502,PK615,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03266,Pir Mahmood Shah Tomb,muslim,muslim_tomb_or_shrine,29.9,72.15,PK63602,PK636,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03267,Pir Manjhan Sultan,muslim,sufi_shrine_or_saints_tomb,30.216667,71.316667,PK62304,PK623,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
@@ -3305,34 +3305,34 @@ U03302,Shah Yousaf Tomb (Khanewal),muslim,muslim_tomb_or_shrine,30.119444,71.946
 U03303,Shahzadi ka Maqbara,muslim,muslim_tomb_or_shrine,31.580882,74.364021,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03304,Shaikh Haji Banga Tomb,muslim,muslim_tomb_or_shrine,30.352778,70.970833,PK62303,PK623,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03305,Shiv Ganga,hindu,hindu_temple_or_samadhi,32.703245,72.837851,PK60503,PK605,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-U03306,Shrine of Abdul Wahab Bukhari,muslim,muslim_tomb_or_shrine,30.571971,70.942134,PK62303,PK623,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03306,Shrine of Abdul Wahab Bukhari,muslim,muslim_tomb_or_shrine,30.571971,70.942134,PK62303,PK623,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03307,Shrine of Baba Fazal Shah Kalyami,muslim,muslim_tomb_or_shrine,33.610528,73.385561,PK63002,PK630,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03308,Shrine of Hazrat Abdul Salam Chishti,muslim,muslim_tomb_or_shrine,32.325914,75.294492,PK62502,PK625,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03309,Shrine of Hazrat Aishan Sahib,muslim,muslim_tomb_or_shrine,31.583536,74.35439,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03308,Shrine of Hazrat Abdul Salam Chishti,muslim,muslim_tomb_or_shrine,32.325914,75.294492,PK62502,PK625,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03309,Shrine of Hazrat Aishan Sahib,muslim,muslim_tomb_or_shrine,31.583536,74.35439,PK61701,PK617,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03310,Shrine of Hazrat Badshahan,muslim,muslim_tomb_or_shrine,32.287843,72.35245,PK61601,PK616,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03311,Shrine of Hazrat Diwan Chawali Mashaikh,muslim,muslim_tomb_or_shrine,30.209949,72.67987,PK63601,PK636,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03311,Shrine of Hazrat Diwan Chawali Mashaikh,muslim,muslim_tomb_or_shrine,30.209949,72.67987,PK63601,PK636,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03312,Shrine of Hazrat Hoo Ba Hoo,muslim,muslim_tomb_or_shrine,32.768849,72.69668,PK60503,PK605,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03313,Shrine of Hazrat Mian Meer Sahib,muslim,sufi_shrine_or_saints_tomb,31.548697,74.360171,PK61701,PK617,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U03313,Shrine of Hazrat Mian Meer Sahib,muslim,sufi_shrine_or_saints_tomb,31.548697,74.360171,PK61701,PK617,PK6,doam; auqaf_register,verified,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03314,Shrine of Hazrat Mir Muhammad Zarif,muslim,muslim_tomb_or_shrine,32.497121,74.518066,PK63404,PK634,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03315,Shrine of Hazrat Noor Muhammad,muslim,muslim_tomb_or_shrine,29.354514,70.325597,PK62901,PK629,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03316,Shrine of Hazrat Pir Abdur Razzaq,muslim,muslim_tomb_or_shrine,30.909071,71.970961,PK61201,PK612,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03317,Shrine of Hazrat Pir Abdur Rehman Qureshi,muslim,muslim_tomb_or_shrine,30.749204,71.815412,PK61201,PK612,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03318,Shrine of Hazrat Pir Mallah Rahim Pur Kuchian,muslim,muslim_tomb_or_shrine,32.47834,74.440091,PK63404,PK634,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03319,Shrine of Hazrat Sadiq Nihang,muslim,muslim_tomb_or_shrine,30.939928,72.161804,PK61203,PK612,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03318,Shrine of Hazrat Pir Mallah Rahim Pur Kuchian,muslim,muslim_tomb_or_shrine,32.47834,74.440091,PK63404,PK634,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03319,Shrine of Hazrat Sadiq Nihang,muslim,muslim_tomb_or_shrine,30.939928,72.161804,PK61203,PK612,PK6,doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03320,Shrine of Hazrat Sadr-ud-din Sadr Jahan,muslim,muslim_tomb_or_shrine,31.591105,74.324386,PK61702,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03321,Shrine of Hazrat Saidan Shah,muslim,muslim_tomb_or_shrine,32.718874,72.984759,PK60502,PK605,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03322,Shrine of Hazrat Shah Chiragh and attached mosque,muslim,muslim_tomb_or_shrine,31.552385,74.309783,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03321,Shrine of Hazrat Saidan Shah,muslim,muslim_tomb_or_shrine,32.718874,72.984759,PK60502,PK605,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03322,Shrine of Hazrat Shah Chiragh and attached mosque,muslim,muslim_tomb_or_shrine,31.552385,74.309783,PK61701,PK617,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03323,Shrine of Hazrat Shah Hussain Sadozai,muslim,muslim_tomb_or_shrine,30.191011,71.448944,PK62202,PK622,PK6,doam,web_confirmed,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03324,Shrine of Hazrat Shah Jamal,muslim,muslim_tomb_or_shrine,32.302556,74.14705,PK60904,PK609,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03325,Shrine of Hazrat Sikander Shah,muslim,muslim_tomb_or_shrine,31.538077,74.281513,PK61702,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03326,Shrine of Hazrat Sultan Ayub Qattal,muslim,muslim_tomb_or_shrine,29.823652,71.810299,PK61901,PK619,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03327,Shrine of Hazrat Tajj-u-din Makhdum,muslim,muslim_tomb_or_shrine,31.174798,72.10175,PK61204,PK612,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03326,Shrine of Hazrat Sultan Ayub Qattal,muslim,muslim_tomb_or_shrine,29.823652,71.810299,PK61901,PK619,PK6,doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03327,Shrine of Hazrat Tajj-u-din Makhdum,muslim,muslim_tomb_or_shrine,31.174798,72.10175,PK61204,PK612,PK6,doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03328,Shrine of Hazrat Taj Muhammad,muslim,muslim_tomb_or_shrine,29.104153,70.331157,PK62902,PK629,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03329,Shrine of Hazrat Tawakkal Shah Rehman,muslim,muslim_tomb_or_shrine,32.68276,74.426916,PK61001,PK610,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03329,Shrine of Hazrat Tawakkal Shah Rehman,muslim,muslim_tomb_or_shrine,32.68276,74.426916,PK61001,PK610,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03330,Shrine of Mian Wadda Sahib,muslim,muslim_tomb_or_shrine,31.570761,74.377642,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03331,Shrine of Pir Hassan Kabir u Din,muslim,sufi_shrine_or_saints_tomb,29.237357,71.078821,PK60301,PK603,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U03331,Shrine of Pir Hassan Kabir u Din,muslim,sufi_shrine_or_saints_tomb,29.237357,71.078821,PK60301,PK603,PK6,doam; auqaf_register,verified,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03332,Shrine of Qutab Shah Wali,muslim,muslim_tomb_or_shrine,32.488559,74.524097,PK63404,PK634,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03333,Shrine of Sultan Ahmad Qattal,muslim,sufi_shrine_or_saints_tomb,29.505045,71.224116,PK62201,PK622,PK6,doam,web_confirmed,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+U03333,Shrine of Sultan Ahmad Qattal,muslim,sufi_shrine_or_saints_tomb,29.505045,71.224116,PK62201,PK622,PK6,doam; auqaf_register,verified,yes,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
 U03334,Sikh Gurdawara,sikh,sikh_gurdwara_or_samadhi,32.526369,72.136728,PK61602,PK616,PK6,doam,doam_documented,yes,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 U03335,Sikh Temple Kalas Wala,hindu,hindu_temple_or_samadhi,32.202778,74.65,PK63402,PK634,PK6,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03336,Singhpura Tomb,muslim,muslim_tomb_or_shrine,31.582447,74.366434,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3369,7 +3369,7 @@ U03366,Tomb of Hazrat Musa Pak Shaheed and (Attached mosque),muslim,muslim_tomb_
 U03367,Tomb of Hazrat Sadrudin Shamsi,muslim,muslim_tomb_or_shrine,28.928744,70.95186,PK62802,PK628,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03368,Tomb of Hazrat Shah Ismail,muslim,muslim_tomb_or_shrine,31.562173,74.308014,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03369,"Tomb of Hazrat Sheikh Ahmad Kabir at Dhanot, Lodhran",muslim,muslim_tomb_or_shrine,29.586044,71.751149,PK61902,PK619,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03370,"Tomb of Hazrat Sheikh, Kabirwala",muslim,muslim_tomb_or_shrine,30.401891,71.869515,PK61502,PK615,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03370,"Tomb of Hazrat Sheikh, Kabirwala",muslim,muslim_tomb_or_shrine,30.401891,71.869515,PK61502,PK615,PK6,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03371,Tomb of Hazrat Shiekh Ismail Qureshi,muslim,muslim_tomb_or_shrine,30.196779,71.469415,PK62202,PK622,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03372,Tomb of Mahabat Khan (Baghbanpura),muslim,muslim_tomb_or_shrine,31.58,74.374167,PK61701,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03373,Tomb of Mian Dalail,muslim,muslim_tomb_or_shrine,30.199477,71.452498,PK62202,PK622,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3387,7 +3387,7 @@ U03384,Tomb of Syed Safiuddin Haqqani Gazroni,muslim,muslim_tomb_or_shrine,29.23
 U03385,Tomb of Tahir Khan Nahar (Sitpur),muslim,muslim_tomb_or_shrine,29.238889,70.841667,PK62802,PK628,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03386,Tomb of Wakeel Khan,muslim,muslim_tomb_or_shrine,31.112802,74.466783,PK61402,PK614,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03387,Tomb of Zebun-Nisa,muslim,muslim_tomb_or_shrine,31.542207,74.294274,PK61702,PK617,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03388,Tomb Shah Rehman,muslim,muslim_tomb_or_shrine,32.123611,73.8125,PK60903,PK609,PK6,doam; colonial_gazetteer,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03388,Tomb Shah Rehman,muslim,muslim_tomb_or_shrine,32.123611,73.8125,PK60903,PK609,PK6,doam; colonial_gazetteer; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03389,Tomb Shah Tajpir,muslim,muslim_tomb_or_shrine,32.198611,73.930556,PK60904,PK609,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03390,"Tombs of Petric Alexander Vana, Andrew and William Anderson",muslim,secular_tomb_or_memorial,30.198692,71.474807,PK62202,PK622,PK6,doam,web_confirmed,no,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 U03391,Tomb Syed Munawar Shah,muslim,muslim_tomb_or_shrine,32.141667,73.898889,PK60903,PK609,PK6,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3436,7 +3436,7 @@ U03433,Dargah Hussain Shah Jillani,muslim,muslim_tomb_or_shrine,25.233794,68.774
 U03434,Dargah Makhdoom Muhammad Ismail Soomro,muslim,muslim_tomb_or_shrine,25.233172,68.774611,PK72401,PK724,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03435,Dargah Mehar Shah Ghazi,muslim,muslim_tomb_or_shrine,27.953981,68.630953,PK72004,PK720,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03436,Dargah Nawab Khuwaja Pir Abdulrehman Plot No.508,muslim,muslim_tomb_or_shrine,27.955556,68.633467,PK72004,PK720,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03437,Dargah of Makki Shah at Katcha Qila,muslim,muslim_tomb_or_shrine,25.378578,68.36335,PK70602,PK706,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03437,Dargah of Makki Shah at Katcha Qila,muslim,muslim_tomb_or_shrine,25.378578,68.36335,PK70602,PK706,PK7,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03438,Dargah of Shahabuddin Shah Jeelani,muslim,muslim_tomb_or_shrine,24.642824,68.831838,PK70101,PK701,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03439,Dargah Shah Mehmood,muslim,muslim_tomb_or_shrine,25.232714,68.774761,PK72401,PK724,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03440,Dargah Syed Mir Jan Ullah Rizvi,muslim,muslim_tomb_or_shrine,27.689106,68.894764,PK72303,PK723,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3505,7 +3505,7 @@ U03502,Mian Moosa Dargah,muslim,muslim_tomb_or_shrine,24.781042,68.886506,PK7010
 U03503,Mian Mubarak Khan Tomb,muslim,muslim_tomb_or_shrine,27.385556,67.789444,PK70907,PK709,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03504,Tomb of Mian Noor Mohammad Kalhoro,muslim,muslim_tomb_or_shrine,26.550033,68.064325,PK71901,PK719,PK7,doam,web_confirmed,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03505,Mian Shahal Muhammad Tomb,muslim,muslim_tomb_or_shrine,27.605556,68.083333,PK70903,PK709,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03506,Mir Masum`s Minar and Tomb,muslim,muslim_tomb_or_shrine,27.694631,68.866564,PK72305,PK723,PK7,doam,web_confirmed,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03506,Mir Masum`s Minar and Tomb,muslim,muslim_tomb_or_shrine,27.694631,68.866564,PK72305,PK723,PK7,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03507,Mirpur Buro Temple (School),hindu,hindu_temple_or_samadhi,28.200278,68.753333,PK70703,PK707,PK7,doam,doam_documented,yes,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 U03508,Mir Sobdar Khan Jamali Tomb,muslim,muslim_tomb_or_shrine,27.975,67.836111,PK70905,PK709,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03509,Mitho Khan Mastoi Tomb,muslim,muslim_tomb_or_shrine,27.85,67.95,PK70905,PK709,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -3535,7 +3535,7 @@ U03532,Sadu Bela Temple,hindu,hindu_temple_or_samadhi,27.688889,68.888333,PK7230
 U03533,Sakhi Allah Yar Tomb,muslim,muslim_tomb_or_shrine,27.145556,68.377778,PK71703,PK717,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03534,Sakhi Dallel Rind Tomb,muslim,muslim_tomb_or_shrine,26.342294,67.71715,PK70803,PK708,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03535,Sakhi Dawood Wahi Shrine,muslim,muslim_tomb_or_shrine,26.931389,68.072778,PK71701,PK717,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-U03536,Sakhi Jam Datar Asgher Ali Shrine,muslim,muslim_tomb_or_shrine,26.293056,68.502778,PK71902,PK719,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+U03536,Sakhi Jam Datar Asgher Ali Shrine,muslim,muslim_tomb_or_shrine,26.293056,68.502778,PK71902,PK719,PK7,doam; auqaf_register,verified,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03537,Sakhi Shah Mehmood Tomb,muslim,muslim_tomb_or_shrine,26.323611,67.953889,PK71901,PK719,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03538,Saleh Shah Tomb,muslim,muslim_tomb_or_shrine,27.794444,68.2875,PK71304,PK713,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 U03539,Samandaro Faqir,muslim,muslim_tomb_or_shrine,26.3625,68.343889,PK71902,PK719,PK7,doam,doam_documented,yes,1,1,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0

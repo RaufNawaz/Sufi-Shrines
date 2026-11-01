@@ -21,7 +21,6 @@ from __future__ import annotations
 
 import re
 import sys
-from difflib import SequenceMatcher
 from pathlib import Path
 
 import geopandas as gpd
@@ -108,49 +107,20 @@ pts.to_csv(OUT / "exposure_places.csv", index=False, lineterminator="\n",
            columns=["place_id", "name", "tradition", "kind", "lat", "lon", "tehsil_code", "district_code",
                     "province_code", "sources", "tier", "in_final", *MEASURES])
 
-# ---- colonial gazetteer (Malik & Mirza WP30 App. 1): tehsil as written -> modern tehsil ------
+# ---- colonial gazetteer (Malik & Mirza WP30 App. 1): each row -> modern tehsil and district ------
+# Since 31 October 2026 a reviewed table, not a fuzzy name match (exposure/colonial_mapping_README.md): a row with a
+# hand-judged match to a verified-DB point takes that point's polygons; otherwise the colonial tahsil's headquarters
+# town (cited to the Imperial Gazetteer of India, 1908) gives a proxy tehsil; one row whose successor district cannot
+# be decided (Shahpur, no tahsil) is not counted. Built by exposure/make_gazetteer_mapping_reviewed.py.
 gz = pd.read_csv(GIS / "shrine_sources/registers/gazetteer_shrines_malik_mirza.csv", dtype=str)
-dist = pd.read_csv(GIS / "atlas/atlas_district.csv", usecols=["district_code", "district_name", "province_code"])
-punjab_teh = teh[teh["province_code"] == "PK6"] if (teh["province_code"] == "PK6").any() else teh
-COLONIAL_TO_MODERN = {  # renamed colonial districts; documented, not inferred from shrine names
-    "Montgomery": "Sahiwal", "Lyallpur": "Faisalabad", "Shahpur": "Sargodha", "Campbellpur": "Attock",
-    "Dera Ghazi Khan": "Dera Ghazi Khan", "D.G. Khan": "Dera Ghazi Khan",
-}
-
-
-# Flagged by hand: Allahabad (Bahawalpur State) is a town now in Liaquatpur tehsil, Rahim Yar Khan
-# district, not in Bahawalpur district. A geographic placement, listed so it can be checked.
-MANUAL = {"Allahbad": "Rahim Yar Khan", "Layyah": "Leiah"}  # Leiah: the atlas spelling of Layyah
-
-
-def norm(s: str) -> str:
-    return re.sub(r"[^a-z]", "", str(s).lower())
-
-
-rows = []
-for _, r in gz.iterrows():
-    t = norm(r["tehsil_as_written"])
-    cand = punjab_teh.assign(score=punjab_teh["tehsil_name"].map(lambda x: SequenceMatcher(None, norm(x), t).ratio()))
-    best = cand.sort_values("score", ascending=False).iloc[0]
-    if best["score"] >= 0.85:
-        rows.append((r["row"], r["colonial_district"], r["tehsil_as_written"], best["tehsil_code"],
-                     best["tehsil_name"], best["district_code"], "tehsil_name", round(best["score"], 3)))
-        continue
-    # a tehsil that is now a district of its own (Layyah), then the renamed colonial district
-    dm = dist[dist["district_name"].map(norm) == t]
-    if not len(dm) and r["tehsil_as_written"] in MANUAL:
-        dm = dist[dist["district_name"] == MANUAL[r["tehsil_as_written"]]]
-    if not len(dm):
-        cd = COLONIAL_TO_MODERN.get(r["colonial_district"], r["colonial_district"])
-        dm = dist[dist["district_name"].map(norm) == norm(cd)]
-    rows.append((r["row"], r["colonial_district"], r["tehsil_as_written"], "", "",
-                 dm["district_code"].iloc[0] if len(dm) else "", "colonial_district" if len(dm) else "unmapped",
-                 round(best["score"], 3)))
-gmap = pd.DataFrame(rows, columns=["row", "colonial_district", "tehsil_as_written", "tehsil_code", "tehsil_name",
-                                   "district_code", "method", "best_tehsil_score"])
+gmap = pd.read_csv(OUT / "gazetteer_mapping_reviewed.csv", dtype=str).fillna("")
+check("reviewed gazetteer mapping covers every gazetteer row exactly once",
+      sorted(gmap["row"]) == sorted(gz["row"]) and gmap["row"].is_unique, f"{len(gmap)} rows")
+bad = gmap[(gmap["tehsil_code"] != "") & ~gmap["tehsil_code"].isin(set(teh["tehsil_code"]))]
+check("every reviewed tehsil code exists in the boundaries", bad.empty, ", ".join(bad["row"]))
+check("only the documented ambiguous row is left unplaced",
+      set(gmap.loc[gmap["district_code"] == "", "basis"]) <= {"ambiguous"}, f"{(gmap['district_code'] == '').sum()}")
 gmap.to_csv(OUT / "gazetteer_tehsil_map.csv", index=False, lineterminator="\n")
-check("gazetteer rows mapped to a district", (gmap["district_code"] != "").mean() > 0.9,
-      f"{(gmap['district_code'] == '').sum()} unmapped of {len(gmap)}")
 att = pd.to_numeric(gz.set_index("row")["fair_attendance_as_written"].str.replace(",", ""), errors="coerce")
 gmap["attendance"] = gmap["row"].map(att)
 
