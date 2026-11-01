@@ -35,7 +35,7 @@ import geopandas as gpd
 import pyreadr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_census_outcomes import rd, KEY, _n          # noqa: E402  same unit keying as step one
+from build_census_outcomes import rd, KEY, _n, package_table   # noqa: E402  same unit keying as step one
 from census_crosswalk import match, DISTRICT_FIX        # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -246,7 +246,7 @@ def main(a):
     dn = district_codes(dist)
 
     print("Tables 4 and 6 (district)")
-    t1 = pyreadr.read_r(str(Path(a.census) / "TABLE_01.RData"))["TABLE_01"]
+    t1 = package_table(a.census, "TABLE_01")      # with step one's corrections, as rd() reads it
     t1 = t1[t1.REGION == "OVERALL"]
     ages = age_counts(a.census, dn, t1.groupby(district_key(t1.DISTRICT)).ALL_SEXES.sum())
     mar = marital_counts(a.census, dn)

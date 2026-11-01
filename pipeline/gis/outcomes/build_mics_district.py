@@ -36,6 +36,7 @@ GIS = HERE.parent
 GPKG = GIS / "shrines_foundation.gpkg"
 SRC = GIS / "sources/mics"
 CHECKS = []
+SHORT_ROWS = []   # (district, MICS code) read by short_row(): rows with blank columns
 REPORTS = {   # province -> (file in sources/mics, survey label)
     "Punjab": ("punjab_mics_2017_18_vol3.pdf", "Punjab MICS 2017-18"),
     "Sindh": ("sindh_mics_2018_19_sfr.pdf", "Sindh MICS 2018-19"),
@@ -91,6 +92,32 @@ ALIAS = {"dgkhan": "deraghazikhan", "rykhan": "rahimyarkhan", "ttsingh": "tobate
 CODE = r"(?:[A-Z]{2}\.\d+[a-z]?|-)"
 VAL = r"-?\d[\d,]*(?:\.\d+)?"
 ROW = re.compile(rf"^\s*(.*?)\s*(?<!\S)({CODE})\s+({VAL})\s+({VAL})\s+(\S+)\s+(\S+)\s+(\S+)\s+(\S+)\s+(\S+)\s+({VAL})\s+({VAL})\s*$")
+MICS_CODE = re.compile(r"^[A-Z]{2}\.\d+[a-z]?$")
+NUMBER = re.compile(rf"^{VAL}$")
+
+
+def short_row(l):
+    """An SE-table row with columns left blank, which ROW (all nine numbers) cannot read. Two kinds, each
+    accepted only when the printed numbers prove which columns are blank:
+      zero: value and standard error both 0.0000, so the coefficient of variation and design effect are
+            undefined and printed blank (6 numbers). Punjab Vol. III, 13 rows, e.g. Jhelum PR.4a; Vol. II's
+            district tables print the same 0.0 (Jhelum PR.4a, Gujranwala and Hafizabad LN.22d).
+      no n: the two sample sizes blank (7 numbers), recognised by the report's own arithmetic: the third
+            number is SE / value and the fourth is the square of the fifth (Sindh, e.g. Sukkur TC.53).
+    Returns ROW's 11 groups (blank columns as ""), or None."""
+    t = l.split()
+    k = next((i for i, x in enumerate(t) if MICS_CODE.match(x)), None)
+    if k is None or not all(NUMBER.match(x) for x in t[k + 1:]):
+        return None
+    n = [float(x.replace(",", "")) for x in t[k + 1:]]
+    label = l[:l.index(t[k])].strip() if k else ""
+    if len(n) == 6 and n[0] == 0 and n[1] == 0:
+        g = [t[k + 1], t[k + 2], "", "", "", t[k + 3], t[k + 4], t[k + 5], t[k + 6]]
+    elif (len(n) == 7 and n[0] > 0 and abs(n[2] - n[1] / n[0]) <= 0.0006 and abs(n[3] - n[4] ** 2) <= 0.002):
+        g = t[k + 1:k + 6] + ["", ""] + t[k + 6:k + 8]
+    else:
+        return None
+    return [None, label, t[k]] + g
 
 
 def check(name, kind, measured, reference, ok, hard=True, note=""):
@@ -133,19 +160,24 @@ def district_tables(lines):
             cur = None
             continue
         r = ROW.match(l)
-        if not r:
-            continue
-        label = r.group(1).strip()
+        if r:
+            r = [None] + [r.group(i) for i in range(1, 12)]
+        else:
+            r = short_row(l)
+            if not r:
+                continue
+            SHORT_ROWS.append((cur, r[2]))
+        label = r[1].strip()
         if not label and k > 0:
             label = lines[k - 1].strip()
-        code = r.group(2)
+        code = r[2]
         if code == "-" and "fertility" in label.lower():
             code = "TFR"
         n_seen = seen_codes[cur].get(code, 0)
         seen_codes[cur][code] = n_seen + 1
         low = label.lower()
         sex = "women" if "(women" in low else "men" if "(men" in low else ("women" if n_seen == 0 else "men")
-        out[cur].append((code, sex, f(r.group(3)), f(r.group(4)), f(r.group(10)), f(r.group(11)), f(r.group(9))))
+        out[cur].append((code, sex, f(r[3]), f(r[4]), f(r[10]), f(r[11]), f(r[9])))
     return out
 
 
@@ -178,7 +210,11 @@ def main():
                   note="mics.unicef.org refuses scripted downloads; save the Survey Findings Report there by hand")
             continue
         present.append(survey)
+        n_short = len(SHORT_ROWS)
         tables = district_tables(text(pdf))
+        short = SHORT_ROWS[n_short:]
+        print(f"  {survey}: {len(short)} rows with blank columns read by short_row(): "
+              + ", ".join(f"{d} {c}" for d, c in short))
         check(f"{survey}: district sampling-error tables read", "integrity", f"{len(tables)} districts",
               "every district the survey was designed for", len(tables) >= 25)
         for name, items in tables.items():

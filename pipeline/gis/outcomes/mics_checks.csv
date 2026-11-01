@@ -11,6 +11,6 @@ Punjab mics_under5_mortality: Volume III SE tables vs Volume II district table,i
 "mics_tfr vs child_woman_ratio, districts",convergent,"rho = +0.78, n = 65","sign +, |rho| >= 0.4",pass,
 "mics_married_before_18 vs nns_married_before_18, districts",convergent,"rho = +0.76, n = 65","sign +, |rho| >= 0.4",pass,
 "mics_reading_skills vs youth_literacy_15_24, districts",convergent,"rho = +0.89, n = 65","sign +, |rho| >= 0.4",pass,
-"mics_birth_registration vs literacy_female, districts",convergent,"rho = +0.84, n = 65","sign +, |rho| >= 0.4",pass,
+"mics_birth_registration vs literacy_female, districts",convergent,"rho = +0.83, n = 65","sign +, |rho| >= 0.4",pass,
 "Punjab MICS 2017-18: under-five mortality vs census female literacy, within the province",convergent,"rho = -0.56, n = 36; median U5MR 72","sign -, |rho| >= 0.3",pass,
-"Sindh MICS 2018-19: under-five mortality vs census female literacy, within the province",convergent,"rho = -0.44, n = 29; median U5MR 42","sign -, |rho| >= 0.3",pass,
+"Sindh MICS 2018-19: under-five mortality vs census female literacy, within the province",convergent,"rho = -0.42, n = 29; median U5MR 42","sign -, |rho| >= 0.3",pass,
