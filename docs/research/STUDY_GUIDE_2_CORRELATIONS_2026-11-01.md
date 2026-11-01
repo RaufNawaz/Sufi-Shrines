@@ -57,6 +57,8 @@ produced **1**. Most of what one biased source finds is its bias.
 
 ### 3.1 B1: shrines and landlessness (the strongest substantive result)
 
+_In depth, with the effect in percentage points and the spec-curve correction: `B1_LANDLESSNESS_2026-11-01.md`._
+
 **The finding.** A standard deviation more Muslim shrines in a district goes with about 0.15 SD fewer households
 owning agricultural land (PSLM 2019-20), with province FE and population, area and urban share held fixed.
 
@@ -66,7 +68,7 @@ owning agricultural land (PSLM 2019-20), with province FE and population, area a
 | Each source                              | Archive −0.12, DOAM −0.12, OSM −0.18, saints only −0.15, verified final set −0.16; GeoNames −0.11 (n.s.); Wikidata ≈ 0 (87 places) |
 | Adding mosques and geography             | −0.17 SD, p 0.006                                                         |
 | Oster's δ (exact, `psacalc`)             | ≈ 10: unobservables would need to be 10× as important as the controls    |
-| Spec curve                               | 0 of 128 specifications significantly positive                            |
+| Spec curve                               | 1 of 128 significantly positive (Wikidata, no FE); main set negative in 16 of 16 |
 | Strict data, no substitutions            | −0.19 SD, p 0.007                                                         |
 | Settlement history (round 2)             | Main −0.11 (p 0.07); archive −0.15 (p < 0.001); every source keeps the sign |
 

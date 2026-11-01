@@ -152,7 +152,7 @@ findings.append(dict(
              "agricultural land (PSLM 2019-20), with province fixed effects and population, area and urban share "
              "held fixed. It holds in the archive, DOAM and OSM, and GeoNames has the same sign; spatial standard "
              "errors barely change it, and adding urbanisation, mosques and geography leaves it as large (Oster's "
-             "delta far above 1). Across 128 specifications none is significantly positive. "
+             "delta far above 1). Of 128 specifications one is significantly positive, Wikidata's count with no fixed effects. "
              "It fits Malik and Mirza's account of shrine families as landed elites. It is a district-level "
              "association: which way it runs (shrines in unequal places, or shrine families acquiring land) "
              "this data cannot say."),

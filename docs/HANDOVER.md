@@ -23340,3 +23340,13 @@ the same shrine, the Auqaf calendar governs (8 shrines in the urs design; `resea
 `stata/U_urs.do` now takes that variant (V4, `union_auqaf_rules`, 56 shrines) as its main specification: +0.015 asinh
 radiance, CI −0.05 to 0.08, randomization-inference p 0.71. The archive's Events texts themselves are unchanged; the
 ruling applies to the research.
+
+### 9.470, 1 November 2026 (Windows PC): B1's spec curve has one significantly positive specification, not zero
+
+The research documents and `summarize_findings.py` said B1 (shrines and landlessness) had "0 of 128
+specifications significantly positive." `robustness/spec_curve_B1.csv` holds one: Wikidata's count with no fixed
+effects (+0.09, p 0.046). The main set and the verified final set are significantly negative in 16 of 16 each, and
+62% of all 128 are significantly negative. The sentence is corrected everywhere it appeared. **The trap remains:**
+the generator's prose types the count, and `run_all.sh` runs `spec_curve.py` after `summarize_findings.py`, so the
+prose cannot read the curve it describes. Reorder the two and read the count from the CSV before trusting the
+sentence after a re-run. In-depth write-up: `docs/research/B1_LANDLESSNESS_2026-11-01.md`.

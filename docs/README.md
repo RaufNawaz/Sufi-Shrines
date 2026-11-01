@@ -199,6 +199,7 @@ Findings and reviews from the GIS research viewer (`pipeline/gis/viewer/index.ht
 - [`research/SHRINE_CORRELATIONS_ROUND2.md`](research/SHRINE_CORRELATIONS_ROUND2.md) — round 2 of the shrines × welfare research: the new satellite, election and corrected census data scanned, tested and modelled (the local premium is old settlement; the temple–schooling pattern survives it but is not a partition legacy; the urs × Hijri-drift design, null at monthly resolution), 1 November 2026
 - [`research/STUDY_GUIDE_1_DATA_2026-11-01.md`](research/STUDY_GUIDE_1_DATA_2026-11-01.md) — study guide for the thesis: what data the shrines × welfare research uses, how each piece was collected and verified, and what entered the database, 1 November 2026
 - [`research/STUDY_GUIDE_2_CORRELATIONS_2026-11-01.md`](research/STUDY_GUIDE_2_CORRELATIONS_2026-11-01.md) — study guide for the thesis: every correlation from scan to verdict, which stood, which were tested and which to build on (B1 landlessness first), 1 November 2026
+- [`research/B1_LANDLESSNESS_2026-11-01.md`](research/B1_LANDLESSNESS_2026-11-01.md) — B1 in depth: shrines and landlessness by source, every robustness check, the effect in percentage points, weak spots, phrasing, and how to strengthen it, 1 November 2026
 - [`research/SHRINE_CORRELATIONS_ROUND1.md`](research/SHRINE_CORRELATIONS_ROUND1.md) — the round-1 exploratory list of shrine–welfare correlations and the source-concordance test
 - [`research/ECONOMETRICS_RUN_STATUS.md`](research/ECONOMETRICS_RUN_STATUS.md) — the resume file of that run
 
