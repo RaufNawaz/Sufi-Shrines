@@ -379,7 +379,8 @@ TOKENS = {
     "khawaja": r"khawaja|khwaja|khuwaja|khawja|khowaja|khwajah",
 }
 TOK_RE = {t: re.compile(r"(?:^| )(?:" + p + r")(?: |$)") for t, p in TOKENS.items()}
-STRICT = ["pir", "makhdoom", "sahibzada", "diwan", "sajjada", "gaddi_nashin"]
+# Pirzada added 31 October 2026 (Rauf: "pirzada is a title").
+STRICT = ["pir", "pirzada", "makhdoom", "sahibzada", "diwan", "sajjada", "gaddi_nashin"]
 
 
 def title_flags(name):
@@ -503,7 +504,135 @@ def load_2024():
             miss.append(na)
     check("2024: Gallup IND (PTI) rows matched to an aiwan independent", "integrity", f"{hits} of {len(g)}",
           "all", hits == len(g), hard=False, note=("unmatched seats: " + ", ".join(miss[:20])) if miss else "")
+    form47_roles(cand, cons)
     return cand, cons
+
+
+def form47_roles(cand, cons):
+    """The Form-47 result is the 2024 result of record (Rauf, 31 October 2026: "form 47 is verified so use that as
+    an actual and then the new results as the post change results"). Form 47 names the winner and runner-up and
+    their votes: aiwan-e-jamhoor's extraction of the scanned forms (254 seats, names and votes) and CSSR's
+    compilation (266 seats, votes only). Each is located among the seat's candidates of the revised count
+    (ElectionPakistani): by name where aiwan has the form, else by the nearest revised vote total to CSSR's figure.
+    Sets won_src to the Form-47 winner, and adds won_revised (first in the revised count), form47_role and
+    votes_form47. Nothing is imputed for the other candidates: only the top two have Form-47 votes."""
+    f47 = pd.read_csv(F_A_F47).set_index("na")
+    # Where a reading of the ECP's own scanned form (form47/spot_check.csv, 31 Oct 2026) contradicts aiwan's
+    # extraction, the form wins. Today that is NA-5's runner-up: aiwan took the third-placed candidate (Najmuddin
+    # Khan, 37,615); the form's runner-up is Sahibzada Tariqullah (JI), 48,246, as CSSR also has it.
+    sc = HERE / "form47" / "spot_check.csv"
+    if sc.exists():
+        s = pd.read_csv(sc, dtype=str)
+        s = s[s.scan_vs_aiwan.eq("no")]
+        for _, r in s.iterrows():
+            col = {"winner_name": "winner_name", "winner_votes": "winner_votes", "runner_up_name": "runnerup_name",
+                   "runner_up_votes": "runnerup_votes"}.get(r.field)
+            if col is None or r.seat not in f47.index:
+                continue
+            val = r.scan_value
+            if col.endswith("_name"):
+                m = re.search(r"\(([^)]+)\)", val)
+                val = m.group(1) if m else val
+            else:
+                val = float(val)
+            f47.at[r.seat, col] = val
+            print(f"  Form 47 {r.seat} {r.field}: aiwan {r.aiwan_value!r} -> scan {val!r} ({r.source_document})")
+    cs = cons.set_index("constituency_number")
+    cand["won_revised"] = cand.won_src.astype(bool)
+    cand["form47_role"] = ""
+    cand["votes_form47"] = np.nan
+    cand["form47_match"] = ""
+    found, weak = {"winner": 0, "runner_up": 0}, []
+    for na, pool in cand.groupby("constituency_number"):
+        for role, ncol, vcol, ccol in (("winner", "winner_name", "winner_votes", "cssr_winner_votes"),
+                                       ("runner_up", "runnerup_name", "runnerup_votes", "cssr_runnerup_votes")):
+            pool_left = pool[cand.loc[pool.index, "form47_role"] == ""]
+            if na in f47.index and isinstance(f47.at[na, ncol], str):
+                v47 = f47.at[na, vcol]
+                # Whole-string similarity fails here ("Ali Muhammad" is nearer "Zar Muhammad" than "Ali Muhammad
+                # Khan"), so: the share of the form's name tokens found in the candidate's name, plus how near the
+                # revised votes are to the form's (1 when equal, 0 at 5% apart).
+                nm = name_tokens(f47.at[na, ncol])
+                nsc = pool_left.candidate_name.map(lambda n: name_score(f47.at[na, ncol], nm, n))
+                vsc = (1 - 20 * (pool_left.votes - v47).abs() / v47).clip(lower=0).fillna(0)
+                sc = nsc + 0.5 * vsc  # the name leads; the votes break near-ties
+                i = sc.idxmax()
+                how = f"aiwan Form 47 name {nsc[i]:.2f} + votes {vsc[i]:.2f}"
+                if nsc[i] < 0.5 or sc[i] < 0.75:
+                    weak.append(f"{na} {role} ({f47.at[na, ncol]} ~ {pool_left.at[i, 'candidate_name']}, name "
+                                f"{nsc[i]:.2f}, votes {vsc[i]:.2f})")
+            elif na in cs.index and cs.at[na, ccol] == cs.at[na, ccol]:
+                v47 = cs.at[na, ccol]
+                gap = (pool_left.votes - v47).abs()
+                i = gap.idxmin()
+                how = f"CSSR Form 47 votes, nearest revised total (gap {int(gap[i])})"
+                if gap[i] > 0.02 * v47:
+                    weak.append(f"{na} {role} (CSSR votes, gap {int(gap[i])})")
+            else:
+                continue
+            cand.loc[i, ["form47_role", "votes_form47", "form47_match"]] = [role, v47, how]
+            found[role] += 1
+    # Seats with Form-47 figures in either source; NA-8 Bajaur has none in both (polling there was postponed),
+    # so its winner stays the revised count's, and form47_match says so.
+    has47 = {na for na in cs.index if (na in f47.index and isinstance(f47.at[na, "winner_name"], str))
+             or cs.at[na, "cssr_winner_votes"] == cs.at[na, "cssr_winner_votes"]}
+    with47 = cand.constituency_number.isin(has47)
+    cand.loc[with47, "won_src"] = cand.loc[with47, "form47_role"].eq("winner")
+    cand.loc[~with47 & cand.won_revised, "form47_match"] = "no Form-47 figures for this seat; winner from the revised count"
+    check("2024: Form-47 winner located in every seat with Form-47 figures", "coverage",
+          f"{found['winner']} of {len(has47)} ({len(cs) - len(has47)} seat without: "
+          f"{', '.join(sorted(set(cs.index) - has47))})", str(len(has47)), found["winner"] == len(has47), hard=True)
+    check("2024: Form-47 runner-up located", "coverage", f"{found['runner_up']} of {len(has47)}", str(len(has47)),
+          found["runner_up"] == len(has47), hard=False)
+    wins = cand[cand.constituency_number.isin(cs.index)].groupby("constituency_number").won_src.sum()
+    check("2024: exactly one winner per seat after the Form-47 roles", "integrity", f"{int((wins != 1).sum())} seats",
+          "0", bool((wins == 1).all()), hard=True)
+    check("2024: Form-47 roles located with a weak name or vote match", "integrity", f"{len(weak)}", "0",
+          not weak, hard=False, note="; ".join(weak[:12]))
+    both = f47.index.intersection(cs.index)
+    agree = int((f47.loc[both, "winner_votes"] == cs.loc[both, "cssr_winner_votes"]).sum())
+    check("2024: aiwan Form-47 winner votes equal CSSR's", "cross-source", f"{agree} of {len(both)}", str(len(both)),
+          agree / len(both) > 0.95, hard=False)
+    rev = sorted(set(cand.loc[cand.form47_role.eq("winner") & ~cand.won_revised, "constituency_number"]), key=na_num)
+    known = ["NA-79", "NA-81", "NA-154", "NA-251", "NA-261"]
+    check("2024: seats whose Form-47 winner is not first in the revised count equal aiwan's five reversals",
+          "cross-source", ", ".join(rev), ", ".join(known) + " (aiwan's SOURCES.md)", rev == known, hard=True)
+
+
+HONORIFIC = {"s", "o", "d", "w", "son", "of", "dr", "mr", "ch", "chaudhry", "chaudhary", "chaudhri", "haji",
+             "maulana", "mufti", "mian", "malik", "mir", "syed", "sayed", "rana", "sardar", "nawabzada", "engineer",
+             "engr", "khan", "muhammad", "mohammad", "md"}
+
+
+def name_tokens(n):
+    """Distinctive tokens of a name: words of 3+ letters with honorifics and very common names dropped, and
+    'ud din' style particles joined to the next word ("azeem ud din" -> "azeem uddin")."""
+    w = name_join(n) if isinstance(n, str) else ""
+    toks = [t for t in w.split() if len(t) >= 3]
+    return [t for t in toks if t not in HONORIFIC] or toks  # "Mian Khan" is all honorific and common name
+
+
+def name_score(form_name, form_tokens, cand_name):
+    """Token cover of the form's distinctive tokens among all the candidate's tokens, or 1 when the two names
+    are the same once spaces and punctuation go ("Sana Ullah" = "Sanaullah")."""
+    if not isinstance(cand_name, str):
+        return 0.0
+    if key(form_name) and SequenceMatcher(None, key(form_name), key(cand_name)).ratio() >= 0.9:
+        return 1.0
+    return token_cover(form_tokens, [t for t in name_join(cand_name).split() if len(t) >= 3])
+
+
+def name_join(n):
+    """words(n) with 'ud din' style particles and a detached 'ullah'/'uddin' joined into one word."""
+    w = re.sub(r"\b(ud|ul|ur|us|un)\s+", r"\1", words(n))
+    return re.sub(r"\s+(ullah|uddin)\b", r"\1", w)
+
+
+def token_cover(a, b):
+    """Share of the tokens of a with a close match (SequenceMatcher >= 0.8) among the tokens of b."""
+    if not a or not b:
+        return 0.0
+    return sum(any(SequenceMatcher(None, x, y).ratio() >= 0.8 for y in b) for x in a) / len(a)
 
 
 # ----------------------------------------------------------------------------------------------
@@ -937,7 +1066,7 @@ LT = {"lineterminator": "\n", "index": False}
 order = ["year", "election_date", "assembly", "province", "constituency_number", "constituency_name",
          "district_group", "candidate_name", "party_raw", "party_group", "party_rule", "pti_backed", "pti_match",
          "votes", "vote_share", "rank", "won", "contest_status", "title_strict", "title_broad"] + \
-        [f"tok_{t}" for t in TOKENS] + ["source"]
+        [f"tok_{t}" for t in TOKENS] + ["source", "won_revised", "form47_role", "votes_form47", "form47_match"]
 cand["province"] = cand.province
 cand_out = cand.reindex(columns=order).sort_values(["year", "assembly", "constituency_number", "rank"],
                                                     key=lambda s: s.map(na_num) if s.name == "constituency_number" else s)
@@ -961,6 +1090,19 @@ check("party labels classified other than 'other' by default with >1% of an elec
 
 # sources.tsv
 FETCH = {
+    SRC / "cssr_pdf" / "Elections_2024_data.pdf":
+        ("https://old.researchcollective.org/Documents/Elections_2024_data.pdf",
+         "source of record for CSSR's Form-47 compilation (equal to the xlsx in all 3,192 cells; form47/cssr_pdf_vs_xlsx.csv)"),
+    SRC / "aiwan_public" / "data_results_2024_na_2024_form47_official.csv":
+        ("https://aiwan.adaad.org/data/results_2024/na_2024_form47_official.csv",
+         "public copy of aiwan's Form-47 extraction, byte-identical to aiwan/; scans indexed in form47/form47_pdf_index.csv"),
+    SRC / "aiwan_public" / "data_results_2024_na_2024_candidates.csv":
+        ("https://aiwan.adaad.org/data/results_2024/na_2024_candidates.csv", "public copy, byte-identical to aiwan/"),
+    SRC / "aiwan_public" / "data_na_2023delim_app.geojson":
+        ("https://aiwan.adaad.org/data/na_2023delim_app.geojson", "2023-delimitation seat outlines (verify_crosswalk.py)"),
+    SRC / "aiwan_public" / "tlp_margin_seats_2024.csv":
+        ("https://adaad.org/data/2026-10/tlp_margin_seats_2024.csv",
+         "adaad.org 'Punching above its vote' (14 Oct 2026), CC BY 4.0; TLP seat file used in F_form47.do"),
     F_GALLUP: ("https://opendata.com.pk/dataset/31ed67e7-b1b1-4eb3-a115-92184a24abc9/resource/9e385875-efa0-4f58-aa8c-c2bac028b086/download/gallup-pakistan-elections-database-1970-2024-national-assembly.csv",
                "primary NA 1970/1977/1988/1990; cross-check 1993-2024; PTI backing 2024"),
     F_COOK: ("https://raw.githubusercontent.com/colincookman/pakistan_election_results_2018/master/data/pk_candidate_data_consolidated_090418.csv",
@@ -980,10 +1122,19 @@ for f in sorted(A.iterdir()):
                 "primary NA 1985; 2024 candidate votes; seat names 1977-1990; district lineage; cross-checks"
                 if "results" in rel or "districts" in rel or "2018" in rel or "historic" in rel else "documentation")
 src_rows = []
+# Publisher and licence by source folder, as each source states them (README.md, "Licences").
+CITE = {"opendata_pk": ("Gallup Pakistan, Elections Database 1970-2024, via opendata.com.pk", "CC BY"),
+        "cookman": ("Colin Cookman, pakistan_election_results_2018 (ECP scrape)", "GPL-3.0"),
+        "aiwan": ("aiwan-e-jamhoor (Hiba Sameen), github.com/hibasameen/aiwan-e-jamhoor", "CC BY 4.0, subject to upstream terms"),
+        "aiwan_public": ("aiwan-e-jamhoor / Adaad (aiwan.adaad.org, adaad.org)", "CC BY 4.0"),
+        "cssr_form47_2024": ("Collective for Social Science Research, compilation of ECP Form 47", "none stated"),
+        "cssr_pdf": ("Collective for Social Science Research, compilation of ECP Form 47", "none stated")}
 for f, (url, use) in FETCH.items():
     b = f.read_bytes()
+    cite, lic = CITE.get(f.relative_to(SRC).parts[0], ("", ""))
     src_rows.append({"file": str(f.relative_to(GIS)).replace("\\", "/"), "url": url, "fetched": "2026-10-31",
-                     "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest(), "used_for": use})
+                     "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest(), "used_for": use,
+                     "citation": cite, "licence": lic})
 pd.DataFrame(src_rows).to_csv(HERE / "sources.tsv", sep="\t", **LT)
 
 # codebook
@@ -1016,7 +1167,7 @@ cb = [
     ("panel", f"seatshare_{g}", f"seats_{g} / n_seats_winner_known") for g in GROUPS + list(DERIVED)] + [
     ("panel", "n_seats_winner_named", "seats whose winner has a name in the source"),
     ("panel", "seats_title_strict", "winners with Pir/Makhdoom/Sahibzada/Diwan/Sajjada/Gaddi Nashin in name"),
-    ("panel", "seats_title_broad", "winners with any title token (strict + Pirzada, Gilani/Jilani, Qureshi, Shah, Syed, Bukhari, Khawaja)"),
+    ("panel", "seats_title_broad", "winners with any title token (strict + Gilani/Jilani, Qureshi, Shah, Syed, Bukhari, Khawaja)"),
     ("panel", "seatshare_title_strict", "seats_title_strict / n_seats_winner_named"),
     ("panel", "seatshare_title_broad", "seats_title_broad / n_seats_winner_named"),
     ("panel", "candshare_title_strict", "share of named candidates with a strict title"),
@@ -1026,8 +1177,12 @@ cb = [
     ("candidates", "pti_backed", "2024 only: 1 if Gallup labels this candidate IND (PTI)"),
     ("candidates", "votes", "candidate votes; empty if the source gives none (unopposed / withdrawn / missing)"),
     ("candidates", "vote_share", "votes / seat sum of candidate votes"), ("candidates", "rank", "within seat"),
-    ("candidates", "won", "source outcome flag where present, else top votes; lone candidate without votes = unopposed"),
-    ("candidates", "title_strict", "any of tok_pir, tok_makhdoom, tok_sahibzada, tok_diwan, tok_sajjada, tok_gaddi_nashin"),
+    ("candidates", "won", "source outcome flag where present, else top votes; lone candidate without votes = unopposed; 2024: the Form-47 winner, the result of record (Rauf, 31 October 2026)"),
+    ("candidates", "won_revised", "2024 only: first in the revised count (ElectionPakistani), the post-change result"),
+    ("candidates", "form47_role", "2024 only: winner or runner_up on Form 47; empty for the other candidates"),
+    ("candidates", "votes_form47", "2024 only: Form-47 votes of the winner and runner-up (aiwan's extraction, else CSSR); `votes` is the revised count"),
+    ("candidates", "form47_match", "2024 only: how the Form-47 name or votes were located among the revised count's candidates"),
+    ("candidates", "title_strict", "any of tok_pir, tok_pirzada, tok_makhdoom, tok_sahibzada, tok_diwan, tok_sajjada, tok_gaddi_nashin"),
     ("candidates", "title_broad", "any tok_*"),
 ] + [("candidates", f"tok_{t}", "name contains (whole word, case-insensitive): " + p.replace("|", ", "))
      for t, p in TOKENS.items()]

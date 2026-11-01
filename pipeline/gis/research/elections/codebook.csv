@@ -92,7 +92,7 @@ panel,seatshare_pml_all,seats_pml_all / n_seats_winner_known
 panel,seatshare_religious_total,seats_religious_total / n_seats_winner_known
 panel,n_seats_winner_named,seats whose winner has a name in the source
 panel,seats_title_strict,winners with Pir/Makhdoom/Sahibzada/Diwan/Sajjada/Gaddi Nashin in name
-panel,seats_title_broad,"winners with any title token (strict + Pirzada, Gilani/Jilani, Qureshi, Shah, Syed, Bukhari, Khawaja)"
+panel,seats_title_broad,"winners with any title token (strict + Gilani/Jilani, Qureshi, Shah, Syed, Bukhari, Khawaja)"
 panel,seatshare_title_strict,seats_title_strict / n_seats_winner_named
 panel,seatshare_title_broad,seats_title_broad / n_seats_winner_named
 panel,candshare_title_strict,share of named candidates with a strict title
@@ -104,8 +104,12 @@ candidates,pti_backed,2024 only: 1 if Gallup labels this candidate IND (PTI)
 candidates,votes,candidate votes; empty if the source gives none (unopposed / withdrawn / missing)
 candidates,vote_share,votes / seat sum of candidate votes
 candidates,rank,within seat
-candidates,won,"source outcome flag where present, else top votes; lone candidate without votes = unopposed"
-candidates,title_strict,"any of tok_pir, tok_makhdoom, tok_sahibzada, tok_diwan, tok_sajjada, tok_gaddi_nashin"
+candidates,won,"source outcome flag where present, else top votes; lone candidate without votes = unopposed; 2024: the Form-47 winner, the result of record (Rauf, 31 October 2026)"
+candidates,won_revised,"2024 only: first in the revised count (ElectionPakistani), the post-change result"
+candidates,form47_role,2024 only: winner or runner_up on Form 47; empty for the other candidates
+candidates,votes_form47,"2024 only: Form-47 votes of the winner and runner-up (aiwan's extraction, else CSSR); `votes` is the revised count"
+candidates,form47_match,2024 only: how the Form-47 name or votes were located among the revised count's candidates
+candidates,title_strict,"any of tok_pir, tok_pirzada, tok_makhdoom, tok_sahibzada, tok_diwan, tok_sajjada, tok_gaddi_nashin"
 candidates,title_broad,any tok_*
 candidates,tok_pir,"name contains (whole word, case-insensitive): pir, peer"
 candidates,tok_pirzada,"name contains (whole word, case-insensitive): pirzada, peerzada, pirzado"

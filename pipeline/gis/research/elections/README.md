@@ -132,14 +132,15 @@ Each candidate name is matched case-insensitively, whole word, against one colum
 - `tok_gilani`, which includes the Jilani/Jeelani forms
 - `tok_qureshi`, `tok_shah`, `tok_syed`, `tok_bukhari`, `tok_khawaja`
 
-`title_strict` is Pir, Makhdoom, Sahibzada, Diwan, Sajjada or Gaddi Nashin. `title_broad` is any
-token. Seats won by a strict-title candidate, by election:
+`title_strict` is Pir, Pirzada, Makhdoom, Sahibzada, Diwan, Sajjada or Gaddi Nashin (Pirzada added
+31 October 2026: Rauf ruled it a title). `title_broad` is any token. Seats won by a strict-title candidate,
+by election (2024: the Form-47 winners):
 
 |           | 1970 | 1977 | 1985 | 1988 | 1990 | 1993 | 1997 | 2002 | 2008 | 2013 | 2018 | 2024 |
 | --------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| NA strict | 2    | 12   | 13   | 7    | 9    | 10   | 9    | 15   | 15   | 18   | 10   | 11   |
+| NA strict | 3    | 13   | 13   | 7    | 9    | 11   | 9    | 17   | 16   | 19   | 11   | 13   |
 | NA broad  | 14   | 30   | 38   | 35   | 35   | 25   | 28   | 45   | 45   | 46   | 37   | 44   |
-| PA strict |      |      |      |      |      |      |      |      | 15   | 16   | 8    |      |
+| PA strict |      |      |      |      |      |      |      |      | 17   | 19   | 10   |      |
 | PA broad  |      |      |      |      |      |      |      |      | 70   | 76   | 68   |      |
 
 Known false positives and negatives:
@@ -158,11 +159,18 @@ Known false positives and negatives:
    no votes (unopposed seats or withdrawals).
 3. **2018** is Cookman's provisional scrape of 4 September 2018. 214 of 270 seat totals lie within
    0.5% of Gallup's figures.
-4. **2024** mixes two moments. Votes are ElectionPakistani's, which include some post-Form-47
-   revisions. Electorate, votes polled and rejected votes come from CSSR's Form-47 compilation
-   (downloaded by CSSR on 12 February 2024). The winner's votes equal Form 47 in only 44 of 266
-   seats, so turnout and vote shares do not come from the same count. CSSR's electorate matches
-   aiwan's separate Form-47 extraction in 199 of 200 seats.
+4. **2024: Form 47 is the result of record** (Rauf, 31 October 2026: "form 47 is verified so use
+   that as an actual and then the new results as the post change results"). `won` in 2024 is the
+   Form-47 winner, located among the revised count's candidates by name (aiwan's extraction of the
+   scanned forms, 254 seats) or by CSSR's Form-47 votes (11 more); NA-8 Bajaur has no Form 47 in
+   either source, so its winner is the revised count's. `won_revised` is first in the revised count;
+   the two differ in exactly aiwan's five reversals (NA-79, NA-81, NA-154, NA-251, NA-261), which is a
+   hard check. `votes_form47` holds the Form-47 votes of the winner and runner-up, the only candidates
+   the form gives. `votes` and the vote shares remain the revised count's (ElectionPakistani), since
+   Form 47 gives no votes for the other candidates. Electorate, votes polled and rejected votes are
+   CSSR's Form-47 compilation (downloaded by CSSR on 12 February 2024). The revised winner's votes
+   equal Form 47 in only 44 of 266 seats. `research/build_form47_panel.py` builds the seat-level
+   comparison of the two counts.
 5. **Gallup 2024 was not used for votes.** It has duplicated rows (NA-32 sums to twice the
    ElectionPakistani total) and registered-voter values attached to the wrong rows (151 seats
    carry several). Its 2024 seat totals lie within 1% of ElectionPakistani's in 202 of 266 seats.

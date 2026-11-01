@@ -8,6 +8,12 @@ Gallup 1990: one registered-voter value per seat,integrity,0 seats with >1,0,pas
 1990: seat names from aiwan joined on seat number,coverage,206 of 206,all,pass,fallback: Gallup District column
 CSSR Form-47 2024: seats,coverage,266,266,pass,
 2024: Gallup IND (PTI) rows matched to an aiwan independent,integrity,244 of 246,all,warn,"unmatched seats: NA-255, NA-8"
+2024: Form-47 winner located in every seat with Form-47 figures,coverage,265 of 265 (1 seat without: NA-8),265,pass,
+2024: Form-47 runner-up located,coverage,265 of 265,265,pass,
+2024: exactly one winner per seat after the Form-47 roles,integrity,0 seats,0,pass,
+2024: Form-47 roles located with a weak name or vote match,integrity,11,0,warn,"NA-12 winner (CSSR votes, gap 1427); NA-12 runner_up (CSSR votes, gap 971); NA-134 runner_up (Sardar Faiz ~ Sidra Faisal, name 0.00, votes 0.82); NA-168 runner_up (Sabih-ul-Hassan Chaudhry ~ Samiullah Chaudhary, name 0.00, votes 0.27); NA-191 runner_up (Shahzain Khan ~ Mir Shah Zain Khan Bijarani, name 0.00, votes 0.76); NA-204 runner_up (Mehrin Razaq Bhutto ~ Mahreen Razzaq Bhutto, name 0.67, votes 0.00); NA-234 runner_up (Fahim Khan ~ Faheem Khan, name 0.00, votes 0.67); NA-46 runner_up (Aamir Masood ~ Aammar Masood Mughal, name 0.50, votes 0.10); NA-58 runner_up (Ayaz Amir ~ Ayaz Ameer, name 0.50, votes 0.00); NA-76 runner_up (Javed Safdar Kahloon ~ Javaid Safdar khalon, name 0.33, votes 0.82); NA-79 runner_up (Zulfiqar Ahmed ~ Ch. Zulfiqar Ali Bhindar, name 0.50, votes 0.19)"
+2024: aiwan Form-47 winner votes equal CSSR's,cross-source,249 of 254,254,pass,
+2024: seats whose Form-47 winner is not first in the revised count equal aiwan's five reversals,cross-source,"NA-79, NA-81, NA-154, NA-251, NA-261","NA-79, NA-81, NA-154, NA-251, NA-261 (aiwan's SOURCES.md)",pass,
 every candidate row belongs to a listed constituency,integrity,0 orphan rows,0,pass,
 one row per constituency,integrity,0 duplicates,0,pass,
 1993 national: seats absent from the primary source (their districts held out of parents),coverage,4,0,pass,NA-26 Dir; NA-34 Tribal Area; NA-60 Faisalabad; NA-72 Toba Tek Singh
