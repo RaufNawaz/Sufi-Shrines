@@ -8,6 +8,10 @@ The technical record is [`docs/DATABASE.md`](../DATABASE.md)._
 
 ## Where things stand
 
+**Update, 21 November 2026: cutover done.** Editing has moved to Supabase (Table Editor, schema `archive`). The
+sheet is frozen as a historical copy. The website reads an export of the database, so an edit reaches the site
+when Rauf runs `npm run data:pull` and publishes. The table below is the 31 October state.
+
 The database is built and proven on Rauf's PC, but Adil cannot reach it until Rauf creates the Supabase project; nothing needs installing on Adil's laptop. The Google Sheet is still the master copy, and the website still reads it.
 
 | Piece      | State on 31 October 2026                                                                                                                     |
