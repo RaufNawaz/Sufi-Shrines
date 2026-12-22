@@ -1,0 +1,30 @@
+Round 1 coordinator/writer edits to entries/descriptions_public_v2/rahman-baba-mausoleum-rehman-baba-shrine.md (V1 r1, V4 r1)
+
+OLD: He is remembered as a man of humble means and retiring temperament, a dervish who shunned the powerful and lived in poverty and prayer, and legend has it that he led a life of withdrawal and seclusion.
+NEW: He is remembered as a man of humble means and retiring temperament, a dervish who shunned the powerful and lived in poverty and prayer.
+
+OLD: He is counted a mystic of the Chishti order, a Sufi order prominent in South Asia. By tradition he performed the Hajj, the pilgrimage to Mecca. He died
+NEW: He is counted a mystic of the Chishti order, a Sufi order prominent in South Asia. He died
+
+OLD: Again and again he preaches that one should return kindness for cruelty. That message lives on in one of his most quoted teachings, given here in sense: "Sow flowers, that your garden may bloom about you; the thorns you plant will wound your own feet."
+NEW: One of his most quoted teachings runs, in sense: "Sow flowers, that your garden may bloom about you; the thorns you plant will wound your own feet." Again and again, in that spirit, he preaches that one should return kindness for cruelty.
+
+OLD: Yet his poetry is at once popular
+NEW: For all that, his poetry is at once popular
+
+OLD: That affection is felt most at his mausoleum, which has long been
+NEW: That affection gathers at his mausoleum at Hazarkhwani, which has long been
+
+OLD: In March 2009 it was severely damaged by a bombing, an attack on the tolerant, musical devotion it represents, though accounts of the attack differ.
+NEW: In March 2009 it was severely damaged by a bombing, though accounts of the attack differ. It was an attack on the tolerant, musical devotion the shrine represents.
+
+OLD: Rahman Baba is usually regarded as the best mystical poet in Pashto, and his message of love, humility, tolerance and the emptiness of worldly pride has been a moral compass for the Pashtuns.
+NEW: Rahman Baba's message of love, humility, tolerance and the emptiness of worldly pride has been a moral compass for the Pashtuns.
+
+OLD: Poets and singers gather there, and each year an *ʿurs*
+NEW: Poets and singers meet there, and each year an *ʿurs*
+(writer: avoids "gathers ... gather" after V1 issue 1)
+
+OLD: It was afterwards rebuilt, and pilgrims and lovers of his poetry returned.
+NEW: Afterwards the shrine was rebuilt, and pilgrims and lovers of his poetry returned.
+(writer: names the shrine after the split sentence)

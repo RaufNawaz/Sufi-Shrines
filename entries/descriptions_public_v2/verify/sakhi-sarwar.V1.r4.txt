@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Sarai sentence: "In the nineteenth century, when his pilgrims set out, they halted for a night at the sarai, a travellers' inn, west of Jahangir's tomb in Lahore, and there were ten days of great festivity." This is the exact r3 fix. It brings back the team version's order and place (Chishti p. 861: "it halts there for a night, and for ten days there is great festivity", both in Lahore). It matches v1 note 12. The sentences on either side ("...a crowd beyond what writing could set down." and "It was said that in every village a house of the saint had been built...") are unchanged and still read cleanly. Pass.
+2. Shrine sentence: "In the hills the saint's tomb stands together with a mosque and other buildings." This is the exact r3 fix. It follows the team version's "comprises the saint's tomb together with a mosque and associated buildings, ... set in the hills" and adds no layout. The next sentence, "It is said to have become a place of pilgrimage...", still refers clearly to the tomb. Pass.
+3. The change list has only these two changes. As instructed, the rest of the text was not checked again.

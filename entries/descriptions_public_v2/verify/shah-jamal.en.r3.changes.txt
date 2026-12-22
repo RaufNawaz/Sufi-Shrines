@@ -1,0 +1,5 @@
+Round 3 late round edits by the coordinator (replace once script; V1 r3 PASS, V4 r3 FAIL on two wording points). Applied in V4's own wording:
+V4 1: APPLIED. "He is remembered for resisting the emperor Akbar" -> "Shah Jamal is remembered for resisting the emperor Akbar".
+V4 2: APPLIED. "and the platform served as the graveyard of his family" -> "and the platform was the graveyard of his family".
+V4 notes (taste) and V1 r3 notes (optional): not applied, to keep the round minimal.
+Checker --english-only: ok, 0.57 of v1.

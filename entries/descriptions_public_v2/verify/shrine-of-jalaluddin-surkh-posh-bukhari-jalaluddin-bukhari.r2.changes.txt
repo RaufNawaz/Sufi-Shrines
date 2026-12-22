@@ -1,0 +1,22 @@
+Round 2 changes (writer), from V4 r2 (V1 r2 PASS).
+
+V4 1
+OLD: Today the shrine is a working *darbar*, or saint's shrine, and the ancestral seat of the Bukhari sayyids.
+NEW: Today the shrine is a working *darbar*, a name for a saint's shrine, and the ancestral seat of the Bukhari sayyids.
+
+V4 2
+OLD: On one visit the group of shrines of the thirteenth and fourteenth centuries, which stood on a mound, was reached through the market, and the saint's shrine stood on that mound too.
+NEW: On one visit the way led through the market to a mound, where the saint's shrine stood with a group of shrines of the thirteenth and fourteenth centuries.
+
+V4 3
+OLD: in the Suhrawardi order from a son of the saint.
+NEW: in the Suhrawardi order from a son of Surkh-Posh.
+
+V4 4
+OLD: and a board of the Archaeology Department recorded that Baha-ul-Halim taught there.
+NEW: and a board of the Archaeology Department recorded that a teacher named Baha-ul-Halim taught there.
+
+V4 5
+OLD: Nanak is said to have made the visit on his way to Sindh, after he had settled down.
+NEW: Nanak is said to have made the visit on his way to Sindh.
+

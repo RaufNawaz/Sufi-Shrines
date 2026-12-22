@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. "He killed a lion, and gave the heap away in the way of God to the *lagis*" : "the heap" has no antecedent once the uncertain wooden shoe and the wheat contrast are gone. It is the team version's own wording and v1 carried it, so it is not a fidelity fault, but a reader cannot tell what the heap is. If the line is touched, cut rather than guess at the object: "He killed a lion." Taste for V4.
+2. "His devotees, the *Sultanias* or *Sarwarias*, carried his banners in seasonal pilgrimages." follows two sentences anchored "In the reign of Aurangzeb", so it can read as dated to that reign. The team version gives it undated. Supported either way; moving it to open the next paragraph ("His devotees, the *Sultanias* or *Sarwarias*, carried his banners in seasonal pilgrimages. Until modern times ...") would keep it undated.
+3. "His memory was also set in verse." is a connective of the writer's making, not a fact the team version states in those words; it is supported in substance (Lahori prints a chronogram on the saint) and adds no colour, so it is acceptable.
+4. "The saint and his family were buried at the foot of the hills" follows the devotees' tale in which the grave took his widow. Both are as the team version and v1 judgement call 8 have them; the legend is framed, so nothing is misleading.
+5. Consensus choices checked against the v1 notes and all kept: 577 AH with no clause; Bibi Ayesha as mother; origins "Multan and Shahkot"; masters given as "said" after "Accounts of his masters differ"; wife "most often named Bibi Bai"; son Siraj al-Din or Sayyid Raj; killers basis (d); wife and son "accounts of their deaths differ"; keepers and sweepers as different roles; the Lahore halt (call 12); the 2011 sentence (call 11); time anchors (1870s, reign of Aurangzeb, nineteenth century, early twenty first century).
+6. Every quotation checked verbatim: "the giver of hundreds of thousands", "the Generous Chief", and the six hemistichs of Lahori's chronogram, byte for byte. No uncertain readings, citations or source narration survive. The spiritual heart (the generous *Lakhdata*, his austerity, the cult shared by Muslims, Hindus and Sikhs) and the core identity are intact. Bibliography verbatim and in order.

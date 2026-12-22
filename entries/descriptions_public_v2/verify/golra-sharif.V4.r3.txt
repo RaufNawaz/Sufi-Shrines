@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All three round-2 fixes are in and they work. The middle section now runs from teaching, to a disciple, to the controversy, to the verse, and its closing lines on *naat* and *qawwali* lead straight into the shrine section. "Pothohar" is gone and "rose to prominence" reads naturally. A few small points remain, all taste:
+
+1. One phrase is worth fixing for smoothness. In "he became a *murid*, a disciple pledged to a Sufi master, of Meher Ali Shah", the gloss splits "murid" from "of Meher Ali Shah", and a reader may have to read it twice. The rephrase below keeps the length the same: "he became a *murid* of Meher Ali Shah, a disciple pledged to a Sufi master."
+2. "Among his successors at the shrine was Pir Ghulam Mohyuddin, known as Babuji, and the keepers who came after maintain the *darbar* and its teaching mission" joins two thoughts loosely, and the name adds little. It could become: "His successors, among them Pir Ghulam Mohyuddin, known as Babuji, have maintained the *darbar* and its teaching mission." Only cut the name if the length allows it.
+3. The Overview's list (daily prayers, devotional music, free kitchen, yearly festival) comes back almost word for word in the second paragraph of "The Shrine Today". I'm keeping both, because the opening needs to say why people come.
+4. "Baba Farid", "Mirza Ghulam Ahmad of Qadian" and the untranslated *Saif-e-Chishtiyai* will be names without context for a new reader. "Sufi" itself is never defined, though "the inward path" gives a hint. "Sharif" and "Sunni" are not glossed either. Since nothing can be added, these are acceptable.
+5. On the quotations: there are two, both from outsiders, which fits the material. The Hasan Nizami line carries the devotion. The qawwal line is about the musicians more than the saint, but it does show his verse still being sung. The previous reviewer already flagged that *khalifa* and the *sajjada nashins* could blur together for some readers; I agree it is minor.
+6. The ending is short (three paragraphs) and stops cleanly. The length is unchanged at about 0.57, so nothing more should be cut.

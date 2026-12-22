@@ -1,0 +1,19 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [calque / word order] "پیر شیر محمد دو صوفی سلسلوں سے وابستہ تھے، یعنی قادری اور چشتی۔" -> This follows the English order of "two orders, namely X and Y". The names hang after the comma, cut off from their postposition, and یعنی adds nothing. -> پیر شیر محمد قادری اور چشتی، دونوں صوفی سلسلوں سے وابستہ تھے۔
+2. [tangled appositive / gloss] "اور صوفی سلسلوں کے باطنی سلوک کی تربیت بھی پائی، وہی سلسلے جن کے ذریعے مرشد کی تعلیم مریدوں تک پہنچتی ہے۔" -> The trailing appositive "وہی سلسلے جن کے..." is an English construction with no grammatical link to the clause before it, and "وہی" points back to nothing previously mentioned. -> انہوں نے مدرسے کے ظاہری علوم بھی حاصل کیے اور ان صوفی سلسلوں میں باطنی سلوک کی تربیت بھی پائی جن کے ذریعے مرشد کی تعلیم مریدوں تک پہنچتی ہے۔
+3. [ambiguity / calque] "اس سلسلے کے دو محققین کے بقول" -> This reads as "two scholars belonging to the order", meaning two Chishti adherents, not two scholars who study it. -> چشتی سلسلے پر تحقیق کرنے والے دو محققین کے بقول خواجہ سلیمان نے "ادارے قائم کر کے علم پر زور دیا اور یوں سلسلے کو مستحکم کیا"۔
+4. [calque / unidiomatic] "پیر شیر محمد کی زندگی کے آس پاس کی دہائیوں میں پنجاب کی صوفی روایت بدل رہی تھی۔" -> "زندگی کے آس پاس کی دہائیاں" is a literal rendering of "the decades around his life" and is not natural Urdu. -> پیر شیر محمد کے زمانے میں اور اس سے کچھ پہلے کی دہائیوں میں پنجاب کی صوفی روایت بدل رہی تھی۔
+5. [unidiomatic / ambiguous + repetition] "شرقپور سے باہر بھی پنجاب کے مزارات کے اپنے دستور ہیں۔" -> "شرقپور سے باہر بھی" makes the sentence say that Punjab's shrines also have their own customs outside Sharaqpur, which makes no sense. "پنجاب کے مزارات" is then repeated in the very next sentence. -> پنجاب کے دوسرے مزارات کے بھی اپنے اپنے دستور ہیں۔
+6. [repetition] "خاص طور پر شیخ عبدالقادر جیلانی کی شان میں۔ شیخ عبدالقادر جیلانی اسی سلسلۂ قادریہ کے بانی ہیں جس سے پیر شیر محمد وابستہ تھے۔" -> The full name is repeated in consecutive sentences where a pronoun is idiomatic. -> خاص طور پر شیخ عبدالقادر جیلانی کی شان میں۔ یہ وہی بزرگ ہیں جن کے قائم کردہ سلسلۂ قادریہ سے پیر شیر محمد وابستہ تھے۔
+7. [calque] "پنجاب کے ایک شاعر وارث شاہ نے بھی یہاں کے اولیاء کی تعریف کی ہے۔" -> "ایک شاعر" carries over the English indefinite article ("a Punjabi poet, Waris Shah"). For a poet this well known it sounds unidiomatic and even belittling, and "یہاں" has no clear referent. -> پنجاب کے شاعر وارث شاہ نے بھی اس خطے کے اولیاء کی تعریف کی ہے۔
+
+NOTES:
+- "عقیدت مند صاحبِ مزار کو خراجِ عقیدت پیش کرنے": عقیدت is repeated. "زائرین صاحبِ مزار کو خراجِ عقیدت پیش کرنے" would read better.
+- "اور پنجاب میں اس کی نظامی فخری شاخ": شاخ appears twice in one sentence. Consider "اور پنجاب میں اس کی فخری ذیلی شاخ".
+- "شکر گنج کہہ کر یاد کیا گیا ہے" is acceptable Urdu. "شکر گنج کے لقب سے پکارا گیا ہے" is a little crisper.
+- "عقیدت کا وہ اصلاحی اور متین انداز" and "اہم زیارت گاہوں میں سے ایک" carry a faint trace of English, but both are within current usage.
+- "بڑی تعداد میں امڈ آتے ہیں": امڈ آنا already implies crowds, so "جوق در جوق آتے ہیں" or plain "امڈ آتے ہیں" would do.
+- For "ہیر رانجھا", "قصہ" fits better than "نظم".
+- Punctuation, spellings (اولیاء، شرقپور، انہوں), Western digits, the asterisks around the verse and the verse itself are all consistent and correct. The article has no dashes and no Latin letters.

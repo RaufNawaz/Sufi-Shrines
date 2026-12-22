@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All five round 2 fixes are in and read cleanly. (1) The torch sentence no longer repeats "younger contemporary" and lands on "took up his tradition and developed it." (2) The Krishna paragraph is now one sound sentence plus one, with "He" clearly meaning Sachal. In its new place at the end of The Poetry, the Hallaj, Sarmad and Shah ʿInayat thread runs unbroken, and the Hindu god leads naturally into a shrine whose following reaches beyond Muslims. (3) "The poem goes on to tell how" restores the grammar at the poem's climax. (4) The Nimano Faqir paragraph has lost its clutter of names. The two Sakhi Qabul Muhammads can no longer be confused, and the paragraph now works as the hinge to India, through Partition. (5) The closing paragraph gives the ranking once and moves straight on to the scholar's line and the last sentence. It does not drag.
+- The V1 rewording "In the wake of Partition, some of Sachal's Hindu followers migrated to India and carried their love for singing his poetry there" reads better than before. "In India those followers kept the name of Daraza" picks it up directly.
+- The length-restore clause, "and at Nimano Faqir's shrine *kalams* by Sindhi Sufis such as Sachal are still sung every day", is the only slightly bumpy new sentence. "*Kalams*" turns a word just glossed as "his poetry" into a plural, and "sung ... sung" repeats. A reader who has just learned that Nimano's ashes lie at Daraza may pause briefly over which shrine is meant, though the sentence's place among the darbars of India points the right way. An optional rephrase that keeps the length: "His poetry is sung in all the Sufi *darbars*, the shrines, of India; at Nimano Faqir's shrine, too, the *kalam* of Sindhi Sufis such as Sachal is still sung every day." This is taste.
+- "Muslim Sufis like Sachal included, and Sachal brings him" repeats the name twice in one sentence. Changing the second "Sachal" to "he" would be taste, but "He" opens the next sentence.
+- Earlier taste notes still stand and are not reopened: the triple gloss of "I am the Truth", the frequent "ecstatic", the light paraphrase before the second madrasa verse, and the reader's question about what the Rohani Rah is.
+- As it stands, the piece reads as a story: the place and the man, the boy recognised by Latif, the fire of the Second Mansur in his own verse, the shrine and its music, the Hindu followers who carried Daraza to India, and a short close. The Schimmel poem and the roll call of those slain by love carry the spiritual heart.

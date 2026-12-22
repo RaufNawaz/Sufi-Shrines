@@ -1,0 +1,20 @@
+gurdwara-tambo-sahib, round 2 changes (backup of the r2 English: /home/claude/bak/gurdwara-tambo-sahib.md.r2)
+
+V1 r2: PASS, no issues; notes not applied (none corrects meaning; each found acceptable by V1).
+
+V4 1 (a): applied (V4's wording; the team version: the property "allotted to it by ... Maharaja Ranjit Singh in the nineteenth century").
+OLD: A shrine was established beside the tree during the period of Sikh rule in the Punjab.
+NEW: A shrine was established beside the tree during the period of Sikh rule in the Punjab, and in the nineteenth century Maharaja Ranjit Singh, the Sikh ruler of the Punjab, allotted the gurdwara a vast property.
+
+V4 1 (b): applied (V4's wording; the separate paragraph cut and its content joined to the end of the first Devotion and Festivals paragraph).
+OLD: ... where there is a considerable Sikh population.
+     [new paragraph] The gurdwara's vast property, allotted to it in the nineteenth century by Maharaja Ranjit Singh, the Sikh ruler of the Punjab, was in the charge of Jatha Singh, who had appointed himself the gurdwara's caretaker. He led the Sikh community of Nankana Sahib for several years. He was once found arbitrating between two feuding Muslim families while the guests were served *langar* of vegetables and lentils.
+NEW: ... where there is a considerable Sikh population. The gurdwara's property was in the charge of Jatha Singh, who had appointed himself its caretaker and led the Sikh community of Nankana Sahib for several years. He was once found arbitrating between two feuding Muslim families while guests were served *langar* of vegetables and lentils.
+
+V4 2: applied (V4's wording; names the thread, no tie to the boy's refusal).
+OLD: His poem on the sacred thread runs:
+NEW: His poem on the sacred thread, the *janeu*, runs:
+
+V4 notes: taste, not applied.
+
+Checker: ok    gurdwara-tambo-sahib  v1 17003 -> v2 10125 prose chars without verse (0.60), 4 quotations

@@ -1,0 +1,26 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- I checked all four round 3 coordinator edits (the r3 diff) against the team version. Each is supported and adds no fact.
+  1. "Tradition places his birth around 1500 to 1505, in the sixteenth century, though not every account agrees on the century." This rests on the team version's "Tradition places his birth around 1500-1505 and his death about 1590, in the sixteenth century" and on the century disagreement (sixteenth century against Schimmel's seventeenth). It keeps the v1 consensus (basis (a), sixteenth century) with one clause saying accounts differ. The seventeenth century is not listed. "Not every account agrees" means the same as "accounts differ" and carries no more or less certainty.
+  2. The cut of ", and by his town he is known as Makhdoom Nooh of Hala" loses only a name variant. The who and the where stay intact through "The Shrine of Makhdoom Nooh stands at Hala" and the Lutufullah, Makhdoom Nooh and Makhdoom Sarwar Nooh names.
+  3. "Yet alongside the scholar stood the mystic, and in his work the *dhikr*, ..., is called a high priced pearl." This paraphrases "in his work, she writes, the *dhikr* 'itself is called a high priced pearl'". It has no quotation marks and names no work, as the team version names none. Dropping "itself" does not change the meaning.
+  4. "he is counted among the most revered saints and scholars of Sindh" rests on the team version's "one of the most revered saints and scholars of the province" (Sindh). It moves only where "Sindh" sits in the sentence and keeps the claim and its scope.
+- I re-read the whole text sentence by sentence and found no new fault in the unchanged sentences. The facts all rest on the team version:
+  - fifty six kilometres north east of Hyderabad
+  - the Persian Quran (in "remembered as" framing)
+  - Lutufullah, Makhdoom Nooh, Makhdoom Sarwar Nooh
+  - the Suhrawardi order, the Sarwari branch and the Uwaisi lineage
+  - the best known name among the Suhrawardi leaders of Hala
+  - death about 1590 and the age of 87 ("is said")
+  - the first grave near Halakandi, Mula Sanwani about 1601, new Hala in 1777
+  - devotees throughout the year and the ʿurs
+  - Hala's association with Sufi devotional music and the *Makhdoom* line
+  - the spiritual heart of Hala
+- The glosses (Sufi, *Makhdoom*, Suhrawardi order, Uwaisi, *dhikr*, *ʿurs*) are definitions only.
+- There is one quotation, "the great Suhrawardi leader of Sind". It is verbatim and attributed impersonally, as before. Nothing rests on the [OCR?] index form or on the imperfectly printed Samej name. There is no citation, source narration or process language, and no em or en dash in the prose. The Bibliography is identical to the team version's (checked by diff).
+- The checker (--english-only) reports ok: 0.56 of v1, 1 quotation.
+- The round 3 note on where "Accounts of where his shrine stands differ." is placed still stands as an optional reader point, not a fidelity fault. It is recorded here and not to be applied in a confirming round.
+- The core identity and spiritual heart are intact: who, where, which tradition, why people come, and the scholar and mystic (the Persian Quran and the *dhikr* as a high priced pearl).

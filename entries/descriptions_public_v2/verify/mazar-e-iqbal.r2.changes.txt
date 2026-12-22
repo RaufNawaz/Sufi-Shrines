@@ -1,0 +1,26 @@
+Round 2 changes applied by the coordinator in the verifiers' own wording (late round edits)
+
+OLD: He died in Lahore on 21 April 1938. It was nine years before Pakistan came into being in August 1947, and
+NEW: He died in Lahore on 21 April 1938. Pakistan came into being nine years later, in August 1947, and
+
+OLD: In his youth Iqbal described Hallaj
+NEW: As a young man Iqbal described Hallaj
+
+OLD: Love has already reached the hill of Safa,
+NEW: Love has already reached the hill of Safa at Mecca,
+
+OLD: within sight of the Minar-e-Pakistan. It is not
+NEW: within sight of the tower of the Minar-e-Pakistan. It is not
+
+OLD: 
+Pakistan keeps Iqbal's memory as a kind of national trust.
+NEW: 
+Far beyond the tomb, Pakistan keeps Iqbal's memory as a kind of national trust.
+
+OLD: There too he set the philosopher Avicenna against Rumi: the bookworm that dwells in Avicenna's pages lacks real experience of life and love.
+NEW: There too stands his poem setting the philosopher Avicenna against Rumi, in which the bookworm that dwells in Avicenna's pages lacks real experience of life and love.
+
+OLD: is remembered in the garden of his master's tomb as well as in Lahore.
+NEW: is remembered beside his master as well as in Lahore.
+
+Sources: V4 r2 issues 1 to 6; V1 r2 optional note 8 (the poem restored, a precision note). V1 r2 optional note 2 (death hedge) not applied: V1 accepted the move.

@@ -1,0 +1,84 @@
+gurdwara-chakki-sahib, round 1 changes (V1 r1 PASS with notes; V4 r1 FAIL, 18 issues)
+Backup of the r1 English: /home/claude/bak/gurdwara-chakki-sahib.r1.md
+
+APPLIED
+
+V4 1: MOVED. The whole "## The Guru and His Message" now stands after the Overview and before "## The Captivity at Saidpur". Paragraph order inside it: dates and life / householder and teaching / "My Master is One" verse / the aarti verse (added back, see LENGTH) / institutions and rituals / janeu verse / bani and Mardana / verse sung outside the gurdwaras / travels ending at Saidpur and Babur's third incursion. The travels paragraph is last as V4 asked. The verse sung outside the gurdwaras comes after the bani paragraph, not before it, so that "Mardana sang his verses" leads on to "His verses are sung outside the gurdwaras too".
+
+V4 2: OLD: After two minor raids in the region between the Indus and the Jhelum, Babur invaded the Punjab a third time and reached as far as Sialkot. Saidpur was sacked by his armies, and its people were carried off. When Babur took over the city, he renamed it Eminabad, though accounts of how the town came by its name differ.
+NEW: When Babur invaded the Punjab a third time, Saidpur was sacked by his armies, and its people were carried off. (Now the first sentence of the millstone paragraph. The renaming is gone with its clause. The consensus clause is needed only while the renaming is told, and the Overview already gives both names.)
+
+V4 3 (first): OLD: Those were the hymns lamenting the horrors visited upon the land that are preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur".
+NEW: These, tradition holds, were the hymns lamenting the horrors visited upon the land, preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur".
+(V4's "Among them" changed to "These". The team version sets the praises and the Babar-vani hymns side by side as one thing; it does not make the hymns a part of the praises.)
+
+V4 3 (second): OLD: The poem most closely bound to Eminabad is the Guru's own lament. Nanak wrote the *Babar-vani*, a long poem, at the time Babur attacked the Punjab, destroying the cities of Eminabad and Lahore on the way. In it he lays ...
+NEW: The *Babar-vani* is the Guru's own lament, a long poem written at the time Babur attacked the Punjab, destroying Eminabad and Lahore on the way. In it he lays ... (keeps "a long poem" from the team version).
+
+V4 4: OLD: ..., and Babur is remembered as the emperor who imprisoned Guru Nanak. NEW: CUT (the sentence now ends at "...the Mughals and the Sikhs.").
+
+V4 5 (first): kept as it was, as part of the length restoration, after the V4 wording dropped to 0.49. The sentence is "Accounts of how many journeys he made differ, but his *udasis* ... are most often counted as four, and they lasted more than twenty years." It is the v1 consensus clause, and "the fourth" later needs it. See REJECTED.
+V4 5 (second) with V1 note 3: OLD: The first time was early in the first of his journeys, when he came from Sultanpur by way of Talwandi. The second was on the way home from the fourth, and that return, the stories tell, fell at the time of Babur's third incursion into India; from Saidpur he went on to Kartarpur.
+NEW: The first time was early in his travels, on the first of his journeys. The second time, the stories tell, was on his way home from the fourth, at the time of Babur's third incursion into India.
+("the fourth", not V4's "the last": see REJECTED.)
+
+V4 6: OLD: He offended both Hindus and Muslims by stating that there was no Hindu or Muslim, and this teaching is said to have been questioned at Sultanpur, at Rai Bhoi di Talwandi and at the court of Malik Bhago in Eminabad.
+NEW: The teaching offended both Hindus and Muslims, and it is said to have been questioned in several places, Eminabad among them.
+
+V4 7: OLD: Tradition has him singing the praises of the One God at the millstone, and he composed verses on the truth of God, setting out divine unity. On the oneness of God he sang:
+NEW: His verses set out divine unity, and on the oneness of God he sang:
+(V4's "Above all" changed. The team version gives no ranking.)
+
+V4 8: MOVED. The janeu verse now follows the paragraph on institutions and rituals. The introduction "His poem on the sacred thread, the *janeu*, runs:" is kept. See REJECTED.
+
+V4 9 and V1 note 1: OLD: Many Muslims acquainted with his teachings are devoted to him and visit his shrine. NEW: Many Muslims acquainted with his teachings are devoted to him, and one Muslim painter likened him to a Sufi saint, a mystic of Islam. ("and visit his shrine" cut. The painter clause was added back for length; see LENGTH.)
+
+V4 10: OLD: It was compiled as part of the Adi Granth, the first compilation of the Sikh scripture, by Guru Arjan Dev, the fifth Guru, in 1604. A singer named Mardana sang his verses and drew people into the snare of devotion.
+NEW: It was gathered into the Sikh scripture by Guru Arjan Dev, the fifth Guru, in 1604. A singer named Mardana sang his verses and drew people into devotion.
+
+V4 11: OLD: From 28 February 1922 until 1947 the shrine was administered by the Shiromani Gurdwara Parbandhak Committee, the committee for the management of Sikh gurdwaras. NEW: CUT.
+
+V4 12: OLD: In 2017 the gurdwara's wooden door was locked, and the building was identified only by a small plaque reading "Gurudwara Chakki Sahib, Eimanabad." NEW: In 2017 the building was identified only by a small plaque reading "Gurudwara Chakki Sahib, Eimanabad."
+
+V4 13: Overview OLD: ..., and pilgrims visit it on the great anniversaries, often together with the neighbouring Eminabad shrines of Rori Sahib and Bhai Lalo's well. NEW: ..., and pilgrims visit it on the great anniversaries.
+Pilgrims sentence OLD: Pilgrims come to the shrine on the great anniversaries, often in the same round as Rori Sahib and Bhai Lalo's well. NEW: Pilgrims come to the shrine on the great anniversaries, often in the same round as the neighbouring Eminabad shrines of Rori Sahib and Bhai Lalo's well. MOVED to the end of the first paragraph of The Gurdwara, after the Visakhi fair. Devotion and Pilgrimage was down to its worship paragraph, and two short paragraphs would otherwise stand there.
+
+V4 15: MOVED into The Guru and His Message, after the bani paragraph. "The Guru's verse is sung outside the gurdwaras too." became "His verses are sung outside the gurdwaras too." The Sain Vasan Shah sentence is kept. It is not at the end any more, which was V4's reason for cutting it, and it is needed for length (see REJECTED). Its gloss "the Muslim mystics" is cut, because Sufi is now glossed in the painter clause before it.
+
+V4 16 with V1 note 2: OLD: Long before Partition, in Aurangzeb's time, the sum of ... NEW: In the same reign of Aurangzeb, the sum of ... V1 note 2 removes "Long before Partition". V4's point that Aurangzeb is unexplained is met at his first mention: "In the reign of the Mughal emperor Aurangzeb his descendants were still living ..." in The Guru and His Message.
+The Udasis sentence (OLD: The Udasis, counted among the devotees of Baba Nanak, likewise made the singing of their master's verses the sum of their worship.) is CUT.
+The langar sentence is MOVED to the end of the worship paragraph.
+
+V4 17: The paintings paragraph in Devotion and Pilgrimage is CUT from there. The scene is MOVED, shortened, into the bani paragraph for length (see LENGTH): "Several paintings show a favourite scene of the Guru's own worship: a serene Nanak listening to the songs of Bhai Mardana, who holds a *rubab*, a stringed instrument, while Bhai Bala stands behind them holding a fly whisk." "Sikh hagiography, the telling of the lives of holy men," is cut.
+
+V4 18: OLD: Through the *Babar-vani*, Gurdwara Chakki Sahib ties Eminabad to the Guru's hymns lamenting the horrors visited upon the land. NEW: CUT. The article closes on the millstone and the house.
+
+Other changes made by the reorder:
+- The janamsakhis are now glossed at their first mention, in The Guru and His Message: "In the janamsakhis, the cycles of tales of his life, he is said to have declared, after vanishing for a week in the stream at Sultanpur: ..." The captivity paragraph's sentence now reads "The story of the millstone that turned by itself is told in the janamsakhis, which were written by his devotees after his death." (OLD: "...told in the *janamsakhis*, the cycles of tales of Nanak's life written by his devotees after his death.")
+- The opening "The Guru this gurdwara remembers lived ..." is kept as the section's first sentence.
+
+REJECTED (in part)
+
+- V4 5 "His *udasis* ... lasted more than twenty years" (dropping "Accounts of how many journeys he made differ, but ... most often counted as four"): not applied. The paragraph keeps "the fourth" journey, and v1's consensus choice ties a numbered journey to the clause on the count. The clause is also needed for length.
+- V4 5 "the last of his journeys": rejected. It would make the fourth journey the last, which the five journey scheme of the Puratan Janamsakhi in the team version contradicts. "the fourth" is kept.
+- V4 7 "Above all": rejected. It adds a ranking the team version does not give.
+- V4 8 "Of one such ritual, the sacred thread, the *janeu*, he wrote:": wording rejected; the move was applied. The team version does not call the janeu a ritual he spoke against. Tying the poem to the rite he refused is the reconstruction that v1 ruled out.
+- V4 3 "Among them": changed to "These" (see APPLIED).
+- V4 15, cutting Sain Vasan Shah: kept, moved out of the ending (see APPLIED).
+- V4 16 and V1 note 2 together: "Long before Partition" was cut (V1). V4's "Long before Partition, the sum ..." would have kept the connective that V1 marks as unsupported. Aurangzeb is kept and explained instead.
+- V4 17, cutting the paintings scene: kept in shorter form inside the bani paragraph, for length.
+
+LENGTH (V4's cuts took the prose to 0.49 of v1; added back from the life, the teaching and the devotion, in v1's wording where possible)
+
+- "Accounts of how many journeys he made differ, but his *udasis* ... are most often counted as four, ..." (v1; Dhillon, team version).
+- "He was no unworldly mystic but a householder" (team version, Dhillon: "no unworldly mystic" but "a householder in every sense of the word").
+- "two mutually hostile religions" (team version, Dhillon: "believers of the mutually hostile religions of Islam and Hinduism").
+- "in the stream at Sultanpur" (v1; team version, Dhillon).
+- "In the reign of the Mughal emperor Aurangzeb his descendants were still living at his abode on the Ravi, twelve *kos*, an old measure of distance, from Batala." (v1; team version, Bhandari, p. 520).
+- "The movement that began with him has been called a spiritual reformation and a rebellion against institutional religion." (v1; team version, Khalid, A White Trail, p. 219).
+- "and one Muslim painter likened him to a Sufi saint, a mystic of Islam" (team version, Khalid, A White Trail, p. 219: "Guru Nanak is like a Muslim Sufi Saint").
+- The aarti: "His *aarti*, the hymn sung as lamps are waved in worship, begins:" with ਗਗਨ ਮੈ ਥਾਲੁ ਰਵਿ ਚੰਦੁ ਦੀਪਕ ਬਨੇ … and *The sky the salver, the sun and moon the lamps …* (v1; the original as v1 carries it; the rendering as in the team version).
+- The paintings scene (v1; team version, Khalid, A White Trail, p. 160).
+- Sain Vasan Shah (v1; team version, Boivin, p. 68).
+- "Baba Farid is said to have become an inspiration for him when he visited Farid's shrine on his travels, and Farid's texts are revered among the Sikhs." (v1; team version, Khalid, In Search of Shiva; Abbas, p. 87).
+- "Sikhs living abroad came to Pakistan's Sikh shrines for festivals such as Visakhi and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims." (v1, with Visakhi as in the v1 consensus; team version, Khalid, A White Trail, p. 214). V4 14 had cut this sentence; it is restored for length and now stands with the pilgrims in The Gurdwara, not at the end.

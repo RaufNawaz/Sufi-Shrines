@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Issue 1 is resolved by the modified fix: "a working *darbar*, a name for a saint's shrine,". The gloss now reads as a definition of the word rather than restating that the shrine is a shrine, and the reader no longer meets the circle. It is slightly less graceful than V4's wording, but it is clear and accurate. No change is needed.
+- Issue 2 is resolved by the modified fix: "On one visit the way led through the market to a mound, where the saint's shrine stood with a group of shrines ...". The sentence is now active, follows the visitor's path, and puts the saint's shrine at its centre. "A thick wall ... protected it" then reads naturally as the saint's shrine.
+- Issue 3 is resolved: "from a son of Surkh-Posh" leaves no doubt about which saint is meant in the grandson's paragraph.
+- Issue 4 is resolved: "a teacher named Baha-ul-Halim" tells the reader who he is and reads as a passing detail, with no sense that the reader should already know him.
+- Issue 5 is resolved: "Nanak is said to have made the visit on his way to Sindh." is clean and leads straight into "The story is doubted".
+- None of the five fixes adds a new stumble, and each paragraph flows as before.

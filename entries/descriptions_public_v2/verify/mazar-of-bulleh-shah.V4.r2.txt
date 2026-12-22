@@ -1,0 +1,35 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [quotation] "He turned on dry scholarship with a cry that has become proverbial, insisting that a single letter of love outweighs a library of knowledge:" -> The r1 fix explains the letter, but it does so by paraphrasing the line just before quoting it, which the brief forbids. The quotation then lands as a repeat. -> Reorder; the words are unchanged. The introduction becomes "He turned on dry scholarship with a cry that has become proverbial:". The paragraph after the quotation then opens with the explanation: "A single letter of love, he insisted, outweighs a library of knowledge. He joined the old mystical vocabulary to the rural imagery of his homeland, ..."
+
+2. [order] "His father gladly gave him leave to go, with some rupees and a *dastar*, a turban, to present to the master. Shah Inayat was an Arain, of a caste of gardeners and cultivators, rather than a Sayyid of high birth. At his hand in Lahore Bulleh Shah took *bai'at*, ..." -> The caste fact sits between the father's leave and the oath, so it goes cold. The next paragraph opens on it ("That a proud Sayyid should bow to a master of humbler caste"), but the reader has moved on. -> Move the caste sentence to the end of the paragraph so it leads straight into the scandal: "... At Shah Inayat's hand in Lahore Bulleh Shah took *bai'at*, the oath by which a disciple pledges himself to his master, and was afterwards made his deputy, who carries on the master's line. But the master was an Arain, of a caste of gardeners and cultivators, rather than a Sayyid of high birth." ("At his hand" becomes "At Shah Inayat's hand" because, after the move, "his" would point to the father.)
+
+3. [stumble] "From Shah Inayat he received the word, the *kalma*, of his Sufi teaching, and he loved his master with a rapturous love; "love" was the word he used for what he felt towards his teacher." -> "loved ... love; 'love' was the word" uses the same word three times in one breath. The sentence trips over itself at the very moment it should land. -> "From Shah Inayat he received the word, the *kalma*, of his Sufi teaching, and "love" was the word he used for what he felt towards his teacher."
+
+4. [stumble] "the snake vanished and the boy sat up, and the field proved greener than before." -> Nothing in the story says why the field matters or why it was in doubt. The reader is left looking for a point that is not there, and the cobra miracle loses its punch. -> "the snake vanished and the boy sat up." (CUT "and the field proved greener than before")
+
+5. [stumble] "Another story tells of a young man in despair who sat on the bank of the Ravi, resolved to drown himself." -> The r1 cut was rejected and the puzzle remains. "Another story" tells the reader that the horseman tale is unrelated to the price of initiation just before it, so the link made in the next paragraph ("as many as the items of that price") arrives too late. A rephrase can signal the link up front without adding a fact. -> "With it goes the story of a young man in despair who sat on the bank of the Ravi, resolved to drown himself."
+
+6. [drags] "Accounts of the quarrel and of how long it lasted differ, but most tell that Bulleh Shah went away to learn music and dance and came back to win his master over. Knowing Shah Inayat's fondness for music and dancing, he is said to have taken lessons with a dancing girl, then reappeared ..." -> The first sentence summarises the tale and the second tells it again, so the best story in the piece is told twice in a row. -> "Accounts of the quarrel and of how long it lasted differ. Knowing Shah Inayat's fondness for music and dancing, he is said to have taken lessons with a dancing girl, ..."
+
+7. [order] "and today it has a radically modernised appearance. The way to it ran through extremely narrow streets, where carriages drawn by horses, the *tangas*, passed. By the 1870s it was a place of pilgrimage ..." -> Straight after "today", the past-tense tanga sentence has no time attached, so the reader cannot tell whether the streets are narrow now or were narrow then. -> Reorder: "... and today it has a radically modernised appearance. By the 1870s it was a place of pilgrimage for the people, and his verses were sung by *qawwals* in the gatherings of the *faqirs*, the wandering Sufis. The way to it ran through extremely narrow streets, where carriages drawn by horses, the *tangas*, passed." The section's timeline then runs past to present.
+
+8. [encyclopedic] "Outside the *ʿurs*, a performance of *qawwali* need not follow a strict ritual pattern, and the routines may differ from shrine to shrine." -> It has been moved but is still a textbook remark about shrines in general, and "from shrine to shrine" steps out of this place. This is not the r1 cut: trim it so that it speaks of this shrine. -> "Outside the *ʿurs*, the *qawwali* need not follow a strict ritual pattern."
+
+NOTES:
+- **What works:**
+  - The opening is plain and complete.
+  - The dream of the milk bowl, the Sayyid and Arain scandal with its defiant couplet, and the dancing-girl return carry the spiritual heart.
+  - The 1980s scene (barefoot votaries, rich men's graves, cats against the tomb) is still the best writing in the piece.
+  - The close ("taught the Punjab to sing its way to God") stops where it should.
+- **Length:** the cuts above (3, 4, 6, 8) total roughly 230 characters, which would take the article to about 0.56. That is above the 0.55 floor but under the 0.57 target. Issues 1, 2, 5 and 7 cost nothing. If 0.57 must hold, take 3, 4 and 6 and leave 8 as a rephrase only.
+- **Proverbs (taste):** "has attained the status of a proverb", "a cry that has become proverbial" and "most often quoted in Punjabi conversation" come within three paragraphs of each other. One could go.
+- **Echo (taste):** "and was a poet too" undersells a man the article presents as the greatest Punjabi mystical poet. It could end at "knew the art of music well".
+- **Echo (taste):** "The poet lay inside ..." and "The poet lay under layers of tinsel" are two sentences apart. The second could read "He lay under layers of tinsel".
+- **Roster (taste):** Karam Bakhsh is named once and never returns. "Among them has been Muhammad Bakhsh" would be cleaner, but this is not essential.
+- **Repetition (taste):** the "Beyond Kasur" paragraph says sing, sung, sings and poetry four times in three sentences. "and young musicians draw on his poetry for their lyrics" largely repeats "pop musicians".
+- **Rejected r1 points (not raised again):**
+  - "Uch Sharif" against "Uch Gilanian" may still give a careful reader pause. The qawwals' framing ("They say") is enough to carry it.
+  - The long "Yet these upheavals ..." sentence would read better split, but the five-sentence limit is understood.
+- **Quotations (taste):** seven is right for a poet saint, and each one shows his spirit.

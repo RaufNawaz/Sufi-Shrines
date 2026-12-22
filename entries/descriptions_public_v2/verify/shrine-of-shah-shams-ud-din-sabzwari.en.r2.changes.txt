@@ -1,0 +1,15 @@
+shrine-of-shah-shams-ud-din-sabzwari English changes after V1 r2 PASS and V4 r2 FAIL; 10 November 2026, sched-rev-2026-11-10a.
+
+[V4 r2 issue 4, rephrased without V4's 'at a fitting moment' (evaluation the team version does not give) and keeping V1 r1's separation of the saint's century from 'the early thirteenth']
+OLD: During the twelfth century many Sufi scholars had made Multan their base, and conversion gained momentum in the early thirteenth century, the century in which tradition sets Shah Shams.
+NEW: Tradition sets him in the thirteenth century. Many Sufi scholars had made Multan their base during the twelfth century, and in the early thirteenth conversion gained momentum.
+
+[V4 r2 issue 2]
+OLD: in the reign of the Mughal emperor Aurangzeb, when a Persian history composed in his reign counted
+NEW: under the Mughal emperor Aurangzeb, when a Persian history written in his time counted
+
+[V4 r2 issue 3]
+OLD: An Indian tradition holds that Shams-i Tabriz, the spiritual beloved
+NEW: An Indian tradition holds that Shams Tabrizi, the spiritual beloved
+
+[V4 r2 issue 1, reorder] '## The Shams of Multan' with its two paragraphs moved to follow '## The Saint'; the closing paragraph ('Shah Shams Sabzwari endures in memory ...') moved to end '## The Shrine and Its Devotion'. No words changed by the move.

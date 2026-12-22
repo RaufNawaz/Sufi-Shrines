@@ -1,0 +1,10 @@
+Urdu round 1 fixes (coordinator; V2 r1 PASS, V3 r1 FAIL)
+V3 1. applied: "حضرت ابوبکر صدیق" (the title caliph dropped as a gloss of a familiar figure).
+V3 2. applied: "زمیندار ہونے کے ساتھ ساتھ پیر بھی تھے".
+V3 3. applied: "مقدس مقام ... صوفیانہ ثقافت".
+V3 4. applied: "سخت مخالف رہی ہے".
+V3 5. applied: the list of reasons split in two ("... ہو سکتی ہے۔ مزید یہ کہ ...").
+V3 6. applied: "عینک کی تشبیہ کو سراہا تھا، مگر محمد زمان لنواری نے اسی تشبیہ کو الٹ دیا".
+V3 7. applied in part: 'انہوں نے "سمجھایا کہ ..."'; V3's "ان کے بارے میں منقول ہے کہ" not used, since it adds a hedge the English lacks.
+V3 8. applied in part: "باقاعدہ کتاب"; "اس سلسلے کے" not added (the English does not say whose follower).
+V3 9. applied in part: the village clause joined to the sentence before ("..., جو جنوبی سندھ میں بدین کے قریب ایک گاؤں ہے۔"); the location kept, since the English gives it here.

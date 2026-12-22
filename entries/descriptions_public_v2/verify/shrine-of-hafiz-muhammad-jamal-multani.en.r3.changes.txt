@@ -1,0 +1,17 @@
+# shrine-of-hafiz-muhammad-jamal-multani: English changes after V1 PASS and V4 FAIL (round 3), applied by the coordinator in the verifiers' wording (or as noted)
+
+1. [V4 r3 issue 1 (the compilers' names cut; the v1 consensus on who compiled which is untouched, only no longer stated)]
+OLD: His sayings, or *malfuzat*, were gathered in three collections, the *Gulzar-e Jamaliya* by Allama Abd al-Aziz Parharvi, the *Anwar-e Jamaliya* by Ghulam Hasan and the *Asrar al-Kamaliya* by Zahid Shah.
+NEW: His sayings, or *malfuzat*, were gathered in three collections, the *Gulzar-e Jamaliya*, the *Anwar-e Jamaliya* and the *Asrar al-Kamaliya*.
+
+2. [V4 r3 issue 2 (also removes the ambiguous 'too' of V1 r3 note 1)]
+OLD: Hafiz Jamal is said to have taken part in the resistance to Sikh attacks on Multan, part of a longer conflict over the city, which Ranjit Singh conquered. Sulaiman Taunsvi, too, urged his own followers to take part in the resistance against Sikh aggression in the Punjab.
+NEW: Like Sulaiman Taunsvi, who urged his own followers to resist Sikh aggression in the Punjab, Hafiz Jamal is said to have taken part in the resistance to Sikh attacks on Multan, part of a longer conflict over the city, which Ranjit Singh conquered.
+
+3. [V4 r3 issue 3]
+OLD: His tomb, a fine piece of late Mughal funerary architecture, is a square chamber
+NEW: His tomb is a square chamber
+
+4. [V4 r3 issue 4]
+OLD: The shrine remains an active centre of devotion. Visitors come to it continually
+NEW: Visitors come to it continually

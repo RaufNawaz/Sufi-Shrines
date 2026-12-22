@@ -1,0 +1,36 @@
+Confirming round (round 2), V2 Urdu fidelity. Diff result: I diffed bhit-bhit-shah.ur.md against verify/bhit-bhit-shah.ur.r1.backup.md with python difflib. Both files have 107 lines, and only lines 11, 13, 19, 21, 29, 31, 33, 35, 37, 41, 43, 49, 61, 85, 87, 99, 101, 103 and 105 changed. When all 23 OLD->NEW pairs in verify/bhit-bhit-shah.ur.r1.changes.txt are applied to the backup, the result matches the current file except at one point. Under "V3-note 1940", the change list does not record that the original "بھٹ میں" after "تبرکات" was moved to sit after "اسی برس". That move is in the same sentence as the listed change, and nothing outside the listed changes moved.
+
+VERDICT: FAIL
+
+ISSUES:
+1. [changed fact / wrong reference] English: "In 1940 several relics of the poet were still kept at Bhit" | Urdu: "اسی برس بھٹ میں شاعر کے کئی تبرکات محفوظ تھے:" -> The year 1940 is no longer stated. The sentence just before is about the 1970s ("1970 کی دہائی تک مزار پر ایک مینار بن چکا تھا"), with two more sentences after it, so "اسی برس" can be read as a year in the 1970s rather than 1940. "Still" is also lost: the old "1940 میں بھی" carried it, and nothing in the new sentence does. -> 1940 میں شاعر کے کئی تبرکات ابھی تک بھٹ میں محفوظ تھے:
+
+Other changed sentences, each checked against the English. Each is faithful, with no fact, hedge, legend framing or referent added or lost.
+- V2-1 "قریب ہی کوٹری، جہاں شاہ حبیب جا بسے تھے" = "Kotri close by, where his father moved". The added "village" is gone.
+- V3-1 "زبانی روایت میں شاہ لطیف کی گھریلو زندگی" = "the decorum and dignity of his family life". The referent is now correctly the poet.
+- V3-2 "ان عورتوں نے گھاگرے..." = the women in ghagras. The referent is correct.
+- V3-3 "اپنی ہتھیلی پر رکھ کر ... ولی کے ہاتھ سے دودھ پیا" = "milk from his palm ... drank from the hands of the saint". The added "دودھ" was already implicit, and "it is said" still governs the sentence.
+- V3-4 "داستان کے مطابق ہنگلاج میں ... کرامت ظاہر ہوئی اور پھر انہیں وہاں سے بھاگنا پڑا" = "At Hinglaj, legend gives him a miracle and a flight". "داستان کے مطابق" governs both clauses, so the legend framing is intact.
+- V3-5 "اس سے بھی بڑھ کر زحمت کا باعث ہو گا" = "the grown man would be worse". It still sits inside the story's frame ("قصہ آگے بتاتا ہے").
+- V3-6 "یاترا پر نکلنے کی تحریک دیتا ہے" = "still sends pilgrims on the road", with "آج بھی" keeping "still".
+- V3-7 "منظم اور مربوط صوفی جماعت" = "closely knit mystical community".
+- V3-8 "جسمانی خواہشات کی نکاسی کا ذریعہ" = "an outlet for the passions of the flesh".
+- V3-9 "قرآنی پس منظر کی بنا پر" = "because of its sacred Qur'anic context". "Sacred" is not rendered separately, but it is implied by "قرآنی" (see NOTES).
+- V3-10 "کام کاج کے دوران گائے جا کر پھیلے" = "travelled by work and by song". Nothing is added.
+- V3-11 "یہ قول انہی سے منسوب کیا جاتا ہے" = "in words quoted as his own". The attribution hedge is kept.
+- V3-12 "اسے ... کہا گیا ہے، مگر وہ ... پاک ہو جاتا ہے" = "though called ..., is purified".
+- V3-13 "تاہم" adds only a connective.
+- V3-14 "شاہ جو راگ سنتے ہیں، یعنی شاہ لطیف کا وہ کلام جو گا کر پیش کیا جاتا ہے" = "attend the Shah jo Raag, the singing of his poetry by the local faqirs".
+- V3-15 "پھر مریدوں نے اسے لکھ لیا اور درگاہ پر گنج نامی ... میں محفوظ کیا" = "written down by disciples, and his disciples at the shrine preserved them in ... the Ganj" (see NOTES).
+- V3-16 "ان میں، مسلمان سندھیوں میں اور دوسروں میں" = "with Muslim Sindhis and others".
+- V3-17 "ہندوستان کے سبھی ہندو صوفی ... کہتے ہیں" = "Among the Hindu Sufis of India his poetry is praised by everyone".
+- V3-18 "شاہ لطیف کا مٹیاری کے سادات سے ٹکراؤ ہوا" = "He found himself ranged against the Sayyids of Matiari".
+- V3-19 Removing the second "بھی" changes nothing, and "Tradition likes to add" is still rendered as "روایت میں یہ اضافہ بھی ملتا ہے".
+- V3-20 This change only reorders words.
+- Husain "امام حسین" = "mourns Husain". The honorific form is fine.
+
+NOTES:
+- V3-15: the English says "disciples" wrote the poems down and "his disciples at the shrine" preserved them. The Urdu now has one subject do both, with "درگاہ پر" attached to the act of preserving. The English does not say the two groups were different, so this is acceptable and is not an issue.
+- V3-9: "sacred" in "sacred Qur'anic context" has no word of its own. "قرآنی" carries it, and the paragraph opens with "متبرک سمجھی جاتی ہے". This is acceptable.
+- Under "V3-note 1940", the change list understates what was edited: "بھٹ میں" was also moved within the sentence. This is a bookkeeping point only.
+- Mechanical checks on the current Urdu: no Latin letters, no em or en dashes, 12 asterisks (balanced), digits only 1623, 1689, 1713, 1752, 1754, 1765, 1882, 1940, 1970 and 350. The verse line is untouched.

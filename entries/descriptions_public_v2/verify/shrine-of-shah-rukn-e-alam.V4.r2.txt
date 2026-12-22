@@ -1,0 +1,21 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [5 paraphrase before quotation] "In the final analysis, he taught, that purification depended on divine grace, as another verse says: "Had it not been for the grace of Allah and His mercy unto you, not one of you would ever have grown pure."" -> The lead-in says what the verse says just before the verse says it, so the quotation lands as a repeat. The next sentence ("The mark of divine grace and mercy, in his view...") already picks up the verse's own words, so the verse can make the point by itself. -> Replace "In the final analysis, he taught, that purification depended on divine grace, as another verse says:" with "In the final analysis, he taught, the last word lay with another verse:"
+
+2. [4 term] "Purification of the self, he held, came only through humility and prayer, as in the verse:" -> A reader who has never heard of Sufism cannot tell what kind of "verse" this is: a poem, a hymn, the saint's own lines? The archaic translation that follows makes it harder to guess. Without that, neither verse quotation has its authority. -> Replace "as in the verse:" with "as in the verse of the Quran:"
+
+3. [4 term] "He was a shaikh who moved among sultans, yet he saved nothing of what came to him." -> The article uses "shaikh" all the way through ("the foremost shaikh of the Suhrawardis", "the two shaikhs", "the shaikh") but never explains it. Every other term in the Overview is glossed, so this gap stands out. -> "He was a shaikh, a Sufi master, who moved among sultans, yet he saved nothing of what came to him."
+
+4. [7 stumble] "the sanctity of the "City of Saints" finds its most visible expression." -> The nickname appears here for the first time, in the very last sentence. A reader does not know it means Multan, so the article ends on a puzzle. -> "the sanctity of Multan, the "City of Saints", finds its most visible expression."
+
+5. [4 / 1 name that does not serve] "he called Maulana Zahir al-Din and ordered him to make ready what was needed for his burial and his shroud." -> A new person and an unexplained title ("Maulana") appear in the hushed final scene, where the reader's attention should stay on the dying saint. This is the only fix that cuts, and only by a few words. -> "he ordered that what was needed for his burial and his shroud be made ready."
+
+NOTES:
+- The previous round's changes worked. The pronouns in the Nizam al-Din paragraph are now clear, and the Qibla of Needs section runs well: giving, then money, then the loaves in Mecca, then the khanqah's fame. The article reads as a story with a real arc. With the five small fixes above it should pass.
+- In "when the sultan asked who had been the first to receive him, the shaikh answered", the paragraph has just said "the two shaikhs". "Meaning Nizam al-Din" saves the sense, but "the guest answered" would be cleaner. This is taste.
+- "When Nizam al-Din fell ill, Rukn-ud-Din came from Multan to visit him, led his funeral prayer" moves from illness to funeral without a pause. The death is left implied. A reader gets there, but with a small jolt.
+- The move from Ibn Battuta's "political matters" to "Rukn-ud-Din urged his disciples" is a little abrupt. The teaching paragraphs sit in "The Qibla of Needs" instead of a place of their own. This is acceptable, since the section is about what he gave.
+- Quotations: three in all, which suits the material. These are the "three things" saying and two Quranic verses. Only the first is the saint's own voice, and the article's most vivid lines are anecdotes (the hands hanging out of the palanquin, death in prostration) rather than quotations. That is acceptable given the team version.
+- The closing paragraph speaks of the order's rise and fall and the tomb's architecture, not of the open hands that the Overview promised as his heart. It is short and does not drag. Ending on the saint's generosity would be stronger, but that is taste.
+- "Accounts ... differ" still appears four times. Shihab al-Din Suhrawardi and Nasir al-Din Chiragh Dihlawi still have no word on who they are. Both points carry over from r1 as taste.

@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The Temples Around the Pond, para 1: "a small room" is rendered as "ایک تنگ سا کمرہ" ("a narrow little room"). This is a slight shift in nuance, and "ایک چھوٹا سا کمرہ" would be closer. The Pond, para 3: English "It is the lifeline" is made explicit as "یہی تالاب" ("this very pond"). That matches the paragraph's subject and is fine. Mahabharata para: the Urdu "مندروں کا ایک مجموعہ" ("a group of temples") only spells out what "seven temples" already implies, so no fact is added.

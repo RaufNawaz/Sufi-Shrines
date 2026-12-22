@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Diff check: the r2 backup and the current file differ in exactly the seven places listed in mazar-e-iqbal.r2.changes.txt (lines 3, 25, 74 twice, 82, 90, 100). Nothing else moved.
+- "Pakistan came into being nine years later, in August 1947" is supported by the team version ("he died in 1938, nine years before Pakistan came into being in August 1947"). Same fact, plainer order.
+- "As a young man Iqbal described Hallaj as a pantheist" is supported by Schimmel as quoted in the team version ("who in his youth described the great mystic as a pantheist"). It is a rephrasing with no new fact.
+- "the hill of Safa at Mecca" is a definitional gloss. It only identifies where Safa is, which is the hill's dictionary identity, and adds no claim about Iqbal or Rumi. The team version also ties his imagery to "the central sanctuary in Mecca" (Bang-e-Dara). Allowed.
+- "the tower of the Minar-e-Pakistan" is a definitional gloss. "Minar" means tower, and the team version calls it the Minar-e-Pakistan "raised to mark the demand for the country". The change adds no date, height or purpose. Allowed. (Optional: a reader who knows Urdu may notice that "tower of the Minar" says tower twice. This is not a fault.)
+- "There too stands his poem setting the philosopher Avicenna against Rumi, in which the bookworm that dwells in Avicenna's pages lacks real experience of life and love" is supported by the team version ("In the Payam-e-Mashriq, too, stands 'the poem which contrasts Avicenna and Rumi', with 'the bookworm that dwells in Ibn Sina's pages and therefore lacks real experience of life and love'"). This restores the poem as the subject, which is more precise than r2. "There" still refers to the Payam-e-Mashriq.
+- "is remembered beside his master as well as in Lahore" is supported. The team version says the maqam was "erected in the garden of" Rumi's tomb, and "remembered by a second maqam in the garden of his master's tomb". "Beside his master" is a fair compression of the same location and makes no stronger claim.
+- "Far beyond the tomb, Pakistan keeps Iqbal's memory" is a transition with no new fact. The team paragraph itself describes observance "across the country", in schools, on public buildings and so on. The death-date hedge in the same paragraph is unchanged.
+- No legend framing was touched. The Ali Baksh story and the refusal of treatment keep "it is said" / "is said to". No new grammar, referent or duplication fault.

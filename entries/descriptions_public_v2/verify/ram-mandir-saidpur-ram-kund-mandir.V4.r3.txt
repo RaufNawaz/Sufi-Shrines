@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- All six round 2 fixes applied as given read well: Partition is now anchored to 1947 at first mention, The Temple closes on the community's appeal, the bridge sentence opens "Rama and the Ramayana" and introduces all three sections that follow, the epic paragraph now begins plainly "In the *Ramayana*", the Hindu sense of the name opens "Ram, a Name of God", the Bulleh Shah quotations build from outward forms to "you and I are one", and the Madho Lal Hussein and Sehwan material sit in separate paragraphs. The Guru Nanak gloss staying at the second mention is accepted per the coordinator's rejection.
+- "Rama banished Sita" still arrives without a reason; the text gives none, so it is left as taste.
+- "Brahmin" and "Saraswat Brahmins" are not glossed, though "in need of a priest" in the next sentence lets a reader infer the sense; taste.
+- Sehwan, Qalandar, Mai Dhadli, Krishna, Ayodhya, Qutub Ali Shah and the Capital Development Authority remain unexplained, as noted in round 2; the text gives nothing to explain them with.
+- The Dussehra paragraph's double "tenth day" and the placement of the "two poles of mystical knowledge" sentence remain as in round 2's notes; the writer's choice, taste.
+- The close on "Ram and Rahim were the same Being" lands well and the last section, though five paragraphs, builds towards it.

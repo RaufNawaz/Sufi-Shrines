@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All round 1 changes read naturally in context. "مندر کے نام میں مسلمان اور ہندو آپس میں ملتے ہیں" is figurative but acceptable, and it gives "ان دونوں" a clear referent. "آخری ہندو مندروں میں سے ہے جو آج بھی آباد ہیں" and "بس مٹھی بھر آج بھی باقاعدگی سے استعمال میں ہیں" no longer repeat each other. The other changed sentences (ٹھکانا, ہٹھ/سادھنا, درگاہ مندر کی ترکیب, ناتھ سلسلے کا پیغام) are idiomatic. The remaining glosses are a matter of taste.

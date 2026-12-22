@@ -1,0 +1,9 @@
+VERDICT: PASS
+This is the round 3 confirming round (V3, Urdu fluency), run on the round 2 changes only.
+ISSUES: none
+NOTES:
+1. Step 1 found no change outside the change list (see V2 r3 note 1): only the Bulleh Shah sentence in line 7 differs.
+2. Previous V3 issue 1 (r2, ambiguous referent) is resolved, applied in the reviewer's own wording. "بلھے شاہ نے بھی، جو ان کے ہم عصر اور عمر میں ان سے بڑے تھے، ہیر رانجھا کی داستان کو پنجابی میں نظم کیا۔" names the agent once with the ergative نے, so بھی attaches unambiguously to Bulleh Shah; the relative clause جو ... تھے is correctly placed after the subject and set off by commas.
+3. Grammar checks: ergative نے with transitive perfective نظم کیا (agreeing with داستان via کو, so the masculine default کیا is correct); plural-honorific تھے agrees with جو (Bulleh Shah, honorific); postpositions کے ہم عصر and عمر میں ان سے بڑے are correct. No izafat in the sentence.
+4. No new repetition or ambiguity in the paragraph. The two ان in the relative clause read naturally as Waris Shah, the paragraph topic. The next sentence's انہوں نے follows دونوں and clearly means both. Taste only: the sentence is slightly front-loaded by the parenthetical, which is normal in educated prose and needs no change.
+5. All earlier V3 issues (r1 issues 1-16) stood resolved or validly rejected at r2, and nothing in this round touches them. Polish should stop here.

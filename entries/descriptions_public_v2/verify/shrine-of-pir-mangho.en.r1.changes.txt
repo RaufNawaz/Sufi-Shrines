@@ -1,0 +1,51 @@
+shrine-of-pir-mangho: English round 1 changes (from V4 r1 FAIL issues 1-10 and V1 r1 notes 1-2)
+
+[V4 1] The Saint
+OLD: Accounts differ over whom the shrine honours; it is known as the shrine of Pir Mangho, Hazrat Haji Syed Sakhi Sultan.
+NEW: Accounts differ over whom the shrine honours. Its full name, the shrine of Pir Mangho, Hazrat Haji Syed Sakhi Sultan, calls him a holy man (*Hazrat*) who made the pilgrimage to Mecca (*Haji*), a descendant of the Prophet Muhammad (*Syed*), and *Sakhi*, the generous one.
+OLD: The titles in that name carry meanings. *Hazrat* is a respectful title for a holy person, and a *Haji* is one who has made the pilgrimage to Mecca. A *Syed* is a descendant of the Prophet Muhammad, and *Sakhi* means the generous one.
+NEW: CUT (glosses merged into the sentence above).
+
+[V4 2] The Crocodiles and the Springs
+MOVED: "Nearby, hot sulphur springs rise from the earth. Bathing in their waters is believed to cure skin ailments and other diseases, so that the shrine is a place of healing as much as of prayer." now sits directly after the crocodile pond paragraph and before "Tradition weaves the crocodiles and the springs into the miracles of the saint himself." (text unchanged)
+
+[V4 3]
+OLD: To one man, speaking of the big Sheedi gathering at the shrine, he was simply "the pir of the crocodiles".
+NEW: To one man who spoke of the shrine, he was simply "the pir of the crocodiles".
+
+[V4 4] The Sheedi Festival, first paragraph
+OLD: Mangho Pir holds a special place for the Sheedi community of Karachi, the descendants of Africans brought to the subcontinent over the centuries. The Sheedis, also known as Sidi or Syedi in Sindh and Gujarat, regard the saint as their own and the shrine as a spiritual home.
+NEW: Mangho Pir holds a special place for the Sheedi (or Sidi) community of Karachi, who regard the saint as their own and the shrine as a spiritual home.
+OLD: They were first brought from Africa as slaves to work in the subcontinent, and in Sindh too they were set free when slavery was abolished.
+NEW: Their ancestors were brought from Africa to the subcontinent as slaves, and in Sindh too they were set free when slavery was abolished.
+
+[V4 5]
+OLD: The Sheedis of Sindh and Kacch claim descent from Hazrat Bilal, a companion of the Prophet Muhammad.
+NEW: The Sheedis of Sindh claim descent from Hazrat Bilal, a companion of the Prophet Muhammad.
+
+[V4 6]
+OLD: It draws wide coverage in the press as well.
+NEW: CUT.
+
+[V4 7 + V1 note 2] Drum paragraph
+OLD: The Sheedi drum, the *mugarmān*, is held sacred by Sheedi communities in Sindh, Baluchistan, Rajasthan and Gujarat, "who use them in their shrines and for rituals".
+NEW: Sheedi drums, the *mugarmān*, are held sacred by Sheedi communities, "who use them in their shrines and for rituals".
+OLD: Sheedi women perform ritual music in the households of Sindh.
+NEW: CUT.
+(The paragraph's first sentence, "The drumming has its context in the community's music and ritual.", is unchanged.)
+
+[V4 8]
+OLD (own paragraph at the end of The Sheedi Festival): The shrine also keeps an annual *ʿurs*, the yearly commemoration of the saint's death.
+NEW (MOVED to the end of the second paragraph of The Sheedi Festival, after "... binding the shrine to a living community and its heritage."): Besides the fair, the shrine keeps an annual *ʿurs*, the yearly commemoration of the saint's death.
+
+[V4 9 + V1 note 1] Many Strands, first paragraph
+OLD: In the narratives of the Kapri community, Lalu Jasraj is the founder of the Kapris, and the guide and staff bearer of Rama, the hero of the Ramayana, and of his entourage.
+NEW: The Kapri community of Gujarat tell of their founder, Lalu Jasraj, the guide of Rama, the hero of the Ramayana.
+OLD: It is said that Lalu Jasraj stayed at a hermitage near the hot springs, and that story has led to the suggestion that the shrine was once associated with him.
+NEW: It is said that Lalu Jasraj stayed at a hermitage near the hot springs, and that story has led to the suggestion that the shrine was once associated with him, which would tie it to the Hindu pilgrimage to Hinglaj.
+OLD: Such a link would tie the shrine to the Hindu pilgrimage to Hinglaj, but it is a possibility, not an established fact, and how widely the Lalu Jasraj stories are told outside the Kapri community of Gujarat is open to question.
+NEW: It is a possibility, not an established fact, and how widely the story is told beyond the Kapris of Gujarat is uncertain.
+
+[V4 10] Closing paragraph
+OLD: Pir Mangho is unlike any other shrine in Pakistan: a place where Sufi devotion, a pool of sacred crocodiles, healing sulphur springs and the African descended culture of the Sheedis come together.
+NEW: CUT (the paragraph now begins "Ancient, strange and beloved, ...", unchanged).

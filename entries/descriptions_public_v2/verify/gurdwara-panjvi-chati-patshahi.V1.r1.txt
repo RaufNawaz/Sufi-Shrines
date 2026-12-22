@@ -1,0 +1,23 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [misleading cut / consensus choice] "After Partition the town's gurdwaras stood empty. As Kartar remembered it: "There was no Sikh left here after partition. Our Gurdwaras became barren and were in a bad state." ... Since 1947 the gurdwara, like its neighbours, has come to life chiefly when pilgrim *jathas*, bands of pilgrims, arrive for the great anniversaries." -> The v1 notes record a consensus choice (Judgement call 4, basis (b)). They set aside the site's claim that the gurdwara has stood "without a local congregation" since 1947, because the team version shows every other source giving a resident Sikh community. That community is about two hundred households, most of them recent migrants from Khyber-Pakhtunkhwa, housed in the gurdwaras' pilgrim rooms. v1 kept this. v2 cuts it. What is left is "There was no Sikh left here after partition" followed directly by "Since 1947 ... has come to life chiefly when pilgrim *jathas* ... arrive". A reader will take this to mean that Nankana Sahib has had no Sikhs since Partition and that the gurdwara has no local congregation. That is the claim the consensus rejected, so the cut leaves the passage misleading. -> Exact fix: after "...decided to stay and look after these holy buildings." insert: "In the early twenty first century the town's Sikh community numbered about two hundred households, most of them recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population." (This is v1's already-verified wording, shortened, and is supported by the team version: *A White Trail* pp. 235, 175 and *Walking with Nanak* p. 87, "about two hundred-odd households".)
+
+NOTES:
+- "The site is cared for by the bodies charged with Sikh heritage in Pakistan." This now closes a paragraph about the town, so "The site" could be read as the town. Suggest "The gurdwara is cared for by the bodies charged with Sikh heritage in Pakistan." The team version says this of the shrines of the complex, so the change is supported.
+- "His martyrdom marks a turning point in the story of the Sikhs" is stated in the narrator's voice. The team version's frame is "a turning in the books' telling of Sikh history". The sentences that follow are framed as views ("is held to have"), and v1 had the same sentence and passed, so this is acceptable.
+- "On one visit an old Sikh wrote his name" changes the team version's present-tense "An old Sikh writes his name". v1 has the same wording and it passed; it is acceptable as a reading of one observed visit.
+- The emperor's visit paragraph drops the cheapness of grain (uncertain in print) and leaves the Guru unnamed, as v1 judgement call 5 did. Acceptable.
+- "As Kartar remembered it": Kartar is not introduced. The attribution is correct and this is a person's quotation, not source narration. It is a reader matter for V4, not a fidelity fault.
+- All quotations were checked as verbatim from the team version and correctly attributed: "In Goindwal which is on the river Beas, there was a Hindu named Arjan"; "this insignificant fellow"; "My rosary shall be the sword belt and on my turban, I shall wear the emblem of royalty"; "There was no Sikh left here after partition. Our Gurdwaras became barren and were in a bad state".
+- The other consensus choices are followed:
+  - Who came and when, with one clause that accounts differ.
+  - The relic tradition, framed "It is told that".
+  - The two shrines.
+  - The location by Tambu Sahib only.
+  - The cause and end of Guru Arjan's death, each with one clause that accounts differ.
+  - The militarisation, "most often", with one clause that accounts differ.
+  - The force of five hundred.
+  - Birth in 1469.
+  - No count of the town's gurdwaras.
+- Nothing rests on an [OCR?] reading. The date 24 July 1606 and the gloss "the Eternal Throne" are the clean words, as in v1. No citation or process language remains.

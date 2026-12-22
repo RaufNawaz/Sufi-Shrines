@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The diff of tomb-of-qutbuddin-aibak.md.bak_coord against tomb-of-qutbuddin-aibak.md shows one changed line (line 23), and within it only the second sentence, exactly as listed in r2.changes.txt. Nothing else moved.
+- "That praise closes with a couplet in his honour, in the original Persian:" is the exact fix asked for in V1 r2 issue 1, and it now matches the wording the v1 consensus notes record for this introduction ("That praise closes with a couplet in his honour"). The self reference "given here as it was written" is gone.
+- Supported by the team version: Bhandari's Persian Khulasat al-Tawarikh gives the praise of his giving, and "The couplet closes Bhandari's praise of the Sultan's generosity" (p. 400). "In his honour" stands for the team's "a couplet in his praise" and adds nothing. "In the original Persian" describes the language of the couplet as printed, which is the team version's Persian text, and claims no translation; none follows, in line with v1 consensus (Verse, item 1).
+- Neighbours are intact: "That praise" still points to the Persian praise in the sentence before it; the couplet that follows is byte for byte the team version's; the Miani Sahib sentence after it is unchanged and still framed with "is also said".

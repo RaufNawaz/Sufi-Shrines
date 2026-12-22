@@ -1,0 +1,15 @@
+V4 reader (magazine editor, general audience), round 3 (confirming): entries/descriptions_public_v2/bibi-pak-daman.md
+
+Diff check: only the five listed changes differ from the round 2 backup.
+
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble / referent] "The women's ordeal had begun even before that day. Her husband, Muslim ibn Aqeel, was the emissary whom Imam Hussain had sent ahead" (The Journey from Karbala) -> My round 2 fix went too far. The section starts afresh, the sentence just before is about "the women", and Sayyida Ruqayya has not been named since the previous section. A reader reaches "Her husband" and has to ask "whose?". The name is needed here. Moving the cousin relation up to the first mention has done its job, and the rest of the change reads well. -> Rephrase to: "Sayyida Ruqayya's husband, Muslim ibn Aqeel, was the emissary whom Imam Hussain had sent ahead to the city of Kufa, and he was betrayed and martyred there together with his young sons."
+
+NOTES:
+- Round 2 issue 1 (first mention): fixed. "wife of Imam Hussain's cousin, Muslim ibn Aqeel" tells the newcomer who he is at once, and it reads naturally.
+- Round 2 issue 2 (the Thursday list): fixed. With the glosses in brackets, the list clearly reads as four things.
+- Round 2 issue 3 (two names for Data): fixed. Leading with Hujwiri and then "known as Data Ganj Bakhsh" makes it plain that this is one man, and it sets up "the shrine of Data Ganj Bakhsh" two sentences later. "known as Data Ganj Bakhsh and the patron saint of Lahore" yokes a name and a role slightly loosely. "known as Data Ganj Bakhsh, the patron saint of Lahore" would be a touch smoother, but this is taste only.
+- "The earth, it is told, opened": the aside sits lightly and does not slow the climax.
+- If the name is restored, "Sayyida Ruqayya" appears twice in that paragraph (the second time in "charged Sayyida Ruqayya to depart"). The sentences are far enough apart that this does not grate.

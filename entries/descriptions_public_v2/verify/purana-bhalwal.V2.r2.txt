@@ -1,0 +1,9 @@
+VERDICT: FAIL
+ISSUES:
+1. [omission] The Shrine and Its Devotion, paragraph 2: "In the Punjab its drum accents the beats of the metre more strongly than in Uttar Pradesh" | "پنجاب کی قوالی میں ڈھول کی ضربیں اتر پردیش کی نسبت زیادہ نمایاں ہوتی ہیں۔" -> "the beats of the metre" (تال) has dropped out. The English says the drum stresses the metrical beats more strongly. The new Urdu says only that the drum strokes are more prominent, which can be read as the drum simply being louder. The round 1 text had تال. -> "قوالی کے دو بڑے مراکز پنجاب اور اتر پردیش ہیں، اور پنجاب کی قوالی میں ڈھول تال کی ضربوں کو اتر پردیش کی نسبت زیادہ نمایاں کرتا ہے۔"
+NOTES:
+1. Diff check: the .bak and the current .ur.md differ only on lines 3, 9, 19, 25 and 27. Those lines hold exactly the six OLD/NEW changes listed in purana-bhalwal.ur.r1.changes.txt. Nothing else changed.
+2. Change 1 (Overview) is faithful: "چاج دوآب کے دیہات" now matches "the villages of the Chaj Doab", and V2 r1 note 1 is resolved. "خصوصاً" is acceptable for "above all". "سب سے بڑھ کر" would be a little stronger and closer.
+3. Change 2 (The Saint, paragraph 2) is faithful. "انہوں نے" can only mean Shah Maruf Chishti, because Shah Sulaiman is the object (شاہ سلیمان کو). Merging the two clauses means "روایت ہے کہ" may now also seem to cover the khalifa clause. That clause is itself attributive in the English ("is counted"), so this is not a change in certainty.
+4. Change 3 (A Life of Devotion, last paragraph) is faithful, and V3's added اہم was rightly left out. "ایک موڑ کی حیثیت رکھتے ہیں" for "stands at a turning" is fine.
+5. Changes 5 and 6 (The Shrine and Its Devotion, paragraph 3) are faithful. "جن میں" now points to the traditions rather than to the Punjab, and the meaning is unchanged. "ان منقبتوں کی تشبیہیں" correctly ties the imagery to the hymns, so V2 r1 note 2 is resolved.

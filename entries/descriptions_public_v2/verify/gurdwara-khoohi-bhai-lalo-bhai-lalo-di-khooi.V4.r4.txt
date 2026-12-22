@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- V4 r3 raised no issues, so none needed resolving. The change also eases the time jump noted in r3. After the deathbed succession, naming "Guru Nanak" tells the reader the paragraph steps back to the founder's life, which a bare "He" did not.
+- The referent is now clear. "He taught" and "He himself" read naturally as Guru Nanak, and the paragraph still leads into "Bhai Lalo ... lived by such labour".
+- Taste only: the sentence before says "the Guru" and this one says "Guru Nanak". This is a normal shift, not a jar.

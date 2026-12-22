@@ -1,0 +1,10 @@
+VERDICT: FAIL
+ISSUES:
+1. [dangling reference] "بعض سندھی لوہانہ برادری کی ابتدا یوں بیان کرتے ہیں کہ اس کا نام رام کے اس بیٹے کے نام پر پڑا جنہیں اس کہانی میں لاوا کہا گیا ہے۔" -> the rewrite dropped the word کہانی from the main clause, so "اس کہانی میں" now points back to a story that the sentence never mentions (یوں بیان کرتے ہیں does not name one). The sentence also chains three relative links (کہ، اس کا، جنہیں) in one breath. -> "بعض سندھی لوہانہ برادری کی ابتدا کی ایک کہانی سناتے ہیں جس میں رام کے بیٹے کو لاوا کہا گیا ہے اور انہی کے نام پر اس برادری کا نام پڑا۔"
+NOTES:
+- Diff against /tmp/loh.ur.bak: only the five listed sentences changed.
+- "مؤرخین اسے انیسویں صدی کے اوائل کی تعمیر بتاتے ہیں، جو غالباً ... عمل میں آئی۔" is good. جو refers clearly to تعمیر, and the agreement (آئی) is correct. The full stop after مختلف ہیں is a sound split.
+- "اسی روایت میں قریب کے ایک قصبے کی بنیاد ..." is natural. The echo of روایت from the previous sentence works as a deliberate link and is not a fault.
+- "مندر پر چھائی یہ خاموشی ... ایک کہیں زیادہ کٹھن تاریخ کا حصہ ہے۔" is clear and idiomatic. The comparison is no longer ambiguous. یہ has no earlier mention of خاموشی in its paragraph, but it reads naturally as "this present quiet" after the previous paragraph's "no regular worship", so it is acceptable.
+- "آج کل اس مقام کا انتظام" removes the doubled اب, but آج now echoes the paragraph's opening "آج جو مندر موجود ہے" two sentences earlier. "اس مقام کا انتظام اب والڈ سٹی آف لاہور اتھارٹی کے پاس ہے" would avoid both echoes. This is a matter of taste.
+- No Latin punctuation or letters appear in any of the changed sentences. The Urdu full stop (۔) and comma (،) are used throughout.

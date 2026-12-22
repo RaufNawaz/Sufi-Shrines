@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: (1) The English gloss "Khwaja, meaning master, is a title for Sufi saints, the mystics of Islam" is left out of the Urdu. The brief allows this because Urdu readers know خواجہ. (2) In "became a spiritual heir in the line of Khwaja Sulaiman Taunsvi", the Urdu "روحانی سلسلے کے وارث بنے" could be read as "the" heir rather than "a" heir. It still fits the Urdu article-dropping rule. If you want the English "a" kept, "کے روحانی وارثوں میں شامل ہوئے" would be closer. (3) Headings match: تعارف / صاحبِ مزار / مزار آج. The quoted line from the historians, the dates 1799 and 1883, the "accounts differ" hedge, "usually counted" and the twentieth-century reach of Meher Ali Shah are all kept.

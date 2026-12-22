@@ -1,0 +1,5 @@
+Round 3 coordinator edit (late round)
+
+V4 r3 issue 1, adjusted: V4's 'still more left' tightened to 'more left', keeping the team version's 'especially after'.
+OLD: and Hindus started leaving especially after the Karachi riots of January 1948;
+NEW: and more left especially after the Karachi riots of January 1948;

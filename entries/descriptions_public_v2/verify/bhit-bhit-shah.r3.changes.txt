@@ -1,0 +1,27 @@
+Round 3 coordinator edits, in the verifiers' own wording (V1 r3 issue 1 and its Rumi note; V4 r3 issues 1 to 3).
+
+V1 r3 issue 1
+OLD: In his hands the story becomes
+NEW: In the poet's hands the story becomes
+
+V4 r3 issue 2
+OLD: There is a story that once, when a boy came to his lodge, the mystic recognised at once that the boy would one day 'open the lid from those things' that he had kept secret; in the story the boy was the young Sachal, whose pen name in his Persian poetry was *Ashikar*, 'Open'.
+NEW: There is a story that when the young Sachal came to his lodge, the mystic recognised at once that the boy would one day 'open the lid from those things' that he had kept secret; Sachal's pen name in his Persian poetry was *Ashikar*, 'Open'.
+
+V4 r3 issue 3
+OLD: who went to India took him with them. Before Partition
+NEW: who went to India at Partition took him with them. Before then
+
+V1 r3 note (Rumi)
+OLD: so much that his own poetry is sometimes called
+NEW: so much that Shah Abdul Latif's poetry is sometimes called
+
+V4 r3 issue 1 (cut from the prayer paragraph)
+OLD: The *Risalo* holds grief as well: *Sur Kedaro*, the Sur he is said to have composed instead of making the pilgrimage to Karbala, mourns Husain, and Shah Abdul Latif is the first Sindhi poet to write a *marsiyyo*, an elegy, in Sindhi. The Sur's four parts run from the coming of Muharram, the month of mourning for the martyrdom of Husain, to the martyrs' union with God after death.
+NEW: CUT (moved)
+
+V4 r3 issue 1 (set after the Sur Kalyan verse)
+OLD: *The seas of separation roll / And drown each single separate soul.* (translated by H. T. Sorley)
+NEW: *The seas of separation roll / And drown each single separate soul.* (translated by H. T. Sorley)
+
+The *Risalo* holds grief as well: *Sur Kedaro*, the Sur he is said to have composed instead of making the pilgrimage to Karbala, mourns Husain, and Shah Abdul Latif is the first Sindhi poet to write a *marsiyyo*, an elegy, in Sindhi. The Sur's four parts run from the coming of Muharram, the month of mourning for the martyrdom of Husain, to the martyrs' union with God after death.

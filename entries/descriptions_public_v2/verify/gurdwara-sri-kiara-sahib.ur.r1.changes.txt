@@ -1,0 +1,75 @@
+Urdu round 1 changes: gurdwara-sri-kiara-sahib.ur.md (V2 r1 PASS with notes, V3 r1 FAIL 12)
+
+V3 1 (applied)
+OLD: جس کی بدولت ننکانہ صاحب امرتسر کے بعد سکھ دنیا کا مقدس ترین شہر ہے، اور ان میں سے ہر گوردوارہ
+NEW: جس کی بدولت ننکانہ صاحب امرتسر کے بعد سکھ دنیا کا دوسرا مقدس ترین شہر ہے، اور اس جھرمٹ کا ہر گوردوارہ
+
+V3 2 (applied)
+OLD: مذہبوں کی تقسیم
+NEW: مذاہب کی تقسیم
+
+V3 3 (modified: the gloss of sakhis kept as its own clause, not set between commas before جو; 'boyhood' kept as لڑکپن, 'childhood' as بچپن)
+OLD: کیارہ صاحب کا تعلق تلونڈی میں گزرے اسی لڑکپن سے ہے۔ *ساکھیاں* گرو نانک کی زندگی کے احوال ہیں، اور کیارہ صاحب کی روایت ان ساکھیوں میں سے ہے جو گاؤں میں گزرے ان کے بچپن کے گرد گھومتی ہیں۔ ان قصوں کے مطابق لڑکپن میں نانک کو خاندان کے مویشی چرانے پر لگایا گیا،
+NEW: کیارہ صاحب کا تعلق تلونڈی میں گزرے گرو نانک کے لڑکپن سے ہے۔ گرو نانک کی زندگی کے احوال *ساکھیاں* کہلاتے ہیں، اور کیارہ صاحب کی روایت ان ساکھیوں میں سے ہے جو گاؤں میں گزرے ان کے بچپن کے گرد گھومتی ہیں۔ ان قصوں کے مطابق کم عمری میں نانک کو خاندان کے مویشی چرانے پر لگا دیا گیا تھا،
+
+V3 4 (applied; the English names the family's cattle and buffaloes, and 'herd': مویشیوں)
+OLD: کم سن نانک کے ریوڑ نے
+NEW: کم سن نانک کے مویشیوں نے
+
+V3 5 (applied)
+OLD: جنم ساکھیوں کے بیان میں زمیندار کے خاندان
+NEW: جنم ساکھیوں کے بیان کے مطابق زمیندار کے خاندان
+
+V3 6 (applied; 'every November' kept as ہر سال نومبر میں)
+OLD: اس موقع پر سالانہ دس سے پندرہ ہزار
+NEW: اس موقع پر دس سے پندرہ ہزار
+
+V3 7 (modified: 'walk the ground' kept, not 'see')
+OLD: اس گوردوارے میں وہ عقیدت مند عبادت کرتے ہیں جو گرو کے بچپن کی سرزمین پر قدم رکھنے آتے ہیں۔
+NEW: گرو کے بچپن کی سرزمین پر چلنے کی آرزو لیے عقیدت مند اس گوردوارے میں عبادت کرتے ہیں۔
+
+V3 8a (applied; hedge kept)
+OLD: عموماً انہیں چار شمار کیا جاتا ہے، اگرچہ ان کی تعداد کے بارے میں روایات مختلف ہیں۔
+NEW: عموماً انہیں چار شمار کیا جاتا ہے، گو ان کی تعداد پر سب روایات متفق نہیں۔
+
+V3 8b (modified: بھی dropped, the English says only 'accounts of the date differ'; hedge kept)
+OLD: البتہ اس تاریخ کے بارے میں روایات مختلف ہیں۔
+NEW: البتہ یہ تاریخ سب روایتوں میں ایک نہیں۔
+
+V3 8c (applied; hedge kept)
+OLD: تقسیم کے بعد کے برسوں میں شہر کے گوردواروں کی نگہداشت کے بارے میں روایات مختلف ہیں۔
+NEW: تقسیم کے بعد کے برسوں میں شہر کے گوردواروں کی نگہداشت کا احوال الگ الگ بیانات میں الگ الگ ملتا ہے۔
+
+V3 9 with V2 note 1 (applied; اسی زمانے میں dropped, as the English joins the two with 'and')
+OLD: سولہ برس کی عمر میں نانک مویشی چراتے تھے، اور اسی زمانے میں درویش سید حسین سے ان کی گہری شناسائی ہوئی اور انہوں نے صوفیانہ طرزِ فکر سے قریبی واقفیت حاصل کی۔
+NEW: سولہ برس کی عمر میں نانک مویشی چراتے تھے، اور درویش سید حسین سے ان کی گہری شناسائی ہوئی اور وہ صوفیانہ طرزِ فکر سے قریب سے آشنا ہوئے۔
+
+V3 10 (applied)
+OLD: ہندوؤں کی یا کسی اور مذہب کی۔
+NEW: ہندوؤں کی یا کسی اور مذہب کے ماننے والوں کی۔
+
+V3 11 (applied; 'for Sikh devotion ... dear to the faith' holds as سکھوں کے نزدیک ... ان کے مذہب کا)
+OLD: سکھ عقیدت کے نزدیک اس قصے میں اس مذہب کا
+NEW: سکھوں کے نزدیک اس قصے میں ان کے مذہب کا
+
+V3 12 (applied; 'those last years' of the decades before Partition)
+OLD: انہی آخری برسوں میں سنت
+NEW: تقسیم سے پہلے کے انہی آخری برسوں میں سنت
+
+V2 note 2 (applied; names the feet as the English does)
+OLD: کعبہ بھی معجزانہ طور پر اسی سمت گھوم گیا
+NEW: کعبہ بھی معجزانہ طور پر ان کے پاؤں کی سمت گھوم گیا
+
+V3 note (applied: Talwandi is گاؤں throughout the Urdu; Batala stays قصبہ)
+OLD: نانک گویّے مردانہ کے ساتھ قصبے سے روانہ ہو گئے
+NEW: نانک گویّے مردانہ کے ساتھ گاؤں سے روانہ ہو گئے
+
+V3 note (applied: خستہ repeated in adjacent sentences)
+OLD: گوردواروں کی خستہ حالت دیکھ کر
+NEW: گوردواروں کی ابتر حالت دیکھ کر
+
+REJECTED
+- V3 note, Kartar introduced without a descriptor: the v2 English introduces him only as one 'who spoke of the town's gurdwaras as his own'; adding who he is would add a fact.
+- V3 note, tense shifts in the festival paragraphs: the English moves the same way (present 'is kept', past habitual 'were kept locked', past scene 'Police stood'); changing tense would change what is claimed as current.
+- V3 note, 'رائے بلار کے ماتحت بھٹی خاندان کا حساب کتاب' read two ways: the English 'kept the accounts of the Bhatti family under Rai Bular' carries the same structure; kept.
+- V3 note, سادھوؤں twice in one sentence: the English repeats sadhus in the same sentence; kept.

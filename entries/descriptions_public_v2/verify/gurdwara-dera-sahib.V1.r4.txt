@@ -1,0 +1,9 @@
+VERDICT: PASS (round 4 confirming round on the round 3 change, V1 fidelity)
+
+ISSUES: none
+
+NOTES:
+1. Step 1, diff: a line diff of verify/gurdwara-dera-sahib.md.r3.backup against the article (79 lines each) shows exactly one changed line, the scripture paragraph ("The act for which he is most often remembered ..."), and within it only the change listed in gurdwara-dera-sahib.r3.changes.txt: "He installed the volume" -> "The Guru installed the volume". Nothing else moved; every other paragraph, the verse lines, the martyrdom and Gurdwara sections and the Bibliography are byte for byte the same.
+2. "The Guru installed the volume in the Harmandir Sahib with Baba Buddha as its first custodian." -> team version: Guru Arjan compiled the Adi Granth in 1604, "installing the volume in the Harmandir with the venerable Baba Buddha as its first custodian". Supported. "The Guru" now resolves to Guru Arjan (named in the sentence before last, "that Guru Arjan later included in the Granth Sahib", and the subject of the whole section) and no longer to Shah Hussein; the round 3 fidelity fault is fixed.
+3. Referents in the paragraph and its neighbours: "its first custodian" -> the volume, correct. The Shah Hussein sentence keeps its legend frame "It is said" (consensus choice 13 in the v1 notes). The next paragraph's "Guru Arjan himself has the greatest number of hymns in it" -> "himself" contrasts with the outside voices and "it" reads as the scripture, correct. The preceding Building paragraph is untouched.
+4. No quotation, legend frame, consensus clause or Bibliography entry was touched. No new fact, no embellishment, no source narration.

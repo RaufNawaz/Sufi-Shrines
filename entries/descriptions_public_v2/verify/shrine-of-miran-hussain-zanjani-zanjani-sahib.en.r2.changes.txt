@@ -1,0 +1,10 @@
+OLD: The shrine was then held by Karam Ali Shah
+NEW: In the nineteenth century the shrine was held by Karam Ali Shah
+
+OLD: An *ʿurs* was held at the grave every year then too, and it still draws local devotees today.
+NEW: In the nineteenth century an *ʿurs*, too, was held at the grave every year, and it still draws local devotees today.
+
+OLD: Zanjani came to Lahore, it is said, around 998, together with another saint from Zanjan, Sayyid Yaqub Zanjani, known as Sadr Diwan.
+NEW: Zanjani came to Lahore, it is said, around 998. He is also said to have come together with another saint from Zanjan, Sayyid Yaqub Zanjani, known as Sadr Diwan.
+
+Coordinator note: V1 r2 issues 1 to 3 applied in V1's own wording. V4 r2 PASS taste notes not applied.

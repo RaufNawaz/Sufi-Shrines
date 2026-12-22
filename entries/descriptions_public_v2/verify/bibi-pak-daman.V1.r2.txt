@@ -1,0 +1,36 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- I checked all twenty changes in bibi-pak-daman.r1.changes.txt against the team version, sentence by sentence. A diff of the r1 backup against the current text shows no other change. Each changed sentence is supported:
+  - Imam Hussain glossed as the Prophet's grandson in the Muharram gloss. This is an identifying gloss recorded in the v1 notes.
+  - "traditional founding in the first century of Islam" (team: "traditional founding date of about 63 AH, in the first century of Islam").
+  - "a daughter of Ali" and "Zain al-Abideen, Hussain's son". The team version has Zain al-Abideen as son of Husain in the father's pedigree.
+  - The lament, now "Tradition remembers the women lamenting ...".
+  - "Pak Daman, literally "the pure of hem", that is, the chaste". "Chaste" is the team version's own word ("the pure, chaste ladies").
+  - The new frontispiece sentence ("an old Persian line of devotion to the martyrs of the Prophet's house").
+  - "two adjoining walled enclosures, three in each".
+  - The Mahmud and Akbar sentence, now framed as nineteenth-century attributions. This follows the v1 consensus and my r1 optional note.
+  - "one domed tomb of about 1600 CE was known in the nineteenth century as the tomb of the Bibis' teacher". This combines the team version's date for the tomb with Lahori's 1875 "people call it the tomb of the Bibis' teacher".
+  - "the shrine itself describes its devotion as Shia". The team version has "Syed and Shia"; dropping "Syed" is a permitted cut.
+  - The Hindu activist "whose family lived nearby". Khalid has "whose family lives in Lahore near the shrine" and "He visits the shrines often".
+  - The Reshma sentence in my r1 wording. The quoted run is verbatim from Abbas's own sentence, and it is now attributed to the scholar.
+  - "but for their purity and courage" (team: "a purity and courage so absolute ...").
+  - The cuts. They lose no core identity.
+- Order of events after the move. The Bibis' teaching in Lahore and the astrologer story now come between the prince's conversion and the raja's army. The team version does not contradict this order:
+  - Abbas: "Upon arrival in Lahore, they engaged in missionary activity". The zikr assemblies and the guidance of laypeople can only belong to their lifetime, before the earth took them.
+  - The team version gives no time for the astrologer tale.
+  - Every older telling puts conversions before the threat. In Lahori's first account the courtiers and then the raja's son convert before the prayer. In Chishti's, the raja's child converts, then the Hindus rise in tumult.
+  - The v2 paragraph says only "once they reached Lahore". It does not place the teaching before or after the prince's conversion, so it does not create a sequence the team version contradicts.
+  - "When the enraged raja came ..." no longer follows directly on the son's conversion, as it does in the team version, but the sentence asserts no cause, so it is not misleading.
+- Optional (framing, not an issue): the swallowing paragraph now follows a paragraph that ends "Such stories express ...". Its key sentence, "The earth opened and drew them into itself ...", narrates the miracle flat. The section's opening "In the popular telling", the Overview's "tradition holds" and the next sentence's "is said to" still frame it as tradition, and the team version narrates it the same way. If wanted: "The earth, it is told, opened and drew them into itself, ..."
+- Optional (precision, not an issue): "was trusted with a destination that was to be kept from strangers" reads slightly differently from the team version's "was trusted precisely because their destination was to be kept from strangers". The team version says why he was trusted; v2 says what he was trusted with. That he knew the destination is implied by his travelling with them, so no fact is added.
+- Optional (clarity, not an issue): with the occupant's name cut, "one domed tomb ... was known in the nineteenth century as the tomb of the Bibis' teacher" relies on the preceding clause ("Holy men of later centuries sought burial in the women's company") to show that the name is popular, not the occupant's identity. It reads acceptably as it stands.
+- All three prose quotations are verbatim from the team version and credited to the right person: the veil sentence, the "important spheres" sentence (both Abbas) and the Reshma run (Abbas's report). "The same scholar" in the Devotion section still has its antecedent ("One scholar of women's Sufi ritual"), which the move placed earlier in The Journey from Karbala. The Persian line and its rendering match the team version.
+- Other checks:
+  - Nothing rests on an [OCR?] or uncertain reading. Bibi Tanoori and the enclosure names were dropped, which is allowed.
+  - There is no citation, source narration or archive language.
+  - The identity question follows the v1 consensus: accounts differ, the Karbala tradition is the established position, and the second tradition is named once.
+  - The bibliography is verbatim and in order.
+- The spiritual heart and core identity survive: the six holy women and the Karbala tradition; the heart of old Lahore; the miracle and the name Pak Daman; teaching from behind the veil; Shia and Sunni devotion; Muharram and Thursday nights; why women come.

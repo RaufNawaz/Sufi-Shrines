@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: Diff result (python difflib, current lal-shahbaz-qalandar.ur.md against verify/lal-shahbaz-qalandar.ur.r2.backup.md): both files have 145 lines; exactly 4 lines differ (54, 129, 131, 133). A word-level diff gives 6 hunks, and they match the 5 OLD/NEW entries in ur.r2.changes.txt exactly. Nothing else changed.
+Fluency check of each changed sentence:
+1. Line 129: "ولی نے ان بھائیوں کا شکر گزار ہو کر طے کیا کہ اپنی وفات کے بعد جب خود ان کا عرس منایا جائے تو مہندی کی رسم یہی دونوں بھائی ادا کریں گے۔" This is grammatical, and the referents are now clear: ان بھائیوں names the brothers, and خود ان کا points back to ولی, the subject of اپنی وفات. Repeating بھائیوں ... بھائی is acceptable because the second word sits inside یہی دونوں بھائی. Taste only: "جب ان کا اپنا عرس" would be a slightly more idiomatic emphatic, but خود ان کا is correct.
+2. Line 54: "ولی کی طرف سے ملنے والی سرزنش" is correct (feminine ملنے والی agrees with سرزنش) and removes the r2 ambiguity. The colon and the story that follows are unaffected.
+3. Line 131: "صرف ولی کی مہندی کی رسم کے لیے اپنے ٹھکانے سے نکلتے تھے، اور یہ رسم وہ ... ادا کرتے رہے" reads naturally. The following یہ رسم now has a direct antecedent in رسم, so the sentence is improved, not broken. No doubled words.
+4. Line 133: "دوسرے دن کی مہندی کی رسم ... ادا کرتے ہیں" is the correct collocation رسم ادا کرنا. The izafat chain (دوسرے دن کی مہندی کی رسم) is natural, and the next clause "یہ ذمہ داری آج بھی انہی کے پاس ہے" still refers to رام چند.
+5. Line 133: "تیسرا دن قانون گو خاندان کا ہوتا تھا، جو بعد میں ہندوستان چلے گئے۔" The r2 redundancy (یہاں تک کہ + بعد میں) is gone. A plural verb after خاندان in a relative clause referring to the family's members is normal Urdu usage. The next sentence, "پھر یہ ذمہ داری ... آن پڑی", follows smoothly.
+Mechanics in the changed lines: no Latin letters, no em or en dashes, and Urdu punctuation only.

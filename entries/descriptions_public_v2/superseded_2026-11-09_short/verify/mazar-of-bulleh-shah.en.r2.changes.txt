@@ -1,0 +1,27 @@
+V4 r2 issue 1
+OLD: He is considered the greatest of the Punjabi mystical poets, and he has been called the Rumi of the Punjab.
+NEW: He is considered the greatest of the Punjabi mystical poets.
+
+V4 r2 issue 2
+OLD: though it is said that he died a disenchanted man. He died at Kasur. Accounts of the year of his death differ;
+NEW: though it is said that he died a disenchanted man. Accounts of the year of his death at Kasur differ;
+
+V4 r2 issue 3
+OLD: Bulleh Shah's *mazar*, the tomb of a saint, stands in the heart of Kasur, and the town is known above all as the place where he lies. Tradition holds that the orthodox once shunned his grave; today it is a revered shrine,
+NEW: Kasur is known above all as the place where Bulleh Shah lies. Tradition holds that the orthodox once shunned his grave; today his *mazar*, the tomb of a saint, is a revered shrine,
+
+V4 r2 issue 4
+OLD: At his hand in Lahore Bulleh Shah took *bai'at*, the oath by which a disciple pledges himself to his *pir*, his spiritual guide, and was afterwards made his *khalifa*, a deputy who carries on the master's line.
+NEW: At his hand in Lahore Bulleh Shah took *bai'at*, the oath by which a disciple pledges himself to his master, and was afterwards made his deputy, who carries on the master's line.
+
+V4 r2 issue 5
+OLD: the stringed instrument associated with the wandering dervish
+NEW: the stringed instrument associated with wandering holy men
+
+V1 r2 note (precision: five of the six songs were claimed as his)
+OLD: On one spring evening they sang songs in Punjabi which they said were Bulleh Shah's own,
+NEW: On one spring evening they sang songs in Punjabi, most of which they said were Bulleh Shah's own,
+
+V1 r2 note (legend framing)
+OLD: On parting, the elder ordered him to seek a *murshid*, a perfect spiritual guide.
+NEW: On parting, it is said, the elder ordered him to seek a *murshid*, a perfect spiritual guide.

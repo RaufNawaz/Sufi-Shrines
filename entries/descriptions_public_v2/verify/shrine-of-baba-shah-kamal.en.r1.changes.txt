@@ -1,0 +1,41 @@
+shrine-of-baba-shah-kamal: English round 1 changes (V4 r1 FAIL; V1 r1 PASS, note 1). Backup: verify/shrine-of-baba-shah-kamal.en.r1.bak
+
+[V4 1]
+OLD: The tomb of Hazrat Baba Shah Kamal lies in Muslim Town, near Ichhra in Lahore, within an old graveyard that still bears his name and lends it to the housing scheme around it.
+NEW: The tomb of Baba Shah Kamal lies in an old graveyard in Muslim Town, near Ichhra in Lahore. The graveyard still bears his name, and so does the housing scheme around it.
+
+[V4 2, in part: the clause that accounts differ and the father's name kept]
+OLD: The two were the sons of Syed Ahmad Shah, and the shrine traces the family's descent from Jalaluddin Surkh-Posh Bukhari of Uch Sharif. Accounts of the family's ancestry differ in detail, but Shah Kamal is remembered as a Sayyid, a descendant of the Prophet Muhammad. Their father himself instructed both his sons in Islamic theology, and the two brothers afterwards settled together in the Ichhra area of Lahore.
+NEW: The two were the sons of Syed Ahmad Shah, of a family of Sayyids, descendants of the Prophet Muhammad, which the shrine traces to Jalaluddin Surkh-Posh Bukhari of Uch Sharif, though accounts of the family's ancestry differ in detail. Their father taught both his sons Islamic theology, and the two brothers afterwards settled together in the Ichhra area of Lahore.
+
+[V4 3, with V1 note 1 ("still" dropped)]
+OLD: The brothers stayed joined in memory. In the nineteenth century they were still named as a pair, "the one Shah Jamal and the other Shah Kamal". Shah Kamal's life is generally placed in the age of the Mughal emperors, between the late sixteenth and the seventeenth century, much the same years as his brother's. Accounts of his dates differ, and no year of his death is settled.
+NEW: Shah Kamal's life is generally placed in the age of the Mughal emperors, between the late sixteenth and the seventeenth century, much the same years as his brother's, though no year of his death is settled. The brothers stayed joined in memory: in the nineteenth century they were spoken of as "the one Shah Jamal and the other Shah Kamal".
+
+[V4 4]
+OLD: He was famous, too, for his *karamat*, the miraculous deeds and spiritual gifts of a saint, and for his marvels, though little is told of what they were. No master of his own and no chain of spiritual descent are remembered for him.
+NEW: He was famous, too, for his *karamat*, the miraculous deeds and spiritual gifts of a saint, though little is told of what they were.
+
+[V4 5, in part: "which is also associated with his brother's shrine nearby" rejected]
+OLD: There is no settled view of his order, but he is most often counted a Suhrawardi, a follower of the Sufi order founded by Shihab al-Din Suhrawardi, and he is said to have come of a Suhrawardi family. Local devotion honours him with the double title Qadiri Suhrawardi. It joins to the Suhrawardi name that of the Qadiri order, founded by Abd al-Qadir Gilani, and so suggests an affiliation with the same overlapping Sufi orders associated with his brother's shrine nearby. He is not to be confused with Shah Kamal of Kaithal, a Qadiri master in the spiritual line of the Mujaddid, the renewer of the faith, who is remembered quite separately from the brother of Shah Jamal.
+NEW: No master of his own and no chain of spiritual descent are remembered for him, and there is no settled view of his order. He is most often counted a Suhrawardi, a follower of the Suhrawardi Sufi order, and is said to have come of a Suhrawardi family. Local devotion gives him the double title Qadiri Suhrawardi, joining to that name the Qadiri order, and so suggests an affiliation with the same overlapping Sufi orders associated with his brother's shrine nearby.
+
+[V4 6, in part: time anchor added; the inner platform sentence kept, for length]
+OLD: It was a grand tomb of *pakka*, or fired, brick, standing on an octagonal platform with an octagonal dome at its centre.
+NEW: It was then a grand tomb of *pakka*, or fired, brick, standing on an octagonal platform under an octagonal dome.
+(Unchanged and kept: Inside, a second platform of fired brick carried Shah Kamal's grave, finished in lime plaster.)
+
+[V4 7, rephrased: "explained simply" rejected]
+OLD: In a city where building after building was pulled down, its survival was put down to its distance from Lahore: "had it been a tomb among the city's buildings, it would have been pulled down".
+NEW: In a city where building after building was pulled down, one remark accounted for its survival: "had it been a tomb among the city's buildings, it would have been pulled down".
+
+[V4 8]
+CUT: The village of Rawan, beside which the tomb stands, has a legend of its own. In the version tied to this place, it is said that Raja Ram Chand had three sons: one built Lahore, a second settled another town, and the third founded Rawan. The tale is told in more than one way, and this telling ends with the pious formula "God knows best". It is a legend of the place rather than of the saint.
+
+[V4 9, rephrased: "stands with a mosque" rejected]
+OLD: It forms part of a complex of mosque and graveyard at Karnalpura, Muslim Town, Combo Colony, in a graveyard still used for burials. It belongs to the Auqaf Department, the Punjab government's department of religious endowments, which lists it as the "Darbar & Jamia Masjid Hazrat Shah Kamal", the shrine and congregational mosque of Hazrat Shah Kamal. The Punjab Department of Archaeology and Museums catalogues it as a monument of the historic period, and its condition is rated "Satisfactory".
+NEW: It forms part of a complex of mosque and graveyard, still used for burials. It belongs to the Auqaf Department, the Punjab government's department of religious endowments, which lists it among the shrines of its Lahore Zone. The Punjab Department of Archaeology and Museums catalogues it as a monument of the historic period. Its condition is now rated "Satisfactory".
+
+[V4 10, in part: "religious identity" kept; one sentence kept, for length]
+OLD: Together with his brother's shrine, the tomb of Shah Kamal helps anchor the religious identity of this part of Lahore as a historic centre of Sufi devotion. Raised by the disciples of his family rather than by any ruler, it has outlasted the fall of its own enclosure wall. It still stands near the shrine of the brother with whom he settled at Ichhra, and it is still visited on Thursday evenings and at its yearly *ʿurs*.
+NEW: Together with his brother's shrine, the tomb of Shah Kamal helps anchor the religious identity of this part of Lahore as a historic centre of Sufi devotion. It still stands near his brother's shrine, close to where the two brothers settled together at Ichhra.

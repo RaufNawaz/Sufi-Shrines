@@ -1,0 +1,21 @@
+Confirming round (round 2), V2 Urdu fidelity. Diff against verify/shrine-of-bahauddin-zakariya.ur.r1.backup.md (python difflib, by sentence): only the sentences in ur.r1.changes.txt moved: 16 entries, 17 sentences in 12 paragraphs, with one sentence split in two (the burial). Nothing else changed. Headings, verse lines and paragraph count (87 lines) are unchanged. No Latin letters and no en or em dashes; asterisks balanced (8).
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Rejection of V2 r1 issue 1 is right. The English reads "because Shaikh Jalal had spent seven years in the service of his own *pir*". Shaikh Jalal is the subject of that clause, so "his own" refers to him. The team version (Sharib: "Shaikh Jalal had stayed in the service of his own pir and murshid") and V1 r3 agree. The new Urdu "کیونکہ شیخ جلال سات برس خود اپنے پیر کی خدمت میں رہ چکے تھے" binds اپنے to شیخ جلال, as the English does. The English also leaves the pir unnamed, so naming Shihab al-Din (or making him Bahauddin's pir) would have added a fact.
+- Changed sentences checked against the English, each faithful with no fact, hedge or referent added or lost:
+  - Khirqa: "he received the khirqa ... as the mark of his khilafat, his authority to guide others" -> "خرقہ عطا ہو گیا، جو خلافت یعنی دوسروں کی رہنمائی کے اختیار کی علامت تھا". This is closer than r1, where the robe stood for the authority itself. "کہا جاتا ہے" is kept.
+  - Qalandar gloss (two places, plus Iraqi's "wandering dervish"): جہاں گرد = "wandering". Faithful.
+  - "sober devotion" -> سنجیدہ عبادت گزاری. Faithful.
+  - Hamid ad-Din: "the answer ... had come to him instead from God" -> "کہیں اور سے نہیں، اللہ کی طرف سے ملا ہے". It keeps "instead" without naming Bahauddin, who the English also leaves implicit. "Left unsatisfied" is kept.
+  - The woman: "questioned the woman involved in the charge" -> "اس عورت سے ... جس کا اس الزام سے تعلق تھا". Faithful.
+  - Ship: "recognised the saint at once in the very dress he had worn on the ship" -> "دیکھتے ہی پہچان لیا؛ وہ اسی لباس میں تھے جو جہاز پر پہنے ہوئے تھے". The causal کیونکہ that r1 noted is gone.
+  - Iraqi: "Fakhr-ud-Din Ibrahim, known as Iraqi, one of the leading Persian mystical poets" -> "فخر الدین ابراہیم کو عراقی کے نام سے شہرت ملی، اور ان کا شمار فارسی کے صفِ اول کے صوفی شعرا میں ہوتا ہے". Faithful; شہرت ملی renders "known as".
+  - Fellow disciples "were shocked" -> "یہ بات ... سخت ناگوار گزری". Same as r1 in meaning.
+  - Burial: "wondrous and astonishing stories of the saint" -> "ان کے بارے میں بہت سے عجیب و غریب قصے". The doublet عجیب و غریب covers both adjectives. "centuries later" is kept.
+  - "It is one of the most popular Muslim shrines, and it stands beside the temple of Prahlad Bhagat, a Hindu temple of Multan" -> "اس کا شمار ... اور پرہلاد بھگت کا ہندو مندر اس کے پہلو میں ہے". Dropping "of Multan" loses nothing, because the paragraph has already placed the shrine in Multan's fort area and the temple stands beside it.
+  - صوفیوں -> صوفیہ: spelling only.
+  - Daily round and urs: "rising to its height at the annual urs" -> "سالانہ عرس کے موقع پر یہ سب اپنے عروج پر ہوتا ہے". Faithful.
+  - 1970s: "at the door of his master's tomb" -> "ان کے مرشد حضرت بہاؤالدین کے مزار". Naming the master adds no fact, since the article has already made Iraqi Bahauddin's disciple. "still" is kept as بھی, and مرید is not added.
+  - Emperor: جب added for grammar only.
+- Style only: "رہ چکے تھے" in the reported reason under the present "ان پر لازم ہے" is acceptable Urdu narration; "رہے ہیں" would keep the speaker's tense.

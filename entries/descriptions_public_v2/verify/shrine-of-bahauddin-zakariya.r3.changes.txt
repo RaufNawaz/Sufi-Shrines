@@ -1,0 +1,82 @@
+Round 3 changes to entries/descriptions_public_v2/shrine-of-bahauddin-zakariya.md (backup: verify/shrine-of-bahauddin-zakariya.r3.backup.md)
+
+1. [V4 1 applied (the team version: pilgrims come to recite the Fatiha, seek blessing, and honour the saint)]
+OLD: pilgrims come to it throughout the year.
+NEW: pilgrims come to it throughout the year to seek blessing and to honour the saint.
+
+2. [V4 2 adapted ('Bahauddin's answer' would say he replied, which the v1 consensus leaves open)]
+OLD: Hamid ad-Din was left unsatisfied, and in a second letter he wrote that the answer had come to him instead from God.
+NEW: Left unsatisfied, Hamid ad-Din wrote in a second letter that the answer to his question had come to him instead from God.
+
+3. [V1 note 2 applied]
+OLD: Hamid ad-Din was at the same assembly, and there Bahauddin defended
+NEW: Hamid ad-Din was at the same assembly, and Bahauddin defended
+
+4. [V4 4 adapted (the name kept, in the article's spelling, rather than 'the Shaikh' alone: v1 keeps the identification resting on the name)]
+OLD: before Shaikh Baha ad-Din.
+NEW: before Shaikh Bahauddin.
+
+5. [V4 4 applied]
+OLD: He went on to praise the Shaikh's *khanqah*,
+NEW: Abu Bakr went on to praise the Shaikh's *khanqah*,
+
+6. [V4 5(a) applied (the team version: his son and khalifa is Sadr al-Din Arif; Hasan Afghan MOVED up)]
+OLD: Besides his son, Bahauddin had five eminent *khalifas*.
+NEW: Besides his son Sadr al-Din, Bahauddin had five eminent *khalifas*. One of them, Hasan Afghan, could neither read nor write, yet the Shaikh was proud of him. He used to say that if God asked him what he had brought from the world, he would present Hasan as a gift.
+
+7. [V4 5(a)/(b) applied]
+OLD: One of them, Hasan Afghan, could neither read nor write, ... though accounts of the relations between the two men differ. (whole paragraph)
+NEW: MOVED: the Hasan Afghan sentences to the end of the first Disciples paragraph; the qalandar and Lal Shahbaz sentences to the start of the Iraqi paragraph
+
+8. [V4 5(c) applied (MOVED to the next paragraph)]
+OLD:  His fellow disciples were shocked to learn that a *ghazal*, a love lyric, of his was being sung in the local taverns to the harp and zither, and they complained to the Shaikh, but the Shaikh ruled for Iraqi.
+NEW: CUT
+
+9. [V4 5(b) applied (MOVED here)]
+OLD: Fakhr-ud-Din Ibrahim, known as Iraqi,
+NEW: The Shaikh disliked the *qalandars* intensely and never encouraged their unwelcome visits, yet he made exceptions. By the Suhrawardi tradition, Lal Shahbaz Qalandar of Sehwan was initiated by him at Multan, though accounts of the relations between the two men differ. Fakhr-ud-Din Ibrahim, known as Iraqi,
+
+10. [V4 5(c) applied (MOVED here)]
+OLD: He declared Iraqi's training complete
+NEW: His fellow disciples were shocked to learn that a *ghazal*, a love lyric, of his was being sung in the local taverns to the harp and zither, and they complained to the Shaikh, but the Shaikh ruled for Iraqi. He declared Iraqi's training complete
+
+11. [referent after V4 5(c) (the shock is now told two sentences earlier)]
+OLD: Iraqi, whose songs had once shocked his fellow disciples, wrote verse in praise of his master:
+NEW: Iraqi in turn wrote verse in praise of his master:
+
+12. [V4 6 adapted (the consensus clause and the day in its own sentence kept; 'died' once; the team version's 'died on reading a sealed letter' kept in sense)]
+OLD: Bahauddin Zakariya died at Multan in 1267, full of years and honour; accounts of the year of his death differ. He died on the seventh of Safar, the second month of the Islamic year. He is said to have reached the age of a hundred and to have died on reading a sealed letter.
+NEW: Bahauddin Zakariya died at Multan in 1267, full of years and honour; accounts of the year differ. The day was the seventh of Safar, the second month of the Islamic year. He is said to have reached the age of a hundred and to have passed away on reading a sealed letter.
+
+13. [V4 7 applied]
+OLD: An emperor once came to the tomb. With the imperial camp near Multan, he went to visit it and there sought
+NEW: An emperor, with the imperial camp near Multan, once went to visit the tomb and there sought
+
+14. [V4 8 applied (MOVED here)]
+OLD: his is a thick blanket. Bulleh Shah often refers with reverence
+NEW: his is a thick blanket. Bulleh Shah's lyrics invoke the Five Pirs too, and he often refers with reverence
+
+15. [V1 note 3 applied]
+OLD: a later addition to his verse,
+NEW: a later addition to Bulleh Shah's verse,
+
+16. [V4 8 applied (MOVED to the poets paragraph)]
+OLD: Bulleh Shah's lyrics invoke the Five Pirs too. 
+NEW: CUT
+
+17. [V4 9 applied]
+OLD: Bahauddin Zakariya lies ... the Qureshi *makhdooms* of Multan. / It is one of the most popular Muslim shrines ... (two paragraphs)
+NEW: MOVED: joined into one paragraph
+
+18. [V4 3 applied]
+OLD: order: trial close, sayings on wealth, ship story, zuhd
+NEW: MOVED: trial close, ship story, sayings on wealth, zuhd
+
+19. [referent after V4 5(c) (the paragraph now opens on the complaint)]
+OLD: His fellow disciples were shocked to learn
+NEW: Iraqi's fellow disciples were shocked to learn
+
+20. [repetition after V4 1 (the Overview now gives the pilgrims' reasons in the same words)]
+OLD: Pilgrims come throughout the year to recite the *Fatiha*, the opening chapter of the Quran, to seek blessing and to honour the saint.
+NEW: Pilgrims come throughout the year to recite the *Fatiha*, the opening chapter of the Quran, at his tomb.
+

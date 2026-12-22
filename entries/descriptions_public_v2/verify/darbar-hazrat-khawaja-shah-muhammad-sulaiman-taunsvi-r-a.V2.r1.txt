@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Teacher and Guide, para 2: "A further branch, the Sulaymaniyya" is rendered نظامی چشتیوں کی ایک اور شاخ. This spells out what the English leaves to context (the preceding sentence is about the Nizami line), so it is not an addition of fact; a plainer ایک اور شاخ would mirror the English more closely if preferred.
+2. The Saint, para 5: "the master Fakhr al-Din" becomes حضرت فخر الدین; the honorific carries the sense of "master" adequately, but چشتی شیخ حضرت فخر الدین would keep the English word.
+3. Overview: "devotional music" is rendered سماع کی محفلیں, while the Shrine Today paragraph uses قوالی for *qawwali*; both are faithful, and the variation reads naturally.
+4. Dropped glosses (Pir Pathan, bai'at, khirqa, khalifas, langar, kashf, ashrafis, sajjada nashin, ʿurs, mazar, lungi, hujra, hadith, fiqh, sama', tasawwuf) and removed italics are deliberate under the brief and are not omissions. Headings correspond one to one; no verse in the article.

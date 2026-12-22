@@ -1,0 +1,28 @@
+Round 3 changes, shrine-of-fariduddin-ganjshakar (V1 r3 FAIL, 1 issue and notes; V4 r3 FAIL, 12 issues). Conservative round: only reorders, cuts, V1's exact fix and rephrasings the team version plainly supports; nothing new added. Backup: verify/shrine-of-fariduddin-ganjshakar.r3.backup.md.
+
+V1 1 applied exactly: "Sabir once sent Hasan the *qawwal*, the singer of Sufi devotional music, away with a few *gular* figs, which Hasan brought to Baba Farid at Ajodhan; the saint shared them among those present, and whoever ate of them, it is said, was rid of his grossness and gained inner light."
+V1 note, 2001 Diwan applied: "in 2001 the Diwan mounted a large stage".
+V1 note, thief referent applied: "Farid was taught at home, and he had memorised the Quran by the age of twelve."
+V1 note, "this poverty" applied: "A hard story is told of the family's hunger." This points back to the previous sentence, "his family is said to have faced starvation many times".
+V1 note, birth sign qazi adapted: "in the house of the *qazi*, who in this story is Farid's father". This marks the father as qazi as Sharib's story has it, after the grandfather's appointment.
+
+V4 1  applied: "the shrine of Baba Fariduddin Mas'ud Ganjshakar" ("Hazrat" cut; the apostrophe now matches "Mas'ud" later).
+V4 2  applied, checked: "The master of Nizamuddin Auliya, who would become the great Chishti saint of Delhi," (the team version: "the great Nizamuddin Auliya", "Nizamuddin Auliya of Delhi", Chishti throughout).
+V4 3  applied, checked: the father paragraph is merged into the mother paragraph: "Farid's own given name was Mas'ud. His father, most often named Shaikh Jamal al-Din Sulaiman, was a scholar and died while his son was still a small child, and it was his mother, most often named Qursum Khatun, who exerted the greater influence on the future saint. An exceedingly pious woman who prayed through long vigils at night, she first set him on the path of prayer." (Rizvi: father a scholar, mother the greater influence; Sharib: father died early.) The two "most often" consensus hedges are kept.
+V4 4  applied: the Najib al-Din sentence now stands in the mother's vanishing paragraph: "...; when the saint settled at Ajodhan he asked Najib al-Din to bring their mother there from Hansi or Delhi."
+V4 5  applied: Kugle's inner spiritual heat now follows "Some stories turn on his power, and on his anger." The relics paragraph ends on the cured sick man.
+V4 6  declined: "speaks in the voice he made his own, the wife parted from her husband". The team version gives the abandoned wife image as his symbolism in general (Khalid) but never ties this couplet to it, and nowhere calls it "the voice he made his own". Adding either would be a new interpretation. The plain introduction stays: "A song called his most popular *qawwali* runs:".
+V4 7  applied: "In one, to give a cap as the mark of initiation is presumption;" (Rizvi's sense: "this indicates that you are presumptuous").
+V4 8  applied: the seventeen Shrine paragraphs are reordered exactly as listed, with no change of wording. The order checked for referents: the music leads into "On one visit the *langar* hall stood behind the *qawwals*"; "The grandest building in the complex, however," still answers "The tomb itself is a modest building" two paragraphs earlier; the Chishti Sabiri order is introduced ("which bears Sabir's name") before the women paragraph mentions it.
+V4 9  applied: the Muhammad Ghaws sentence cut.
+V4 10 applied: the Shaikh Faiz Bakhsh sentence cut.
+V4 11 applied: "On the evening of the anniversary the Diwan opens the Gate, and to pass through it is a ritual reenactment of the saint's eternal union with God." To avoid a fresh repeat, the next sentence becomes "Traditionally the Diwan personally unlocked it and passed through it, and was followed ..." (Eaton: "personally unlocked and opened the gate, passed through it"; wording only).
+V4 12 applied: "Through Nizamuddin and Sabir the order divided: the centuries old division between its two great branches, named after Ala al-Din Ali Sabir and Nizamuddin Auliya, stems from his time."
+
+V4 NOTES checked against the team version:
+- Bricks in the grave: no change. Sharib says "the door of the house was broken up and its bricks set in the grave", and does not say the bricks were unburnt, so "mud bricks" would add a fact.
+- "so saving Baba Farid from obscurity": no change. Rafat: Arjan "thus secured Baba Farid from obscurity"; "would have been without trace" otherwise.
+- Shaikh Yaqub cut: not made; the round is held to the listed issues, and the ratio is 0.559.
+- Unexplained names (Amir Khusrau, Hamid al-Din Nagori and the others): left, as V4 accepts.
+
+Checker after round 3: ok, v1 86714 -> v2 48494 (0.56; 0.559 unrounded), 7 quotations, exit 0. No dash in the prose. Whole article re-read once for referents, tenses and repetition after the reorders.

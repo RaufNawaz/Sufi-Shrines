@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All eight r1 fixes are in and they read naturally. A few small points remain, and each is a matter of taste:
+(1) Line 19 repeats a phrase: "ان کے سالِ وفات کے بارے میں مختلف روایات ملتی ہیں؛ مزار کی روایت کے مطابق ان کا سالِ وفات عیسوی حساب سے 1757 یا 1758 بنتا ہے". "سالِ وفات" appears twice in one sentence, and "روایت" appears three times across this sentence and the next. A smoother version is "...؛ مزار کی روایت کے مطابق یہ سال عیسوی حساب سے 1757 یا 1758 بنتا ہے۔"
+(2) Line 48 repeats "موسیقی اور رقص" in two back-to-back sentences ("...موسیقی اور رقص سیکھنے چلے گئے..." and then "بلھے شاہ جانتے تھے کہ شاہ عنایت کو موسیقی اور رقص کا شوق ہے۔"). The second could be "بلھے شاہ جانتے تھے کہ مرشد کو ان فنون کا شوق ہے۔"
+(3) "پیدا ہوئے" appears in both the first and third sentences of the صاحبِ مزار section. "راسخ العقیدہ" closes paragraph 2 and opens paragraph 3. "ضرب المثل" appears at lines 23 and 34. "داستان" appears in two consecutive sentences at line 58. None of these is wrong, but varying one word in each pair would help.
+(4) "سب سے بڑا ہجوم سالانہ عرس پر ہوتا ہے" would be more vivid as "...عرس پر امڈتا ہے".
+(5) The r1 note still applies: "نئے سرے سے دریافت کر لیا گیا ہے" stays close to the English word "rediscovered".
+(6) The plural of روایت is spelled two ways: "روایتوں" (lines 7, 48) and "روایات" (line 19). Both are correct Urdu.
+Mechanics are clean: the punctuation is Urdu, there are no dashes or Latin letters, the digits are Western, asterisks are balanced, and the verse paragraphs are unchanged.

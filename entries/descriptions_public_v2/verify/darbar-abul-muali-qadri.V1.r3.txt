@@ -1,0 +1,12 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/darbar-abul-muali-qadri.r3.changes.txt; diff against verify/darbar-abul-muali-qadri.r3.backup.md checked.
+
+ISSUES: none
+
+NOTES:
+1. Diff: exactly four changed lines (paragraphs at lines 31, 40, 50, 58), each matching the OLD/NEW pairs in the change list word for word. No other difference.
+2. Marriage paragraph (V4 r2 issues 1 and 3, modified). "Of his own household it is reported that Shah Abul Muali married twice" keeps the hedge of the team version's "Two marriages are recorded"; the hedge has only moved to the front of the same clause. "His first wife was a daughter of Dawood Bandgi Kirmani; his second was a daughter of the Emperor Shah Jahangir" matches the team version, including its "Emperor Shah Jahangir". Cutting "who died some time after the marriage" is the right call on fidelity: the team version's relative clause is ambiguous between the wife and Dawood, and a cut adds nothing and resolves nothing. The cut loses no hedge and no "accounts differ" clause. "the couple are said to have given all her considerable wealth and lands to charity" is unchanged in substance and keeps "are said". The paragraph is consistent with the earlier "This uncle was also his father-in-law".
+3. Tomb paragraph (V4 r2 issue 2, applied). "In the 1880s the tomb was an octagonal building on a high platform" (Kanhaiya Lal 1884). "Four graves lay on the platform inside, among them the saint's and his eldest son Shah Muhammad Baqir's" (both historians, Kanhaiya Lal names the eldest son), now dated by the preceding sentence's "In the 1880s", which is correct for Kanhaiya Lal. "around them on all four sides stood a wooden lattice the height of a man" (Kanhaiya Lal, same page). "In the nineteenth century the tomb bore Arabic words saying that the friends of God do not die" (Chishti, 1867 unconfirmed, so "nineteenth century" stays correct); the uncertain last word is still left out. The reorder keeps every time anchor on the right fact and moves no hedge.
+4. "The saint's miracles are said to be famous by the hundreds" (V1 r2 note 1): referent now unambiguous, hedge "are said" kept; Chishti, citing the Safina and Tazkirat al-Arifin.
+5. "His best known book is the Tuhfat al-Qadiriya" (V1 r2 note 2): tracks Lahori's "as famous" and Sharib's listing more closely than "most famous". Supported.
+6. No added fact, no embellishment, no pronoun pointing at the wrong person. No change in the list is wrong on fidelity.

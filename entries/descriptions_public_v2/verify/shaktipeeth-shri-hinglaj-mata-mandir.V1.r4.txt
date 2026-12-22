@@ -1,0 +1,12 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Diff against r3.backup.md: seven changed paragraphs (45, 75, 81, 83, 91, 107, 123). They match the nine entries in r3.changes.txt exactly; the last two entries are successive edits to the same sentence in para 91. Nothing else moved.
+- Para 123: "with the Meghvar, the Bhil and other communities officially listed as scheduled castes" matches p. 154, "The Kohlis, together with other scheduled castes, such as the Meghvar or the Bhil". "Officially listed" is a definitional gloss of the term. The same three names and the same relationship are kept, and no new member or ranking is added.
+- Para 91: "his companion Hanuman's stamping" is supported, because Rama walks "accompanied only by his closest friends" (p. 121) and Hanuman is on that walk. "Sita, who walked with them" is supported because she acts "on the way" and the well is one "from which the group drinks" (p. 121). The coordinator was right to reject "his brother" and "his wife": the team version states neither, so they would be added relationships. Splitting at "until" into "In the end, in agony, Sita ..." keeps the source's order (failures first, then Sita's wells). The sentence stays inside "the legend goes on", so the legend is still framed as legend.
+- Para 45: "no control over the shrine's renovations" matches p. 262, "Due to their lack of control over the renovations". These are the HSM's renovations of the temple (p. 227, end of the 1990s), so "the shrine's" adds nothing.
+- Para 83: "it was long famous for being extremely difficult to reach" matches p. 29, "For centuries ... was famous for being extremely difficult to reach". "Long" is no stronger than "for centuries".
+- Para 81: "Guru Gorakhnath" is the same person as the team version's "Guru Gorakh Nath's *dhuni*", and it now matches the spelling in p. 259 and in para 101. This is a spelling change only.
+- Para 107: "In the novel the pilgrims go to the shrine early the next morning" is p. 131 nearly verbatim ("Early the next morning, the pilgrims proceed to the shrine"). It restores the novel frame. "The Aghori Baba also shows the group ..." is p. 132 ("the Aghori Baba shows the group the symbols ... as he explains") and resolves my r3 referent note.
+- Para 75: "Pilgrims enter the tunnel with a partner" matches p. 57 ("enter this tunnel") and p. 251 (the chosen *sharan bhai/bahan*). It resolves my r3 referent note.
+- No referent is broken in any changed paragraph. No fact, relationship or certainty has been added. The text does not rest on any [OCR?] reading.

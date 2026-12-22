@@ -1,0 +1,82 @@
+Round 1 changes, darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a (V1 r1 PASS, V4 r1 FAIL). Backup of the text before: /home/claude/bak/darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a.r1.md
+
+V4 1 MODIFIED
+OLD: ... Hazrat Khwaja Muhammad Sulaiman Taunsvi (c. 1770 to 1850), the great Chishti saint honoured as *Pir Pathan*. He is remembered as a chief reviver of the Chishti order in the Punjab, and ...
+NEW: ... Hazrat Khwaja Muhammad Sulaiman Taunsvi (c. 1770 to 1850), a great saint of the Chishti order, the Sufi order founded by Moinuddin Chishti and prominent in South Asia. He is remembered as a chief reviver of that order in the Punjab, and ...
+And in The Saint: OLD "So he entered the Chishti order, the Sufi order founded by Moinuddin Chishti and prominent in South Asia." NEW "So he entered the Chishti order."
+Why modified: the gloss is v1's (glossary "Sufi order"), not V4's "Sufi brotherhood"; "a great saint" for "the great saint" since the gloss now follows the order, not him. Pir Pathan stays explained in The Saint.
+
+V4 2 MODIFIED
+OLD: His great grandfather Umar Khan and his grandfather Abd al-Wahhab were Afghans of the Ja'fariya tribe, and his father was Zakariya Khan. He was born around 1770, in 1184 AH, in the village in the hills that was his original home, three *kuroh*, an old measure of distance, from Taunsa.
+NEW: His forebears were Afghans of the Ja'fariya tribe, and his father was Zakariya Khan. He was born around 1770 in a village in the hills not far from Taunsa.
+Why modified: the father kept by name and the tribe kept (family is wanted under Rauf's 9 November ruling); 1184 AH and the kuroh cut as V4 asks (a cut, no hedge involved: v1 gives c. 1770 and 1184 AH without "accounts differ").
+
+V4 3 MODIFIED
+OLD: He read the Quran through with Mulla Yusuf Jafar and Mian Hasan Ali, and learnt from them Attar's *Pand-nama* and Sa'di's *Gulistan* and *Bustan*. After further Persian literature with Maulvi Wali Muhammad, he went to Kot Mithan and entered the *madrasa*, the religious school, of Qazi Muhammad Aqil.
+NEW: He read the Quran and the Persian classics of Attar and Sa'di with his first teachers, then went to Kot Mithan and entered the *madrasa*, the religious school, of Qazi Muhammad Aqil.
+Why modified: "village teachers" is not in the team version; "his first teachers" instead. Attar and Sa'di named (the team version names their books) so "classics of Persian poetry" claims nothing it does not give.
+
+V4 4 MODIFIED (with V1 note 1)
+OLD: After the death of Hazrat Maulana Fakhr al-Din Fakhr-e Jahan he went to Delhi and kept a retreat of forty days at that master's tomb, returning to Mahar after the *fatiha*, the prayers for the dead, said on the fortieth day. Then came his master's command. It was not his own choice to settle at Taunsa: his pir commanded him to live there, and in obedience to his master's word he settled in the small town, at first in a hut, and began the work of guidance and instruction.
+NEW: After the death of the master Fakhr al-Din, known as Fakhr-e Jahan, he went to Delhi and kept a retreat of forty days at his tomb before returning to Mahar. It was not his own choice to settle at Taunsa: his pir commanded it, and in obedience he settled in the small town, at first in a hut, and began the work of guidance and instruction.
+Why modified: "forty-day" is a coined hyphen (rule), kept as "a retreat of forty days"; "Then came the turning point of his life" not used (an evaluation the team version does not make); instead V1 note 1's fix, the sentence cut. "the master" kept from v1's "that master's tomb"; he is not identified with anyone in the chain (v1 consensus).
+
+V4 5 MODIFIED
+OLD: After *tahajjud*, the voluntary prayer of the late night, came vocal *zikr*; after the dawn prayer, a short rest in his cell; then he went out to guide others. After the midday meal he always rested; after the noon prayer he recited the Quran; then came the afternoon prayer. After the sunset prayer he spent a watch of the night in vocal *zikr*, then took the night meal, said the *'isha*, the last prayer of the day, with the congregation, and rested in his cell.
+NEW: The late night was given to *tahajjud*, the voluntary prayer of the late night, and to vocal *zikr*. After the dawn prayer and a short rest he went out to guide others, and after the noon prayer he recited the Quran. After the sunset prayer he spent a watch of the night again in vocal *zikr*, then said the last prayer of the day with the congregation and rested in his cell.
+Why modified: V4's "His nights began with tahajjud" misplaces a late night prayer at the start of the night, and "his afternoons to reciting the Quran" generalises "after the noon prayer"; the sequence is kept as the team version gives it, trimmed. "and rested in his cell" kept (length, see notes).
+
+V4 6 MODIFIED
+The three Legends paragraphs moved to follow the paragraph ending "the living master, Shaykh Sulayman in Taunsa"." The heading "## Legends" removed, so they sit inside The Master of Taunsa; the madrasa, order, politics and death paragraphs now follow under a new heading "## Teacher and Guide".
+OLD first sentence: Stories are told of his spiritual gifts.
+NEW: unchanged.
+Why modified: "the spiritual gifts behind that fame" makes the stories the cause of his acceptance, a link the team version does not make. The new heading keeps the madrasa paragraph from sitting under a Legends heading. In the merchant paragraph "he thought" became "the merchant thought" (the subject named after the move).
+
+V4 7 MODIFIED
+OLD: Sultan Ghiyas al-Din had once held the same suspicion about the *langar* of Hazrat Nizam al-Din Awliya and forbade anyone at his court to bring him an offering; Nizam al-Din ordered the spending doubled and told his servant to take what was needed from the niche of his *hujra*.
+NEW: Sultan Ghiyas al-Din, the saint recalled, had once held the same suspicion about the *langar* of Nizam al-Din Awliya, the Chishti master from whom the Nizami branch of the order descends, and forbade his courtiers to bring offerings. Nizam al-Din doubled the spending and told his servant to take what was needed from the niche of his cell.
+Why modified: "a sultan of Delhi" not used (the team version names Sultan Ghiyas al-Din, not his seat); "the great" and "simply" are colour; Nizam al-Din is introduced by the team version's own fact (the Nizami branch derives from him), which the later madrasa sentence therefore no longer repeats. Sentence split in two at the semicolon.
+
+V4 8 MODIFIED
+OLD: His *khalifas* were many, and three were especially close to him, beloved and sharers of his secrets: Shaikh Muhammad Yar, Hafiz Muhammad Ali and Maulvi Muhammad Ali Thani. Hafiz Muhammad Ali, whose *khanqah* at Khairabad was a centre of learning, became one of his major successors, and through him and other disciples the Nizami branch expanded into the upper Punjab. The lines that led to Sial Sharif and Golra Sharif owe much to the *khanqah* at Taunsa.
+NEW: His *khalifas* were many, and through them the Nizami branch expanded into the upper Punjab. The lines that led to the shrines of Sial Sharif and Golra Sharif owe much to the *khanqah* at Taunsa.
+Why modified: V4's "the later Chishti shrines ... owe much" changes v1's claim (the lines that led to them, not the shrines); "the lines that led to" kept.
+
+V4 9 MODIFIED
+OLD: What marks him out above all is the combination of spiritual standing and political activism. He urged his followers to take part in what has been called "resistance against Sikh aggression in the Punjab", and so, apparently for the first time in Chishti history, spiritual biographies were drawn into partisanship for one political group, the Muslims, against another, those who were not Muslim. Yet he also worked to keep cordial relations with Punjabi Hindus even while he opposed their Sikh neighbours.
+NEW: He was also drawn into the politics of his day. He urged his followers to take part in what has been called "resistance against Sikh aggression in the Punjab", and so, apparently for the first time in Chishti history, the spiritual biographies of the order took the side of one political group, the Muslims, against another. Yet even while he opposed the Sikhs, he worked to keep cordial relations with the Punjabi Hindus.
+Why modified: "unusually for a Chishti master" not used: the team version's "apparently for the first time" is about the biographies, not his activism; the hedge "apparently" and "one political group, the Muslims" kept.
+
+V4 10 MODIFIED
+OLD: Both his sons, Khwaja Gul Muhammad and Khwaja Darvesh Muhammad, died in his lifetime. Accounts of the year of his death differ; it is generally given as 1850, or 1267 AH, and he died in the month of Safar. He was buried at Taunsa Sharif.
+plus the first paragraph of The Shrine Today: Because both his sons had died before him, the seat passed over a generation. After his death his grandson, Khwaja Allah Bakhsh Taunsvi, became his *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet. Like his grandfather he was active in spiritual reform and training, and the splendour of the Chishti order in the nineteenth century has been credited to him.
+NEW: Both his sons, Khwaja Gul Muhammad and Khwaja Darvesh Muhammad, died before him. Accounts of the year of his death differ; it is generally given as 1850, or 1267 AH, and he died in the month of Safar. He was buried at Taunsa Sharif, and the seat passed over a generation to his grandson, Khwaja Allah Bakhsh Taunsvi, who became his *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet. Like his grandfather, Allah Bakhsh was active in spiritual reform and training, and the splendour of the Chishti order in the nineteenth century has been credited to him.
+The Shrine Today's first paragraph CUT (merged here), so the sons are named once.
+Why modified: the v1 consensus death sentence ("Accounts of the year of his death differ ...") is kept whole (coordinator's instruction; V4's "died around 1850" drops the hedge). The sons' names kept (family, Rauf's ruling). "under him the order flourished through the rest of the century" not used: it hardens the editor's claim, which v1 frames as "has been credited to him".
+
+V4 11 MODIFIED
+OLD: Taunsa lies on the west bank of the upper Indus, and the shrine is remote and difficult of access. ... His *mazar*, or tomb, is held to be a fountainhead of spiritual effusion and blessing. A library was built up and kept at his principal lodge, and the shrine holds a manuscript calendar of the death anniversaries of the saints.
+NEW: Taunsa lies on the west bank of the upper Indus, and the shrine is remote and hard to reach. ... His *mazar*, or tomb, is held to be a fountainhead of blessings.
+Why modified: "a source of spiritual grace" not used ("grace" is not the team version's word); "fountainhead of blessings" keeps the team version's words and drops the opaque "effusion". Library sentence cut as asked.
+
+V4 12 MODIFIED
+OLD: He is remembered as one of the principal architects of the Chishti revival in the nineteenth century Punjab, though accounts differ over whether his work is best called a revival. His *khanqah* at Taunsa nourished a generation of saints, and his life was told in verse several times and in numerous biographies. His shrine remains one of the great Chishti centres of southern Punjab.
+NEW: Though accounts differ over whether his work is best called a revival, he is remembered as one of the principal architects of the Chishti revival in the nineteenth century Punjab. He owned nothing but a *lungi*, yet his *khanqah* at Taunsa nourished a generation of saints, and the free kitchen that fed thousands in his lifetime is still kept at his shrine.
+Also in the shrine paragraph: OLD "The shrine keeps up the daily prayers, *qawwali*, ... and *naat*, poetry in praise of the Prophet. Its free kitchen, the *langar* that once fed thousands in his lifetime, is still kept. Its annual *ʿurs* ..." NEW "The shrine keeps up the daily prayers, *qawwali*, ... and *naat*, poetry in praise of the Prophet. Its annual *ʿurs* ..." (the kitchen moved to the close).
+Why modified: the v1 consensus hedge on "revival" is kept (coordinator), moved to the front so the paragraph ends on the claim. "his kitchen still feeds those who come" not used: the team version says the shrine maintains the free kitchen, not whom it feeds; "is still kept at his shrine" says only that. "waist cloth" written *lungi*, already glossed. "nineteenth century Punjab" keeps v1's "the".
+
+V4 13 APPLIED
+OLD: more than a *lakh* of people, that is, over a hundred thousand, became his disciples
+NEW: more than a hundred thousand people became his disciples
+
+V4 14 MODIFIED
+OLD: He held that following the Prophet is indispensable for advancement in this world and in religion, and among his sayings is that none can be accepted at God's court without following the *shari'a*, the religious law, outwardly and inwardly.
+NEW: He held that following the Prophet is indispensable for advancement in this world and in religion. One of his sayings puts it plainly: none can be accepted at God's court without following the *shari'a*, the religious law, outwardly and inwardly.
+Why modified: "sums up his teaching" is an evaluation the team version does not make; "puts it plainly" refers back to the previous sentence.
+
+V4 NOTES: taste, not applied ("Pir Pathan" now out of the opening anyway, under issue 1; the sama' sentence left where it is).
+
+V1 note 1 APPLIED (within V4 4): "Then came his master's command." cut.
+V1 notes 2 to 8: no change asked.
+
+Checker after: ok, v1 16606 -> v2 9539 prose chars without verse (0.57), 3 quotations, exit 0. Two sentences restored to stay over 0.57 (life and devotion material): "Like his grandfather, Allah Bakhsh was active in spiritual reform and training" and "and rested in his cell".

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Overview, first sentence: "once the garden suburb of Baghbanpura" | کبھی باغبان پورہ کی باغوں بھری مضافاتی بستی تھا. The genitive کی can be read as "a suburb belonging to Baghbanpura" rather than "the garden suburb called Baghbanpura". The meaning is recoverable, but this reading is clearer: لاہور کا علاقہ دھرم پورہ کبھی باغبان پورہ کہلانے والی باغوں بھری مضافاتی بستی تھا.
+2. The Seeker from Sehwan, Bibi Jamal paragraph: "the first sajjada nashin" | مزار کے پہلے سجادہ نشین. Adding مزار کے only makes explicit what the English gloss implies ("the saint's prayer carpet"). It is not a new fact.
+3. Dropped glosses and title renderings: "Mian is a mark of respect", "the third month of the Islamic year", "The Tranquillity of the Saints", "Sufi saints, or Muslim mystics", silsila, khilafat, ʿurs, langar, qawwali, Fatiha, sajjada nashin. Each is a gloss of a word familiar to Urdu readers, which the brief allows. Italics are correctly kept only on پرانایام.
+4. Death and the Tomb: "imprisoned him" | اپنے والد شاہ جہاں ... انہیں قید کر دیا. Naming Shah Jahan resolves the pronoun to the same person and adds nothing.
+5. Headings correspond one to one. The Persian couplet is identical byte for byte, and the Urdu meaning paragraph matches the English rendering.

@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. His Disciples and His Death, paragraph 1: "lay down below the threshold" is rendered "دہلیز کے آگے لیٹ گئے". The meaning holds, since the shaikh is to step down onto him, but "دہلیز کے نیچے لیٹ گئے" would be closer to "below".
+2. The glosses of familiar terms are dropped, as the brief allows: Sufis, qibla, lakh, takht-i rawan, khanqah, sajjada nashin, hafiza, murid, ulama, hal, madrasa, Shaikh al-Islam, ghusl, hajj, faqir, hujra, imam, Fatiha, qawwali, langar and urs. The gloss on qalandar is kept ("سیلانی درویشوں یعنی قلندروں").
+3. The Shaikh and the Sultans, paragraph 5: the aside "as the Mongols were then called" is moved into its own opening sentence ("اس زمانے میں منگولوں کو مغل کہا جاتا تھا۔"). The legend is still framed with "یہ بھی روایت ہے". The meaning is unchanged.
+4. The headings correspond. "The Saint" becomes "صاحبِ مزار" and "His Disciples and His Death" becomes "مرید اور وفات", which are acceptable Urdu equivalents.

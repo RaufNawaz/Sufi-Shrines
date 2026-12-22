@@ -1,0 +1,17 @@
+OLD: His father, it is said, set out three months into his mother's pregnancy, saying that the child would be a champion of the faith, and came back from the journey to Mecca when the boy was four.
+NEW: His father, it is said, set out for Mecca three months into his mother's pregnancy, saying that the child would be a champion of the faith, and came back when the boy was four.
+
+OLD: He is remembered as a *wali*, a friend of God, from his birth.
+NEW: The child is remembered as a *wali*, a friend of God, from his birth.
+
+OLD: He heard that on the Day of Judgement all men save the Prophet would be beardless. He bought tweezers
+NEW: When he heard that on the Day of Judgement all men save the Prophet would be beardless, he bought tweezers
+
+OLD: The devotion of his order was known for its ecstasy. In the 1870s it was said that
+NEW: Of the devotion of his order, it was said in the 1870s that
+
+OLD: Its annual *ʿurs* draws great crowds of the order's followers and of the wider devout.
+NEW: Its annual *ʿurs* brings together the order's followers and the wider devout.
+
+OLD: and they were hung upside down, and so they danced for an hour or two;
+NEW: and they were hung upside down, and so, hanging, they danced for an hour or two;

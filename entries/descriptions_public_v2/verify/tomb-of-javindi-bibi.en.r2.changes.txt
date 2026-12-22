@@ -1,0 +1,25 @@
+# tomb-of-javindi-bibi: English changes after V1 r2 PASS and V4 r2 FAIL, applied by the coordinator in the verifiers' wording (or as noted)
+
+1. [V4 r2 issue 1]
+OLD: What remains is the ravishing half of a tomb that visitors see today, a fragment
+NEW: What visitors see today is the ravishing half of a tomb, a fragment
+
+2. [V4 r2 issue 2, without the hyphen (Rauf's standing rule)]
+OLD: In the early twenty first century the tomb stood on a mound used as a graveyard, reached through the market, and hers was arguably the most important of the three buildings on it.
+NEW: In the early twenty first century the tomb stood with two others on a mound used as a graveyard, reached through the market.
+
+3. [V1 r2 note 1: back to v1's neutral wording (v1 judgement 5)]
+OLD: Half the structures had been razed, and iron rods protected what remained.
+NEW: Half the structures had been razed, and iron rods protected them.
+
+4. [V4 r2 issue 3]
+OLD: The river Sutlej once flowed past these buildings; it is called the lost river of Pakistan, for it was lost for ever after the Indus Water Treaty was signed between India and Pakistan in 1960.
+NEW: The river Sutlej, which once flowed past these buildings, is now called the lost river of Pakistan: it was lost for ever after India and Pakistan signed the Indus Water Treaty in 1960.
+
+5. [V4 r2 issue 4a]
+OLD: a pious woman of this Bukhari line, venerated for her holiness.
+NEW: a pious woman of this Bukhari line.
+
+6. [V4 r2 issue 4b]
+OLD: It was in her honour, tradition holds, that her tomb was built around 1493
+NEW: Tradition holds that her tomb was built around 1493

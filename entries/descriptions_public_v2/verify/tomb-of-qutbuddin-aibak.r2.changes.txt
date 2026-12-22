@@ -1,0 +1,3 @@
+[V1 r2 1]
+OLD: That praise closes with a Persian couplet in his honour, given here as it was written:
+NEW: That praise closes with a couplet in his honour, in the original Persian:

@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 fixes landed well. The life now runs in order: origins, learning, master, the move to Lahore, then Bulleh Shah's arrival, the price of initiation, the caste lesson, the parting, the dance and the return. The dancing girl scene now comes at the climax, where it belongs, and the reunion is no longer given away early.
+- "Another telling has the teacher see in time that his disciple's unorthodox ways had a divine source and take him back, and the reunion was dramatic." The last clause is tacked on after the drama has already been shown. It would read more smoothly as: "Another telling has the teacher see in time that his disciple's unorthodox ways had a divine source and take him back in a dramatic reunion."
+- "Accounts of the year of his death differ; the year the shrine keeps is around 1728." This is still slightly awkward. Keeping both the hedge and "around", it could read: "Accounts of the year of his death differ; the shrine keeps it as around 1728."
+- "At Kasur he fell out with Husain Khan, the ruler of Kasur" repeats "Kasur" within a line. Suggested wording: "At Kasur he fell out with its ruler, Husain Khan, and left to settle in Lahore."
+- The *fanā fī 'l-shaiḳh* sentence is explained, but it stands on its own in a paragraph about orders. A reader feels its weight only later, at "My whole being became Inayat". Nothing needs to change. If the paragraph is ever reshaped, that is the link to bring forward.
+- "the orthodox postures that the political might of the Mughal court upheld" is still stiff, but it does not stop the reader.
+- "It is said" and "it has been said" still come thick in the middle sections. Readers will tolerate this in a story built on tradition.
+- The quotations are well chosen and well introduced. There are four short verse lines, each with a lead-in that does not paraphrase it, Bulleh Shah's retort to his family, and the translator's line on the bond. Together they carry the spiritual heart of this saint, which is devotion between master and disciple. The four "(translated by Christopher Shackle)" credits are heavy but correct.
+- The shrine section is now brisk and the closing paragraph stops at the right place. The ending does not drag.

@@ -1,0 +1,33 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue 1 is applied: "He was admired, too, by younger poets." is cut. The paragraph now runs "...which is like rose water. A verse by his younger contemporary Abdur Rahim Girhori expresses admiration for him, and another poet, Sachal Sarmast, met him as a boy." The team version supports this. Girhori's verse "expresses also his admiration". Schimmel has Sachal Sarmast "met him when still a boy". "Another poet" is supported by Panjwani's "trinity of the Sindhi poets" and by Sachal's "Persian poetry". Both round 1 precision notes are also resolved. "and he grew up within it" is cut, and the "in those days" sentence was cut whole under V4 27.
+- The moved yogi paragraphs (now inside The Poet Saint, before "## The Shah's Dune") are sound in their new place. "As a young man" now comes before the conflict, the marriage, the founding of Bhit and the death, which matches the team version's own order: the site text has the wandering as a young man and the settling at Bhit in his later years. The legend framing moved intact: "legend gives him", "it is said", "the legend goes on", "the legend ends". The consensus clause "Accounts differ on how far and for how long he travelled with them, but he is most often said to have gone with them as far as Hinglaj" is kept as v1 recorded it.
+- The *faqirs* gloss moved with the paragraphs. Its first use is now "there would be *faqirs*, wandering Sufis, and dervishes with him", which comes before the heir story's "his *faqirs*". This is a definitional gloss. Abbas glosses faqirs as "mendicants", which is consistent with it.
+- The new gloss on Husain, "*Sur Kedaro*, a poem on the martyrdom of Husain, the third Shia imam", is supported verbatim in substance by Boivin: "The whole chapter is devoted to the martyrdom (shahadat) of the third Shia imam, Husayn." It stays inside "Instead of going to Karbala, it is said". The later "*Sur Kedaro*, the Sur he is said to have composed instead of making the pilgrimage to Karbala, mourns Husain" keeps the hedge and refers back clearly.
+- The pronouns and referents in the changed sentences resolve correctly:
+  - "They sing in the melodies he composed": "They" is the raagi faqirs of the sentence before. Abbas has "his faqirs ... in the melodies that he composed".
+  - "a prince of the Kalhoro family from whom the poet had become estranged" names no one, as the v1 consensus requires. It does not identify the prince with Nur Muhammad.
+  - "The poet's father, Shah Habib, was descended from him": "him" is Shah Abdul Karim.
+  - "A verse of another of his poems, *Sur Asa*": another than *Ramkali*. This is correct.
+- The merged sentences are supported:
+  - "Accounts of his dates differ slightly, and of his birthplace too, which is most often given as Hala." This keeps both consensus choices. The established dates stand plainly in the Overview, which is rule 4's form.
+  - "Little of his own life is documented..." follows Schimmel's "besides a few dry facts we know about him merely some legends".
+  - "was one of the first noted mystic poets in the Sindhi tongue" combines the site text's "noted mystic poet" with Schimmel's "one of the first noted poets in his mother tongue".
+  - "an outlet for the passions of the flesh" is an unquoted paraphrase inside the framed lake legend, so it is acceptable.
+- All quotations were checked again and are verbatim, with the correct credits:
+  - the Sassui verse and the Sur Kalyan couplet (Sorley)
+  - "One castle" and the prayer for Sind (Schimmel)
+  - the Sindhi line, with Shackle's rendering
+  - the two Arabic sayings
+  - the Panjwani-reported prose quotation, framed as "words quoted as his own"
+  - 'open the lid from those things'
+  - 'whose leader is Ali'
+  Alan Faqir's line has dashes turned into commas, as in v1. The bibliography matches the team version: all 12 items, in order.
+- Minor, optional:
+  - "Its four parts run from the coming of Muharram..." now follows "the first Sindhi poet to write a *marsiyyo*". "Its" could be read as the marsiyyo rather than *Sur Kedaro*. The meaning is the same either way, since the Kedaro is the elegy meant. "The Sur's four parts" would remove the doubt.
+  - "Yet to Sassui herself, searching the sands, the poet speaks this counsel": "searching the sands" is the writer's image. It is supported by her wandering "through burning deserts" and by the verse's "Ask not the sand". It is acceptable, but it is colour.
+  - "That cloud fills the rain song, *Sur Sarang*" links the Prophet-as-cloud verse to the Sarang's cloud of mercy. This is supported by Schimmel's "the Prophet, once more the cloud of mercy".
+- Nothing rests on Sorley's damaged years. There is no citation, source narration or process language. The spiritual heart and core identity are intact: who he was, Bhit Shah, Sufi and Uvaisi, the nightly *Shah jo Raag*, the *Risalo* as the soul's return to God, and Muslim and Hindu devotion.

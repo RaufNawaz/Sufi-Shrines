@@ -1,0 +1,12 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. [V4 r2 issue 1] Resolved. With the world, silver and gold sentence as its opener, the closing paragraph of The Song of Hoo has three sentences. "he writes ... In his verse he sings" reads naturally from his books to his verse. The books paragraph now ends cleanly on the salt image.
+2. [V4 r2 issue 2, modified] Resolved well enough. "saying that he did not hold the blessing Sultan Bahu deserved" makes it clear whose blessing is meant and who lacked it. "hold" is a little stiff but reads without a stumble.
+3. [V4 r2 issues 3, 4, 5, 6] Resolved, and each reads cleanly:
+   - "who bore him eight sons".
+   - "at once" ends the repetition, so "in a moment" is saved for the bazaar story.
+   - The jugular vein sentence is gone, and "His sayings return to the same first letter" follows smoothly.
+   - The father's sentence now reads as story rather than a record of postings.
+4. [moved wonder] The incorrupt body now closes The Seeker after his death. It reads naturally there, though the paragraph has two "told" wonders back to back ("A wonder is told of this too" and "It is told that"). Recorded only. The shrine section's first paragraph also reads more tightly without it.
+5. [father pronoun] "His father was Bayazid Muhammad, though accounts of the father's name differ. He was an official ..." reads clearly. The repeated "father" is slightly heavy. Recorded only.

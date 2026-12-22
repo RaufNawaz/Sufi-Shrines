@@ -1,0 +1,44 @@
+garh-maharaja-shorkot, round 1 changes (V4 r1 issues 1 to 11, V1 r1 note 1); base en:7c4ccbfd
+
+OLD: His father, Bayazid Muhammad, was an official of the Mughal administration in Kohistan under the Emperor Shahjahan, a *hafiz*, one who knew the whole Quran by heart, and strict in the Islamic law; accounts of the father's name differ. He settled at Multan,
+NEW: His father was Bayazid Muhammad, though accounts of his name differ. He was an official of the Mughal administration in Kohistan under the Emperor Shahjahan, a *hafiz*, one who knew the whole Quran by heart, and strict in the Islamic law. The father settled at Multan,
+
+OLD: Tradition ties his very name to her: Bahu, "with *Hoo*", the one who is with God. In his own words: "God's mercy be on my mother, that she named me 'Bahu'." Accounts of how he came by the name differ.
+NEW: Tradition ties his very name to her, though accounts of how he came by it differ: Bahu, "with *Hoo*", the one who is with God. In his own words: "God's mercy be on my mother, that she named me 'Bahu'."
+
+OLD: Tradition tells, too, that Hazrat Ali presented him
+NEW: Tradition tells, too, that Ali presented him
+
+OLD: The first *shaykh* he came to was Hazrat Shah Habibullah,
+NEW: The first *shaykh* he came to was Shah Habibullah,
+
+OLD: There, it is said, Sayyid Abdul Rahman Qadiri learned
+NEW: There, it is said, Abdul Rahman Qadiri learned
+
+OLD: From Delhi he returned to Shorkot and gave himself to teaching and guidance. A chain of masters runs from him back through ten links to Abd al-Qadir Jilani, beginning with a Sayyid Abd al-Rahman, from whom he received instruction. He founded his own branch of the order, the Sarwari Qadiri, which spread widely after him through his deputies; accounts of the name of his branch differ.
+NEW: From Delhi he returned to Shorkot and gave himself to teaching and guidance. He founded his own branch of the order, which spread widely after him through his deputies; it is known as the Sarwari Qadiri, though accounts of its name differ. He had four wives, and from the four eight sons were born, the youngest of whom died in childhood.
+
+OLD: He had no outward livelihood: twice he cultivated the land of the *jagir* and did not reap the crop, and he lived on *tawakkul*, complete trust in God. He had four wives, and from the four eight sons were born, the youngest of whom died in childhood. He died
+NEW: He had no outward livelihood: twice he cultivated the land of the *jagir* and did not reap the crop, and he lived on *tawakkul*, complete trust in God. Wonders are told of this too: it is said that a man who came to ask something of him found him at the plough, and was set to plough in his place while the saint went aside to relieve himself. Returning, the saint struck upon the ground the clods with which he had cleansed himself, and the earth turned to gold; the man was told to take as much as he wished, and he went home, the story ends, with his errand fulfilled. He died
+
+OLD: forced the tomb to be moved and rebuilt more than once. Accounts of where
+NEW: forced the tomb to be moved and rebuilt more than once. One wonder is told of the river in flood: seventy years after the saint's death, it is said, his coffin was taken out of the grave, and all who saw it were astonished that his whole body was sound. Accounts of where
+
+OLD: Wonders are told of him too. It is said that a man who came to ask something of him found him at the plough, and was set to plough in his place while the saint went aside to relieve himself. Returning, the saint struck upon the ground the clods with which he had cleansed himself, and the earth turned to gold; the man was told to take as much as he wished, and he went home, the story ends, with his errand fulfilled. It is told, too, that seventy years after the saint's death, when the Chenab was in flood, his coffin was taken out of the grave, and all who saw it were astonished that his whole body was sound. By the 1870s it was said that thousands had benefited from the grace of his path, and that all the birds of that wild country, too, made the *dhikr* of *Ya Hu*, "O He".
+
+By then he was counted among the saints
+NEW: By the 1870s it was said that thousands had benefited from the grace of his path, and that all the birds of that wild country, too, made the *dhikr* of *Ya Hu*, "O He". He was counted then among the saints
+
+OLD: His verse lives in performance too. In one, a singer
+NEW: His verse lives in performance too. In one performance, a singer
+
+OLD: The jugular vein alludes to the Quran, Sura 50:16.
+NEW: The jugular vein is an allusion to the Quran.
+
+OLD: In another of his verses he sings that a single lesson of love outweighs all the learning of the schools, and that the heart in which the Beloved dwells needs no other pilgrimage. His verse is at once fiercely devotional and gloriously musical, and the singing of his *abyat*, with the long drawn *Hoo*, is one of the characteristic sounds of Punjabi Sufi devotion.
+
+He wrote in prose as well. A prolific author, he is credited with twenty four works on the mystical path, in Arabic and Persian, and with a *diwan*, a collection of poems, in Persian. In them he is severe on the *pir* who has no inward power, who does not watch over his disciple at every moment and cannot hold him back from sin, and he says such a man should not be called a *pir*. Perpetual remembrance he defines as the hidden *dhikr*, and he likens it to salt: through the name of Allah it runs through the whole being as salt pervades what is eaten and drunk. The world, silver and gold, he writes, are the slaves of the *faqir*, the Sufi mystic, who knows God.
+NEW: He wrote books as well. A prolific author, he is credited with twenty four works on the mystical path, in Arabic and Persian, and with a *diwan*, a collection of poems, in Persian. In them he is severe on the *pir* who has no inward power, who does not watch over his disciple at every moment and cannot hold him back from sin, and he says such a man should not be called a *pir*. Perpetual remembrance he defines as the hidden *dhikr*, and he likens it to salt: through the name of Allah it runs through the whole being as salt pervades what is eaten and drunk. The world, silver and gold, he writes, are the slaves of the *faqir*, the Sufi mystic, who knows God.
+
+In his verse he sings that the heart in which the Beloved dwells needs no other pilgrimage. Bahu's verse is at once fiercely devotional and gloriously musical, and the singing of his *abyat*, with the long drawn *Hoo*, is one of the characteristic sounds of Punjabi Sufi devotion.
+

@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. "Islamic theology" | علمِ کلام: علمِ کلام means scholastic or dialectical theology, which is narrower than the English. دینیات or علومِ دینیہ would match the English more closely. This does not change a fact.
+2. "The brothers stayed joined in memory" | دونوں بھائیوں کا ذکر ہمیشہ ساتھ ساتھ ہوتا رہا: the word ہمیشہ is slightly stronger than the English. Without it, the sentence reads «دونوں بھائیوں کا ذکر ساتھ ساتھ ہوتا رہا».
+3. "dhamal, ecstatic devotional dancing to the beat of the drum": the Urdu keeps *دھمال* in italics, as the brief asks, and drops the English gloss. Dhamal is a familiar word to Pakistani Urdu readers, so this is accepted as a dropped gloss and not an omission.
+4. The headings match the English in number and order. The Urdu has no verse and no bibliography, and neither is required. Every hedge in the English is carried over: "though accounts ... differ" (twice), "generally placed", "much the same years", "most often counted", "is said to have come of", "suggests an affiliation" and "little is told".

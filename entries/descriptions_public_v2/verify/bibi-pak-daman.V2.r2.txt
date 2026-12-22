@@ -1,0 +1,16 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: the current bibi-pak-daman.ur.md differs from ur.r1.backup.md in exactly 13 paragraphs (lines 3, 7, 11, 15, 17, 21, 25, 27, 37, 39, 41, 53, 57), and every change matches an OLD/NEW pair in ur.r1.changes.txt. Nothing else moved. The verse lines, headings and digits (1600) are unchanged.
+2. Para 11: "ان پاکباز خواتین کی لکھی ہوئی کوئی کتاب" correctly renders "no book survives from the holy women themselves", and "ممکنہ غلطیوں کی پیشگی معذرت" renders "asking forgiveness for any error". Dropping the first خود loses only slight emphasis from "the shrine's own keepers". The sense is kept.
+3. Para 15: "جس میں" (Karbala as event), "آگے کوفہ" (= "sent ahead", now closer to the English than before), and "دین بھی اور ... نسل بھی ... پہنچ کر باقی رہے" (both the faith and the lineage carried to safety and continuing, as the English says) are all faithful. The writer is right to keep one outcome for both.
+4. Para 17: after the split, "وہ اس پردیس پر بھی گریہ کرتی تھیں ..." sits outside "روایت بتاتی ہے کہ". It still reads as part of the same legend in an all-legend paragraph, where the English also leaves continuation sentences unhedged ("He had once served ..."). This is acceptable, but recorded.
+5. Para 21: عالمات (plural) is correct. "روزمرہ زندگی میں عام لوگوں کی رہنمائی کی" = "guided the lives of ordinary people". "روحانی صحبتیں بھی رکھیں" for "held mystical assemblies" is slightly softer than "assemblies" but keeps the fact. The quotation is unchanged apart from punctuation.
+6. Para 25: the hedge now governs both sentences ("روایت ہے کہ" / "یہ بھی بیان کیا جاتا ہے کہ"), so the legend stays a legend. "جن پر" refers to the veil edges, matching "over these". "باہر" for "above the ground" is fine in context.
+7. Para 37: the split keeps "were said to have been raised" as "یہ بھی کہا جاتا تھا". "آرام گاہ" = "tomb", and "known in the nineteenth century as" is kept.
+8. Para 39: "بعد میں ... کہلائے" agrees with para 19 (he took a new name after converting). Nothing is added.
+9. Para 41: "مزار کی جانب سے بھی اس کی عقیدت کو شیعہ قرار دیا جاتا ہے" = "the shrine itself describes its devotion as Shia". The writer's rejection of "کی وجہ سے" is sound, because it would add causation. "اسی فرق سے جڑے" keeps "gathered around". "انہی صحنوں" = "the same courtyards".
+10. Para 53: moving the gloss keeps every element ("eleventh century saint", "patron saint of Lahore", the hedge "کہا جاتا ہے"), and nothing is lost by deleting the standalone sentence.
+11. Para 57: "جس کا تقدس خواتین سے وابستہ ہے" renders "whose sanctity is that of women". The writer is right to reject "سارا".
+12. V3 16 rejection is sound: "alone" in "not for conquest or office or learning alone" is exactly محض, and V3's wording would have changed the claim.
+13. Para 7: "اہلِ علم کی ایک جماعت" for "a line of scholars" weakens the sense of succession slightly. This is acceptable.

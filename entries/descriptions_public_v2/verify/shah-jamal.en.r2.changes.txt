@@ -1,0 +1,16 @@
+shah-jamal English, round 2 fixes (V1 r2 PASS, V4 r2 FAIL)
+
+V1 issues: none. V1 r2 notes adopted (no cost, closer to the team version):
+- V1 note 3 (Overview): "People come above all on Thursday nights" -> "The shrine is famous above all for its Thursday nights" (team version: "best known" for its Thursday dhamal). Also removes the V4 note's daily visitors tension.
+- V1 note 4: "born there" -> "born in Lahore" (removes the Sialkot misreading).
+- V1 note 5: "Their head, Shaikh Amir Bakhsh" -> "One of them, Shaikh Amir Bakhsh" (team version never calls him the family's head).
+- V1 note 6 ("surrounding streets", "shadows") and notes 7 (Hindus and Muslims at the urs): judged acceptable by V1; left.
+
+V4 1: APPLIED. Brother paragraph moved directly after the birth paragraph, no wording changes.
+V4 2: APPLIED. "In another version told at the shrine, it is said that "the saint buried an entire city under his foot in wrath"." Paragraph keeps four sentences.
+V4 3: APPLIED. Homeless sentence moved to end of the first Thursday Nights paragraph; "The crowds also have their shadows. Noise, crowding ..." joined to the end of the urs paragraph (now five sentences, 673 characters).
+V4 4: APPLIED IN PART. The announcing sentence and the doubled "inscription" are gone, in V4's wording ("The shrine also had a walled enclosure, and an inscription on its wall addressed the saint with titles of reverence, as ..."), with "It" made "The shrine" because it now follows the grave marker sentence. To keep the paragraph at three sentences (V4's merge alone left two), the inventory sentence is split: "... and a *madrasa*, or religious school. The marker over the saint's grave was white and handsome."
+V4 5: APPLIED. "was white and handsome" (inside the split above).
+V4 6: APPLIED. "son of Shaikh Roshan Ali" cut; "Their head" also changed to "One of them" per V1 note 5.
+
+Checker (--english-only): ok    shah-jamal  v1 12450 -> v2 7137 prose chars without verse (0.57), 3 quotations

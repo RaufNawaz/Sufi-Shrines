@@ -1,0 +1,6 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 3 change, "By early November 1947, 246,000 Hindus had already left Sindh, and more left especially after the Karachi riots of January 1948;": supported. Boivin gives "246,000 Hindus had already left Sindh" by early November 1947 and says the Hindu Sindhis "started leaving Sindh especially after the Karachi riots in January 1948". "More left" follows naturally from "had already left" and keeps "especially after". It claims no number, and it does not say the departures began only in 1948. "More" plainly refers back to Hindus. The new wording also removes the slight oddity of "started leaving" that round 3 noted. The grammar is sound, there are no hyphens or dashes, and the rest of the text is unchanged since the round 3 PASS.

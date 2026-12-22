@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The diff of the r2 backup against the current Urdu shows exactly two changed lines (para 13 and para 25), both matching verify/data-darbar.ur.r2.changes.txt. Nothing else moved.
+- Para 13: "جنید بغدادی کے مکتب کے اس تصوف سے جوڑا جس کی بنیاد صحو پر ہے" renders "linked him to the sober Sufism of the school of Junayd of Baghdad". Same referent (the Sufism of Junayd's school), same qualifier (sober), same agent (Khuttali). Turning the adjective into a relative clause adds no claim.
+- Para 25: "اس کی محراب کا رخ دوسری مساجد کے مقابلے میں کچھ جنوب کی طرف تھا" renders "Its mihrab ... was somewhat askew towards the south compared with other mosques". The hedge "somewhat" (کچھ) and the comparison with other mosques are kept, and "رخ ... جنوب کی طرف" carries the deviation in orientation that "askew" means. "کہ وہ قبلے کی طرف نہیں" renders "objected that it did not face the qibla". The referent of وہ is the mihrab and its orientation, as in the English.
+- The in-text glosses of mihrab and qibla were already absent in r2, which V2 passed. The changes did not touch them.

@@ -1,0 +1,208 @@
+bhit-bhit-shah round 1 changes (V1 r1, V4 r1). Backup of the pre-fix English: verify/bhit-bhit-shah.r1.backup.md
+
+V4 1 (applied)
+OLD: one of the supreme Sufi voices of the subcontinent.
+NEW: one of the supreme voices of Sufism, the mystical path of Islam, in the subcontinent.
+
+V4 1 (applied)
+OLD: His Sufism, the mystical path of Islam, has at its centre
+NEW: His Sufism has at its centre
+
+V4 2 (adapted)
+OLD: Every night his verse is sung there in the tradition of the *Shah jo Raag*, and that singing is among the most moving sounds in all of Sufi devotion.
+NEW: Every night his verse is sung there, in the singing known as the *Shah jo Raag*, among the most moving sounds in all of Sufi devotion.
+
+V4 3/14 (moved)
+OLD: Little of his own life is documented: he left no notes about his life or about the growth of his mystical ideas, and beyond a few plain facts, much of what is told of him is legend.
+NEW: CUT
+
+V4 3 (adapted)
+OLD: Accounts of his dates differ slightly, but most give the year of his birth as 1689 and of his death as 1752; accounts of his birthplace differ too, but it is most often given as Hala.
+NEW: Accounts of his dates differ slightly, and of his birthplace too, which is most often given as Hala. Little of his own life is documented: he left no notes about his life or about the growth of his mystical ideas, and beyond a few plain facts, much of what is told of him is legend.
+
+V4 4 (applied)
+OLD: He was born to a position of dignity and power, one of the privileged class.
+NEW: CUT
+
+V4 5 (adapted)
+OLD: was himself a noted mystic poet, one of the first noted poets in the Sindhi tongue, though accounts differ on how many generations separated the two men. The poet's father, Shah Habib, was a descendant of Shah Abdul Karim,
+NEW: was one of the first noted mystic poets in the Sindhi tongue, though accounts differ on how many generations separated them. The poet's father, Shah Habib, was descended from him,
+
+V4 6 (applied)
+OLD: One of his teachers was Nur Muhammad Bhatti.
+NEW: CUT
+
+V1 note (applied)
+OLD: Sindh already had an established culture of Sufi poetry in its own language, and he grew up within it.
+NEW: Sindh already had an established culture of Sufi poetry in its own language.
+
+V4 7 (adapted)
+OLD: ## Among the Yogis section after the death paragraph
+NEW: MOVED: its paragraphs now follow 'in its own language.' inside The Poet Saint, without their own heading; the life from 'His growing following' to the death goes under the new heading '## The Shah's Dune' (six sections kept, R2 maximum)
+
+V4 7 follow-up (referent/gloss)
+OLD: there would be *faqirs* and dervishes with him.
+NEW: there would be *faqirs*, wandering Sufis, and dervishes with him.
+
+V4 7 follow-up (referent/gloss)
+OLD: such a trouble to his *faqirs*, the wandering Sufis devoted to him, the grown man
+NEW: such a trouble to his *faqirs*, the grown man
+
+V4 8 (adapted)
+OLD: It is told, too, that a Kalhoro prince from whom
+NEW: It is told, too, that a prince of the Kalhoro family from whom
+
+V4 9 (applied)
+OLD: He seems to have had no formal spiritual master and
+NEW: He seems to have had no formal spiritual master, no *shaikh*, and
+
+V4 9 (applied)
+OLD: and in his instructions to Sassui he uses the famous
+NEW: and in verses addressed to Sassui, one of the heroines of his poems, he uses the famous
+
+V4 10 (applied)
+OLD: His picture of the Sufi, in words quoted as his own, sets the struggle with the self above every label: "
+NEW: His picture of the Sufi, in words quoted as his own: "
+
+V4 11 (adapted)
+OLD: he composed *Sur Kedaro*, which tells the story of Hasan and Husain.
+NEW: he composed *Sur Kedaro*, a poem on the martyrdom of Husain, the third Shia imam.
+
+V4 11 (adapted)
+OLD: *Sur Kedaro*, the Sur he is said to have composed instead of going to Karbala, is devoted entirely to the martyrdom of Husain,
+NEW: *Sur Kedaro*, the Sur he is said to have composed instead of that pilgrimage, mourns Husain,
+
+V4 12 (applied)
+OLD: One of the Surs makes a little joke
+NEW: One of his poems makes a little joke
+
+V4 12 (applied)
+OLD: The Sur is full of mendicants
+NEW: The poem is full of mendicants
+
+V4 12 follow-up (Sur before defined)
+OLD: A verse of *Sur Asa* measures
+NEW: A verse of another of his poems, *Sur Asa*, measures
+
+V1 1 (applied)
+OLD: He was admired, too, by younger poets.
+NEW: CUT
+
+V4 13 (applied)
+OLD: A verse by his younger contemporary Abdur Rahim Girhori expresses admiration for him, and Girhori may have met him when still a child. Sachal Sarmast met him when still a boy.
+NEW: A verse by his younger contemporary Abdur Rahim Girhori expresses admiration for him, and another poet, Sachal Sarmast, met him as a boy.
+
+V4 14 (applied)
+OLD: He lived at the parting of the ways between the rule of the Mughals and that of the Kalhoras. When Aurangzeb died he was a youth of eighteen, and he was fifty when Nadir Shah sacked Delhi and made Sindh tributary to Persia. Yet his verse contains
+NEW: He lived at the parting of the ways between the rule of the Mughals and that of the Kalhoras, yet his verse contains
+
+V4 15 (applied)
+OLD: simply a safety valve for the peccant humours of the flesh
+NEW: simply an outlet for the passions of the flesh
+
+V4 16 (applied)
+OLD: a Kohli pilgrim named Putu
+NEW: a Kolhi pilgrim named Putu
+
+V4 17 (applied)
+OLD: Hindu jogis, bairagis and other religious mendicants
+NEW: Hindu jogis and other religious mendicants
+
+V4 18 (applied)
+OLD: Many of the melodic modes to which some of the Surs are sung are Sindhi variants of Hindustani forms.
+NEW: CUT
+
+V4 18 (applied)
+OLD: known as the *Ganj*, dated 1792 of the Common Era.
+NEW: known as the *Ganj*.
+
+V4 19 (applied)
+OLD: Marui is the ideal soul, and Nuri, though a simple fishermaid, is a historical figure, the consort of Jam Tamachi, a Sindhi ruler of the fifteenth century.
+NEW: Marui is the ideal soul.
+
+V4 20 (applied)
+OLD: The longing of his heroines for the beloved they have lost is the soul's yearning for God.
+NEW: CUT
+
+V4 21 (applied)
+OLD: The *Risalo* calls God by at least thirty four names, several of them among the Ninety Nine Names. Its God is
+NEW: His God is
+
+V4 22 (applied)
+OLD: [“What you take to be [mere] couplets are, in truth, verses/signs [of God].”]
+
+In another translation the verse reads:
+NEW: CUT
+
+V4 23 (applied)
+OLD: One verse calls the reader to admire Iblis, the fallen angel, as the one true lover and to follow his example; another advises the true Sufi to throw his cap into the fire instead of boasting with it, and he compares the Prophet
+NEW: In one verse he compares the Prophet
+
+V4 24 (adapted)
+OLD: and the mausoleum became a kind of holy shrine that in 1940 still drew its crowds.
+NEW: and in 1940 the mausoleum still drew its crowds.
+
+V4 24 (applied)
+OLD: The ceiling of the entrance hall showed the traditional workmanship of the area: small rectangular tiles in brownish, olive and yellowish tones set between the wooden framework, a style found in many saints' tombs in Sindh.
+NEW: CUT
+
+V4 25 (applied)
+OLD: The shrine also has a local *sajjada nashin*, literally the one who sits on the prayer carpet, the title of the head of a shrine.
+NEW: CUT
+
+V4 26 (adapted)
+OLD: His *faqirs* sing his poetry at the shrine in the melodies he composed, in the falsetto, imitating a woman's voice, a rite performed every evening since the shrine has been there. That is why the shrine is known as the *jamali*, or aesthetic, shrine.
+NEW: They sing in the melodies he composed, in falsetto, imitating a woman's voice, and it is for this that the shrine is known as the *jamali*, or aesthetic, shrine.
+
+V4 27 (applied)
+OLD: By the 1970s a guest house had been built to lodge at least part of the innumerable visitors who flock to Bhit Shah in those days, and a cultural centre was being developed.
+NEW: CUT
+
+V4 28 (adapted)
+OLD: The women of the Kolhi and Bhil peasants are ardent devotees at his shrine.
+NEW: The women of the Kolhi and Bhil peasants are ardent devotees at his shrine.
+
+V4 28 (adapted)
+OLD: and tolerant of other beliefs.
+
+Standing in the shrine courtyard,
+NEW: and tolerant of other beliefs. Standing in the shrine courtyard,
+
+V4 28 (moved)
+OLD: The book of his verse is itself revered: among the musician communities of Sindh the *Risalo* is treated with great respect because of its sacred Qur'anic context, and it is not allowed to lie around on the floor.
+NEW: CUT
+
+V4 28 (moved)
+OLD: Beyond the shrine his verse travelled by work and by song.
+NEW: The book of his verse is itself revered: among the musician communities of Sindh the *Risalo* is treated with great respect because of its sacred Qur'anic context, and it is not allowed to lie around on the floor. Beyond the shrine his verse travelled by work and by song.
+
+V4 29 (applied)
+OLD: Ram Panjwani named him first
+NEW: One admirer, Ram Panjwani, named him first
+
+V4 29 (applied)
+OLD: and Sami passes the drink on
+NEW: and the poet Sami passes the drink on
+
+V4 30 (applied)
+OLD: Bhit Shah is not merely his tomb but the cultural heart of a people.
+NEW: CUT
+
+R5 follow-up (sentence split after the faqirs gloss moved here)
+OLD: audiences would gather at a camp, a fire would be lit, there would be a *mehfil*, a gathering for music, and when he sang his narratives there would be *faqirs*, wandering Sufis, and dervishes with him.
+NEW: audiences would gather at a camp, a fire would be lit, and there would be a *mehfil*, a gathering for music. When he sang his narratives there would be *faqirs*, wandering Sufis, and dervishes with him.
+
+Step 4 referent/flow (merge stranded paragraph)
+OLD: political events he witnessed.
+
+It is told that shortly before his death
+NEW: political events he witnessed. It is told that shortly before his death
+
+Step 4 referent (V4 11 'that pilgrimage' now far from Karbala; legend framing kept)
+OLD: The *Risalo* mourns as well: *Sur Kedaro*, the Sur he is said to have composed instead of that pilgrimage, mourns Husain, and Shah Abdul Latif is the first Sindhi poet to write a *marsiyyo*, an elegy, in Sindhi.
+NEW: The *Risalo* holds grief as well: *Sur Kedaro*, the Sur he is said to have composed instead of making the pilgrimage to Karbala, mourns Husain, and Shah Abdul Latif is the first Sindhi poet to write a *marsiyyo*, an elegy, in Sindhi.
+
+V4 2 follow-up (grammar)
+OLD: in the singing known as the *Shah jo Raag*, among the most moving sounds
+NEW: in the singing known as the *Shah jo Raag*, which is among the most moving sounds
+

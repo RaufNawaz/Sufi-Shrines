@@ -1,0 +1,28 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "and Mian Mir was his *dada murshid*, his guide's guide. He devoted a whole book, the Persian *Sakīnat al-Auliyā*," -> the last person named is Mian Mir, so "He devoted a whole book ... to the saint" first reads as the saint writing a book about himself, in a piece that has just told us he never wrote. -> "and Mian Mir was his *dada murshid*, his guide's guide. The prince devoted a whole book, the Persian *Sakīnat al-Auliyā*,"
+
+2. [stumble] "When Shah Jahan entrusted the governorship of the Punjab to the prince, he raised many buildings, among the first of them the lofty tomb of Mian Mir," -> "he" could be the emperor or the prince. -> "When Shah Jahan entrusted the governorship of the Punjab to the prince, Dara Shikoh raised many buildings, among the first of them the lofty tomb of Mian Mir,"
+
+3. [stumble] "only on a petition to Aurangzeb was it taken up again and finished, though not to the finish Dara Shikoh had intended." -> "finished ... finish" jingles in the closing stretch of the tomb story. -> "only on a petition to Aurangzeb was it taken up again and completed, though not as Dara Shikoh had intended."
+
+4. [stumble] "it was then restored, and extended and renovated as a mosque with Friday congregational prayer." -> reads as though the saint's tomb itself was turned into a mosque; the reader is later told the shrine has its own mosque. -> "it was then restored, and its mosque extended and renovated for Friday congregational prayer."
+
+5. [stumble] "A human being, he taught, is made of three things: *nafs*, the ego; *dil*, the heart; and *rooh*, the soul. The whole labour of the spiritual traveller is to bring these into balance: to submit to the religious law, to walk the Sufi way in search of the inner knowledge of God, and so to reach *haqiqat*, the Truth." -> the colon makes the three steps read as the three parts of the self restated, and they do not match; the reader tries to pair law with ego, the way with heart, and gets lost. -> "The whole labour of the spiritual traveller is to bring these into balance, and the road to it runs through submitting to the religious law and walking the Sufi way in search of the inner knowledge of God, and so reaching *haqiqat*, the Truth."
+
+6. [order] the paragraph "A wonder is told of the tomb itself. When Shah Muhammad Ghaus came to Lahore..." sits between the ʿurs and the closing paragraph, so the piece climbs to the year's great festival and then drops back to a single night's dream before its farewell. -> REORDER: move this paragraph to follow directly after "...is given out to visitors, sometimes twice a day.", where it carries on from "prayers answered there"; the ʿurs paragraph then leads straight into the closing paragraph.
+
+7. [stumble] "the shrine holds that the prince himself was laid to rest close to the saint" -> a building cannot hold a belief; it reads oddly. -> "and at the shrine it is held that the prince himself was laid to rest close to the saint"
+
+NOTES:
+- Net effect of these fixes is a few dozen characters added, well clear of the floor.
+- The opening does its job: what, whose, why people come, and the forbidden-dome teaser pays off in the couplet and in "his wish overruled by the devotion of a prince", which is now the emotional turn of the tomb section.
+- "The Way of Poverty" remains the heart of the piece; the staff, "I am not a beggar; I am rich", and the refusal to write show his spirit plainly. The quotations (two sayings and the couplet, with the prince's praise and the Mullah Shah lines in reported speech) are right for a saint who left no verse.
+- "eighty eight" and "twenty five" want hyphens in house style. A reader who sets "most often given as 1550" against "1635 by most accounts" gets eighty-five, not eighty-eight; the text hedges both dates, so this is taste, but an alert reader will pause.
+- "it was a discipline he passed on to his own successor" points forward to a man not yet named; it pays off with Mullah Shah, so it is acceptable.
+- "betel leaf", "Hindustan" and "dervish" go unexplained; most readers manage.
+- The ʿurs on 7 February against a death on 7 Rabi al-Awwal still raises a question (noted in earlier rounds).
+- The Guru Arjan and Guru Hargobind paragraph is thin on context (tortured by whom, released from what), but "the Gurus' ordeals" carries the reader through.
+- The marble-work sentence in the tomb section is the last builder's note left; it is short and can stay.
+- The closing paragraph is good; stop there.

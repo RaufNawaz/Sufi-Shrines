@@ -1,0 +1,19 @@
+lal-shahbaz-qalandar: round 3 changes (V1 r3 PASS; V4 r3 FAIL, 2 issues)
+Backup of the pre-round text: verify/lal-shahbaz-qalandar.r3.backup.md
+
+[V4-1 (a)] Paragraph moved: "It is said that laying the *chadar* on the grave ... ready to be united with his divine lover." now follows the paragraph ending "...who do not want to miss the show." (it was after the protocol paragraph). Its last sentence moved to step (c):
+OLD: It is said that laying the *chadar* on the grave amounts to putting the fiancée in her wedding clothes. It is said, too, that the next morning palm and finger prints can be seen in the henna left there the day before, as though in the night the *qalandar* had coated his hands with henna, ready to be united with his divine lover. Local tradition traces the Hindu share in the rite to the saint himself: two brothers, Meru and Nao, used to look after Lal Shahbaz by bringing him food, and in gratitude he decided that they would lead the *mehndi* after his death, when his own *ʿurs* would be celebrated.
+NEW: It is said that laying the *chadar* on the grave amounts to putting the fiancée in her wedding clothes. It is said, too, that the next morning palm and finger prints can be seen in the henna left there the day before, as though in the night the *qalandar* had coated his hands with henna, ready to be united with his divine lover.
+
+[V4-1 (b)] Protocol paragraph, now after the henna paragraph:
+OLD: Its order reflects the balance reached by the communities who share in the saint's charisma:
+NEW: The order of the procession reflects the balance reached by the communities who share in the saint's charisma:
+
+[V4-1 (c)] Sentence moved to the end of the leaders paragraph ("The *mehndi* is led on the first day ..."), after "...these two Hindu families had performed the *mehndi* for centuries.":
+MOVED: Local tradition traces the Hindu share in the rite to the saint himself: two brothers, Meru and Nao, used to look after Lal Shahbaz by bringing him food, and in gratitude he decided that they would lead the *mehndi* after his death, when his own *ʿurs* would be celebrated.
+
+[V4-2]
+OLD: The name of his famous song, Mast Qalandar, the intoxicated *qalandar*, is used for the saint himself too.
+NEW: The name of the famous song in his honour, Mast Qalandar, the intoxicated *qalandar*, is used for the saint himself too.
+
+Nothing else changed; V4's optional notes not applied. Paragraph lengths after the move: henna 330, protocol 440, leaders 754 characters (all under 1,000).

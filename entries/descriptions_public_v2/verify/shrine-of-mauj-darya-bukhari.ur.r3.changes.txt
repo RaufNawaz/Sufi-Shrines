@@ -1,0 +1,13 @@
+Urdu round 3 changes (coordinator, late round: V2 r2 PASS, V3 r2 FAIL with three issues each; applied in V3's own wording unless marked). Backup of the Urdu V2 r2 and V3 r2 read: verify/shrine-of-mauj-darya-bukhari.ur.r3.backup.md
+
+V3 r2 issue 1 APPLIED
+OLD: بارگاہِ خالق کا مقبول" کہا گیا ہے۔
+NEW: بارگاہِ خالق کا مقبول" کہا گیا تھا۔
+
+V3 r2 issue 2 APPLIED
+OLD: مقبرے کو غسل دیا جاتا ہے، اس کی چادر بدلی جاتی ہے
+NEW: مزار کو غسل دیا جاتا ہے، چادر بدلی جاتی ہے
+
+V3 r2 issue 3 APPLIED
+OLD: آبپاشی کا کھاری پانی دعا سے میٹھا ہو جانے کا قصہ
+NEW: آبپاشی کے کھاری پانی کے دعا سے میٹھا ہو جانے کا قصہ

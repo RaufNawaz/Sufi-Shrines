@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Round 2 check: the diff against the round 1 backup touches only three paragraphs (The Saint's Hill paragraph 3, Violence and Refuge paragraphs 1 and 2) and matches the six entries of the change list exactly; no other line changed.
+2. The Saint's Hill: moving خصوصاً جمعرات کو اور عرس کے دنوں میں to the head of the sentence keeps "above all on Thursdays and at the ʿurs" attached to the evenings of qawwali and dhamal, as in the English; the dhamal clause still describes the dance at shrines in Punjab and Sindh, not the timing.
+3. The Saint's Hill: امیر و غریب اور ہر مسلک اور ہر شعبۂ زندگی کے لوگ keeps "rich and poor, of every sect and background"; ہر شعبۂ زندگی for "background" is close enough, as noted in round 1.
+4. Violence and Refuge: دیگر بڑے صوفی آستانوں matches "other great Sufi shrines" with no added quantity.
+5. Violence and Refuge: ایک وسیع و عریض جدید شہر with کئی ملین کی آبادی والے carries "a modern megacity of many millions"; اب بھی for "remains" is correct.
+6. Final sentence: انہیں ایک ایسا ولی مانتا ہے ... اور ان کے آستانے کو اپنی جائے پناہ سمجھتا ہے keeps the two things the city finds (a saint held in common, a place of refuge); placing the refuge in his آستانہ is the same fair reading accepted in round 1. "metropolis" as ساحلی شہر is a slight flattening, style only.
+7. Whole text rechecked: all hedges (روایت، مانا جاتا ہے، کہا جاتا ہے، بیان کیا جاتا ہے، بعض روایات، عقیدہ عام ہے) still govern their claims; date, figure and quotation unchanged; headings correspond; no Latin letters or dashes; dropped glosses and italics follow the brief.

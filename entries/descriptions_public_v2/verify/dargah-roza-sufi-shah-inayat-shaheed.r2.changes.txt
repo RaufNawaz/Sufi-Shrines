@@ -1,0 +1,31 @@
+[V4 r2 1 (merged into the paragraph before)]
+OLD: a Sufi lodge where disciples gather.
+
+His own master, Sayyid Shah Mehmud Shah al-Qadiri, was a Sufi master from Jhok Sharif, though he was buried at Bijapur, in Karnataka in India. The lodge at Jhok belongs to the Qadiri order, the Sufi brotherhood founded by Abd al-Qadir al-Jilani.
+NEW: a Sufi lodge where disciples gather. His own master, Sayyid Shah Mehmud Shah al-Qadiri, also came from Jhok Sharif, though he was buried at Bijapur, in Karnataka in India, and the lodge at Jhok belongs to the Qadiri order, the Sufi brotherhood founded by Abd al-Qadir al-Jilani.
+
+[V4 r2 2 (second option: the hedge moved off the front; v1 consensus clause kept)]
+OLD: Accounts describe the exact location of Jhok Sharif in different terms, but it is a village in the far south of Sindh, the home of an important Sufi centre, and his shrine there is a revered darbar of lower Sindh.
+NEW: Jhok Sharif is a village in the far south of Sindh and the home of an important Sufi centre, though accounts describe its exact location in different terms, and his shrine there is a revered darbar of lower Sindh.
+
+[V4 r2 3 (gloss moved; the respelling of the first name rejected, the two names stay as the team version spells them, v1 consensus)]
+OLD: One of the holders of the seat, Sufi Hazrat Abdul Sattar Shah, spoke in the language of unity, of *jam wahdat jo*, "the cup of unity"; Hazrat is a title of reverence for saints.
+NEW: One of the holders of the seat, Sufi Hazrat Abdul Sattar Shah, Hazrat being a title of reverence for saints, spoke in the language of unity, of *jam wahdat jo*, "the cup of unity".
+
+[V1 r2 1 (V4 r2 4 rejected: it would tie Dalpat Sufi's kalam to the urs, which the team version does not)]
+OLD: of Dalpat Sufi, himself a follower of Jhok Sharif, is sung there too.
+NEW: of Dalpat Sufi, himself a follower of Jhok Sharif, is sung at Jhok too.
+
+[V4 r2 5]
+OLD: The poetry of one disciple's own path tells that from his early childhood he had visions of Abd al-Qadir al-Jilani, and that in one of them
+NEW: In the poetry of his own Sufi path, one disciple is said to have had visions from his early childhood of Abd al-Qadir al-Jilani, the founder of the Qadiri order, and in one of them
+
+[V4 r2 6 (paragraphs merged)]
+OLD: a work with very few Persian quotations.
+
+Shah Abdul Latif may have alluded to Shah Inayat's fate in some of his own verses, and he quoted
+NEW: a work with very few Persian quotations. Its author may also have alluded to Shah Inayat's fate in some of his own verses, and he quoted
+
+[V4 r2 7]
+OLD: tells of ʿInayat killed 'in the fighting arena'.
+NEW: tells of Inayat killed 'in the fighting arena'.

@@ -1,0 +1,32 @@
+dargah-pir-ratan-nath-jee English, round 1 fixes (V1 PASS with notes; V4 FAIL)
+
+1. (V4 1, adjusted)
+OLD: A shrine of the British colonial period, it is dedicated in practice to the Hindu god Shiva and centred on the veneration of Ratan Nath, a yogi and saint also called Baba Pir Ratan Nath. It belongs to the tradition of the Nath order of ascetic yogis, and it is one of only a small handful of Peshawar's temples still in regular use, alongside the nearby Kali Bari and the historic Gorakhnath temple at Gor Khatri. Its chief festival is *Maha Shivratri*, the great night of Shiva.
+NEW: It is dedicated in practice to the Hindu god Shiva and centred on the veneration of Ratan Nath, also called Baba Pir Ratan Nath, a saint of the Nath order of ascetic yogis. It is one of only a small handful of Peshawar's temples still in regular use, and its chief festival is *Maha Shivratri*, the great night of Shiva.
+
+2. (V4 2, applied; V1 note 1, applied; the remaining Shivratri sentence and the Diwali paragraph merged into one paragraph)
+OLD: On *Maha Shivratri* devotees gather at the temple for worship. Peshawar's Hindus have also kept the festival at Katas. Hindus from Peshawar came to Katas in 2010, and at Shivratri in 2011 Hindu pilgrims from Peshawar arrived there in two large buses, about a hundred people, and the musical band had come from Peshawar too. Four marriages solemnised at Katas that Shivratri were, it was said, of girls from Khyber Pakhtunkhwa and FATA, the Federally Administered Tribal Areas, who had suffered in the floods of 2010. [new paragraph] Diwali, the festival of lights, is the city's other great Hindu festival. As one man put it: "If you want to see the lights of Diwali, go to Peshawar."
+NEW: On *Maha Shivratri* devotees gather at the temple for worship. Diwali, the festival of lights, is the city's other great Hindu festival. It has been said: "If you want to see the lights of Diwali, go to Peshawar."
+
+3. (V4 5, adjusted)
+OLD: A Muslim figure bears a similar name: Shaikh Baba Ratan, or Hajji Baba Ratan. Tradition makes him a man born before the birth of Muhammad who became a companion of the Prophet. He is said to have come from Tabarhinda or Bhatinda in the Punjab, his death is placed in 1300, and he lies buried in the Punjab. Baba Ratan Hajji has also been identified with Gorakhnath.
+NEW: A Muslim figure bears a similar name: Hajji Baba Ratan, whom tradition makes a man born before the birth of Muhammad who became a companion of the Prophet, and who lies buried in the Punjab. He has also been identified with Gorakhnath.
+
+4. (V4 7, applied)
+OLD: Muslim and Hindu meet in the temple's name, and the boldest mystical verse of the Punjab and Sindh goes beyond both. It sees a oneness in which every boundary of birth and creed falls away.
+NEW: Muslim and Hindu meet in the temple's name, and the boldest mystical poets of the Punjab and Sindh went beyond both, to a oneness in which every boundary of birth and creed falls away.
+
+5. (V4 6, adjusted)
+OLD: Closer to home, at Partition the riots in the province were less intense than in the Punjab, and many Hindus and Sikhs stayed on in their ancestral lands because of the comparatively peaceful political situation. Since then Khyber Pakhtunkhwa has been home to a large proportion of religious minorities, who have lived there rather peacefully. Hindus form the largest minority, and thousands of them are part of mainstream society, often visible in its economic and political fabric.
+NEW: Closer to home, the riots of Partition were less intense in Khyber Pakhtunkhwa than in the Punjab, and many Hindus and Sikhs stayed on in their ancestral lands. Hindus are the province's largest religious minority, and thousands of them are part of mainstream society, often visible in its economic and political fabric.
+
+Adjustments to V4 wording:
+- V4 1: "devotees gather above all on Maha Shivratri" not used (the team version says only "chief festival"); "only a handful" kept as the team version's "only a small handful". The team version supports "among the last living Hindu temples", "ancient frontier city" and "regular use" word for word.
+- V4 5: "lived to become" not used (colour); "He too has been identified" not used (would imply Ratannath was also identified with Gorakhnath; the team version makes him only a contemporary).
+- V4 6: "remain" changed to "are"; "part of its mainstream economic and political life" not used (drops the team version's "visible often"); "stayed on" renders "continued living in their ancestral lands".
+
+Rejected:
+- V4 3 (move "A Name with Many Identities" before the temple section): contradicts the v1 consensus choice that places it after the temple section.
+- V4 4 (Pir as Muslim shrine vocabulary; repeated dargah gloss): the team version does not call Pir Muslim shrine vocabulary or explain it; without the reorder the temple section's gloss of dargah comes first and the Delhi sentence's gloss is its point.
+
+Length: 0.66 -> 0.58 of v1 (floor 0.55).

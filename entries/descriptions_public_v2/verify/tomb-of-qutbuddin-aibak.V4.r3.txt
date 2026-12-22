@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: 1. "That praise closes with a couplet in his honour, in the original Persian:" reads cleanly and introduces the verse plainly; "in the original" now tells the reader that no English rendering follows, which removes the slight puzzle of the old "given here as it was written". The neighbouring sentences (the praise of his generosity before, the Miani Sahib graveyard after) are untouched and still flow. Minor and optional: "Persian" now appears in both sentences of this short paragraph ("praised at length in Persian", "in the original Persian"); the repetition is mild and not a stumble. The diff against the .bak_coord file shows only this one sentence changed.

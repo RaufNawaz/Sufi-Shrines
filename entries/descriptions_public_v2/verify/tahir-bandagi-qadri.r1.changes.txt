@@ -1,0 +1,77 @@
+tahir-bandagi-qadri: round 1 changes (V1 r1 PASS with notes; V4 r1 FAIL, 15 issues). Backup: /home/claude/bak/tahir-bandagi-qadri.md.r1
+
+V1 1: applied (V1's wording)
+OLD: Shah Sikandar is said to have set before him the task of his life:
+NEW: Shah Sikandar is said to have told him:
+
+V1 2 to 5: confirmations, no change.
+
+V4 1: applied
+OLD: and his tomb is the oldest seat within it.
+NEW: and his is the oldest tomb within it.
+
+V4 2: applied with change (V4's "most likely in Lahore" would alter v1's consensus clause; the name moved to the front instead)
+OLD: He was born in Lahore in 1576, though accounts of where he came from differ. His father, Fazlullah, gave him his early education, and he went on to memorise the Qur'an. He is also known as Shaikh Muhammad Tahir Lahori.
+NEW: Also known as Shaikh Muhammad Tahir Lahori, he was born in Lahore in 1576, though accounts of where he came from differ. His father, Fazlullah, gave him his early education, and he went on to memorise the Qur'an.
+
+V4 3: applied with change (Pir Kamal Kaithali and "first" cut; v1's consensus clause "Accounts of his master differ, but Shah Sikandar is the master most often named" and "credited with" kept, since V4's "who gave him the name" hardens the attribution)
+OLD: For advanced learning he became the *murid*, the pledged disciple, of Hazrat Shah Sikandar, son of Pir Kamal Kaithali, under whom he first completed his training, and he became Shah Sikandar's *khalifa*, an authorised deputy.
+NEW: For advanced learning he became the *murid*, the pledged disciple, of Hazrat Shah Sikandar, completed his training under him and became his *khalifa*, an authorised deputy.
+
+V4 4: applied with change ("real" cut; V4's "Then ... came the great trial" adds a sequence and an evaluation the team version lacks)
+OLD: There was also, it is reported, a real trial in his life.
+NEW: There was also, it is reported, a trial in his life.
+
+V4 5: applied with change ("Then" cut and the sentence untangled; V4's "Soon after" adds timing and "the Hindu forehead mark ... on his brow" goes beyond the team version's gloss)
+OLD: Then, at Sirhind, Shaikh Tahir drew the *qashqa*, the forehead mark, and went and sat in a temple, having become a Hindu, until the Mujaddid prayed, his prayer was answered and Shaikh Tahir repented.
+NEW: At Sirhind, Shaikh Tahir drew the *qashqa*, the forehead mark, and went to sit in a temple as a Hindu, until the Mujaddid's prayer was answered and he repented.
+
+V4 6: applied with change (V4's "Restored, he became" dates the khalifa rank after the return, which the team version does not do; rephrased instead)
+OLD: As the Mujaddid's disciple he gained great benefits from him and is counted among his *khalifas*,
+NEW: He gained great benefits from the Mujaddid and is counted among his *khalifas*,
+
+V4 7: applied with change (V4's "He belonged to two Sufi orders" drops v1's consensus hedge "Most often he is counted a Naqshbandi as well"; tightened and joined into two sentences instead)
+OLD: He is counted a Qadiri, a follower of the Sufi order founded by Abd al-Qadir Gilani, and he is remembered as the *qutb* of his age in the Qadiri *silsila*, the chain of spiritual descent from master to disciple. Most often he is counted a Naqshbandi as well, of the order founded by Baha-ud-Din Naqshband, in its Mujaddidi line, named after the Mujaddid. The shrine's full name, Darbar Hazrat Tahir Bandagi Qadri Naqshbandi Mujaddidi, joins the two.
+NEW: He is counted a Qadiri, of the Sufi order founded by Abd al-Qadir Gilani, and is remembered as the *qutb* of his age in its *silsila*, the chain of spiritual descent from master to disciple. Most often he is counted a Naqshbandi as well, of the order founded by Baha-ud-Din Naqshband, in its Mujaddidi line, named after the Mujaddid, and the shrine's full name, Darbar Hazrat Tahir Bandagi Qadri Naqshbandi Mujaddidi, joins the two.
+
+V4 8: applied with change (V4's "lived on what he received for them" adds payment, which the team version does not state; the unclear clause cut, "lived by his pen" carries the point)
+OLD: He lived by his pen: he copied out books of hadith, the sayings of the Prophet, and of *tafsir*, commentary on the Qur'an, and subsisted by presenting them.
+NEW: He lived by his pen, copying out books of hadith, the sayings of the Prophet, and of *tafsir*, commentary on the Qur'an.
+
+V4 9: applied
+OLD: In his later years he married twice, to Mah-e-Khanam and to Ismatullah, the daughter of an Afghan king.
+NEW: (cut)
+
+V4 10: applied with change ("the books" trips the checker's P2 scaffolding rule, and "aside" changes "back into the locality")
+OLD: they threw them back into the locality and left.
+NEW: they threw them back into the quarter and left.
+
+V4 11: applied
+OLD: Another of his *murids*, Hazrat Abu Muhammad Qadiri Lahori, lies within Shaikh Tahir's enclosure, and his family were *khadims*, or servants, of Shaikh Tahir.
+NEW: (cut)
+
+V4 12: applied with change (v1's consensus clause on the age kept; no parentheses; "Thursday morning" for "at the forenoon hour" as V4 gave it)
+OLD: He died in the reign of the emperor Shah Jahan, on a Thursday, at the forenoon hour, on 8 Muharram 1040 AH in the Islamic calendar, which is 8 August 1630, and was buried beside his own mosque. Accounts of his age at death differ; the age the shrine keeps is 54, in keeping with his birth in 1576.
+NEW: He died on a Thursday morning, 8 Muharram 1040 in the Islamic calendar, or 8 August 1630, in the reign of the emperor Shah Jahan, and was buried beside his own mosque. Accounts of his age at death differ; the age the shrine keeps is 54.
+
+V4 13: applied with change (reordered as asked: the tradition first, then the tomb under care, then the enclosure; the opening "He was buried beside his mosque" not added, since the previous paragraph now ends on the burial; V4's "brick wall around thousands of graves, with his tomb on a platform at its centre" and "became" not used, as "at its centre" is unsupported and the description is of the 1880s; the enclosure paragraph tightened instead)
+OLD (paragraph order): When he died ... / His enclosure was then ... / Why so many wished ...
+NEW (paragraph order): Why so many wished ... / When he died ... / His enclosure was then ...
+OLD: The quarter around it stayed settled until the end of Muslim rule. By the 1880s that quarter lay in ruins, but his tomb still stood, and some of the old fabric of his *madrasa* remained.
+NEW: The quarter around it stayed settled until the end of Muslim rule, and by the 1880s it lay in ruins. Yet his tomb still stood, and some of the old fabric of his *madrasa* remained.
+OLD: Within this great wall stood another large platform of fired brick, and on it his tomb, built of fired brick and plastered with lime. The tomb has been rebuilt. It is said that when the old tomb was excavated for the new construction, it was found to have been built exactly in the style of the tomb of Hazrat Mujaddid Alf Sani.
+NEW: Within it, on a large platform of fired brick, stood his tomb, plastered with lime. The tomb has been rebuilt; it is said that when the old one was excavated for the new construction, it was found to have been built exactly in the style of the tomb of Hazrat Mujaddid Alf Sani.
+
+V4 14: applied with change ("Other saints" would generalise beyond the two the team version names, so "A Chishti saint and a Naqshbandi Suhrawardi saint", the team version's own description; "hereditary" rejected as V4's own note says, "present custodians" kept; v1's consensus clause "Accounts of how the graveyard began differ" moved to the Overview rather than cut)
+OLD: Saints were laid to rest beside him too: Sayyid Munawwar Ali Shah Naqshbandi Suhrawardi Lahori lies inside his enclosure, and Shaikh Haji Ramzan Lahori Chishti lies near the tomb. Accounts of how the graveyard began differ, but his tomb remains its oldest seat. The shrine is overseen today by its *Gaddi Nasheen*, its present custodians, and several people are formally employed as its staff. They are said to consider caring for the shrine all the year round a privilege rather than a job.
+NEW: A Chishti saint and a Naqshbandi Suhrawardi saint were laid to rest beside him too. The shrine is overseen today by its *Gaddi Nasheen*, its present custodians, and its staff are said to consider caring for it all the year round a privilege rather than a job.
+OLD (Overview): ... as generation after generation asked to be laid to rest near him.
+NEW (Overview): ... as generation after generation asked to be laid to rest near him, though accounts of how it began differ.
+
+V4 15: applied (the untranslated chronogram and the *gham* line cut; the article now ends on the restrained ʿurs)
+OLD: His memory was kept in verse as well. A chronogram, a verse whose letters, read as numbers, give a year, was written on him as a quatrain, and it opens by naming him: / شیخ طاہر پاک باز و پاک دین / اوج عرفان پر تھے مثل آفتاب / Separately, the year of his death is drawn from a single word, *gham*, grief.
+NEW: (cut)
+
+V4 NOTES: taste; not applied (the team version has no English rendering of the chronogram; the two tellings of the fall are left as two paragraphs).
+
+Checker after: ok    tahir-bandagi-qadri  v1 14858 -> v2 8778 prose chars without verse (0.59), 1 quotations, exit 0 (0.66 before).

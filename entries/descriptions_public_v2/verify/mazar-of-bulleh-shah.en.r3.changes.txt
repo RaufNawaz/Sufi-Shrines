@@ -1,0 +1,7 @@
+V4 r3 issue 1
+OLD: In another poem he is the pupil who cannot get past *alif*, the first letter of the alphabet. He turned on dry scholarship
+NEW: He turned on dry scholarship
+
+V4 r3 issue 2, rephrased to keep the tomb's year as the basis of the consensus choice
+OLD: the year his tomb keeps is 1171 of the Hijri calendar, which corresponds to 1757 or 1758,
+NEW: the year kept at his tomb falls in 1757 or 1758,

@@ -1,0 +1,13 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Diff check: the diff between /tmp/claude-0/sj.r2.md and the current shah-jamal.md shows exactly the eight changes listed in shah-jamal.en.r2.changes.txt (paragraphs 7, 11, 17, 19, 21, 27, 29 and 33). Nothing else changed.
+- "was a Syed, a descendant of the Prophet": the source says "Hussaini Syed", so this is supported and only less specific. Dropping "Hussaini" is an allowed omission. "Syed Shah Jamal was a Syed" sounds a little redundant, which is a style point only.
+- "the emperor's own blended creed, the Din-i-Ilahi": this is a plain rendering of the source's "syncretic Din-i-Ilahi". "Own" correctly marks the creed as Akbar's. It adds no embellishment.
+- "the year the shrine keeps is 1671.": the commemoration day is dropped. That is an allowed omission, and the hedge "Accounts of the year of his death differ" stays.
+- "It is held from the 3rd to the 5th of Rabi-ul-Sani in the Islamic calendar": this matches the source and the consensus basis (a). The calendar gloss now sits at the only remaining Hijri date, which is correct.
+- "Since 1960 it has been in the care of the government": the source says "government's Auqaf Department since 1960". The new text is less specific but still accurate.
+- The final sentence about the neighbourhood is dropped. That is an allowed omission, and paragraph 1 still says the locality "now carries his name", so the fact is kept in the text.
+- "In another version told at the shrine": this fixes the round 2 precision note. The source gives both the princess legend and Khalid's buried-city version as told at the shrine.
+- "Shah Jamal is said to have built the *Damdama* himself and to have used it as one of the places of his austerities": this fixes the round 2 note. The source's "tradition says" now covers both the building and the austerities.
+- Spiritual heart and core identity: none of the cuts touches the austerities, the chillas, the Thursday dhamal, the resistance to the Din-i-Ilahi, his generosity or the death in his cell, so these all remain.

@@ -1,0 +1,4 @@
+katas-raj-temples Urdu round 2 changes (coordinator, exact OLD/NEW replace). V3 r2 issue 1 applied as given (word order only; Tilla Jogian moved before the parents so it cannot be read as the father's name). V3 r2 notes not taken (taste). Nothing else changed.
+
+OLD: اسی طرح گرو نانک کے والدین کی زندگی کے ایک تخیلاتی بیان میں ان کی والدہ ترپتا اور والد ٹلہ جوگیاں سے گھر لوٹتے ہوئے کٹاس راج میں رکتے ہیں، اور دونوں مقدس تالاب میں ڈبکی لگاتے ہیں۔
+NEW: اسی طرح گرو نانک کے والدین کی زندگی کے ایک تخیلاتی بیان میں، ٹلہ جوگیاں سے گھر لوٹتے ہوئے ان کی والدہ ترپتا اور والد کٹاس راج میں رکتے ہیں، اور دونوں مقدس تالاب میں ڈبکی لگاتے ہیں۔

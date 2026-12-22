@@ -1,0 +1,30 @@
+V4 English reader, CONFIRMING ROUND (round 4), bhit-bhit-shah.
+
+DIFF CHECK: The current entries/descriptions_public_v2/bhit-bhit-shah.md was diffed (python difflib) against verify/bhit-bhit-shah.r3.backup.md. Only the five changes in bhit-bhit-shah.r3.changes.txt moved:
+- the Rumi line
+- the Sachal sentence
+- "at Partition ... Before then"
+- "In the poet's hands"
+- the Sur Kedaro sentences, moved to their own paragraph after the Sur Kalyan verse
+The moved text is unchanged, and nothing else in the file differs.
+
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- r3 issue 1 is resolved.
+  - The prayer for Sind and its follow-on now close "The Message of the Risalo" cleanly, on "...is praised because he will protect his community at Doomsday."
+  - The Sur Kedaro paragraph follows the separation couplet naturally ("The *Risalo* holds grief as well").
+  - "In one tale music itself works the wonder." still opens the Bijal paragraph well.
+  - Taste: the Kedaro paragraph repeats "the Sur he is said to have composed instead of making the pilgrimage to Karbala" from "The Shah's Dune". Mid-section it reads as a reminder rather than a stall, so it is not a fault. If wanted, it could be trimmed to "*Sur Kedaro*, the Sur he composed in place of the journey to Karbala" or simply "*Sur Kedaro* mourns Husain".
+- r3 issue 2 is resolved. "There is a story that when the young Sachal came to his lodge, the mystic recognised at once..." now follows smoothly from "Sachal Sarmast, met him as a boy". "his lodge" is clearly the poet's, since Sachal cannot come to his own lodge. The pen-name clause lands as the point of the story, and it echoes nicely later in "Sachal takes the lid off".
+- r3 issue 3 is resolved. "went to India at Partition ... Before then" ties Partition to the move, and "Before then" is clear.
+- "In the poet's hands" removes the momentary pull towards Bijal's lyre. "Shah Abdul Latif's poetry is sometimes called the *Masnavi* of Sindh" removes the Rumi/his ambiguity. Both read cleanly.
+- All changed paragraphs and their neighbours are within the length and sentence norms (longest about 850 characters), and every paragraph leads from the last. The r3 taste notes stand unchanged:
+  - the dated snapshots in the shrine section
+  - Sohni's slightly abrupt entry
+  - "Kolhi" explained late
+  - "Karbala" left to inference
+  - the double gloss of *bhit*
+  - the five-paragraph last section

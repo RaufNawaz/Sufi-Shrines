@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- A difflib diff of the r3 backup against the current article shows exactly one changed line (line 24). There, "He associated with people of the lower castes" now reads "Guru Nanak associated with people of the lower castes", as r3.changes.txt lists. Nothing else changed.
+- V1 r3 issue 1 is resolved. The paragraph now names Guru Nanak, so "He taught" and "He himself" refer back to Nanak and not to Lehna or Guru Angad in the sentence before. This matches the team version, where Khalid (Walking with Nanak, p. 82) and Dhillon (Janamsakhis, pp. 12-13) say these things of Nanak.
+- The fix only adds a name. No claim, frame or hedge has changed, and it brings no new quotation, citation or uncertain reading. The consensus choices are untouched.

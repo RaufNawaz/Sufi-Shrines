@@ -1,0 +1,16 @@
+VERDICT: FAIL
+ISSUES:
+1. [tangled sentence / relative clause split] "پنجابی میں مدت سے مائیکروسیفلی میں مبتلا ان بچوں کو "چوہے" کہا جاتا رہا ہے جنہیں دربار سے وابستہ سمجھا جاتا تھا۔" -> The relative clause (جنہیں ...) is cut off from its head (ان بچوں) by the whole main clause, which gives English word order, and the tenses (کہا جاتا رہا ہے / سمجھا جاتا تھا) pull against each other. -> مائیکروسیفلی میں مبتلا جن بچوں کو دربار سے وابستہ سمجھا جاتا تھا، انہیں پنجابی میں مدت سے "چوہے" کہا جاتا رہا ہے۔
+2. [ambiguous pronoun] "گجرات میں اس کیفیت میں مبتلا لوگ ایک لوک عقیدے کی وجہ سے مزار سے جڑ گئے، جسے سب سے پہلے جنوری 1839 میں ایک مبصر نے بیان کیا۔" -> "جسے" comes straight after "مزار" and reads as if it refers to the shrine and not the belief. -> گجرات میں اس کیفیت میں مبتلا لوگ ایک ایسے لوک عقیدے کی وجہ سے مزار سے جڑ گئے جسے سب سے پہلے جنوری 1839 میں ایک مبصر نے بیان کیا۔
+3. [grammar: case marking] "قصے کے مطابق ایسا پہلا بچہ مزار کی نذر کرنا لازم تھا، اور وہ مخصوص چھوٹا سر لے کر پیدا ہوتا۔" -> With "نذر کرنا لازم تھا" the definite object needs "کو" ("ایسے پہلے بچے کو"). Without it the phrase reads as if the child were the subject of "لازم تھا". The second clause also needs "تھا" to finish the habitual past. -> قصے کے مطابق ایسے پہلے بچے کو مزار کی نذر کرنا لازم تھا، اور وہ مخصوص چھوٹا سر لے کر پیدا ہوتا تھا۔
+4. [repetition] "آج کی متفقہ رائے یہ ہے کہ "چوہے" ایسے لوگ تھے، اور آج بھی ہیں، جنہیں قدرتی طور پر مائیکروسیفلی لاحق ہوئی۔" -> "آج" appears twice in one short sentence. -> اب متفقہ رائے یہ ہے کہ "چوہے" ایسے لوگ تھے، اور آج بھی ہیں، جنہیں قدرتی طور پر مائیکروسیفلی لاحق ہوئی۔
+5. [repetition] "مجاور ایک خواب کے سہارے حکم چلاتا ہے اور کہتا ہے کہ بزرگ نے خواب میں اسے یہی حکم دیا ہے۔" -> "خواب" and "حکم" each appear twice in one sentence, which reads clumsily. -> مجاور یہ کہہ کر حکم چلاتا ہے کہ بزرگ نے خواب میں اسے ایسا ہی کرنے کو کہا ہے۔
+6. [calque] "کہا جاتا ہے کہ اپنی کرامات کے ذریعے وہ نومولود بچیوں کے قتل کی روک تھام بھی کر سکے۔" -> "کر سکے" copies the English "were able to". In Urdu the plain verb is natural. -> کہا جاتا ہے کہ اپنی کرامات کے ذریعے انہوں نے نومولود بچیوں کے قتل کی روک تھام بھی کی۔
+7. [punctuation] "یہ وہ قصہ ہے جو سنایا جاتا تھا، اس سے کسی انسان کا حال بیان نہیں ہوتا۔" -> Two independent clauses are joined only by a comma (a comma splice). -> یہ وہ قصہ ہے جو سنایا جاتا تھا؛ اس سے کسی انسان کا حال بیان نہیں ہوتا۔
+NOTES:
+- "روایتی طور پر اس لقب کی وجہ وہ تعمیرات بتائی جاتی ہیں" reads like "traditionally". "روایت کے مطابق اس لقب کی وجہ ..." is more natural.
+- "اگر وعدہ کیا ہوا نذرانہ روک لیا جاتا" reads like "promised offering". "اگر منت کا نذرانہ روک لیا جاتا" is more idiomatic.
+- "جب گجرات آ کر بسے تو یہ شہر اس وقت ایک چھوٹا سا قصبہ تھا": "جب ... تو" already does the work of "اس وقت", so it could be dropped.
+- "جو پہلے گڑھی شاہ دولہ کہلاتی تھی": "پہلے" can be read as "first" as well as "formerly". "جو بعد میں ... کہلائی" or "جو اُس زمانے میں ..." would be clearer, if that matches the intended fact.
+- "ہر طرح کے تصوف سے خالی" could be "تصوف کی ہر رمق سے خالی". "زندہ انسانوں کو فائدہ پہنچا" could simply be "لوگوں کو فائدہ پہنچا". "ناداروں پر خیرات" could be "ناداروں کو خیرات".
+- The gloss of مادۂ تاریخ is acceptable for general readers. "دیکھا گیا ہے کہ" and "کے حوالے سے" are common in modern prose and can stay.

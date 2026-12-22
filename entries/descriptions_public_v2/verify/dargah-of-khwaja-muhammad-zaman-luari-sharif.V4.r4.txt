@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All four round 3 fixes read well. The eye-glass quotation now comes before the remark that Lanwari "turned it round", the spelling Makhdum is the same in both sections, "its social order" no longer suggests a religious order, and Makhdum Muhammad Hashim no longer has dates the reader does not need.
+- "After Aurangzeb's death" (Sindh in His Time) names a ruler the reader is never told about. The phrase works as a time marker, but if the stumble bothers you, CUT "After Aurangzeb's death " and begin "The native Kalhoro dynasty took over the rule, ...". Taste.
+- "Shah Abdul Latif had praised that image in his verse, but Muhammad Zaman Lanwari turned it round." The reader is not told what Latif's use of the image was, so "turned it round" stays a little opaque. The source gives nothing more, so it cannot be fixed here. It is still the one place where the man's own thinking shows, and it reads as a fair hint at where he stood.
+- The Naqshbandi section (four paragraphs) is still the most textbook stretch ("changed the spiritual climate to a certain extent", "led to the conclusion that"), and "the marketplace of union warm" is quoted without being explained. It sits in the middle of the article, not at the end, and the ending is short, so it does not drag where it would do most harm.
+- "Khwaja Kalan" and "Sultan al-Aulia" are names a reader will skim. "Khwaja" itself is never glossed, though the reader can take it as a title from context. Taste.
+- The police post sentence still makes the reader ask why. The cloth on trees paragraph is about Sindh in general, not Luari. Keep both for length, as before.
+- "a village close to Badin in southern Sindh" repeats the Overview; "notably Luari Sharif." would do if length allows.
+- None of his eighty five poems is quoted, and his spiritual stance rests on one hedged saying. That is a limit of the material, not of the writing.

@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All eight round 2 fixes read well. The opening now says plainly what the place is, whose shrine it is and why people come. Every term is glossed where it first appears (Qadiriyya, Sakhi Badshah, dargah, urs, khalifa, pir, sama, wajd, bai'at, faqirs, Fatiha, qawwali, langar). The merged closing paragraph no longer drags.
+- Order (taste): the life now ends on lineage ("the link between Shah Maruf Chishti and Naushah Ganj Bakhsh") after the account of his death, so the story steps back to his lifetime. A REORDER would let the life end on his death, with the 27th of Ramadan, and pass straight on to the shrine: put the paragraph "One of those he guided carried his line on. ... Naushah Ganj Bakhsh." before the paragraph "Tradition gives him a long life, ...". The opening "One of those he guided" works there just as well.
+- Small repetition (taste): "Tradition gives him a long life" is followed two sentences later by "He is said to have died at a great age". Rephrase the second as "He is said to have died on the night of the 27th of Ramadan, one of the most sacred nights of the Muslim calendar."
+- "the Naushahi way" is clear enough from context as a line of disciples, and I would not gloss it further without a source.
+- From round 2 and still taste: "tie threads of intention" and "reached the condition of death" are vivid and worth keeping. The closing "centre of blessing and continuity" is abstract, but it ends the piece without dragging.
+- Settled points I accept and do not raise: the two names of the master stay apart, and the single quotation is the limit of the material.

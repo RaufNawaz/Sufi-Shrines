@@ -1,0 +1,13 @@
+VERDICT: PASS
+ISSUES:
+(none)
+NOTES:
+- r2 issue 1 is resolved. The teaching paragraph now closes "## The Guru" and leads straight into Lalo. Keeping "associated with" (fidelity) reads fine. The cost is a small jump in time: the reader meets the deathbed succession and then steps back into the life with "He associated with...". This is taste. The arc of the section still holds, and the bridge to Lalo matters more.
+- r2 issue 2 is resolved. "lived by such labour" takes up "honest labour" from the sentence before, so the referent is clear and the stiff "second figure" is gone.
+- r2 issue 3 is resolved. The visitor paragraph now ends on pilgrims and festivals, at 751 characters and five sentences. The last section has three paragraphs and the closing line.
+- r2 issue 4 was rejected for fidelity. "came to Pakistan for festivals" reads cleanly, and I do not ask for it again.
+- r2 issues 5 and 6 are resolved, with no tautologies left.
+- r2 issue 7 is reasonably answered. "when Karori calls his cure a miracle" is clearer syntax. Keeping "his" for fidelity leaves who was cured slightly open, but the point of the line, that there are no miracles, comes through.
+- No change introduced a dangling referent or a broken transition. Every paragraph is under 1,000 characters, and no sentence reaches eight commas.
+- On repetition, which is taste: "In the same telling" opens two paragraphs of "## Bhai Lalo". In the joined visitor paragraph, two sentences in a row begin "...Sikhs came" / "Sikhs from abroad came". "gurdwara" appears three times across the visitor's first two sentences. Each could be eased by a rephrase, but none trips the reader.
+- The whole piece now reads as one story. The Guru's company of the poor and his ethic of honest labour lead into Lalo. Lalo's poverty and hospitality lead into the milk and the blood and the "O Lalo" of the Babur Bani. The house ends on the langar ethic and the closing line. The spiritual heart, honest bread over a rich man's table, is clear, and no stretch drags.

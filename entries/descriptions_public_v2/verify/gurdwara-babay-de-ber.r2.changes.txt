@@ -1,0 +1,45 @@
+Round 2 changes: gurdwara-babay-de-ber (English)
+
+OLD: Its name comes from the *ber*, the jujube tree, beneath which the Guru is remembered to have sat, and a venerable tree, held by tradition to be more than five centuries old, still grows within the gurdwara's precincts as the sacred focus of the shrine.
+NEW: Its name comes from the *ber*, the jujube tree, beneath which the Guru is remembered to have sat. A venerable tree, held by tradition to be more than five centuries old, still grows within the gurdwara's precincts as the sacred focus of the shrine.
+
+OLD: He is said to have found the city gripped by fear, for it was believed to lie under threat of destruction on account of a broken promise made to a Muslim holy man of Sialkot named Hamza Ghaus.
+NEW: He is said to have found the city gripped by fear, for it was believed to lie under threat of destruction on account of a broken promise made to Hamza Ghaus.
+
+OLD: The shrine of Hamza Ghaus lies in an old graveyard not far from the berry tree under which the Guru is said to have sat.
+NEW: The shrine of Hamza Ghaus lies in an old graveyard not far from the *ber* tree under which the Guru is said to have sat.
+
+OLD: He was no unworldly mystic but a householder, and he brought a message of peace and harmony to the believers of Islam and Hinduism.
+NEW: He brought a message of peace and harmony to the believers of Islam and Hinduism.
+
+OLD: His advice to Bala and Mardana was that
+NEW: His advice to Bala and to his companion Mardana was that
+
+OLD: He sang, too, of the *janeu*, the sacred thread, in words that echo his plea for mercy at Sialkot:
+NEW: He sang, too, of the *janeu*, the sacred thread:
+
+OLD: Nanak himself is held to have abhorred the association of miracles with religious personalities,
+NEW: Nanak himself is held to have abhorred the association of miracles with holy men,
+
+OLD: Guru Nanak married Sulakhini of the town of Batala, though accounts of the marriage differ, and his sons were Sri Chand and Lakhmi Das.
+NEW: Guru Nanak was no unworldly mystic but a householder. He married Sulakhini of the town of Batala, though accounts of the marriage differ, and his sons were Sri Chand and Lakhmi Das.
+
+OLD: Lakhmi Das, it is said, was a worthy son, but spiritual wealth was not his portion. On his deathbed the Guru appointed not a son but his most loyal student,
+NEW: Lakhmi Das, it is said, was a worthy son, but spiritual wealth was not his portion, and the Guru passed him over. On his deathbed Guru Nanak appointed not a son but his most loyal student,
+
+OLD: The gurdwara is held to be the place known in Sialkot as Baba Bair, "the shrine of the Berry saint", and the quarter in which it stands is known as the *mohalla* of Baba Bair.
+NEW: The gurdwara is held to be the place known in Sialkot as Baba Bair, "the shrine of the Berry saint", a name itself held to go back to Guru Nanak, and the quarter in which it stands is known as the *mohalla* of Baba Bair.
+
+OLD: Pilgrims come to pay their respects before it and to make their devotions within the sanctum, where the Guru Granth Sahib is installed.
+NEW: Pilgrims come to pay their respects before it and to make their devotions within the sanctum, where the Guru Granth Sahib, the Sikh scripture, is installed.
+
+OLD: The Guru composed verses in Hindi on the truth of God, and his companion Mardana, a singer, sang them and drew people to the faith.
+NEW: The Guru composed verses in Hindi on the truth of God, and Mardana, a singer, sang them and drew people to the faith.
+
+OLD: In the time of the emperor Aurangzeb ... (paragraph)
+NEW: MOVED up to follow the paragraph "The Guru composed verses ...", ahead of "The Guru's verse is sung outside the gurdwaras too ..."; inside it:
+OLD: They counted the service of those who come and go as the highest worship,
+NEW: They counted the service of those who came and went as the highest worship,
+
+OLD: The singer Abida Parvin counts Guru Nanak among the poets she sings, beside Bulle Shah, Shah Hussain and Baba Farid. In Sindh, Sain Vasan Shah became famous for reciting the *banis* of Shri Guru Nanak and the *kalams*, the poems, of the Sufis.
+NEW: The singer Abida Parvin counts Guru Nanak among the poets she sings. In Sindh, Sain Vasan Shah became famous for reciting the *banis* of Guru Nanak and the *kalams*, the poems, of the Sufis.

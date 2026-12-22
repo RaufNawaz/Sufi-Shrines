@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+(a) The Master of Multan, sayings: two paragraphs in a row open on the same word, "His own sayings on wealth were remembered too." and "Among the sayings remembered from him is a definition of renunciation." If a word can be spared, the second could read "Among his sayings is a definition of renunciation."
+(b) Shrine ¶3: "at Uch Sharif posters of him are sold in the market at the Gilani shrine." The article has just made a lot of "Jilani", so a few readers may take the "Gilani shrine" to be Abd al-Qadir Jilani's. Nothing in the text can make this clearer without adding a fact, and it does not stop the reading.
+(c) Iraqi ¶: "twenty five years" should take a hyphen ("twenty-five"). "Even after his initiation he went on living as a wandering dervish" sits a little oddly beside the cell and the twenty-five years in his master's circle. Leave it unless the fact checker allows a lighter wording.
+(d) "Soon after his master's death Iraqi left Multan for Konya" comes four paragraphs before the death itself. The order works because the Iraqi thread is closed off first, but a reader may notice the jump.
+(e) Some names are still not placed for the reader: Shaikh Jalal al-Din Tabrizi on the road to Nishapur, Lal Shahbaz Qalandar, the unnamed emperor, Makhdum Jahaniyan and Sayyid Ahmad Kabir. Each one either earns its place later (Tabrizi at the trial) or passes quickly. Some readers will also wonder about Sadr al-Din's half-finished reasoning, the "sealed letter", "kohl" and "Jat and Rajput". None of these stops the reading.
+(f) "Left unsatisfied" in the letters and "the woman involved in the charge" at the trial are the adapted wording from earlier rounds. They read a little elliptically, but they are fixed and should stay as they are.
+(g) The story now has a clear arc, from the cup of milk, through the wealth thread (Chishti poverty, the letters, the shoes at Delhi, the serpent, the ship, the sayings), to the hail of Multan, Iraqi's "Zakariyya", Farid's "love, and no play" and the Hir lyric. The quotations are right in number and in kind. The last section is long for the guide, but each paragraph does a different job, and the closing paragraph is a good, short stop.

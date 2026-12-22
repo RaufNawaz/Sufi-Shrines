@@ -1,0 +1,20 @@
+VERDICT: PASS
+
+ISSUES:
+None. Every r2 issue is resolved or reasonably answered:
+1. Resolved. "The gurdwara, as a Sikh temple is called," now tells the newcomer what the building is.
+2. Resolved. "The janamsakhis ... tell that at the age of thirteen he refused the sacred thread" reads cleanly.
+3. Resolved. The theme is stated once and leads straight into the oneness verse, with no paraphrase before it.
+4. Resolved. "When he set out on his travels ... a mixture of" now carries the reader from Sultanpur into the journeys.
+5. Resolved. Jhulelal is explained right after he is named. The Aurangzeb classification now sits with the other Aurangzeb-era account.
+6. Resolved. "to whom he gave the title Guru Angad".
+7. Rejected for fidelity, and reasonably answered. I do not ask for it again.
+
+The changes introduce no dangling referent, broken transition or repetition that rises to a reading fault. Length is essentially unchanged.
+
+NOTES:
+- The moved sentence in 5b now stands between "Verse was at the heart of his followers' worship too." and the sentence about verse that supports it. The reader waits one sentence for the verse to be shown. This is a small delay, not a fault. If the house wants it tighter, swap the second and third sentences: "Verse was at the heart of his followers' worship too. In Aurangzeb's reign the sum of the worship of Baba Nanak's followers was the reading of their master's verses, which they recited in song and melody. In that reign the Udasis were counted as a fourth class among the dervishes of Hind: devotees of Baba Nanak who worshipped the Creator in the way of their master." That order brings "their master" twice in a row before "Their master's name", so either order is defensible.
+- "His father, Kalyan Chand Das Bedi, ... was an accountant. He was born into a Hindu household" leaves "He" briefly open to the father. "Nanak was born into a Hindu household" would remove the doubt. This was there in r2 too, and context resolves it.
+- The opening and the Within paragraph both use "said to have been kindled by the Guru himself". This repetition came from V1's fix and works as the story returning to the lamp.
+- The Gurdwara section is still long at seven prose paragraphs. Its last two turn to Sindh at large. A heading of their own would help, but that is taste. Each paragraph connects to the next, and none drags badly.
+- The article reads as a coherent story. It moves from place, to life, to journey and legend, to the living shrine, and ends on "That would be Nanak's religion". The unity of faiths runs through it as its spiritual heart.

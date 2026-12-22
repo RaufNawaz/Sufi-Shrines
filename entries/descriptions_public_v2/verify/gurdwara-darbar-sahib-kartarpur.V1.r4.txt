@@ -1,0 +1,9 @@
+VERDICT: PASS (round 4 confirming round on the round 3 change; V1 fidelity)
+
+ISSUES: none
+
+NOTES:
+- Step 1, diff: a sentence-level difflib of verify/gurdwara-darbar-sahib-kartarpur.md.r3.backup against the article shows exactly one change, the one in the change list: "was on pilgrimage to Jwalamukhi when he reached it," -> "was on pilgrimage to Jwalamukhi when he reached Kartarpur,". Nothing else moved.
+- V1 r3 issue 1 resolved: "Lehna, the janamsakhis tell, was on pilgrimage to Jwalamukhi when he reached Kartarpur, and he stayed on" now matches the team version, "Lehna, on pilgrimage to Jwalamukhi, reached Kartarpur and stayed" (Dhillon, pp. 248-249). The janamsakhi framing is kept, and so is the v1 consensus choice of Jwalamukhi ("Where Lehna was going").
+- Referents in the paragraph and its neighbours: "he stayed on" and "he came from a rich family" = Lehna; "Lehna led an overnight repair" is named. The next paragraph, "this devoted disciple" = Lehna, and "he founded" / "He asked" = Guru Nanak. All correct.
+- No new facts, quotations or source narration came in. The change adds only 7 characters, so the length ratio (0.583 in round 2) does not move materially.

@@ -1,0 +1,17 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [quotation attribution] "Reshma, a renowned singer of Sufi poetry, said that "she sings at the shrine of Bibi Pak Daman in Lahore whenever the Bibi summons her", at any time of night or day." -> The quoted words are verbatim from the team version, but they are Abbas's words, not Reshma's. The team version has: "Reshma, a renowned singer of Sufi poetry, informed me that she sings at the shrine ... whenever the Bibi summons her—it can be at any time, night or day". That is the scholar's indirect report. Putting it in quotation marks after "Reshma ... said that" presents it as Reshma's own words. -> Replace with: "The same scholar records that Reshma, a renowned singer of Sufi poetry, "sings at the shrine of Bibi Pak Daman in Lahore whenever the Bibi summons her", at any time of night or day." (The next sentence, "Both she and Nusrat Fateh Ali Khan counted themselves devotees of the shrine.", can stay as it is.)
+
+NOTES:
+- Everything else checks against the team version and the v1 consensus choices:
+  - The identity question is framed as "accounts differ", with the Karbala tradition as the established position and the second tradition named once. Its father's tomb is cut, which is allowed.
+  - Raja Mahabrand Bhatti, the convert prince's names, Basheer, Bibi Halima / Bibi Tanoori, the two enclosures, about 1600 CE and the nineteenth-century anchor for "the tomb of the Bibis' teacher" all follow the v1 notes.
+  - Nothing rests on an [OCR?] or uncertain reading.
+  - There is no citation, source narration or archive language.
+  - The two other quotations ("The women spoke to the male scholars and to their audiences from behind the veil." and "the important spheres of religious and spiritual participation for women are the Sufi shrines") are verbatim and correctly credited to the same scholar of women's Sufi ritual.
+  - The Persian verse line and its rendering match the team version.
+- The spiritual heart and core identity survive: who the women were (in tradition), where the shrine is, the miracle and the name Pak Daman, Shia and Sunni devotion, Muharram, Thursday nights, why women come, and the teaching from behind the veil.
+- Optional precision point: in "In the nineteenth century the oldest parts of the fabric were attributed to Sultan Mahmud of Ghazni ..., and in the reign of the Mughal emperor Akbar many buildings were raised and the graveyard was laid out", the Akbar clause reads as plain fact. The v1 notes record Mahmud and Akbar both as nineteenth-century attributions. v1 had the same plain wording and passed, so this is not an issue. If wanted: "... and many buildings were said to have been raised, and the graveyard laid out, in the reign of the Mughal emperor Akbar."
+- The quotation "One scholar of women's Sufi ritual records how they taught:" comes from a passage the team version frames with "are said to have held". The paragraph's "Tradition remembers" and "are said to" framing covers it.
+- "a faithful camel driver" is supported ("a faithful camel-driver named Basheer").

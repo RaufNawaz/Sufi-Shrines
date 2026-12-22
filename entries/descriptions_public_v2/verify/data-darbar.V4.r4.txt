@@ -1,0 +1,10 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- V4 r3 issue 1 is resolved. "its poetry is focused on the caliph Ali, on the saint buried at the shrine and on his spiritual lineage" now separates the two Alis at a glance. The reader has met "the first four caliphs ... and Ali as their master" earlier, so "the caliph Ali" reads as that man and not as Ali Hujwiri named twice.
+- V4 r3 issue 2 is resolved. The building history now runs in order, from the nineteenth-century courtyard to the 1980s expansion, the early 2000s and "all gathered around one grave". "Today ... no hereditary keepers" then turns from the fabric to the life of the shrine, and its nineteenth-century *mujawirs* read as a clearly marked contrast ("by contrast"), not as a jump back in time. The paragraph leads naturally into "Data Darbar is a place of ceaseless devotion".
+- The two V1 edits read well. "Hujwiri's tomb has always been greatly venerated" stops the reader from taking the tomb as Moinuddin's after the station of Moinuddin. "Hujwiri spoke of the power of the saints himself" stops them from taking the speaker as Mian Mir. With "Hujwiri's *khanqah*" and "Hujwiri's grave" just before it, the name now comes up often in this stretch, but each use does real work and none jars.
+- No new stumble. A matter of taste, recorded and not to be applied: "the Data Darbar of today" at the end of the 1980s paragraph is followed directly by "Today, unlike most ...", a light echo that most readers will not notice.
+- Earlier taste notes (a)-(f) in V4 r3 are unchanged and not raised again.

@@ -1,0 +1,10 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Diff of the article against dargah-roza-sufi-shah-inayat-shaheed.md.bak_coord shows exactly the seven listed changes and nothing else.
+2. "In the poetry of his own Sufi path, one disciple is said to have had visions ..." -> because the sentence before ends on Rakhiyyal Shah and "his master", the opening "his" may for a moment be read as Rakhiyyal Shah's before "one disciple" arrives. The paragraph's opening "Jhok was a place of initiation for many" carries the reader through, so it is not a fault; if the house wants it smoother: "One disciple, in the poetry of his own Sufi path, is said to have had visions ...".
+3. "Jhok Sharif is a village in the far south of Sindh and the home of an important Sufi centre, though accounts describe its exact location in different terms, and his shrine there is a revered darbar of lower Sindh." -> the hedge is now off the front, as asked; the "though" clause sits a little awkwardly between two "and" clauses. Taste only; a full stop after "different terms" ("... in different terms. His shrine there is a revered darbar of lower Sindh.") would read more calmly.
+4. The merged master sentence ("also came from Jhok Sharif ... and the lodge at Jhok belongs to the Qadiri order") now leads well out of the founding of the lodge; the echo of "a Sufi master" is gone. The Hazrat gloss now sits before the quotation, so the paragraph ends on "the cup of unity". "Its author may also have alluded" reads clearly as Shah Abdul Latif, and the last section now has four paragraphs. "Inayat" without the ayn now matches the rest of the article. "is sung at Jhok too" is clear.
+5. All paragraphs remain under 1,000 characters and no changed sentence approaches eight commas.

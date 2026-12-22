@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Diff of /home/claude/backup/gurdwara-pehli-patshahi-jind-pir-sukkur.r3.md against the current article (python difflib): exactly one changed line (line 20). The only change is "in such verses" -> "in his verses", which matches r3.changes.txt. Nothing else moved.
+- The round 3 V1 issue is resolved in the exact wording V1 r3 asked for. "In his verses" no longer points back to the *doha*. So the sentence no longer says he set out the unity of God in *dohas*, and it no longer presents the "My Master is One" couplet as a *doha*.
+- Support: Bhandari says Baba Nanak composed Hindi verses on the truth of God and set out the unity of God in them (p. 520, team version line 105). Abbas, as before, supports only the Kabir and Nanak *doha* clause (p. 141, line 107). The team version itself places the couplet under "On the oneness of God" (Khalid, p. 60, lines 85-87), so offering it as an example of his verses on the unity of God is fair.
+- The frame is kept and no hedge is lost. The sentence introduces no new fault.

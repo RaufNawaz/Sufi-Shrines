@@ -1,0 +1,78 @@
+Round 1 changes, shrine-of-sachal-sarmast (V1 r1 PASS with notes; V4 r1 FAIL, 15 issues). Backup of the round 1 text: /home/claude/bak/shrine-of-sachal-sarmast.r1.md
+
+V4 1 APPLIED
+OLD: Where Shah Abdul Latif is the serene ocean of Sindhi mysticism, Sachal is its ecstatic fire: ...
+NEW: Where his elder contemporary Shah Abdul Latif is the serene ocean of Sindhi mysticism, Sachal is its ecstatic fire: ...
+(Supported: the team version calls Sachal Shah Abdul Latif's "younger contemporary".)
+
+V4 2 APPLIED
+OLD: His given name was Abdul Wahab, which is also given in a longer form as Khwaja Salah al-Din Ḥafiẓ Abd al-Wahhab.
+NEW: His given name was Abdul Wahab.
+(A cut only; v1 call 3 kept the two forms as one name, and the cut leaves no conflict.)
+
+V4 3 APPLIED
+OLD: He was also an admiring contemporary of the Punjabi poet Bulleh Shah of Kasur, and avowedly his follower, and he continued to send his disciples to Amritsar for homage. His own spiritual heir in verse was Bedil of Rohri. Another legend tells of an attempt on his life: ...
+NEW: He was also an admiring contemporary of the Punjabi poet Bulleh Shah of Kasur, and avowedly his follower. Another legend tells of an attempt on his life: ...
+(Bedil not restored: the length stays above 0.57 without it.)
+
+V4 4 APPLIED
+OLD: Like the poets before him, he relied on folk tales and made their heroines, Sohni among them, his own, though ...
+NEW: Like the poets before him, he relied on folk tales and made their heroines his own, though ...
+
+V1 note 1 + V4 5 MODIFIED
+OLD: The intoxication of his name runs through his verse. A line he repeats more than once sets the wine of Mansur against the *Kanz* and the *Quduri*, handbooks studied in the *madrasa*, the religious school:
+NEW: A line he repeats more than once names the *Kanz* and the *Quduri*, handbooks studied in the *madrasa*, the religious school:
+(V1 note 1: the connective of the writer's own is cut. V4's "shows what that wine did to book learning" is not used because it interprets the line, which the team version does not do, and because "that wine" would have nothing to refer to once the connective goes. "names" introduces the handbooks without paraphrasing the line.)
+
+V4 6 MODIFIED
+OLD: He is among the heirs of the image of the Beloved who dwells within the heart. Why should one roam ... purified heart. He drew on the *hadith*, the sayings of the Prophet, and in one of these sayings he found proof of his ecstatic experience of union with God and of God's all embracing Unity. Sachal, like Qutub Ali Shah and Bedil, brings Krishna, the Hindu god, into his Sufi poetry. He and Shah Abdul Latif have been called late participants in the Bhakti movement, ...
+NEW (two paragraphs): He was heir to the image of the Beloved who dwells within the heart. Why should one roam ... purified heart. In the *hadith*, the sayings of the Prophet Muhammad, he found proof of his ecstatic experience of union with God and of God's all embracing Unity.
+Krishna, the Hindu god, is important to the Sindhi Sufis, Muslim Sufis such as Sachal among them. Sachal brings Krishna into his Sufi poetry. Sachal and Shah Abdul Latif have been called late participants in the Bhakti movement, ...
+(V4's "the old image" changed to "heir to the image": "old" is not in the team version, "heirs of the image" is. V4's "His love reached past the borders of his own faith" not used: an evaluation the team version does not make; the paragraph opens instead with v1's own sentence on Krishna's importance to the Sindhi Sufis. "In the hadith ... he found proof" follows v1 call 8, which keeps the saying general. The long sentence split, its subject named again.)
+
+V4 7 MODIFIED
+OLD: To these generally known Sufis, Sachal adds the names of martyred Indian religious heroes, such as Sarmad. Among the slain he counts Bulleh Shah too, and Shah ʿInayat, the martyred mystic of Jhok.
+NEW: Beside these generally known Sufis he sets martyred Indian religious heroes such as Sarmad, and among those slain by love he counts Bulleh Shah too, and Shah ʿInayat, the martyred mystic of Jhok.
+("slain by love" kept: the team version frames the names as "those killed by their overwhelming divine love" and the litany as one "of the afflicted lovers, which counts among the slain". "famous" and "martyrs of India" kept closer to the team version: "generally known Sufis", "martyred Indian religious heroes".)
+
+V4 8 APPLIED (with V1 note 2)
+OLD: His poems are sung by the *faqirs* ... truth over caution. In the 1970s ... a century and a half before. Sachal Sarmast's shrine at Daraza is ornamented in the glazed blue tilework of Sindh. It is a busy centre ... central to its devotion. On the main gate of the *dargah*, the Sufi shrine complex, is written the inscription *haqq mawjud*, "the Truth is present".
+NEW: Sachal Sarmast's shrine at Daraza is ornamented in the glazed blue tilework of Sindh. On the main gate of the *dargah*, the Sufi shrine complex, is written the inscription *haqq mawjud*, "the Truth is present". It is a busy centre ... central to its devotion.
+[the "official" picture paragraph, unchanged]
+His poems are sung by the *faqirs* ... truth over caution. In the 1970s ... a century and a half before. Among those who sing his verse is Abida Parvin, who is able to sing the poetry of Shah Abdul Latif and Sachal Sarmast in Sindhi, which her male counterparts among the *qawwals*, the singers of devotional Sufi music, cannot.
+(Abida Parvin now sits with the singers, not in the ʿurs paragraph, which also meets V1 note 2.)
+
+V4 9 APPLIED
+OLD: The *ʿurs* falls on the 14th of Ramazan, and since it follows the Islamic calendar, its date changes every year in the Christian calendar and in the Hindu calendar, the Vikram Samvat. The singer Abida Parvin sings his verse. She is able to sing ... cannot.
+NEW: It falls on the 14th of Ramazan in the Islamic calendar, so its date moves from year to year.
+
+V4 10 APPLIED
+OLD: Pir Khwaja Abd al-Haqq II (1915 to 1978) was the new *sajjada nashin* of Daraza when, in 1956, he made a visit to consecrate the spiritual authority of Nimano Faqir. Nimano Faqir's own master was a Sakhi Qabul Muhammad of Daraza, a *murshid* of Sachal's *dargah*, nicknamed Sakhi Darazi.
+NEW: (moved out of the masters paragraph to V4 11; the paragraph now ends with Sakhi Qabul Muhammad Faruqi and follows the ʿurs paragraph)
+
+V4 11 MODIFIED
+OLD: Daraza also holds the remains of Hindu Sufis. [ashes paragraph] ... His following reached beyond Muslims. Daraza and Jhok ... When they migrated in the wake of Partition, some of them carried their love for singing his poetry to India.
+NEW: His following reached beyond Muslims. Daraza and Jhok ... northern Sindh. Daraza also holds the remains of Hindu Sufis. Nimano Faqir ... close to Sachal Sarmast.
+Nimano Faqir's own master was a Sakhi Qabul Muhammad of Daraza, a *murshid* of Sachal's *dargah*, nicknamed Sakhi Darazi. In 1956 Pir Khwaja Abd al-Haqq II, then the new *sajjada nashin* of Daraza, made a visit to consecrate the spiritual authority of Nimano Faqir. When Sachal's Hindu followers migrated in the wake of Partition, some of them carried their love for singing his poetry to India.
+("Daraza even holds" written "Daraza also holds": "even" is emphasis the team version does not give. V4's "came to consecrate" written "made a visit to consecrate", v1 call 16: the team version does not say where he went. The masters' two Qabul Muhammads stay in separate paragraphs, not joined.)
+
+V4 12 APPLIED (one clause trimmed)
+OLD: At the Maqbul Manzil ... with Soni Kataria as the leading singer; she knows the verses by heart. About twenty people attend. The *darbar* has passed down a family: Hari Ram took charge of it and of singing Sachal's poetry, and after him his daughter Soni led the *satsang* every Thursday evening.
+NEW: At the Maqbul Manzil in Ulhasnagar, a Darazi *satsang* meets every Thursday from seven until nine in the evening. The *darbar* has passed down a family: Hari Ram took charge of it and of singing Sachal's poetry, and after him his daughter Soni led the *satsang*. It opens with an *arti* ... with Soni Kataria as the leading singer; she knows the verses by heart. About twenty people attend.
+
+V4 13 REJECTED
+"In the Rohani Rah" kept. The team version says "In the Rohani Rah he is worshipped in an image" and "the core of the worship in the Rohani Rah"; it never says the Rohani Rah is a place, so "At" would identify it as one. The gloss "whose name means the spiritual path" stays.
+
+V4 14 APPLIED (the CUT branch)
+OLD: ... dominated by an inscription, "Sai Sachal". Asked why it was Sakhi and not Sachal, Soni answered that Sakhi is the one who looks most like Sachal.
+NEW: ... dominated by an inscription, "Sai Sachal".
+(The team version does not say the Radha Krishin Lal darbar is Soni's: it names the Maqbul Manzil as one of two Ulhasnagar darbars and gives Soni's answer in the Radha Krishin Lal passage without placing her there. So the sentence is cut, not moved.)
+
+V4 15 APPLIED
+OLD: With Shah Abdul Latif Bhittai, Sachal Sarmast is one of the two great poet saints of Sindh, the intoxicated counterpart to Bhittai's sublime serenity, and among ...
+NEW: With Shah Abdul Latif Bhittai, Sachal Sarmast is one of the two great poet saints of Sindh, and among ...
+
+V1 notes 3, 4, 5: no change (V1 says each stands).
+V1 note 2: met by V4 8 (Abida Parvin moved out of the ʿurs paragraph).
+
+Checker after: ok    shrine-of-sachal-sarmast  v1 19372 -> v2 11198 prose chars without verse (0.58), 3 quotations

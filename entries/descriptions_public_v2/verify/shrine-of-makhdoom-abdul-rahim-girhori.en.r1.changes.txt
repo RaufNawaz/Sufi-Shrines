@@ -1,0 +1,45 @@
+Round 1 changes: shrine-of-makhdoom-abdul-rahim-girhori (English). Against V4 r1 (FAIL, 12 issues) and V1 r1 (PASS, note 5).
+Backup of the text before this round: verify/shrine-of-makhdoom-abdul-rahim-girhori.en.r1.bak
+
+[V4 1, applied in part: reordered, "not unanimous" kept (v1 consensus)]
+OLD: Abdul Rahim belonged to the Mangrio tribe. He was trained under Khwaja Muhammad Zaman of Luari Sharif, the celebrated *Sultan al-Aulia*, the king of the saints, of the Sindhi Naqshbandis, and he became one of his foremost *khalifas*, or deputies. Accounts of Abdul Rahim's order are not unanimous, but he is most often counted a Naqshbandi, a follower of the Sufi order founded by Baha-ud-Din Naqshband. Sufism is the mystical path of Islam, and within it he is remembered as an orthodox and militant Naqshbandi.
+NEW: Sufism is the mystical path of Islam. Accounts of Abdul Rahim's order are not unanimous, but he is most often counted a Naqshbandi, a follower of the Sufi order founded by Baha-ud-Din Naqshband, and he is remembered as an orthodox and militant one. He belonged to the Mangrio tribe. He trained under Khwaja Muhammad Zaman of Luari Sharif, the celebrated *Sultan al-Aulia*, the king of the saints, of the Sindhi Naqshbandis, and he became one of his foremost *khalifas*, or deputies.
+
+[V4 2, applied: paragraph moved, text unchanged, to the end of The Scholar and Ascetic]
+MOVED: He was a younger contemporary of the poet Shah Abdul Latif of Bhit. A verse by Abdul Rahim expresses his admiration for Shah Abdul Latif, whom he may have met when still a child.
+
+[V1 note 5, applied in V1's wording]
+OLD: Abdul Rahim stood apart from them.
+NEW: Abdul Rahim was of quite a different formation.
+
+[V4 3, applied]
+CUT: A learned man, he is remembered for his religious scholarship and his ascetic life.
+
+[V4 4, rejected] unchanged: He relied completely upon the Qur'an and tradition.
+
+[V4 5, rejected for length] unchanged: His verse was published in 1956 as *Kalam-i Girhori*, in an edition by Umar Muhammad Daudpota.
+
+[V4 6, applied as a rephrase, not a cut (length)]
+OLD: Girhori's commentary takes up many earlier elements. In it God speaks, saying among other things:
+NEW: His commentary takes up many earlier elements, and in it God speaks, saying among other things:
+
+[V4 7, applied in part: shortened, hedge kept]
+OLD: In his mystical teaching on the Prophet, apparently following the statements of his master Muhammad Zaman, he understood
+NEW: Apparently following his master Muhammad Zaman, he understood
+
+[V4 8, applied in part: inventory opener cut, gloss chain shortened; the new framing sentence rejected]
+OLD: Other sayings and readings of his are remembered too. In one saying he called the perfect mystics Kapari, that is Yogis, a special group of Sanyasin, or Hindu renunciants, as Shah Abdul Latif often did.
+NEW: In one saying he called the perfect mystics Kapari, that is Yogis, a group of Hindu renunciants, as Shah Abdul Latif often did.
+
+[V4 12, rejected for length] unchanged: He died in 1778.
+
+[V4 9, applied in part: repetition of the Overview cut; the tomb as a martyr's kept]
+OLD: The shrine stands at Girhor Sharif, where he had settled and established his *khanqah*, the lodge where a Sufi's disciples gather. His tomb is honoured as that of a martyred saint. Today the shrine complex draws pilgrims of both faiths, Muslims and Hindus alike, and an annual *urs* commemorates him. The shrine has kept its local importance into recent times:
+NEW: At Girhor Sharif he had established his *khanqah*, the lodge where a Sufi's disciples gather, and there his tomb is honoured as that of a martyred saint. The shrine has kept its local importance into recent times:
+
+[V4 10, applied]
+CUT: His memory forms part of the wider Naqshbandi devotional network that the disciples of Khwaja Muhammad Zaman spread across Sindh in the eighteenth century.
+
+[V4 11, applied in part, with V1 note 6 ("zeal" dropped)]
+OLD: For all his militant zeal, it would be wrong to regard Girhori as a typical exponent of Sindhi Sufism.
+NEW: Yet Girhori was not a typical exponent of Sindhi Sufism.

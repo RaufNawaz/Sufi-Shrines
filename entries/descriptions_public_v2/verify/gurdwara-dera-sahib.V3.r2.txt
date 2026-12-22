@@ -1,0 +1,25 @@
+VERDICT: PASS
+This is the round 2 confirming round (V3, Urdu fluency), on the sentences changed after round 1 only.
+ISSUES: none
+NOTES:
+- Step 1 (diff): only the sentences in verify/gurdwara-dera-sahib.ur.r1.changes.txt changed, in 12 paragraphs. No other text moved.
+- Each round 1 V3 issue is now resolved:
+  1 resolved: the gloss now attaches to *پاتشاہی پنجویں* with سے مراد ہے, and there is no dangling کا.
+  2 resolved: the relative clause جس سے ... کا واقعہ وابستہ ہے reads naturally.
+  3 resolved by a different fix: سنجیدگی is now adverbial (سنجیدگی سے حاضری دیتے ہیں), which is idiomatic. A minor taste point: the next sentence also uses یہاں and also describes coming to the place (زائرین سب سے زیادہ ... یہاں آتے ہیں). Dropping یہاں from the first sentence would lighten the paragraph.
+  4+17 resolved: قائم مقام is gone, and اپنی جگہ گدی پر بٹھا دیا is idiomatic ("in his stead"). روایت ہے / بیان کیا جاتا ہے now vary.
+  5 resolved: the sentence is untangled, and اس غرض سے removes the شامل/شمولیت echo.
+  6 resolved: the sentence now uses ناگواری کا اظہار.
+  7 resolved: the semicolon separates the two disputes, and the "اس پر" echo is gone.
+  8 resolved: the sentence now uses کا ذکر بھی آتا ہے.
+  9 resolved: رخصت ہوئے is idiomatic for a death, and انجام no longer repeats.
+  10 rejected with a recorded meaning reason (the English keeps *samadh* for the 1880s source apart from *samadhi*), so the rejection stands.
+  11 resolved: ڈیرہ صاحب کے بجائے removes the directional reading. ڈیرہ صاحب now appears twice in one sentence, but this is clear and not an error.
+  12 resolved: بھارت سے اور پاکستان کے دوسرے حصوں سے.
+  13 resolved: the vague دوسروں is gone, and ہر کسی کے لیے کھلا نہیں تھا reads well.
+  14 resolved: سڑک ... بند کر رکھی تھی agrees in gender with the unmarked feminine object, and the ambiguous اسے is gone.
+  15 resolved: پُروقار زیارت گاہ is natural (and now written as one word). زیارت گاہ beside یاتری is normal in Pakistani Urdu.
+  16 resolved: چھوٹا now appears twice in the paragraph (عمارت, دروازہ), down from four. مختصر سا کمرہ is a known usage, though slightly literary for a physical room. ذرا سا ابھار is natural.
+  17 resolved: روایات مختلف ہیں now remains only for Khusrau's meeting place and the torments. The new hedges یکساں نہیں / متفق نہیں / ایک جیسے نہیں each appear once.
+- None of the changed sentences has an error in agreement, postpositions or izafat. They introduce no new ambiguity or repetition in their paragraphs. The asterisks are balanced (line 3 has two italic pairs), and there are no Latin letters or dashes.
+- Round 1 notes that were not applied (امرت سر/امرتسر, the Khanda phrasing, the Mian Mir quotation pronoun, the stacked یعنی glosses, گرم لوہے کی تختی) are outside this round's scope and are left as recorded.

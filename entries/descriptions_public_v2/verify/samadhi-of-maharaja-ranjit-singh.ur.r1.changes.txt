@@ -1,0 +1,63 @@
+Urdu round 1 changes: samadhi-of-maharaja-ranjit-singh
+
+V2 #1 APPLIED
+OLD: دالان میں سنگِ مرمر کی ایک ایسی بارہ دری رکھی تھی جسے جہاں چاہیں لے جایا جا سکتا تھا؛
+NEW: دالان میں سنگِ مرمر کا ایک ایسا منڈپ رکھا تھا جسے جہاں چاہیں لے جایا جا سکتا تھا؛
+
+V3 #1 APPLIED (English: "In the fort he renamed ... and kept the treasury there, and he restored the Shalamar garden")
+OLD: اور ریاست کا خزانہ وہیں رکھا، اور شالیمار باغ بھی بحال کروایا۔
+NEW: اور ریاست کا خزانہ وہیں رکھا۔ انہوں نے شالیمار باغ بھی بحال کروایا۔
+
+V3 #2 MODIFIED. The English says "With them [the granthis] went five standards and a nagara ..., and five hundred men with qawwals", so the referent is the granthis, not the dera as V3 proposed; made it explicit and joined the dangling clause.
+OLD: ان کے ساتھ پانچ علم، ایک نقارہ اور پانچ سو آدمی تھے، اور قوال بھی تھے۔
+NEW: ان گرنتھیوں کے ساتھ پانچ علم، ایک نقارہ، پانچ سو آدمی اور قوال بھی تھے۔
+
+V3 #3 MODIFIED. The English ("came every Saturday and gave nazr, and the sajjada nishin, the head of the shrine, received ...") names no place for the visits; V3's صوبہ شاہ کے ہاں would add one. Dropped the dangling وہاں instead, tied the sajjada nishin to "the shrine" as the English gloss does, and took V3's ہر بار for the second ہر سنیچر.
+OLD: ہر سنیچر وہاں آ کر نذر پیش کرتے تھے، اور سجادہ نشین کو ہر سنیچر چار پانچ ہزار روپے
+NEW: ہر سنیچر آ کر نذر پیش کرتے تھے، اور درگاہ کے سجادہ نشین کو ہر بار چار پانچ ہزار روپے
+
+V3 #4 APPLIED (English "he visited Bhai Sahib Singh": "he" is the Maharaja, subject of the paragraph)
+OLD: سدابرت جاری تھا۔ وہ بار بار بھائی صاحب سنگھ
+NEW: سدابرت جاری تھا۔ مہاراجہ بار بار بھائی صاحب سنگھ
+
+V3 #5 APPLIED
+OLD: خود فقیر کے والد مر چکے ہیں، اور یہ کہ مہاراجہ کو
+NEW: خود فقیر کے والد مر چکے ہیں؛ پھر کہا کہ مہاراجہ کو
+
+V3 #6 APPLIED (still "accounts of who they were differ", on the same people)
+OLD: یہ رسم قدیم راجپوت روایت سے آئی تھی، اور یہ لوگ کون تھے،
+NEW: یہ رسم قدیم راجپوت روایت سے آئی تھی۔ ستی ہونے والے یہ لوگ کون تھے،
+
+V3 #7 APPLIED
+OLD: جس کی مشرقی اور شمالی سمت سنگِ مرمر سے ڈھکی ہوئی تھی
+NEW: جس کے مشرقی اور شمالی رخ سنگِ مرمر سے ڈھکے ہوئے تھے
+
+V3 #8 MODIFIED. The English reads "the Hindu gods Ganesha and Brahma and of Devi, the Goddess": Devi is not among the "gods". V3's list put Devi under دیوتاؤں; kept her separate while removing the double اور.
+OLD: جن پر ہندو دیوتاؤں گنیش اور برہما اور دیوی کی شبیہیں کندہ ہیں،
+NEW: جن پر ہندو دیوتاؤں گنیش اور برہما کی شبیہیں کندہ ہیں، اور دیوی کی بھی،
+
+V3 #9 APPLIED
+OLD: شہنشاہ جہانگیر کے مقبرے اور میاں میر کے مقبرے کا سنگِ مرمر
+NEW: شہنشاہ جہانگیر اور میاں میر کے مقبروں کا سنگِ مرمر
+
+V3 #10 APPLIED
+OLD: سب سے چھوٹی دونوں یادگاریں دو کبوتروں کی ہیں۔
+NEW: سب سے چھوٹی دو یادگاریں ان کبوتروں کی ہیں۔
+
+V3 #11 APPLIED
+OLD: یہ ایک صحن کے اندر ایک دوسری، زرد رنگ کی
+NEW: یہ ایک صحن کے اندر ایک اور زرد رنگ کی
+
+V3 NOTES
+N1 APPLIED: 1801 سے لے کر 27 جون 1839 کو ہونے والی اپنی وفات تک -> 1801 سے 27 جون 1839 کو اپنی وفات تک
+N2 (جس referent) NO CHANGE: V3 judged it understandable.
+N3 APPLIED (marble repetition, Jindan paragraph):
+  OLD: جس میں دیوی سنگِ مرمر کے شیر پر سوار تھیں۔ / NEW: جس میں دیوی مرمر کے شیر پر سوار تھیں۔
+  OLD: انیسویں صدی میں اندر دیوی مائی کی سنگِ مرمر کی مورتی تھی، اور ایک جنوبی طاق میں ہنومان کی مرمریں مورتی۔
+  NEW: انیسویں صدی میں اندر دیوی مائی کی مورتی تھی اور ایک جنوبی طاق میں ہنومان کی، دونوں سنگِ مرمر کی۔
+N4 APPLIED: ایک حکمران کے طور پر -> ایک حکمران کی حیثیت سے
+N5 REJECTED: مسلمان بزرگوں کی درگاہوں would add "saints", which the English ("a patron of Muslim shrines") does not have.
+N6 (Subah Shah phrase) NO CHANGE: V3 judged it acceptable.
+N7 APPLIED (مائی بھاگی six times):
+  OLD: مائی بھاگی نے دھیان سنگھ اور سچیت سنگھ کو تو انکار کر دیا / NEW: انہوں نے دھیان سنگھ اور سچیت سنگھ کو تو انکار کر دیا (previous sentence ends on مائی بھاگی; feminine verbs fix the referent)
+  OLD: چونکہ حکمران مائی بھاگی کے معتقد تھے، اس لیے ان کی شہرت / NEW: چونکہ حکمران ان کے معتقد تھے، اس لیے مائی بھاگی کی شہرت

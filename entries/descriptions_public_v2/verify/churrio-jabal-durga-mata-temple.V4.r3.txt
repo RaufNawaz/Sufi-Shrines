@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- Change 1 (Holi in Multan) reads well. "the festival of Holi" and "the city of Multan" now tell the reader what each name is, and "when the *matka*, an earthen pot, is broken" is easier to follow than the old double "at". The Holi call is still the liveliest moment in the piece.
+- Change 2 (chunri) removes the repeated "Hindu" and reads more smoothly. The sentence still says "shrine" twice ("at a shrine of Durga these are bought in and around the shrine itself"), and the passive "these are bought" is a little flat. Neither stops the reader. If a further rephrase is wanted, try: "Devotees of Durga offer her a *chunri*, a cloth worn over the head, which at her shrines is bought in and around the shrine itself." That is taste, not a fault. The refusal of my r2 wording is accepted, because it tied the chunri to the Navratri pilgrims.
+- "wearing uniform shirts" still makes me think of a school or an army for a moment. "wearing matching shirts" would say the same thing more plainly, without "some". That is taste.
+- Change 3 (Lehna) is now an actual sentence of story: "One story tells of a man named Lehna" opens it, and "the teacher Guru Nanak" gives the reader just enough. "Himachal Pradesh" still means little to a general reader, but it is passing detail at the end of the sentence and does no harm. A small point of consistency: this sentence capitalises "the Goddess Durga", while the quotation earlier in the same paragraph uses "the goddess Durga". Writing "had worshipped Durga" would fix both the capital and the repetition.
+- Change 4 (the temple's age) does what it needed to. Two short hedges in one sentence, then "What is certain is that ..." gives the ending section pace.
+- Taken as a whole, the article reads as a clear story for a newcomer. It opens with the place and why people come. It widens to the goddess, turns cleanly back with "Churrio Jabal itself", gives the festival and the rite of the ashes, and then moves to the hill, its survival and its protection, ending briefly. The second paragraph of The Pilgrimage is still about Durga elsewhere. Each sentence there now marks itself as general ("a festival dedicated to Durga", "a shrine of Durga", "One story"), and under the length floor that is acceptable.
+- As in r2, nothing explains why a Shiva festival is the great night at a Durga temple, and the "sacred waters" are never located. Neither can be fixed without adding a fact.

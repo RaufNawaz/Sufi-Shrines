@@ -1,0 +1,38 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [changes checked] All 24 round 1 changes were checked against the team version. None adds a fact, colour or a quotation that is not verbatim:
+- Change 1: "Mehta Kalu kept the accounts of the Bhatti family under its chief, Rai Bular, whose father, Rai Bhoe, a Bhatti Rajput, had become a Muslim". Supported: Dhillon has him as accountant to the Bhatti family under Rai Bular, and says Rai Bhoe's son was Rai Bular, a Bhatti Rajput who had become a Muslim. "Chief" follows the site's "the chieftain Rai Bular Bhatti".
+- Change 2: "Rai Bular's father, Rai Bhoe". Dhillon names only one Rai Bhoe, so the identification is consistent with the team version.
+- Change 3: the astrologer and the Naulakha Hazari tradition are still framed as tradition.
+- Change 4: "the writings of Sa'di, the Persian poet" is a definitional gloss.
+- Change 5: "Some six or seven years later he left Talwandi for Sultanpur" is supported by "That period of six to seven years" between the Sacha Sauda and the move to Sultanpur. The mound is still framed "it is believed".
+- Changes 6 and 7: Sultanpur, Sulakhini of Batala, the sons and "There" are fine.
+- Changes 8 and 9: the Guru Granth Sahib gloss is the site's wording.
+- Change 10: "holds discussions with their spirits" stays inside "In the Janamsakhis".
+- Change 11: "the conqueror Babur" is the source's own word.
+- Change 12: "when a cure is called a miracle, he answers that there is no such thing" matches Dhillon's Karori episode. "Of Babur's invasion he sang in one hymn" is fine.
+- Change 13: "He died in 1539" drops the day but keeps the clause that accounts differ. "Passed over his sons" is the team version's own phrase. Lehna as "his most loyal student" joins Bhandari and Khalid on the one appointment, as the v1 notes ruled.
+- Change 15: "The shrine is remembered, too, for a bloodletting" follows the team version.
+- Change 16: "Accounts differ over who led the band, who the armed retainers were and how many died" keeps all three recorded consensus clauses in one sentence.
+- Change 17: dropping the glass room paintings is an allowed cut.
+- Change 18: the reorder leaves each statement intact.
+- Change 19: "Guru Gobind Singh, one of the ten Gurus" is supported by the banner of all ten Gurus.
+- Change 20: "One voice" is a neutral substitute for Udham.
+- Change 21: "a group of Pathans, people of Pashto speech" glosses "Pathan men". "So" follows the team version's own link between the revival and the migration from the tribal areas.
+- Change 22: the Nanakshahi calendar sentence is supported.
+- Change 23: "the concluding Akhand Path" is restored as V1 r1 asked.
+- Change 24: Abida Parvin's list is supported.
+2. [anchor] "Long after his death, in the time of the Mughal emperor Aurangzeb, his followers counted ..." The team version anchors Bhandari only in "regnal year 40 of Aurangzeb" and does not date Aurangzeb, so "Long after his death" is an inference from general knowledge. It is true, and no more precise than the bibliography item, so it is acceptable. If the team wants it tighter: "In the time of the Mughal emperor Aurangzeb, his followers counted ...".
+3. [precision] "Jeeta Singh held a small festival every November ..., insisting that the Guru was from Punjab, from Nankana Sahib." The team version's point is that he insists Nanak never came to Manora. With that cut, the participle loosely ties the insistence to the festival. This is not misleading. An optional, closer wording: "... and insisted that the Guru was from Punjab, from Nankana Sahib."
+4. [precision] "Ajay Kumar's party, from Sukkur in Sindh". The team version says Ajay Kumar himself is from Sukkur, and his party was "a group of more than hundred people" among the Sindhi devotees. Giving the place to the party is a reasonable reading and changes nothing material.
+5. [order] "At Sultanpur ... he became keeper of the stores ... He married Sulakhini ...". The sentence order (as in v1) might suggest the marriage came after the move. The team version does not say so (Dhillon dates it 1487; Rizvi has it at about sixteen). The text never states the order, so this is not an issue.
+6. [notes file, not the text] The v2 notes' "Consensus choices" and "Quotations" lists are now stale against the current English. They still cite "death on 22 September 1539", "Sri Chand and Lakhmi Das with Dhillon's dates", Lachhman Singh "though accounts of its leadership differ" as a separate clause, "In Aurangzeb's time", and Abida Parvin "with Shah Hussain, Bulle Shah and Baba Farid". Update them to the round 1 wording for the record.
+7. [verified]
+- Quotations: all are verbatim from the team version and correctly attributed: "There is only one God. There is no Hindu, no Mussalman."; "That would be Nanak's religion."; "No Muslims allowed."; Kartar's two qawwali sentences; Nadeem's farewell; the four italic renderings. The four Gurmukhi originals match the v1 file line for line.
+- Uncertain readings: nothing rests on one. The damaged year 1506 and Bhandari's "Talwandi Rai Bhoi" are absent.
+- Language: no citation, source narration, signposting or process language. "The Janamsakhis tell" is a legend frame naming the traditional stories themselves.
+- Legends stay framed as legends: the Kaaba, Babur, Mount Sumeru, the meetings with dead saints, Lachhman Singh's death and the Naulakha Hazari tradition.
+- Spiritual heart and core identity are kept: the one formless God, no Hindu and no Muslim, honest living, the Name, service and langar; the birthplace of Guru Nanak at Nankana Sahib; Sikh; why pilgrims come (the Gurpurab).

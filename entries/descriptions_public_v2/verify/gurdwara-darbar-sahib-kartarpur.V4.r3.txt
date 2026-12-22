@@ -1,0 +1,17 @@
+VERDICT: FAIL (round 3 confirming round on the round 2 changes; V4 reader)
+
+ISSUES:
+1. [7 stumble / new dangling referent] The Passing of the Guru, paragraph 1: "The Guru's successor came to him at Kartarpur. Lehna, the janamsakhis tell, was on pilgrimage to Jwalamukhi when he reached it, and he stayed on" -> Introduced by the round 2 fix for V4 6. A reader takes "it" as Jwalamukhi, the noun just before it, and so reads that Lehna reached Jwalamukhi and stayed on there, which contradicts the sentence before. -> Replace "when he reached it" with "when he reached Kartarpur".
+
+NOTES:
+- Round 2 V4 issues, checked one by one against the article:
+  1 resolved: the first paragraph now ends "remember where and how" and the Ravi is named only in the next paragraph; "the janamsakhis" no longer repeats across the join ("They tell").
+  2 resolved: "The Guru's parents" can no longer be read as Ajit Randhawa's.
+  3 resolved: "Everyone who was able worked in the kitchen, drawing water ..." reads cleanly; no garden path.
+  4 resolved by the cut; the paragraph runs straight from the *pangat* to the kitchen work and reads better for it.
+  5 resolved: the confession after the *kirtan* now comes first, so the story is tied to the paragraph on hymn singing.
+  6 settled in part: the repetition is gone; Jwalamukhi is kept with a recorded fidelity reason (v1 consensus choice), which I accept. A reader still meets an unexplained place name; "a Hindu place of pilgrimage" is not offered because I cannot confirm it from the team version. The new "it" is issue 1 above.
+  7 resolved: "Guru Nanak's sons".
+  8 resolved: the scripture no longer carries two names with the same gloss.
+- Read through as a whole: transitions around each change hold. "Yet in the end he settled ... remember where and how." followed by "They tell that he came ..." reads naturally. The Gurdwara section's final sentence with the restored Khalsa clause now closes on the *granthi* himself and leads well into "The devotion at Kartarpur was not only Sikh."
+- Taste only, carried from round 2 and not reopened: "a *samadhi*, a memorial shrine" beside "The shrine"; "its keepers prepared their first *langar* there at that time"; "centimetres" against "kilometres".

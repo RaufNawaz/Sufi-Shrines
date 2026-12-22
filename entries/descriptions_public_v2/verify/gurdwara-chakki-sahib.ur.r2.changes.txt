@@ -1,0 +1,4 @@
+Urdu round 2 fix, applied by the coordinator in V2's wording (V2 r2 issue 1, the qualifier "great" restored); one exact string replaced once.
+
+OLD: یادگاری دنوں پر یہاں آنے والے زائرین اکثر
+NEW: بڑے یادگاری دنوں پر یہاں آنے والے زائرین اکثر

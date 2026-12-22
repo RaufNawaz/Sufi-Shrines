@@ -1,0 +1,96 @@
+bhit-bhit-shah round 2 changes (V1 r2 notes, V4 r2). Backup of the pre-fix English: verify/bhit-bhit-shah.r2.backup.md
+
+V4 1 (applied)
+OLD: He spent nearly all his life within a small compass, living in turn in three villages: Hala Haweli, not far from Matiari, where his father was living; Kotri, close by, where his father went to live; and Bhit Shah.
+NEW: His homes lay within a small compass: Hala Haweli, not far from Matiari, where his father was living; Kotri close by, where his father moved; and at last Bhit Shah.
+
+V4 2 (applied)
+OLD: He was not the first in the long line of Sindhi mystical poets. Shah Abdul Karim had written Sindhi poems a century before him, and his older contemporary Shah Inat Rizvi of Nasarpur, who died in 1711, another *pir* with whom he is known to have been in contact, left a collection strikingly similar in scope. Sindh already had an established culture of Sufi poetry in its own language.
+NEW: He was not the first in the long line of Sindhi mystical poets: his older contemporary Shah Inat Rizvi of Nasarpur, another *pir* with whom he is known to have been in contact, left a collection strikingly similar in scope, and Sindh already had an established culture of Sufi poetry in its own language.
+
+V4 3 (adapted)
+OLD: and saw them as the models of renunciation, as the *jogi* usually is in Sindhi Sufi poetry, and in his poetry above all. The words he uses for them show that they were Nathpanthis, followers of the tradition of the Nath yogis, and an important religious community in eighteenth century Sindh.
+NEW: and his poetry above all makes them the models of renunciation, as Sindhi Sufi poetry usually does. His own words for them mark them as Nathpanthis, followers of the Nath yogis, an important religious community in eighteenth century Sindh.
+
+V4 4 (applied)
+OLD: measures Muslim and Hindu alike by sincerity: whether Muslim or Hindu, a man has to be sincere
+NEW: measures Muslim and Hindu alike by one test: a man has to be sincere
+
+V4 5 (applied)
+OLD: a little joke about the poet's friend and servant
+NEW: a little joke about his own friend and servant
+
+V4 6 (applied)
+OLD: Tamar and Hashim, the amanuenses who recorded
+NEW: Tamar and Hashim, the scribes who recorded
+
+V4 7 (applied)
+OLD: and the cult his disciples kept at the shrine preserved them
+NEW: and his disciples at the shrine preserved them
+
+V4 7 (applied)
+OLD: His disciples' cult kept the elaborate tradition
+NEW: His disciples kept the elaborate tradition
+
+V4 8 (applied)
+OLD: Marui is the ideal soul.
+NEW: CUT
+
+V4 9 (applied)
+OLD: The figure of the mendicant minstrel, the *charan*, is dominant throughout his poetry. In his hands the story becomes an allegory of the absolute power of the mystical guide, for whose sweet songs the initiate gladly sacrifices everything, his life included.
+NEW: In his hands the story becomes an allegory of the absolute power of the mystical guide, for whose sweet songs the initiate gladly sacrifices everything, his life included. The figure of the mendicant minstrel, the *charan*, is dominant throughout his poetry.
+
+V4 10 (applied)
+OLD: His verse fuses the deepest mysticism of *wahdat al-wujud*, the unity of being, with the very soil, speech and song of Sindh, and it carries a fierce compassion for the poor and the suffering.
+NEW: His verse carries a fierce compassion for the poor and the suffering, and fuses the deepest mysticism of *wahdat al-wujud*, the unity of being, with the very soil, speech and song of Sindh.
+
+V4 11 (applied)
+OLD: Of his own poetry he is famously said to have insisted that it was no mere craft of words but a vehicle of the sacred:
+NEW: Of his own poetry he is said to have insisted:
+
+V4 12 (adapted, moved)
+OLD: Rumi runs all through the *Risalo*, so much that his poetry is sometimes called the *Masnavi* of Sindh. In one verse he compares the Prophet
+NEW: Elsewhere he compares the Prophet
+
+V4 12 (adapted, moved)
+OLD: and the Sindhi verses of his ancestor Shah Karim.
+NEW: and the Sindhi verses of his ancestor Shah Karim. Rumi runs all through the *Risalo*, so much that his own poetry is sometimes called the *Masnavi* of Sindh.
+
+V4 13 (applied)
+OLD: The shrine is maintained by the Sindh Auqaf department, the government department of religious endowments.
+NEW: CUT
+
+V4 14 (adapted)
+OLD: Accounts of when it was raised differ, and there is no consensus: it is dated between 1754 and 1765.
+NEW: Accounts differ on when it was raised; it is dated between 1754 and 1765.
+
+V4 15 (applied)
+OLD: The dome carries verse: one of the Persian chronograms composed at his death, a phrase or verse whose letters, read as numbers, give a year, is inscribed on its northern side. His father lies
+NEW: His father lies
+
+V4 16 (applied)
+OLD: The singer Alan Faqir, who claimed to be
+NEW: Alan Faqir, who claimed to be
+
+V1 note (applied)
+OLD: Its four parts run from the coming of Muharram
+NEW: The Sur's four parts run from the coming of Muharram
+
+V1 note (applied)
+OLD: Yet to Sassui herself, searching the sands, the poet speaks this counsel:
+NEW: Yet to Sassui herself the poet speaks this counsel:
+
+Step 4 (one-sentence paragraph after V4 2 merged into the ancestor paragraph)
+OLD: 'and at last Bhit Shah.\n\n'
+NEW: 'and at last Bhit Shah. '
+
+Step 4 (V4 12 left a two-sentence paragraph; merged with the rain song lead-in)
+OLD: 'quickening what seemed to be dead.\n\nThat cloud fills'
+NEW: 'quickening what seemed to be dead. That cloud fills'
+
+Step 4 (V4 15 left a two-sentence paragraph; merged with the building paragraph)
+OLD: 'seemed to grow out of large tulips.\n\nHis father lies'
+NEW: 'seemed to grow out of large tulips. His father lies'
+
+Step 4 correction: the merge above joined the wrong paragraphs; undone. Instead the one-sentence 'He was not the first ...' paragraph (V4 2) is MOVED to close the ancestor paragraph, after 'and at last Bhit Shah.', before the learning paragraph.
+

@@ -1,0 +1,45 @@
+V4 1 (modified: moved to close The Guru; V4's 'All his life he kept company with' not used, the team version says only 'associated with'; the rest as V4 gives it)
+OLD: He associated with people of the lower castes, calling them people of God, and he criticised high caste landlords and government officials as exploiters. He lived as a householder. He taught that all men and women were equal, irrespective of caste, creed, wealth, social standing and gender. A good life, he taught, rested on honest labour, compassion, selfless service and prayer.
+
+His verses set out
+NEW: His verses set out
+
+V4 1 (insertion)
+OLD: and gave him the title of Guru Angad.
+
+## Bhai Lalo
+NEW: and gave him the title of Guru Angad.
+
+He associated with people of the lower castes, calling them people of God, and he criticised high caste landlords and government officials as exploiters. He taught that all men and women were equal, irrespective of caste, creed, wealth, social standing and gender, and that a good life rested on honest labour, compassion, selfless service and prayer. He himself lived as a householder.
+
+## Bhai Lalo
+
+V4 2 (modified: 'one such labouring man' not used, since 'such' could read as 'of the lower castes', which would take a side on the consensus 'accounts of his caste differ'; the team version supports labour: Lalo's food 'earned by the sweat of honest toil', 'earned through hard labour', the 'labouring carpenter')
+OLD: Bhai Lalo, the shrine's second figure, is the one who gives it its name.
+NEW: Bhai Lalo, who gives the shrine its name, lived by such labour.
+
+V1 note (applied in V1's wording)
+OLD: The Guru was summoned to explain himself, and he is remembered to have taken
+NEW: When the Guru was summoned to explain himself, he is remembered to have taken
+
+V4 7 (modified: the team version's 'his cure' kept, since it does not say whose cure; only the syntax changed)
+OLD: In one of those stories he tells Karori, who calls his cure a miracle, that "there is no such thing as a miracle".
+NEW: In one of those stories, when Karori calls his cure a miracle, the Guru tells him that "there is no such thing as a miracle".
+
+V4 6 (applied)
+OLD: a refugee family of Muslim migrants occupied
+NEW: a family of Muslim refugees occupied
+
+V4 3 (applied: paragraphs joined) and V1 1 (applied in V1's exact wording; V4 4 rejected for that reason)
+OLD: visited by hundreds of devotees of Nanak.
+
+At pilgrimage time Sikhs came here to pay tribute to the memory of Guru Nanak and Bhai Lalo. Across Pakistan, Sikhs from abroad came for festivals such as
+NEW: visited by hundreds of devotees of Nanak. At pilgrimage time Sikhs came here to pay tribute to the memory of Guru Nanak and Bhai Lalo. Sikhs from abroad came to Pakistan for festivals such as
+
+V4 5 (applied)
+OLD: The sum of their worship was the reading of their master's verses, which they sang with song and melody.
+NEW: The sum of their worship was to read their master's verses with song and melody.
+
+V4 4, rejected: V1 r2 issue 1 asks for the team version's 'came to Pakistan for festivals'. V4's 'festivals across Pakistan' would add the same unsupported place claim.
+
+Totals: applied V1 1, V1 note, V4 3, 5, 6; modified V4 1, 2, 7; rejected V4 4.

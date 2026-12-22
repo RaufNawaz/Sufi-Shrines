@@ -1,0 +1,33 @@
+shrine-of-shah-shams-ud-din-sabzwari English changes after V1 r1 FAIL and V4 r1 FAIL; every issue applied in the verifier's wording unless noted; 10 November 2026, sched-rev-2026-11-10a. The chronogram is dropped as illustrative only (revision brief, 'Adding and dropping'): it is not about Shah Shams.
+
+[V4 6 and 7 (V4's 'thirteenth-century' written without the hyphen, by Rauf's standing rule)]
+OLD: In Multan, the ancient "City of Saints", stands the shrine of Shah Shams-ud-Din Sabzwari, known as Shah Shams or Pir Shams, *pir* being the title of a Sufi spiritual guide. He was a saint of the thirteenth century, remembered as one of the most powerful and colourful holy figures of the region and renowned for spectacular miracles.
+NEW: In Multan, the ancient "City of Saints", stands the shrine of Shah Shams-ud-Din Sabzwari. He is known as Shah Shams, or Pir Shams, *pir* being the title of a Sufi spiritual guide. He was a saint of the thirteenth century, remembered as one of the most powerful and colourful holy figures of the region.
+
+[V4 5]
+OLD: Tradition associates him with the spread of a form of the faith through the Ismaili *daʿwa*, the mission or call to the faith, in Sindh and Multan, part of the complex religious currents of the medieval Indus valley.
+NEW: Tradition associates him with the Ismaili *daʿwa*, the mission or call to the faith, in Sindh and Multan.
+
+[V1 1]
+OLD: and in the early thirteenth century, the age that tradition gives Shah Shams, conversion gained momentum.
+NEW: and conversion gained momentum in the early thirteenth century, the century in which tradition sets Shah Shams.
+
+[V4 7]
+OLD: He died in Multan in the thirteenth century, and though
+NEW: He died in Multan, and though
+
+[V4 7]
+OLD: to seek the blessing of a saint famed for miraculous power,
+NEW: to seek his blessing,
+
+[V4 2 (moved, see below)]
+OLD: A saint called Shams was already honoured in Multan in the reign of the Mughal emperor Aurangzeb, when a Persian history composed in his reign counted a Shams al-Din, under the name Tabrizi rather than Sabzwari, among the saints buried in the city. The tomb of each of these saints, a place where divine lights are made manifest, was a place of pilgrimage for the people. The name and the city are the only link between this Shams al-Din and the saint of this shrine.
+NEW: (cut)
+
+[V4 1 (the chronogram block cut)]
+OLD: A book of the saints of the Punjab, written in 1875, carries a chronogram, a poem in which letters, read as numbers, give a year. Its couplet, composed by the author's son, speaks of the friends of God of the Punjab whose lives the book records: / جو خدا کے دوست تھے پنجاب میں / حال ان کا اس سے ہوتا ہے عیان / *A verse of the chronogram written for the book by the author's son; its subject is the saints of the Punjab whom the book describes*
+NEW: (cut)
+
+[V4 2 (Aurangzeb paragraph moved here and its middle sentence rephrased), V4 3 (Nawab sentence cut), V4 4]
+OLD: The shrine knows him as Shah Shams-ud-Din Sabzwari, of Sabzwar, and other names linked with a Shams of Multan have no settled connection with him. Multan's history remembers a tomb of a Shah Shams in the city, beside which Nawab Shahnawaz Khan, killed in a disturbance in Multan, was buried, and in the nineteenth century that tomb still stood. An Indian tradition holds that Shams-i Tabriz, the spiritual beloved of Maulana Rumi, was flayed alive by the mullahs in Multan, where his shrine is still venerated. / It is not settled whether the Hazrat Shams Tabrizi
+NEW: The shrine knows him as Shah Shams-ud-Din Sabzwari, of Sabzwar, and other names linked with a Shams of Multan have no settled connection with him. A saint called Shams was already honoured in Multan in the reign of the Mughal emperor Aurangzeb, when a Persian history composed in his reign counted a Shams al-Din, under the name Tabrizi rather than Sabzwari, among the saints buried in the city. The history called each saint's tomb in the city a place where divine lights are made manifest, and a place of pilgrimage for the people. The name and the city are the only link between this Shams al-Din and the saint of this shrine. / An Indian tradition holds that Shams-i Tabriz, the spiritual beloved of Rumi, was flayed alive by the religious scholars in Multan, where his shrine is still venerated. It is not settled whether the Shams Tabrizi

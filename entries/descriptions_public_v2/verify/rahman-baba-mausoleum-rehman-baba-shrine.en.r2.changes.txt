@@ -1,0 +1,9 @@
+Round 2 coordinator edits (V4 r2), replace once each; backup of the round 2 text kept for the confirming diff.
+
+OLD: One of his most quoted teachings runs, in sense:
+NEW: The sense of one of his most quoted teachings is this:
+WHY: V4 r2 issue 1, narrowed: the team version gives the line as its sense, so the caveat stays in plainer words
+
+OLD: In March 2009 it was severely damaged by a bombing, though accounts of the attack differ. It was an attack on the tolerant, musical devotion the shrine represents.
+NEW: In March 2009 it was severely damaged by a bombing, an attack on the tolerant, musical devotion the shrine represents, though accounts of it differ.
+WHY: V4 r2 issue 2, as worded

@@ -1,0 +1,46 @@
+# shrine-of-mian-mir English, round 2 changes (V1 r2 issue 1 and note 1, V4 r2 issues 1 to 10). Backup: verify/shrine-of-mian-mir.en.r2.backup.md
+
+1. [V4 4 (modified)]
+OLD: At about the age of twenty five, with his master's permission, Mian Mir came to Lahore. He settled in the leafy neighbourhood of Baghbanpura on the edge of the city beside the river Ravi, and there he remained for the rest of a very long life, passing his days and nights in devotion, teaching and the disciplined practice of the spiritual arts, until Lahore itself became inseparable from his name. In Lahore he studied the sciences of his day with two teachers, Mawlana Saad Allah Lahori and Akhund Nemat Allah.
+NEW: At about the age of twenty five, with his master's permission, Mian Mir came to Lahore, where he studied the sciences of his day with two teachers, Mawlana Saad Allah Lahori and Akhund Nemat Allah. He settled in the leafy neighbourhood of Baghbanpura on the edge of the city beside the river Ravi, and there he remained for the rest of a very long life, passing his days and nights in devotion, teaching and the disciplined practice of the spiritual arts, until Lahore itself became inseparable from his name.
+
+2. [V4 3 (modified)]
+OLD: Many such tales turn on his power over sickness and death.
+NEW: Other tales tell of healing and of a disciple's ecstasy.
+
+3. [V4 5]
+OLD: The emperor Jahangir sought the saint out, and Mian Mir,
+NEW: The emperor Jahangir sought a meeting with the saint, and Mian Mir,
+
+4. [V4 10]
+OLD: and of his disciple's *riyazat*, his spiritual austerities, he said
+NEW: and of his disciple's spiritual austerities he said
+
+5. [V4 7]
+OLD: to the saint, his circle and his wonders; it is a fine biography of Mian Mir and the Qadiri order in Lahore, and today one of the principal sources for his life.
+NEW: to the saint, his circle and his wonders, and it is still one of the principal sources for his life.
+
+6. [V1 note 1 / V4 1]
+OLD: His sister, the princess Jahanara,
+NEW: Dara Shikoh's sister, the princess Jahanara,
+
+7. [V4 6 (modified)]
+OLD: The war of succession also stopped the building work, and the building stood idle for some years;
+NEW: The war of succession also halted the work, which stood idle for some years;
+
+8. [V4 6 (modified)]
+OLD: The marble work of its interior was built in Dara Shikoh's time, and in the nineteenth century the saint's grave, its marker of marble, was always covered with costly cloths.
+NEW: The marble work of its interior dates from Dara Shikoh's time, and in the nineteenth century the marble marker over the saint's grave was always covered with costly cloths.
+
+9. [V1 1 + V4 2]
+OLD: Mullah Shah's tomb lies outside Mian Mir's, and accomplished disciples of his lie by the tomb.
+NEW: Mullah Shah lies outside Mian Mir's tomb, and accomplished disciples of Mian Mir lie beside it.
+
+10. [V4 8]
+OLD: Under British rule it came under the care of the department of ancient monuments, and in 1985 it was declared
+NEW: In 1985 it was declared
+
+11. [V4 9 (modified)]
+OLD: Shah Muhammad Ghaus went to Shaikh Hamid Lahori and asked him, too, for an exercise,
+NEW: Shah Muhammad Ghaus went to another Sufi of the city, Shaikh Hamid Lahori, and asked him, too, for an exercise,
+

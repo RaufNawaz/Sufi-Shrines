@@ -1,0 +1,47 @@
+# langer-makhdoom English round 1 changes (fixer, after V1 r1 PASS and V4 r1 FAIL)
+
+## V4 1 (modified: no 'means' claim moved up; gloss of Makhdoom moved to the Overview)
+OLD: The village's very name keeps the memory of the *langar*, the free communal kitchen that has always stood at the heart of the Sufi hospice.
+NEW: The village's very name keeps the memory of the *langar*, the free communal kitchen that has always stood at the heart of the Sufi hospice, and of the Makhdoom, a title of honour for a Sufi master.
+
+## V4 1 (cut in last section)
+OLD: The name that the saint and his village share is itself telling. Langar Makhdoom means the *langar* of the Makhdoom, a title of honour for a Sufi master. The *langar*,
+NEW: The name that the saint and his village share is itself telling. The *langar*,
+
+## V4 2 (modified: the team version places the grave in the mud dwelling, in the burial ground; no rival account)
+OLD: In his humility, it is said, he asked to be buried in the simple mud dwelling that had been his home. His grave is said to lie in a burial ground near the village of Changranwala, in the Lalian area of the district.
+NEW: In his humility, it is said, he asked to be buried in the simple mud dwelling that had been his home, and there his grave is said to lie, in a burial ground near the village of Changranwala, in the Lalian area of the district.
+
+## V4 3
+OLD: in the thirteenth century, and his traditional dates place him firmly within that formative era. It was the age of the great Chishti master Farid al-Din Ganj-i-Shakar of nearby Pakpattan, Baba Farid.
+NEW: in the thirteenth century. It was the age of the great master Baba Farid, Farid al-Din Ganj-i-Shakar of nearby Pakpattan.
+
+## V4 4 + V1 note 2 (modified: 'invocation to', the team version's words, not 'opens'; V1's wording for the connective)
+OLD: The memory of that age lives on in Punjabi verse. In the invocation that opens his *Hir and Ranjha*, the poet Waris Shah praised Farid, whom he calls Shakarganj, for making his home at Pakpattan:
+NEW: The poet Waris Shah remembered that age in Punjabi verse, in his invocation to *Hir and Ranjha*, where Farid appears as Shakarganj:
+
+## V4 5 + V1 note 1 + V4 8 (Hazrat cut; reorder: chain sentence joined to para 1, old last para cut)
+OLD: The village stands on the river Chenab, which "in the folk culture of Punjab, is known as the river of love". It is remembered, too, as a seat of Sufi teaching. It was the home of another master, Hazrat Makhdum Abdul Karim, remembered as a perfect gnostic, one who knows God, and its name was once written with his, as Langar Makhdum Abdul Karim Sahib.
+NEW: The village stands on the river Chenab, which, as one visitor to Chiniot put it, "in the folk culture of Punjab, is known as the river of love". It is remembered, too, as a seat of Sufi teaching. It was the home of another master, Makhdum Abdul Karim, remembered as a perfect gnostic, one who knows God, and its name was once written with his, as Langar Makhdum Abdul Karim Sahib. Two generations above Abdul Karim in his chain of masters stands a Makhdum Burhan al-Din, who bears the saint's name, though whether he is the saint of the shrine is not settled.
+
+## V4 5 (old final paragraph cut)
+OLD: In Mian Wadda's chain of masters, two generations above Abdul Karim, stands a Hazrat Makhdum Burhan al-Din, who bears the saint's name. Whether he is the saint of the shrine is not settled.
+NEW: (cut)
+
+## V4 6 + V4 7
+OLD: Mian Wadda's mother moved with him to Langar Makhdoom, and there he studied with Makhdum Abdul Karim, his *murshid*, or spiritual master. He was first given a task; it is told that a miracle brought that service to an end, and afterwards he was set to study and to cooking for the household. Later, it is said, he was seen carrying the milk vessels and told that he had become a perfect *wali*, a friend of God. It is not settled whether Mian Wadda and Shaikh Muhammad Ismail are one man.
+NEW: Another pupil is remembered as Mian Wadda, and it is not settled whether he and Shaikh Muhammad Ismail are one man. His mother moved with him to Langar Makhdoom, and there he studied with Makhdum Abdul Karim, his *murshid*, or spiritual master. He was set to study and to cooking for the household. Later, it is said, he was seen carrying the milk vessels and told that he had become a perfect *wali*, a friend of God.
+
+## V4 9
+OLD: clung to his hospice, and it links his memory to the tradition of feeding the poor that Sufi shrines across the Punjab and Sindh keep alive to this day.
+NEW: clung to his hospice.
+
+## V4 10
+OLD: The shrine's endurance across some eight centuries of tradition, its Friday gatherings and its spring *ʿurs*, testify to the tenacity of local devotion and to the way a single holy man's memory can give a village its name and its identity.
+NEW: The shrine has endured across some eight centuries of tradition, and it shows how a single holy man's memory can give a village its name and its identity.
+
+## Rejected or modified
+- V4 1, partly: the gloss of Makhdoom moves to the Overview, but V4's "The village's very name, the langar of the Makhdoom" is not used; the name is said to keep the memory of the langar and of the Makhdoom, no stronger than the team version's "Langar Makhdum, the langar of the Makhdum".
+- V4 2, modified: "Some say instead" would invent a rival account. The team version (Where the Sources Disagree) places the grave "in a burial ground near the village of Changranwala, in the Lalian area, in the mud dwelling that had been his home", so the two statements are joined as one place: "and there his grave is said to lie, in a burial ground near ...".
+- V4 4, modified: the team version says "Waris Shah's invocation to Hir and Ranjha", not that it opens the work, so "his invocation to Hir and Ranjha"; "lives on" replaced by V1 note 2's wording, "The poet Waris Shah remembered that age in Punjabi verse".
+- V4 8, partly rejected: names not normalised. "Makhdoom Burhan-ud-din" is the shrine's saint; "Makhdum Burhan al-Din" is the man of Abdul Karim's chain, whom no source identifies with him (v1 consensus), so giving him the saint's spelling would imply the identification. "Makhdum Abdul Karim" keeps the team version's and v1's form. One spelling per person: Makhdoom Burhan-ud-din (the saint; also the village, Langar Makhdoom), Makhdum Abdul Karim, Makhdum Burhan al-Din (the chain). Applied: "Hazrat" cut before Makhdum Abdul Karim and Makhdum Burhan al-Din. "Shaikh" and "Mian" kept as parts of names.

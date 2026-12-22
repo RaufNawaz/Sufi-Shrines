@@ -1,0 +1,69 @@
+1.
+OLD: Pilgrims honour her tomb as the resting place of a holy woman, and it draws
+NEW: Pilgrims honour her tomb as the resting place of a holy woman, and together with the tombs around it, it draws
+
+2.
+OLD: Uch is linked, too, with the poet Bulle Shah, whose mentor, Inayat Shah, belonged to Uch. At Kasur, Muhammad Bakhsh, of a hereditary family of *qawwals*, singers of *qawwali*, the devotional music of the Sufis, said of his family: "We came with Bulle Shah's family from Uch Sharif, and we have learned his poetry from our ancestors, who have always sung here."
+NEW: CUT
+
+3.
+OLD: Uch itself is called the city of saints, and the name Uch means high or great. 
+NEW: 
+
+4.
+OLD: the centre of the Suhrawardi order, thanks
+NEW: the centre of the Suhrawardi order, one of the orders of Sufis, or Muslim mystics, thanks
+
+5.
+OLD:  Uch was also the gate by which the Qadiri order, the Sufi order founded by Abd al-Qadir Gilani, entered the subcontinent, its first missionaries settling there in the late fifteenth century.
+NEW: 
+
+6.
+OLD: The town has its own founding legend.
+NEW: Uch, whose name means high or great, is called the city of saints. The town has its own founding legend.
+
+7.
+OLD: a pious woman of the Jalali Bukhari line
+NEW: a pious woman of this Bukhari line
+
+8.
+OLD: a great-granddaughter of the celebrated saint Makhdoom
+NEW: a great-granddaughter of Makhdoom
+
+9.
+OLD: the tombs of the Suhrawardi saints, followers of one of the orders of Sufis, or Muslim mystics.
+NEW: the tombs of the Suhrawardi saints.
+
+10.
+OLD: a group of contiguous mausolea in the Bukhari quarter of Uch, among them the tombs associated with Baha al-Halim, a teacher of the line, and with the tomb's own builder.
+NEW: a group of adjoining tombs in the Bukhari quarter of Uch, among them those associated with Baha al-Halim, a teacher of the line, and with the builder of her tomb.
+
+11.
+OLD: UNESCO's Tentative List of World Heritage sites,
+NEW: UNESCO's Tentative List, its list of candidates for World Heritage status,
+
+12.
+OLD: Half the structures had been razed, and iron rods protected them. What remained was made of glazed Multani tiles, the tiles of Multan, coloured in blue and white, with a white dome on top. Several graves
+NEW: Half the structures had been razed, and iron rods protected what remained. Several graves
+
+13.
+OLD: [paragraph 'As the resting place ...' in The Tomb Today]
+NEW: [moved to the end of A Meeting at the Tomb, as the closing paragraph]
+
+14.
+OLD: at Allahabad, a rural village sixty miles southwest of Bahawalpur, and on
+NEW: at Allahabad, and on
+
+15.
+OLD: as the deceased spiritual master Shaykh Wahid Bakhsh Sial Rabbani. In the author's telling, "the shaykh had been deceased for more than a year when the photograph was taken."
+NEW: as the spiritual master Shaykh Wahid Bakhsh Sial Rabbani. Yet, in the author's telling, "the shaykh had been deceased for more than a year when the photograph was taken".
+
+16.
+OLD: [section order: Overview, Bibi Jawindi and Her Tomb, The Tomb Today, A Meeting at the Tomb, Uch, the City of Saints]
+NEW: [Overview, Uch, the City of Saints, Bibi Jawindi and Her Tomb, The Tomb Today, A Meeting at the Tomb]
+
+Adjustment after the reorder (paragraph length, brief 3 to 5 sentences: the saints paragraph had become one sentence):
+OLD: Uch, whose name means high or great, is called the city of saints. The town has its own founding legend.
+NEW: Uch has its own founding legend.
+OLD: Its first Bukhari saint was Jalaluddin Surkhposh Bukhari, who died in 1291, and for a while the town was
+NEW: Uch, whose name means high or great, is called the city of saints. Its first Bukhari saint was Jalaluddin Surkhposh Bukhari, who died in 1291. For a while the town was

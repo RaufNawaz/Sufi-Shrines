@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Diff check: the bak against the live .md shows exactly six changed paragraphs (lines 7, 9, 13, 23, 27, 29). Each matches its OLD/NEW entry in the changes file word for word. Nothing else moved.
+2. Descent (V4 r2 issue 2): "The two were the sons of Syed Ahmad Shah. The family were Sayyids, descendants of the Prophet Muhammad, and the shrine traces them to Jalaluddin Surkh-Posh Bukhari of Uch Sharif, though accounts of the family's ancestry differ in detail." This is supported (the father is Syed Ahmad Shah, a descendant of Surkh-Posh Bukhari in the shrine's account, and all accounts make the family Sayyids). The consensus clause on ancestry is kept. The split also removes the ambiguous "which" raised in r2 note 3.
+3. Dates (V1 r2 note 1): "though accounts of his dates differ and no year of his death is settled." This restores the v1 consensus clause, and the team version supports it ("These accounts differ ... on his dates"). The uncertain 1080 AH and the Shah Jahan reign are still left out, as they should be.
+4. Order (V4 r2 issue 5): "Local devotion gives him the double title Qadiri Suhrawardi, adding the Qadiri order to the Suhrawardi, and so suggests an affiliation with ..." The team version's hedge "suggesting" is kept, and nothing has been added beyond what the title itself says. "Local devotion ... adds" is a fair reading of a composite title. It does not claim that he was initiated into the Qadiri order.
+5. Present state (V4 r2 issue 4): the merged sentences are supported (a mosque-and-graveyard complex in active burial use, Auqaf ownership, the Archaeology Department's catalogue of historic-period monuments, "Satisfactory"). Cutting the Lahore Zone clause is an intended omission and misleads nothing. "Now rated" still fits the team version's "Today, as ... records". The edit uses no unsupported "stands with a mosque".
+6. ʿUrs (V4 r2 issue 1): "held in Shah Kamal's honour" only makes the referent explicit, since the sentence before names Shah Jamal. This is faithful to the team version's "held in his honour", which refers to Shah Kamal.
+7. Closing (V4 r2 issue 3): "Together with his brother's shrine, which still stands nearby, the tomb of Shah Kamal helps anchor ..." This is supported ("whose shrine stands nearby"; "Together with the Shah Jamal shrine ... helps anchor"). The dropped clause about where the brothers settled at Ichhra is an intended omission, and the descent paragraph still carries it. "Still" is a light touch that the team version's present tense allows.
+8. The new text adds no source talk, no em or en dash and no new quotation. The spelling stays British.

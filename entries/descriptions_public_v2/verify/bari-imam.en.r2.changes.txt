@@ -1,0 +1,5 @@
+Coordinator's round 2 edits (late round, in the verifiers' wording where usable)
+
+1. (V4 r2 issue 1, V4's wording)
+OLD: By 1875 he was counted among the Qadiri saints under the name Shah Latif Bari Qadiri, and his holy tomb was famous. That Shah Latif is identified with the saint of Nurpur Shahan through a later life of him, *Hayat-e Bari Imam*, and through a meeting with the saint in the Pothohar.
+NEW: By 1875 a saint named Shah Latif Bari Qadiri was counted among the Qadiri saints, and his holy tomb was famous. A later biography, *Hayat-e Bari Imam*, and an account of a meeting with him in the Pothohar identify him with the saint of Nurpur Shahan.

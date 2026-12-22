@@ -1,0 +1,27 @@
+1. [V4 #1]
+OLD: In the final analysis, he taught, that purification depended on divine grace, as another verse says:
+NEW: In the final analysis, he taught, the last word lay with another verse:
+
+2. [V4 #3]
+OLD: He was a shaikh who moved among sultans,
+NEW: He was a shaikh, a Sufi master, who moved among sultans,
+
+3. [V4 #4]
+OLD: the sanctity of the "City of Saints" finds
+NEW: the sanctity of Multan, the "City of Saints", finds
+
+4. [V4 #5]
+OLD: he called Maulana Zahir al-Din and ordered him to make ready what was needed for his burial and his shroud.
+NEW: he ordered that what was needed for his burial and his shroud be made ready.
+
+5. [V1 note c]
+OLD: grandfather, the shaikh's *khanqah*
+NEW: grandfather, Rukn-ud-Din's *khanqah*
+
+6. [V1 note d]
+OLD: the shaikh answered that it had been the best man of the city
+NEW: Rukn-ud-Din answered that it had been the best man of the city
+
+REJECTED: V4 #2 ("as in the verse of the Quran"): the team version calls them only "the verse" and "another verse" and never identifies them as Quranic (v1 notes, Points for V1 no. 14); "as in the verse:" kept.
+
+NOTE on V4 #4: the team version's own sentence uses "City of Saints" for the city of the Multan Suhrawardis (Legacy: "the most celebrated of the Multan Suhrawardis ... the sanctity of the City of Saints"), so naming Multan states its referent and adds no fact.

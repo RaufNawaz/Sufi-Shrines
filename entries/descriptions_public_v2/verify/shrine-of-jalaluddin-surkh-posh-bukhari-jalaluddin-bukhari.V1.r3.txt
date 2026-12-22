@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Diff of verify/ID.r2.backup.md against ID.md shows exactly five changed lines (paragraphs at lines 21, 27, 29, 31, 37). Each matches an OLD/NEW pair in ID.r2.changes.txt and the "## Round 2 fixes" notes. Nothing else changed.
+- V4 1, "a working *darbar*, a name for a saint's shrine,": this is a plain definitional gloss, consistent with v1 consensus 17 (*darbar*, "saint's shrine"). The team version calls the shrine "a working darbar". The writer was right to decline V4's "as ... is called here", which would have added a claim about local usage.
+- V4 2, "the way led through the market to a mound, where the saint's shrine stood with a group of shrines of the thirteenth and fourteenth centuries": this is supported by Khalid in the team version. The group of "thirteenth and fourteenth century shrines" was "reached through the market", and the saint's shrine was "also situated on this mound". "With" keeps the relation of consensus 12 without placing the shrine inside the group. In the next sentence, "it" is singular and clearly the saint's shrine, so the wall still belongs to the right building.
+- V4 3, "from a son of Surkh-Posh": this is supported by Sharib in the team version: the grandson's *bay'a* was "from the saint's son", and no son is named. "Surkh-Posh" is the article's established name for the saint, so the pronoun problem is fixed, the reference is correct, and no son is wrongly named.
+- V4 4, "a board of the Archaeology Department recorded that a teacher named Baha-ul-Halim taught there": this is supported by the team version, where Baha-ul-Halim taught "at the madrassa". "A teacher" follows from "taught" and is not an embellishment. "According to" is avoided, so there is no source narration.
+- V4 5, cutting ", after he had settled down": nothing unsupported remains. The cut removes an unclear clause, the sentence still matches Khalid's placement "on Nanak's way to Sindh", and the tradition is still framed ("Sikh tradition ... holds", "is said to", "The story is doubted").
+- No changed sentence merges accounts, adds a quotation, or leaves a pronoun pointing at the wrong person.

@@ -1,0 +1,68 @@
+guru-gurpat-mandir-db-80-sirey-ghat: round 1 English changes (V1 r1 FAIL issue 1; V4 r1 FAIL issues 1 to 17), for the confirming round.
+
+MOVED SECTIONS (V4 2)
+Old order: Overview; The Sant; The Darbar Today; The Path of Nanak in Sindh; The Darbars of Sindh; After Partition.
+New order: Overview; The Sant; The Path of Nanak in Sindh; The Darbars of Sindh; After Partition; The Darbar Today.
+The paragraph "Sindh had always been proud of its mystical heritage. ..." moved from the end of After Partition to the end of The Darbar Today (its first sentence changed, below).
+
+Overview
+OLD: On a plot known as DB-80 in the Sirey Ghat quarter of Hyderabad, Sindh, stands the Guru Gurpat Mandir, also called the Darbar of Baba Gurpat Sahib.
+NEW: In the Sirey Ghat quarter of Hyderabad, Sindh, stands the Guru Gurpat Mandir, also called the Darbar of Baba Gurpat Sahib.
+OLD: It is a *darbar*, or shrine, of the Nanakpanthis, who follow the Nanakpanth, the path of Guru Nanak, and it is registered with Pakistan's Evacuee Trust Property Board as a functional *mandir*, or temple.
+NEW: It is a *darbar*, or shrine, of the Nanakpanthis, who follow the Nanakpanth, the path of Guru Nanak.
+OLD: It is built around a Sant, a holy man, revered as a descendant of Guru Nanak in the twelfth generation, in the Jagiasi lineage.
+NEW: At its heart is Gurpat Sahib, a Sant, or holy man, revered as a spiritual descendant of Guru Nanak in the twelfth generation, in the Jagiasi lineage.
+NEW (added sentence, from The Darbar Today and the relics paragraph): Pilgrims find space to stay there and a modest vegetarian eatery, and the relics he is said to have brought with him are still spoken of there.
+
+The Sant
+OLD: Around 1830 he moved on to Hyderabad.
+NEW: Around 1830, it is said, he moved on to Hyderabad.
+
+The Path of Nanak in Sindh
+OLD: The darbar belongs to the wider world of Guru Nanak's followers in Sindh.
+NEW: His darbar belongs to the wider world of Guru Nanak's followers in Sindh.
+OLD: The Lohanas and related mercantile groups followed two main cults, the Nanakpanth and the Daryapanth, ...
+NEW: The Lohanas and related groups of merchants followed two main paths, the Nanakpanth and the Daryapanth, ...
+OLD: Guru Nanak himself, tradition holds, visited Uch Sharif on his way to Sindh, towards the end of his travels.
+NEW: CUT
+OLD: As an outcome of the Singh Sabha, a movement of Sikh reform, the Sindhi Nanakpanthis were not included in the Sikh community, and they identified themselves as a Hindu religious sect.
+NEW: In the wake of the Singh Sabha, a movement of Sikh reform, the Nanakpanthis of Sindh were left out of the Sikh community and identified themselves as a Hindu religious sect.
+OLD: Baptised Sikhs look down upon them, and at Manora they were seen merging into the larger groups of Sikhs.
+NEW: Baptised Sikhs look down upon them.
+OLD: It is common to cover one's head before walking into a *tikana*, the temple that holds the Guru Granth Sahib, the holy book.
+NEW: It is common to cover one's head before walking into a *tikana*, in this sense the temple that holds the Guru Granth Sahib, the holy book.
+OLD: ... its main actors being the Amils, the literary class.
+NEW: ... its main actors being the Amils, the Hindu scribal and literary class.
+
+The Darbars of Sindh
+OLD: In Sindh the Persian word mostly used was *darbar*, a term used by Sikhs, Muslims and Hindus alike, and the same historian put its meaning simply: ...
+NEW: In Sindh it was the Persian word *darbar* that prevailed, a term used by Sikhs, Muslims and Hindus alike, and the same historian put its meaning simply: ...
+OLD: ... tied to the spread of a composite middle class and marked by the emergence of the *darbars*, which spread a *darbar* culture.
+NEW: ... tied to the spread of a composite middle class and marked by the rise of the *darbars* and of a culture centred on them.
+OLD: Some had been founded in the late eighteenth century, but the second half of the nineteenth saw a renaissance of the Nanakpanthi *darbars*. The religious recomposition that Sindh went through in the late nineteenth and early twentieth centuries showed itself in the building of many new Nanakpanthi *darbars* all over the province.
+NEW: Some had been founded in the late eighteenth century, but the second half of the nineteenth saw their renaissance, and the late nineteenth and early twentieth centuries saw many new ones built all over the province.
+OLD: Hyderabad was the Talpur capital, the capital of independent Sindh before the British conquest.
+NEW: Hyderabad, to which Gurpat Sahib is said to have moved, was the Talpur capital, the capital of independent Sindh before the British conquest.
+OLD: Under Talpur rule, from 1783 to 1843, the Amils, the Hindu scribal class, almost monopolised the office of *kardar*, the local revenue officer. The Sipahimalanis were a well known family of Amils of Hyderabad.
+NEW: Under Talpur rule the Amils almost monopolised the office of *kardar*, the local revenue officer, and the Sipahimalanis were a well known family of Amils in the city.
+OLD: The Sufi shrines of the city drew Hindus too. Tando Jahaniyya in Hyderabad was one of three Sufi traditions among the Hindu Sufis. Qutub Ali Shah was a famous Sufi from Hyderabad, and his *dargah*, his shrine, is in Jahaniyya, a neighbourhood of the city.
+NEW: One of the city's Sufi shrines drew Hindus too. The *dargah*, or shrine, of Qutub Ali Shah, a famous Sufi of Hyderabad, stands in Jahaniyya, a neighbourhood of the city.
+OLD: One community of musicians takes as its *pir*, its spiritual guide, Qutb Din Darya, whose shrine is called Tando Jahana and stands in the Civil Lines at Hyderabad.
+NEW: CUT
+(Unchanged: the Dalpat Sufi paragraph, including "Dalpat Sufi seems to have stayed in a place in Hyderabad that can be called a *darbar*."; the *sajjada nashin* sentence.)
+
+After Partition
+OLD: By early November 1947, 246,000 Hindus had already left Sindh by sea, air or rail, and by 1 January 1948 nearly 500,000 people were estimated to have sought refuge in India; estimates of how many left in all differ, from around a million to 800,000 or fewer. The departure of the Hindu elite and the influx of Muslim refugees from India, the Muhajirs, dramatically altered the local demography.
+NEW: At Partition in 1947, the departure of the Hindu elite and the influx of Muslim refugees from India, the Muhajirs, dramatically altered the demography of Sindh.
+OLD: In the early twenty first century government funding was seen in a wave of restorations of temples across Sindh.
+NEW: In the early twenty first century the government paid for a wave of restorations of temples across Sindh.
+
+The Darbar Today
+OLD: By the community's reckoning, the present building at DB-80, Sirey Ghat dates from the year 1988 of the Vikram Samvat, a Hindu calendar era, which is 1931 in the Gregorian calendar. It stands on a plot of some 595 square yards.
+NEW: By the community's reckoning, the darbar's present building, on a plot known as DB-80 in Sirey Ghat, dates from 1931, the year 1988 of the Vikram Samvat, a Hindu calendar era.
+OLD: Today it is kept as a registered charitable trust, and its trusteeship in former times is remembered under Bao Santokdas.
+NEW: Today it is kept as a registered charitable trust, and Pakistan's Evacuee Trust Property Board lists it as a functional *mandir*, or temple.
+OLD: The same milieu produced the darbars of Sant Baba Bhagat Ram, Bhai Sant Thawan Das and Gurdas Ram, all of them likewise registered with the Evacuee Trust Property Board.
+NEW: The same milieu produced three other *darbars*, all of them likewise registered with the Evacuee Trust Property Board.
+OLD: Sindh had always been proud of its mystical heritage.
+NEW: Sindh, where that memory is kept, had always been proud of its mystical heritage.

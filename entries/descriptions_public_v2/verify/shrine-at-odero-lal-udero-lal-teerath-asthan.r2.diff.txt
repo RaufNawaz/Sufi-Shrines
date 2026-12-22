@@ -1,0 +1,25 @@
+--- /tmp/shrine-at-odero-lal-udero-lal-teerath-asthan.r2.bak.md	2026-11-10 19:19:56.712263298 +0000
++++ shrine-at-odero-lal-udero-lal-teerath-asthan.md	2026-11-10 19:19:56.734998720 +0000
+@@ -14,11 +14,11 @@
+ 
+ ## Sheikh Tahir, the Living Saint
+ 
+-The saint of the shrine carries many names, and accounts of who he was differ. Muslim tradition at the shrine holds that the saint buried here was born a Hindu named Udero Lal and embraced Islam, becoming known as Sheikh Tahir. Some identify him with *Khwaja Khizr*, the deathless guide associated in Islamic lore with the waters, and in Sindh it is Udero Lal who is most often merged with Khizr. Muslims venerate him as a Sufi, a Muslim mystic, who may have belonged to the Suhrawardi order, founded by Shihab al-Din Suhrawardi. A Sufi lineage built for him at an unknown date makes him a disciple of Bahauddin Zakariyya.
++The saint of the shrine carries many names, and accounts of who he was differ. There is no settled date for his life: he is placed in the sixteenth or the seventeenth century. Muslim tradition at the shrine holds that the saint buried here was born a Hindu named Udero Lal and embraced Islam, becoming known as Sheikh Tahir. Some identify him with *Khwaja Khizr*, the deathless guide associated in Islamic lore with the waters, and in Sindh it is Udero Lal who is most often merged with Khizr. Muslims venerate him as a Sufi, a Muslim mystic, who may have belonged to the Suhrawardi order, founded by Shihab al-Din Suhrawardi. A Sufi lineage built for him at an unknown date makes him a disciple of Bahauddin Zakariyya.
+ 
+ More visibly in Sindh than in the Punjab, Hindus shared in the Muslim Sufi orders, and some saints were claimed by both communities. A historian of Islamic mysticism singled him out among such saints: "The most famous case is that of Shaikh Tahir, called by the Hindus Lal Udero, who is venerated by members of both communities, and about whose ecstatic 'states' strange legends are told".
+ 
+-There is no settled date for his life: he is placed in the sixteenth or the seventeenth century. He was one of the most ardent defenders of *wahdat al-wujud*, the unity of being. It is said that he saw God even in a camel, and started running after it.
++He was one of the most ardent defenders of *wahdat al-wujud*, the unity of being. It is said that he saw God even in a camel, and started running after it.
+ 
+ ## The Shrine and Its Devotion
+ 
+@@ -34,7 +34,7 @@
+ 
+ After Partition the cult of Jhulelal travelled with the Sindhi Hindus to India, where the Thakurs, his priests, migrated from 1947 onwards. There Jhulelal became the *isht devta*, the community god, of the Hindu Sindhis, and the embodiment of Sindhi culture in India.
+ 
+-At home the shrine at Odero Lal has endured as a symbol of tolerance and common humanity, a place of shared reverence for a single saint and a single sacred river. It continues to draw pilgrims of both faiths, Sindhi Hindus above all, for whom it is a spiritual homeland, and Muslims who honour the *Zinda Pir*.
++At home, for all its divisions, the shrine at Odero Lal has endured as a symbol of tolerance and common humanity, a place of shared reverence for a single saint and a single sacred river. It continues to draw pilgrims of both faiths, Sindhi Hindus above all, for whom it is a spiritual homeland, and Muslims who honour the *Zinda Pir*.
+ 
+ ## Bibliography
+ 

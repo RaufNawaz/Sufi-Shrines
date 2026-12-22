@@ -1,0 +1,22 @@
+3c3
+< The Dargah of Pir Ratan Nath, in the Jhanda Bazar of the walled city of Peshawar, is among the last living Hindu temples of that ancient frontier city. A shrine of the British colonial period, it is dedicated in practice to the Hindu god Shiva and centred on the veneration of Ratan Nath, a yogi and saint also called Baba Pir Ratan Nath. It belongs to the tradition of the Nath order of ascetic yogis, and it is one of only a small handful of Peshawar's temples still in regular use, alongside the nearby Kali Bari and the historic Gorakhnath temple at Gor Khatri. Its chief festival is *Maha Shivratri*, the great night of Shiva.
+---
+> The Dargah of Pir Ratan Nath, in the Jhanda Bazar of the walled city of Peshawar, is among the last living Hindu temples of that ancient frontier city. It is dedicated in practice to the Hindu god Shiva and centred on the veneration of Ratan Nath, also called Baba Pir Ratan Nath, a saint of the Nath order of ascetic yogis. It is one of only a small handful of Peshawar's temples still in regular use, and its chief festival is *Maha Shivratri*, the great night of Shiva.
+19,21c19
+< On *Maha Shivratri* devotees gather at the temple for worship. Peshawar's Hindus have also kept the festival at Katas. Hindus from Peshawar came to Katas in 2010, and at Shivratri in 2011 Hindu pilgrims from Peshawar arrived there in two large buses, about a hundred people, and the musical band had come from Peshawar too. Four marriages solemnised at Katas that Shivratri were, it was said, of girls from Khyber Pakhtunkhwa and FATA, the Federally Administered Tribal Areas, who had suffered in the floods of 2010.
+< 
+< Diwali, the festival of lights, is the city's other great Hindu festival. As one man put it: "If you want to see the lights of Diwali, go to Peshawar." Across Khyber Pakhtunkhwa, Hindu festivals are celebrated with much pomp.
+---
+> On *Maha Shivratri* devotees gather at the temple for worship. Diwali, the festival of lights, is the city's other great Hindu festival. It has been said: "If you want to see the lights of Diwali, go to Peshawar." Across Khyber Pakhtunkhwa, Hindu festivals are celebrated with much pomp.
+27c25
+< A Muslim figure bears a similar name: Shaikh Baba Ratan, or Hajji Baba Ratan. Tradition makes him a man born before the birth of Muhammad who became a companion of the Prophet. He is said to have come from Tabarhinda or Bhatinda in the Punjab, his death is placed in 1300, and he lies buried in the Punjab. Baba Ratan Hajji has also been identified with Gorakhnath. The Hajji and the yogi Ratannath are sometimes joined into one figure, but there is no consensus that they are one.
+---
+> A Muslim figure bears a similar name: Hajji Baba Ratan, whom tradition makes a man born before the birth of Muhammad who became a companion of the Prophet, and who lies buried in the Punjab. He has also been identified with Gorakhnath. The Hajji and the yogi Ratannath are sometimes joined into one figure, but there is no consensus that they are one.
+33c31
+< Muslim and Hindu meet in the temple's name, and the boldest mystical verse of the Punjab and Sindh goes beyond both. It sees a oneness in which every boundary of birth and creed falls away. In that vision, as one scholar of Sufism put it, "the Sufi is no longer Arab, Hindu, Turk, or Peshawari".
+---
+> Muslim and Hindu meet in the temple's name, and the boldest mystical poets of the Punjab and Sindh went beyond both, to a oneness in which every boundary of birth and creed falls away. In that vision, as one scholar of Sufism put it, "the Sufi is no longer Arab, Hindu, Turk, or Peshawari".
+37c35
+< Closer to home, at Partition the riots in the province were less intense than in the Punjab, and many Hindus and Sikhs stayed on in their ancestral lands because of the comparatively peaceful political situation. Since then Khyber Pakhtunkhwa has been home to a large proportion of religious minorities, who have lived there rather peacefully. Hindus form the largest minority, and thousands of them are part of mainstream society, often visible in its economic and political fabric.
+---
+> Closer to home, the riots of Partition were less intense in Khyber Pakhtunkhwa than in the Punjab, and many Hindus and Sikhs stayed on in their ancestral lands. Hindus are the province's largest religious minority, and thousands of them are part of mainstream society, often visible in its economic and political fabric.

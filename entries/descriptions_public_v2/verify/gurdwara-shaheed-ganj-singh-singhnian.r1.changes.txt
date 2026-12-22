@@ -1,0 +1,18 @@
+Round 1 fixes: gurdwara-shaheed-ganj-singh-singhnian (English)
+
+V1 (PASS, no issues). Optional notes:
+- V1 note 1: applied. "and pilgrims visit the two together" became "and pilgrims visit it alongside that shrine", close to v1 and the team version's "alongside the neighbouring shrine of Bhai Taru Singh".
+- V1 note 2: moot. The pilgrimage tourism sentence is cut (V4 issue 6).
+- V1 notes 3 to 5: no change needed.
+
+V4 (FAIL, 7 issues):
+1. applied: the paragraph on Ranjit Singh's patronage of gurdwaras in general is cut (said of the province, not of this site).
+2. modified: the team version leaves "the Maharaja" unnamed in Chishti's passage, so he is not identified as Ranjit Singh; the clause becomes "in earlier days" ("and in earlier days the place had been a source of open bounty to all").
+3. modified: the scripture and bounty sentence moved to the end of the first paragraph, recast as "Sikh scripture was read at Shahid Ganj then, and in earlier days ..." (its "too" no longer had anything to point back to); the second paragraph opens "The gurdwara stands ..." and goes on "Today it is maintained"; the third opens "The gurdwara is austere" so that "It" cannot be read as the Board.
+4. applied: the photograph of Jinnah at the Badshahi Mosque cut.
+5. applied: "Qaiser was asked to supervise the construction." (v1 wording); Panghedha and the "all the money" quotation dropped. Four quotations remain.
+6. applied: the pilgrimage tourism sentence cut.
+7. applied: the second gloss of *shahid ganj* dropped.
+V4 notes: Kar Sewa left unglossed (the team version does not explain it); Jinnah and Iqbal left as named; "the retelling that every Sikh child learns" kept (team version's own words).
+
+Checker: ok    gurdwara-shaheed-ganj-singh-singhnian  v1 11178 -> v2 6631 prose chars without verse (0.59), 4 quotations (exit 0)

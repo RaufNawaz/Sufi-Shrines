@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Change 1, "He took a full share of the outward sciences, the religious learning of the scholars, from Maulana Ismail Lahori": supported. "Outward sciences" is a plain English rendering of the team version's "exoteric sciences" (Lahori), and "religious learning" is the team version's own phrase ("He gave himself to religious learning and the Sufi path"). "Of the scholars" was accepted as a definitional gloss in round 2. Maulana Ismail Lahori and the turn to the inner sciences are unchanged. No new fact.
+- Change 2, "Abul Muali came from Delhi to Shergarh to enter his master's service": supported (Sharib: "He went from Delhi to Shergarh and presented himself in the service of Hazrat Shaikh Daud"). It only names the subject that "He" referred to, which resolves my round 2 note (b). The sentence still makes no claim about when he came.
+- Change 3, "and through his disciples, among them Shah Abul Muali, his name runs on in the chains of later masters": supported (team version Legacy: "Through his disciples his name runs on in the chains of later masters: through Shah Abul Muali ..."). The v1 consensus allowed naming Shah Abu Ishaq but did not require it. Dropping his name is a permitted cut, not a misleading one: "among them" signals that there were other disciples, and nothing core is lost. Abu Ishaq no longer appears anywhere in the public text. That is consistent, because his line was already cut in round 1.
+- None of the three changes touches a legend frame, a date or a consensus choice (name, 1575, the family's coming to the Punjab under basis (c)). None adds embellishment or talks about sources. The rest of the text is unchanged from the version that passed round 2.

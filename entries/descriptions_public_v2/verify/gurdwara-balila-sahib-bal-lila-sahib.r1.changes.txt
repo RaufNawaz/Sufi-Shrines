@@ -1,0 +1,84 @@
+Round 1 changes, gurdwara-balila-sahib-bal-lila-sahib. Backup: verify/gurdwara-balila-sahib-bal-lila-sahib.r1.backup.md
+
+V1 2 + V4 2: APPLIED (V4 2's 'Such stories' wording)
+OLD: There the young Nanak is remembered as a leader among his playmates and as a soul already absorbed in God.
+
+In his early years
+NEW: There the young Nanak is remembered as a leader among his playmates and as a soul already absorbed in God. Such stories fixed this patch of ground in the sacred geography of the *Panth*, the Sikh community, and a shrine rose to honour it.
+
+In his early years
+
+V1 2 + V4 2 (removal at old place): APPLIED
+OLD:  in Talwandi. These stories fixed this patch of ground in the sacred geography of the *Panth*, the Sikh community, and a shrine rose to honour it.
+NEW:  in Talwandi.
+
+V4 1: APPLIED
+OLD: Nanak was born there in 1469, though accounts of the date differ, and he spent his early years there. Accounts of his birthplace have not always agreed, but it is generally held to be Talwandi. The village was later renamed Nankana Sahib in his honour, and because he spent his early years there it has several gurdwaras marking events from his childhood, all of which the pilgrims visit.
+NEW: Nanak was born there in 1469, though accounts of the date differ; accounts of his birthplace have not always agreed either, but it is generally held to be Talwandi. He spent his early years in the village, which was later renamed Nankana Sahib in his honour, and it has several gurdwaras marking events from his childhood, all of which the pilgrims visit.
+
+V4 4: MODIFIED
+OLD: At sixteen, the stories go on, he herded cattle, and he became well acquainted with the dervish Sayyad Hussain and gained an intimate knowledge of the Sufi line of thought, though accounts of the dervish's name differ.
+NEW: At sixteen, the stories go on, he herded cattle. He became well acquainted with Sayyad Hussain, a dervish, or Muslim holy man, and gained an intimate knowledge of the Sufi line of thought, the mystical path of Islam, though accounts of the dervish's name differ.
+WHY: Glosses of dervish and Sufi applied in the plain dictionary senses used on the v2 Kiara Sahib row. 'named in some accounts Sayyad Hussain' not used: v1's consensus gives Sayyad Hussain as the name with 'accounts of the dervish's name differ', and that clause is kept on the name. Split into two sentences so the hedge sits on the dervish sentence, not the herding.
+
+V4 6 + V4 7: MODIFIED
+OLD: as keeper of the stores of Nawab Daulat Khan. There, the janamsakhis tell, he vanished in the stream for a week and came out saying, "There is only one God. There is no Hindu, no Mussalman." He married Sulakhini of the town of Batala on 24 September 1487, though accounts of the marriage differ.
+NEW: as keeper of the stores of Nawab Daulat Khan. He married Sulakhini of the town of Batala on 24 September 1487, though accounts of the marriage differ. At Sultanpur, the janamsakhis tell, he vanished into a stream for a week and came out saying, "There is only one God. There is no Hindu, no Mussalman."
+WHY: V4 6 applied ('into a stream'). V4 7: the marriage moved before the revelation so the saying leads into the hymns, but kept with its full date and hedge (v1 consensus) rather than 'By then ... in 1487', which would add a time relation the team version does not state. 'There' renamed 'At Sultanpur' so it does not point at Batala.
+
+V4 8: MODIFIED
+OLD: he was neither a practising Muslim nor a Hindu. His advice to his companions was to be a good Muslim if one was a Muslim and a good Hindu if one was a Hindu. He lived as a householder. Many Muslims acquainted with his teachings are devoted to him too, and to Nadeem, a Muslim painter, Guru Nanak was like a Muslim Sufi saint.
+NEW: he was neither a practising Muslim nor a Hindu, and he lived as a householder. His advice to his companions was to be a good Muslim if one was a Muslim and a good Hindu if one was a Hindu. Many Muslims acquainted with his teachings are devoted to him too; to one Muslim painter, Nadeem, Guru Nanak was like a Muslim Sufi saint.
+WHY: Applied, except 'like a Sufi saint': kept 'like a Muslim Sufi saint', the team version's words.
+
+V4 9: MODIFIED
+OLD: Later, after Pak Pattan, he travelled back to Talwandi again.
+NEW: Later, the stories go on, he travelled back to Talwandi again.
+WHY: Pak Pattan cut as V4 asks; the janamsakhi frame made explicit, as V1's note on this sentence suggests.
+
+V4 10: APPLIED
+OLD: His son Lakhmi Das, it was said, was worthy, but on his deathbed the Guru appointed not his son but his most loyal student as his spiritual successor: Lehna, to whom he gave the title Guru Angad.
+NEW: Though his son Lakhmi Das was said to be worthy, on his deathbed the Guru appointed as his spiritual successor not his son but his most loyal student, Lehna, to whom he gave the title Guru Angad.
+
+V4 11: MODIFIED
+OLD: to the Shiromani Gurdwara Parbandhak Committee, in exchange
+NEW: to the Shiromani Gurdwara Parbandhak Committee, the body that thereafter managed the historic gurdwaras, in exchange
+WHY: 'the body leading the reform' is not in the team version; used the team version's own gloss (as v1).
+
+V4 12 (a): MODIFIED
+OLD: Kartar, whose family was one of the first to move to Nankana Sahib, remembered
+NEW: Kartar, a Sikh whose family was one of the first to move to Nankana Sahib, remembered
+WHY: Kartar kept in this paragraph with his family's arrival (team version, his own words); V4's move of 'Kartar's family among the first' into the Khyber Pakhtunkhwa migrants is rejected because the team version does not say where Kartar's family came from. The next paragraph reworded so the two no longer read as a contradiction.
+
+V4 12 (b): MODIFIED
+OLD: A Sikh community has since returned to the town, recent migrants from Khyber Pakhtunkhwa, and most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims. At one time Surjeet, one of the town's Sikhs, explained that the gurdwara was under renovation.
+NEW: Other Sikh families followed, recent migrants from Khyber Pakhtunkhwa, and most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims. At one time Bal Lila itself was under renovation, as Surjeet, another of the town's Sikhs, explained.
+WHY: Surjeet sentence reordered and introduced as another of the town's Sikhs (team version: 'one of the Sikhs of the town'). 'returned' replaced by 'followed', since the team version calls them recent migrants, not returnees.
+
+V4 13: MODIFIED
+OLD: The field of the Guru's play is still a place for children's games. At Lohri, sports competitions are arranged for children within the gurdwara's premises, though accounts differ on how long and how regularly the custom has been kept.
+
+Lohri is an ancient festival of the Punjab that commemorates the change of season. It is celebrated on the 13th of January, generally the last night of the month of Poh, with a village bonfire, dry fruit and folk songs; the children collect the wood, and *kheer*, a rice pudding, is left to cool overnight. After the creation of Pakistan this indigenous festival of the Punjab died down, and at Nankana it was being revived by a group of Pathan men living in the Punjab.
+NEW: Lohri is an ancient festival of the Punjab that commemorates the change of season. It falls on the 13th of January, generally the last night of the month of Poh, and is kept with a village bonfire, dry fruit and folk songs; the children collect the wood. After the creation of Pakistan this indigenous festival of the Punjab died down, and at Nankana it was being revived by a group of Pathan men living in the Punjab.
+
+The field of the Guru's play is still a place for children's games. At Lohri, sports competitions are arranged for children within the gurdwara's premises, though accounts differ on how long and how regularly the custom has been kept.
+WHY: Reorder applied (explanation first) and the kheer clause cut. Dry fruit and folk songs kept (team version, length). 'Pashtuns' gloss of Pathan not added: not in the team version or the glossary (as ruled on gurdwara-patti-sahib).
+
+V1 1 + V4 14: APPLIED (V4 14 wording, which carries V1 1's move)
+OLD: In Aurangzeb's reign the sum of the worship of Baba Nanak's followers, as the Guru was also called, was the reading of their master's verses, which they sang to melody. His verse is sung beyond the gurdwaras too: in Sindh, Sain Vasan Shah became famous for reciting the *banis* of Shri Guru Nanak and the *kalams*, the poems, of the Sufis. They counted service to those who come and go, the traveller and the guest, as the highest worship, and whoever arrived at midnight speaking Baba Nanak's name they treated as a brother and a friend and served, even a stranger or a thief. The tradition of *langar* is believed to have begun with Guru Nanak himself.
+NEW: In Aurangzeb's reign the worship of the followers of Baba Nanak, as the Guru was also called, consisted in reading their master's verses, which they sang to melody. They counted service to those who come and go, the traveller and the guest, as the highest worship, and whoever arrived at midnight speaking Baba Nanak's name they treated as a brother and a friend and served, even a stranger or a thief. The tradition of *langar* is believed to have begun with Guru Nanak himself. His verse is sung beyond the gurdwaras too: in Sindh, Sain Vasan Shah became famous for reciting the *banis* of Shri Guru Nanak and the *kalams*, the poems, of the Sufis.
+
+V4 3: REJECTED
+OLD/NEW: unchanged ("His poem on the sacred thread begins:"; "At sixteen, the stories go on, he herded cattle.")
+WHY: "In its place he offered a thread of his own, in a poem" ties the poem to the boy's refusal, a link that rests only on the reconstruction v1 ruled out (v1 notes; same ruling on gurdwara-patti-sahib and gurdwara-chakki-sahib). "near the village" and "while he herded cattle he became acquainted" add a place and a simultaneity the team version does not give.
+
+V4 5: REJECTED
+OLD/NEW: unchanged ("and that Nanak left the town with Bhai Mardana. The tale is remembered as the *Sacha Sauda*, the "true bargain"."; "a singer named Mardana sang his verses")
+WHY: "the singer who would travel with him" calls a companion more than the team version says at this point and joins Bhai Mardana of the Sacha Sauda to the singer Mardana, which v1 kept apart (v1 note 11). The team version does not explain why the bargain was "true", so no explanation can be added.
+Writer follow-ups (referent checks after the moves):
+- V4 4 final wording: OLD (as first applied above) He became well acquainted with Sayyad Hussain, a dervish, or Muslim holy man, and gained an intimate knowledge of the Sufi line of thought, the mystical path of Islam, though accounts of the dervish's name differ.
+  NEW: He became well acquainted with Sayyad Hussain, a dervish, or Muslim holy man, though accounts of the dervish's name differ, and gained an intimate knowledge of the Sufi line of thought, the mystical path of Islam.
+  WHY: the hedge now sits next to the name it qualifies (V4 4's dangling complaint).
+- Section opening: OLD "From Talwandi he went to Sultanpur" NEW "From Talwandi Nanak went to Sultanpur" WHY: a section should not open on a bare pronoun.
+
+Totals: V1 2 applied. V4 14: applied 4 (1, 2, 10, 14), modified 8 (4, 6+7, 8, 9, 11, 12, 13; 6 itself applied as worded), rejected 2 (3, 5).

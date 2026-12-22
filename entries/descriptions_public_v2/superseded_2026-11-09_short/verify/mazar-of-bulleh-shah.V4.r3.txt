@@ -1,0 +1,12 @@
+VERDICT: FAIL
+ISSUES:
+1. [5] "In another poem he is the pupil who cannot get past *alif*, the first letter of the alphabet. He turned on dry scholarship with a cry that has become proverbial:" -> The first sentence says what the quotation's second line says ("Only one letter 'A' is all you need") just before the reader gets to it, so the line loses its punch. The two sentences also read as two separate introductions to one quotation. -> CUT "In another poem he is the pupil who cannot get past *alif*, the first letter of the alphabet." so that the paragraph reads: "He turned on dry scholarship with a cry that has become proverbial:"
+2. [4/7] "the year his tomb keeps is 1171 of the Hijri calendar, which corresponds to 1757 or 1758, and tradition holds" -> "Hijri" is never explained, and "the year his tomb keeps" is an awkward phrase. Together they make the reader stop in the middle of the death passage over a date that adds nothing to the story. -> "the date on his tomb corresponds to 1757 or 1758, and tradition holds"
+NOTES: All five round-2 fixes are in, and the article now reads as an engaging, clear story. The opening is plain. The Sayyid-and-Arain conflict drives the life, the six quotations suit a poet saint, and the dancing at the shrine pays off The Dancing Disciple well. Some points of taste:
+- The Dancing Disciple still comes after the account of his death.
+- "Tradition holds that the orthodox once shunned his grave" in The Shrine Today echoes the burial story told earlier. It works as a callback, but a reader will notice the repeat.
+- "Much of his poetry is spoken in a woman's voice" sits a little loosely between the evening scene and the song. It does set up the dancing girl, though.
+- "Love, not lineage, he proclaimed, was the only nobility" still turns abruptly to *sama*.
+- The birthplace and family paragraph in The Saint is the most encyclopedic one left, but it is short.
+- "He died a disenchanted man" sits slightly against the hopeful close. That tension may be worth keeping.
+- The last section is four paragraphs and does not drag. The closing line is a good place to stop.

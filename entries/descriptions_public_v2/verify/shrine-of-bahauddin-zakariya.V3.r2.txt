@@ -1,0 +1,16 @@
+Confirming round (round 2), V3 Urdu fluency. Diff against verify/shrine-of-bahauddin-zakariya.ur.r1.backup.md (python difflib, by sentence): only the sentences in ur.r1.changes.txt moved: 16 entries, 17 sentences in 12 paragraphs, with the burial sentence split in two. Nothing else changed. No Latin letters and no en or em dashes; asterisks balanced; verse untouched.
+VERDICT: FAIL
+ISSUES:
+1. [ambiguous word order, r1 issue 1 only half resolved] "1970 کی دہائی میں بھی پاکستانی گلوکار فخر الدین عراقی کا عشقیہ کلام ان کے مرشد حضرت بہاؤالدین کے مزار کے دروازے پر گا رہے تھے۔" -> Naming the master fixes the pronoun. But r1 also flagged "پاکستانی گلوکار" placed directly before the name, and that word order was kept. In Urdu, title + name is the normal apposition (as in "پاکستانی گلوکار نصرت فتح علی خان کا"), so the reader first takes Iraqi to be "the Pakistani singer Fakhr al-Din Iraqi". The sentence only sorts itself out at the plural گا رہے تھے. -> 1970 کی دہائی میں بھی فخر الدین عراقی کا عشقیہ کلام ان کے مرشد حضرت بہاؤالدین کے مزار کے دروازے پر پاکستانی گلوکار گا رہے تھے۔
+NOTES:
+- Round 1 issues: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 and 12 are resolved. Each new sentence is natural and correct, and none introduces a fault of gender, agreement, pronoun or repetition. The details:
+  - ناگوار گزری agrees with بات.
+  - "خرقہ ... جو ... علامت تھا" agrees with خرقہ.
+  - In "انہیں اپنے سوال کا جواب", اپنے binds to the dative subject, which is standard. "کہیں اور سے نہیں، اللہ کی طرف سے ملا ہے" reads idiomatically.
+  - The extraposed relative "اس عورت سے پوچھ گچھ کی جس کا اس الزام سے تعلق تھا" is natural.
+  - The adaptations to issues 3 and 9 (no name for what God's answer replaced; the قلندر gloss kept as جہاں گرد per the brief) are sound.
+- In the context of the new "اس کا شمار مقبول ترین مسلم زیارت گاہوں میں ہوتا ہے", اس follows "یہ آج بھی آباد درگاہ ہے ..." and reads as the shrine. It is clear.
+- "کیونکہ شیخ جلال سات برس خود اپنے پیر کی خدمت میں رہ چکے تھے" is unambiguous and idiomatic (خود اپنے is the emphatic reflexive). Taste: after the present "ان پر لازم ہے", "رہ چکے ہیں" would keep the speaker's tense.
+- Taste: "خلافت یعنی دوسروں کی رہنمائی کے اختیار کی علامت" places the gloss between خلافت and the کی it shares with اختیار. It reads acceptably, and خلافت hardly needs a gloss for an Urdu reader. "جو خلافت کی علامت تھا" alone would be lighter if the gloss is not wanted.
+- Taste: "روزانہ نماز، قوالی اور لنگر کا معمول": "روزانہ کی نماز" was the more standard adjectival form, but the new phrase is acceptable. جہاں گرد comes twice in the Iraqi paragraph, two sentences apart, which is acceptable. "اس عورت ... اس الزام ... اس نے" stacks three اس, but each is clear.
+- Taste notes from r1 that were not applied (منصف/ثالث, the repeated "روایتیں مختلف ہیں") remain taste.

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Shrine and Its Devotion, paragraph 3: "suggests the reputation for open-handed generosity" | "اس فیاضی اور دریا دلی کی شہرت کا پتا دیتا ہے". The English "suggests" is a mild inference, and "پتا دیتا ہے" is acceptable for it. "کی طرف اشارہ کرتا ہے" would keep the softer tone more closely if wanted.
+2. The Shrine and Its Devotion, paragraph 2: "شادی" یعنی وصال adds a short gloss that is not in the English. It adds no fact, so it is fine. It could be dropped to stay closer to the English.
+3. The Shrine and Its Devotion, paragraph 1: the gloss on Friday ("the day of congregational prayer") is dropped. This is a familiar thing to an Urdu reader, so the brief allows it.
+4. The Shrine and Its Devotion, paragraph 4: "has endured across some eight centuries of tradition" | "روایت کے مطابق یہ مزار کوئی آٹھ صدیوں سے قائم ہے". This keeps the meaning that the age rests on tradition, so it is acceptable.
+5. The remaining glosses are dropped as the brief allows: langar, Makhdoom, gnostic, pir, khirqa of khilafat, murshid, wali, fatiha and ʿurs. Italics on ordinary words are removed. The verse is given as a short Urdu meaning paragraph with no credit line, as the brief directs.

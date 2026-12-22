@@ -1,0 +1,3 @@
+[V1 r3 1 (and V4 r3 note 2): the disciple named before 'his']
+OLD: In the poetry of his own Sufi path, one disciple is said to have had visions
+NEW: One disciple, in the poetry of his own Sufi path, is said to have had visions

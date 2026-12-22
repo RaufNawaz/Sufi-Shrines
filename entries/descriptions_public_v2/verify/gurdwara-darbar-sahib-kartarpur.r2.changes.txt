@@ -1,0 +1,43 @@
+Round 2 changes: gurdwara-darbar-sahib-kartarpur (English). Backup: verify/gurdwara-darbar-sahib-kartarpur.md.r2.backup
+
+V1 1: APPLIED in v1's wording.
+OLD: but not in the Khalsa, the order of initiated Sikhs.
+NEW: but not in the Khalsa, the order of initiated Sikhs; he himself wore the garb of a baptised Sikh of the Khalsa.
+
+V4 1: APPLIED (two edits).
+OLD: Yet it was beside the Ravi that he finally settled, and the janamsakhis, the cycles of tales told of the first Guru's life, remember how the place began.
+NEW: Yet in the end he settled, and the janamsakhis, the cycles of tales told of the first Guru's life, remember where and how.
+
+V4 1: APPLIED (two edits).
+OLD: The janamsakhis tell that he came to the region between
+NEW: They tell that he came to the region between
+
+V4 2: APPLIED. The team version says "his own parents and Mardana's" of the Guru (Dhillon), so "The Guru's parents" is supported.
+OLD: His parents came to live there, and so did the parents of Mardana
+NEW: The Guru's parents came to live there, and so did the parents of Mardana
+
+V4 3: APPLIED. Same facts as the team version ("everyone who could drew water, ground wheat, gathered wood, cooked, served and scrubbed").
+OLD: In the kitchen everyone who could drew water, ground wheat, gathered wood, cooked, served and scrubbed, and people brought whatever they could for the evening meal.
+NEW: Everyone who was able worked in the kitchen, drawing water, grinding wheat, gathering wood, cooking, serving and scrubbing, and people brought whatever they could for the evening meal.
+
+V4 4: APPLIED (cut). V1's tighter "In the story, a cubit of consecrated ground ..." was considered, but it still cannot say whose ground it was or why the bones mattered, because the team version does not say. The paragraph keeps the caste point through the pangat sentence.
+OLD:  One of the janamsakhi stories tells of a Brahmin who came while the *dera* was being built, and of his "kitchen" there. A cubit of consecrated ground was dug and bones were found, and the Brahmin relented and asked to share in the *langar*.
+NEW: 
+
+V4 5: APPLIED (reorder only).
+OLD: In one of the stories of the settlement, Moola Keer, one of the earliest settlers, covered for a guest who had stolen his wife's jewellery, and the thief confessed after the *kirtan*.
+NEW: In one of the stories of the settlement, a thief confessed after the *kirtan*: Moola Keer, one of the earliest settlers, had covered for a guest who had stolen his wife's jewellery.
+
+V4 6: MODIFIED. "on pilgrimage to Jwalamukhi" is kept as a v1 consensus choice. The repeated clause "became his disciple after the Guru had settled there" is removed as V4 asks.
+OLD: Lehna became his disciple after the Guru had settled there; the janamsakhis tell that he was on pilgrimage to Jwalamukhi when he reached Kartarpur, and that he stayed on, working in the fields, on a building site and in the *langar*.
+NEW: Lehna, the janamsakhis tell, was on pilgrimage to Jwalamukhi when he reached it, and he stayed on, working in the fields, on a building site and in the *langar*.
+
+V4 7: APPLIED.
+OLD: to avoid the ire of his sons.
+NEW: to avoid the ire of Guru Nanak's sons.
+
+V4 8: APPLIED. The sentence keeps V1 r1's facts. The scripture's name is dropped here so that the Adi Granth and the Guru Granth Sahib do not both carry the same gloss.
+OLD: Today the *Guru Granth Sahib*, the Sikh scripture, is installed and read within,
+NEW: Today the Sikh scripture is installed and read within,
+
+Ratio after the fixes: 0.583 (10,632 / 18,237). Checker --english-only: ok, exit 0.

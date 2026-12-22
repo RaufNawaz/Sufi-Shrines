@@ -1,0 +1,27 @@
+darbar-malik-ahmad-ayaz, round 1 changes (writer). Backup of the r1 text: scratchpad ayaz.r0.md (not in the repo).
+Checker after changes: ok  v1 14437 -> v2 9022 prose chars without verse (0.62), 4 quotations, exit 0 (0.65 before).
+
+V1 1  applied: "Ayaz's answer is the point of the story: he" -> "Ayaz obeyed: he" (V1's wording; the story's moral in the team version is about improvisation, not Ayaz).
+V1 note (transformed)  applied: "with his servant Ayaz as the exemplar of the servant" (V1's wording; only the king is transformed in the team version).
+V1 note (melon)  applied: "That devotion shows in the story of the melon."
+V4 1  applied with change: Overview now "Darbar Malik Ahmad Ayaz, as the shrine is called, is the resting place of ... Sultan Mahmud Ghaznavi, the warrior king of Ghazna, and governor of Lahore. It stands in ... near the shrine of Data Ganj Bakhsh."; "later" not used (it would set an order of offices the team version does not give); "as the shrine is called" removed from The Shrine. Data Ganj Bakhsh as the name of Darbar Ali Hajveri Ganj Bakhsh follows v1 judgement calls 10 and 11.
+V4 2  applied: "It is a living Muslim shrine" (the team version's "active").
+V4 3  applied: "in 993 AD" cut (a permitted omission; the origin clause stands).
+V4 4  applied with change: "To test them, the minister once summoned everyone at midnight to eat." V4's "everyone was once summoned" rejected: it drops who did the testing and whom he tested.
+V4 5  applied (cut): the throne story; it reads as a contradiction of Mahmud dying as king and Masud succeeding, and its "his two sons" stays ambiguous (v1 judgement call 3). A permitted omission; it does not reopen the consensus.
+V4 6  applied: Majdud's name cut ("Masud's young son"); "another of Masud's sons, Maudud" (Majdud was also Masud's son, so "another" is supported).
+V4 7  applied with change: "and has been dismissed as the conjecture of later writers." V4's "some have dismissed it" rejected: it changes the hedge and adds a count; the v1 consensus clause keeps its passive.
+V4 8  applied: "in the year 450 of the Islamic calendar".
+V4 9  applied: "Some say he was poisoned ...; others, that his death was natural." (the shrine's two tellings, as in the team version).
+V4 10  applied with change: the allegory paragraph opens "Those old clothes became the subject of an allegory by the poet Rūmī, in which Ayaz would look at the worn out shoes and shabby clothes ..."; the reintroduction "Mahmud's favourite slave" cut, the shoes and clothes kept (V4's fix would cut the allegory's content and the length).
+V4 11  applied with change: "religious law" for "the Path of the Law"; "a verse of the Qur'an, like a watchman, warned him" keeps the team version's watchman and its warning. V4's "came to him as a warning" rejected: it changes the image the team version gives.
+V4 12  applied: "Zil Hajj, a month of the Islamic calendar".
+V4 13  applied with change: "The market around it, Shah Alam Market, is said to be the largest in Asia." (the *mazār* clause cut as repetition of the opening); the next sentence's "around the small site" changed to "there" to avoid repeating "around".
+V4 14  applied with change: cut "after Mahmud Ghaznavi's death he left his residence" (obscure) and shortened the virtues to "generous, loyal, brave and kind"; "fought alongside the king" kept, as it is one of the shrine's own stated reasons and costs no clarity.
+V4 15  applied with change: the "slave of his slave" clause cut so the closing quotation lands; V1's wording for the exemplar; "The warrior king" (Ghazna now in the Overview).
+V4 16  rejected as a cut, applied as a reorder: the romance clause is a v1 consensus hedge ("the bond as love ... with one clause") and may not be dropped; moved from the end of the paragraph into its first sentence as v1 had it ("In poetry the king and his servant became a model of love, though the romance itself has also been regarded as a literary growth of post Seljuq times.").
+V4 note (order)  applied: Stories of Love and Obedience moved to follow The Slave and the King, so the allegory of the old clothes follows the old clothes and the legends are no longer a flashback.
+V4 note (sheets, bathing)  not applied: the team version does not say what is changed or bathed.
+V4 note (polluted water)  not applied: a loss the team version reports; kept.
+
+Totals: applied 8 (V1 1, V4 2, 3, 5, 6, 8, 9, 12); applied with change 8 (V4 1, 4, 7, 10, 11, 13, 14, 15); rejected 1 (V4 16, moved instead of cut). Optional notes: V1 two applied; V4 order applied, two not applied.

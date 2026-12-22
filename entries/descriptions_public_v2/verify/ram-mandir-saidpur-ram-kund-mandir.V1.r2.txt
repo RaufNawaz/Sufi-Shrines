@@ -1,0 +1,31 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. "Beyond the Sufis, the *jogis*, the ascetics, are said to be fascinated by Rama." This applies my r1 note 3, but it goes one step further than the team version. That text reports only that "Murad stated that the jogis are fascinated by Rama". It neither calls the jogis Sufis nor sets them apart from the Sufis. "Beyond the Sufis" works as a reader's classification of the gloss "ascetics" and is not a factual claim about this site, so it is not an issue. A wording that classifies nobody would be: "The *jogis*, the ascetics, are said to be fascinated by Rama too."
+2. "No figure was ever as present in accounts of the traditional pilgrimage to the goddess Hinglaj as Rama." The team version's quotation says "representations", which can cover images and rites as well as narratives, and "accounts" is narrower. The words are not in quotation marks and the sense holds, so this is acceptable. "in the telling of the traditional pilgrimage" or "in the traditional pilgrimage" would avoid the narrowing.
+3. "In the legend the goddess's army defeated him at a mountain pass, he fought a battle of twelve years". The team version says only "the Ungakhera Bherum Luk pass", so "mountain" is a definitional reading of "pass", and it fits the next sentence, "the mountain opposite the temple". The order (defeated at the pass, then the battle) follows the team version. Supported.
+4. "Rama's birth is kept at Ram Navami, a festival Hindus have been celebrating for centuries: streets are lit and the entire community takes part." The team version places "Streets are lit and the entire community takes part" between the Eid Milad-Un-Nabi argument and the Ram Navami line, without saying which festival it describes. Reading it as describing Ram Navami is the natural reading, and v1 passed it, so it is not an issue.
+5. "Ram is also a Hindu name of God." Now that the section opens with this sentence, "also" points back to the Overview's "seventh incarnation ... divine hero", two sections earlier. The sense is clear and the facts are supported (Shackle's gloss). Any change here is taste, for V4.
+6. "The temple's sanctity is bound to the belief that Rama ..." The team version says "The site's sanctity". The springs and pools belong to the same site, so "temple" is not misleading. The removal of "held by tradition" is acceptable: "the belief" still frames the passage as belief, and the springs' names stay "traditionally named".
+7. I checked every change in en.r1.changes.txt against the team version, and each is supported:
+   - The Overview's description of Rama follows the v1 consensus choice. Its gloss of the Ramayana as "the epic of his life and of his victory over the demon king Ravana" is supported by the Dussehra "victory over Ravana" and by Shackle's "who killed Ravan".
+   - "his wife Sita and his brother Lakshmana" comes from Shackle and Chishti, and "his follower Hanuman" from Khalid.
+   - "building" for "fabric" and "the Authority" for "it" are both supported.
+   - The bar on worship in 2020 and the continuing appeal are supported.
+   - "the ten headed king of Lanka" is supported, and the hyphen is removed.
+   - "Lakshmana shared Rama's exile and his attack on Lanka" is supported by the site's legend and Shackle's "under attack by Ram and Lachhman".
+   - The twins sentence is supported by Khalid and follows the v1 consensus choice.
+   - The cheonkul cut loses nothing of the heart.
+   - The Hinglaj rephrasings and the cut of the pass's name are supported.
+   - "Along the route are his places of pūjā" is supported.
+   - "Much of what marks the journey ... has now been destroyed" fairly renders "now largely destroyed".
+   - The Bulleh Shah introductions are supported. "sets the appeal to Ram beside the tilak" does not wrongly make the poet the one who appeals.
+   - Madho Lal Hussein "often uses Ram, among other names, in place of Allah" is supported.
+   - The Sehwan introduction is supported, and the cut of "Muhammad, Ali, or Ram" loses nothing.
+   - In the Sachal and Qutub Ali Shah sentence, the v1 judgement call 6 reading stands.
+   - In the reordered last paragraph, every clause is supported. "some held that 'Ram and Rahim were the same Being'" is verbatim, and its framing as a view is right.
+8. The quotations are the four verse blocks and the inline lines "The whole world begs your favours, O Ram" and "Ram and Rahim were the same Being". All are verbatim from the team version and attributed correctly: Shackle for Bulleh Shah, Naveed Alam for Madho Lal Hussein, and Omar Kasmani for Mai Dhadli's song.
+9. Nothing rests on a reading marked uncertain or [OCR?]. There is no citation, narration of sources, signposting or archive language. The legends are framed as legends throughout ("the belief", "traditionally named", "Local memory", "Its legend tells", "In the legend", "it is said", "According to legend", "It has been argued").
+10. The core identity is intact: a Hindu temple to Rama at Saidpur, why it is sacred, what became of it, and why worship is barred. Rama's place in devotion is also kept: the festivals, the Hinglaj pilgrimage, and Ram as a name of God in Sufi verse. No cut leaves a sentence misleading.

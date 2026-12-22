@@ -1,0 +1,35 @@
+# gurdwara-malji-sahib round 2 changes (V4 r2 issues 1 to 5, V1 r2 note c)
+
+V4 1 MOVED (sentence unchanged, from the head of its paragraph to its end)
+OLD: Guru Nanak spent a major portion of his life in what is today Pakistan: he was born there, first preached travelling through the region, and eventually settled in a small village now on the Pakistani side of the border. He married
+NEW: He married
+
+V4 1 (second half)
+OLD: but they are most often counted as four.
+NEW: but they are most often counted as four. Guru Nanak spent a major portion of his life in what is today Pakistan: he was born there, first preached travelling through the region, and eventually settled in a small village now on the Pakistani side of the border.
+
+V4 2 CUT
+OLD: In the same reign the Udasis, devotees of Baba Nanak, were counted among the dervishes of India, and their worship, too, was the singing of his verses.
+NEW: (cut)
+
+V4 3 MOVED (first half)
+OLD: In 2011, by media reports, only three thousand came.
+NEW: (cut)
+
+V4 3 MOVED (second half)
+OLD: at ten to fifteen thousand every year.
+NEW: at ten to fifteen thousand every year. In 2011, by media reports, only three thousand came.
+
+V4 4 (true: she named these and more)
+OLD: with Shah Hussain, Bulle Shah and Baba Farid,
+NEW: with Baba Farid and others,
+
+V4 5
+OLD: and most of the newcomers were housed within the gurdwaras
+NEW: and the newcomers were mostly housed within the gurdwaras
+
+V1 note c
+OLD: His eldest son, Sri Chand, is believed
+NEW: Guru Nanak's eldest son, Sri Chand, is believed
+
+Referents checked after the moves: 'He married' opens its paragraph after the Sultanpur paragraph, whose only person is Nanak; 'He preferred' follows the moved sentence whose subject is Guru Nanak; 'Because Guru Nanak spent' unchanged.

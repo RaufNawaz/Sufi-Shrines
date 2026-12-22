@@ -1,0 +1,49 @@
+Round 2 changes, shrine-of-fariduddin-ganjshakar (V1 r2 FAIL, 6 issues; V4 r2 FAIL, 31 issues). Backup of the pre-round English: verify/shrine-of-fariduddin-ganjshakar.r2.backup.md. V1 wins over V4 where they conflict; every V4 replacement checked against the team version.
+
+V1 1 applied (with V4 2): "Farid's own given name was Mas'ud." now opens the pair, before the Najib al-Din sentence.
+V1 2 applied: "the soldiers of Sultan Nasir al-Din's army". The team version does not say plainly who he was (only that Ulugh Khan kept him from the saint in 1252 or 1253, marching on Multan), so the name stands without a gloss.
+V1 3 applied: the order is restored (shaved; bed and severe training; then the hairdresser saying, which justifies the training). V4 23's round 1 move is undone.
+V1 4 applied by V4 11: the Bibi Fatima clause is cut; "One daughter was married to ... Badr al-Din Ishaq" remains, with no "another".
+V1 5 applied: "Accounts of Baba Farid's family give him between two and four wives."
+V1 6 applied: "At one *ʿurs* the evening *sama* was filled with the songs of Amir Khusrau and the Persian songs of Baba Farid himself. A song called his most popular *qawwali* runs:" (also V4 31's request, in V1's wording.)
+V1 note, Ajodhan applied: "Ajodhan was his home for the rest of his life." (= V4 7).
+V1 note, karir applied: "behind the *qawwals* across from the *karir* tree".
+V1 note, 2001 applied: the 2001 sentence no longer heads the historical rite. The Diwan paragraph now reads "when it is opened by the Diwan; ... Traditionally the Diwan personally unlocked ..., followed by throngs ... which in the 1880s were estimated at fifty to sixty thousand." "On the eve of the *ʿurs* in 2001 tens of thousands of devotees flooded ..." now closes the tragedy paragraph, directly before the 1 April 2001 stampede.
+
+V4 1  applied: the birth sign paragraph moved to follow the first paragraph of The Saint.
+V4 2  applied in V1's wording: elder brother (Azz al-Din Mahmud) and sister (Hajira) cut; "His younger brother, Najib al-Din, became his disciple and *khalifa* ...".
+V4 3  adapted: "traced their descent to Umar ibn al-Khattab" applied; "who came to Lahore and was later made *qazi*, or judge, of Kothewal". "later" added because in the team version he went from Lahore to Kasur before the appointment; three sons and goods cut.
+V4 4  adapted: "A visitor to Kothewal, Shaikh Jalal al-Din Tabrizi, it is said, met him there; the townsfolk spoke to him of the young man as deranged, and he broke open a pomegranate and offered it to him. Farid, who was fasting, refused it." (split in two for length and clarity).
+V4 5  applied: "His long fasts are said to have produced a miraculous sweetness, and from it he earned the title *Ganjshakar*, ..." (the miracle stays "said").
+V4 6  applied: "at last permitted it."
+V4 7  applied: "Ajodhan was his home for the rest of his life."
+V4 8  adapted: the closing Jami mosque sentence is cut from the arrival paragraph. Its gloss moves to the first mention ("He lived near the town's Jami mosque, the mosque of the Friday congregation, ..."). The hostility paragraph reads "The *qazi* of Ajodhan, the town's judge, was his fierce opponent". V4's "the town's Jami mosque had a resident *qazi*" declined: the team version (Eaton) places a resident qadi in the town, not in the mosque, and does not say he was the same qazi as Sharib's opponent.
+V4 9  applied: "though his own family often went hungry", "He refused the land grants that were offered to him and" and "they often suffered the pangs of starvation and great hardship" cut; "He married and had a large family, and it was at Ajodhan that his children were born."
+V4 10 applied: "Nizamuddin Auliya, who would become his disciple, remembered that the night he himself ate *delah* ..." (the team version: Nizam ad-Din's own "when I ate delah").
+V4 11 applied: the two family paragraphs moved after the starving son paragraph; "The eldest, Nasir al-Din, lived as a cultivator" and the Bibi Fatima clause cut.
+V4 12 adapted: "A sorcerer's son, too, is said to have worked magic against him" (V4's "Another," would make the sorcerer's son a second magician, which the team version does not say; "too" marks a separate report).
+V4 13 applied: "To a Sufi leaving Ajodhan for Delhi he said of the *maliks* and *amirs*, the nobles and commanders of the court: ..."
+V4 14 applied: the Kirman merchant sentence cut.
+V4 15 applied: "Some stories turn on his power, and on his anger."
+V4 16 applied: "charged this young follower to become the embodiment of love in the capital city of Delhi, and his parting words to him were remembered: ..." (Kugle's shade of mercy compressed, not altered).
+V4 17 applied, checked: "Nizamuddin made three visits in all, and after the last, in 1265, he was appointed *khalifa* in Delhi and received his *khilafat-nama*" (Rizvi: third visit February 1265, *khilafat-nama* 29 June 1265; Schimmel: appointed after the third visit).
+V4 18 applied, checked: "lived a chaste *kaniz*, a maidservant, whom ..." (Sharib: a kaniz, a chaste woman, is one person); "since meeting Baba Farid" (the same man as Sharib's Baba Sahib).
+V4 19 applied: "Other disciples pass through his story." and the Shams al-Din Turk sentence cut; the Hasan figs story compressed into one sentence ("Sabir once sent Hasan the *qawwal* ... to Baba Farid with a few *gular* figs; the saint shared them ...") and placed in the Sabir paragraph before its closing "Accounts of Sabir are not settled ...". "Through these two disciples" became "Through Nizamuddin and Sabir the order divided", since the paragraph before is now about Sabir and Jamal al-Din.
+V4 20 applied: the five pillars sentence cut.
+V4 21 applied: "As a result of the hostility of one Sher Khan towards him".
+V4 22 applied: the remedies paragraph's first three sentences cut; the *zikr* sentence joined to the amulets paragraph.
+V4 23 applied: "He gives Ranjha a handkerchief" (Usborne uses both words for the one object).
+V4 24 applied: qawwali, then the *langar*, then the Chishti Sabiri *sama*; the shops and *chadar* paragraph moved to follow the physical description.
+V4 25 applied: the dream reproach reordered ("how had someone gone from Nizamuddin's house with a heavy heart, when Nizamuddin had himself remarked ...?").
+V4 26 applied, checked: "celebrating his death as his \"marriage\" with God" (Rozehnal: the saint's eternal union, "'urs, or 'marriage'", with God, at his death anniversary).
+V4 27 adapted with V1's 2001 note. Order now: Gate; fifth of Muharram; the Diwan opens the Gate; the early 1830s; 1938; pechas; the tragedy, which now carries the 2001 eve sentence. "For devotees, to pass through it is a direct encounter, bringing salvation, with Baba Farid's living grace, and" cut, as V4 asked. "The Gate remains closed ... opened by the Diwan" kept, because it opens the rite's own paragraph and no longer sits in a 2001 paragraph. "Traditionally" added before the Eaton sentence, per V1's note. One deviation from V4's order: the Diwan paragraph comes before the 1830s and 1938 paragraphs, which describe what follows his opening. The 1938 paragraph opens "the order in which the Diwan and the devotees passed through the Gate", so "they" has a clear referent.
+V4 28 applied: "which in the 1880s were estimated at fifty to sixty thousand".
+V4 29 applied: "Gate of Paradise" throughout (the Gate of Heaven and the 1911 recollection's Door of Paradise both changed).
+V4 30 adapted: "only the Diwan gave out the *pechas*, turbans, and that he must give them out personally from the hundreds he had with him; in 2001 he mounted a large stage ... to hand them out to the assembled masses as strips of cloth soaked in saffron." (The deposition's "personally" detail restored for length.)
+V4 31 applied: "In both deaths, for them, loss had become martyrdom." cut. To keep the paragraph at three sentences, the fourteen year old boy sentence now opens the martyrs paragraph.
+
+V4 NOTES: "the day kept elsewhere" paragraph and the 1930s half of the pechas paragraph kept, for length (V4's own "if there is room"). The *Nafi* decline stands. The bricks in the grave and the cowrie shells are told as the team version tells them. *Jama'at-khana*, *khanqah* and lodge are left as the team version uses them.
+
+Restored from the team version for length (life and shrine only): "but the opposition did not succeed, and he went on guiding the people" (Sharib); "the saint, summoned, sent an attendant" (Lahori); Kugle's inner spiritual heat; Guru Nanak's choice of Punjabi and his admiration of Farid's simplicity (Khalid); "a passageway usually reserved for the Diwan and his guests" (Rozehnal); the deposition's "personally from the hundreds he had with him".
+
+Checker after round 2: ok, v1 86714 -> v2 48817 (0.56; 0.563 unrounded), 7 quotations, exit 0. No dash in the prose.

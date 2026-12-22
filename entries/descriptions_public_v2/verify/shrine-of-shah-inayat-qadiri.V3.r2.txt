@@ -1,0 +1,17 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unidiomatic collocation] "سب سے مقبول حکایت کے مطابق بلھے شاہ ایک دن رقاصہ کا بھیس بدل کر پھر لاہور آ پہنچے" -> بھیس بدلنا on its own means to go in disguise; with an object in کا the idiom is بھیس بنانا or بھیس دھارنا. "رقاصہ کا بھیس بدل کر" literally says he changed a dancing girl's disguise -> سب سے مقبول حکایت کے مطابق بلھے شاہ ایک دن رقاصہ کا بھیس بنا کر پھر لاہور آ پہنچے، اور شاہ عنایت کے سامنے ناچتے گاتے رہے۔
+2. [ambiguous / unidiomatic, r1 issue 3 not fully fixed] "بلھے شاہ نے اپنی صوفیانہ تلقین کا کلمہ شاہ عنایت ہی سے پایا۔" -> with اپنی, "اپنی صوفیانہ تلقین" reads as the instruction Bulleh Shah himself gave to others, not the instruction he received; the phrase is still a stiff rendering. The established term is کلمۂ تلقین / تلقین -> بلھے شاہ کو تصوف کی تلقین شاہ عنایت ہی سے ملی۔
+3. [repetition / loose reference] "کافی میں شاعر کا نام جس مصرعے میں آتا ہے، وہ اکثر بلھے شاہ کی اپنے مرشد سے یگانگت کا اعلان کرتا ہے، اور ان کافیوں میں مرشد کی طرف اکثر "مالک" کہہ کر اشارہ کیا گیا ہے۔" -> اکثر twice in one sentence; "ان کافیوں" points back to a plural that the sentence never gave (it opened with a generic singular کافی); "کی طرف ... اشارہ کیا گیا ہے" is wordy where Urdu simply says کہا گیا ہے / پکارا گیا ہے -> کافی میں شاعر کا نام جس مصرعے میں آتا ہے، وہ اکثر بلھے شاہ کی اپنے مرشد سے یگانگت کا اعلان کرتا ہے، اور ان کافیوں میں مرشد کو جا بجا "مالک" کہہ کر پکارا گیا ہے۔
+
+Check of r1 issues: 1 (pronoun after عبدالحکیم قادری) fixed; 2 (قبولیت کا رنگ) fixed; 3 only partly fixed, see issue 2 above; 4 (کھٹکتی تھی) fixed; 5 (sarangi gloss) fixed and folded into the story; 6 (ذاتِ الٰہی) fixed; 7 (عنایت wordplay) fixed; 8 (Latin semicolon, سالِ وفات) fixed; 9 (صاحبزادوں) fixed. No Latin letters, no dashes or Latin semicolons in the prose, asterisks balanced, Western digits kept.
+
+NOTES:
+- "لاہور کے قادری صوفی دفاعی انداز اختیار کیے ہوئے تھے" is understandable but leans on English "on the defensive"; "محتاط روش اختیار کیے ہوئے تھے" would sound more native.
+- "اور دونوں کا یہ ملاپ ڈرامائی تھا" is still a flat, slightly journalistic close to the paragraph; something like "اور یہ ملاپ بڑا پُرتاثیر تھا" would read better if the source allows.
+- In the translator's quotation the poet is "اس کی ... اس کے" while the narration everywhere gives Bulleh Shah honorific plural; acceptable inside a quotation, but "ان کی ... ان کے" would keep the register even.
+- "عرفانی فلسفے پر فارسی میں ان کی کئی کتابیں ہیں ... اور ان کی سولہ تصانیف کا سراغ ملا ہے" still sets کئی beside سولہ in one sentence; splitting it in two would read more cleanly.
+- "سونے کے کنگنوں کی جوڑی اور کپڑوں کا جوڑا" puts جوڑی and جوڑا side by side; tolerable, but slightly jingly.
+- The name بلھے شاہ still recurs three times in the first two sentences of the sarangi paragraph; "جب انہیں مرشد کے گھر سے نکال دیا گیا" would lighten it.
+- "قوالوں کی ایک ٹولی نے اپنے بیشتر گیت ... وقف کیے": as r1 noted, qawwals perform rather than compose, so "اپنی گائیکی کا بیشتر حصہ" may be more exact.

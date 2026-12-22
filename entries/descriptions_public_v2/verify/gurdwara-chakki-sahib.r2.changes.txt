@@ -1,0 +1,64 @@
+gurdwara-chakki-sahib, round 2 changes (V1 r2 FAIL, 1 issue and 7 notes; V4 r2 FAIL, 9 issues)
+Backup of the r2 English: /home/claude/bak/gurdwara-chakki-sahib.r2.md
+
+APPLIED
+
+V1 1: OLD: In 2017 the building was identified only by a small plaque reading "Gurudwara Chakki Sahib, Eimanabad."
+NEW: In 2017 the gurdwara was identified only by a small plaque reading "Gurudwara Chakki Sahib, Eimanabad." (V1's exact wording)
+
+V1 note 1: OLD: Moved by his words, Babur is remembered to have sought the Guru's blessing and, at his urging, to have freed many prisoners.
+NEW: Moved by his words, Babur is remembered to have sought his blessing and, at the Guru's urging, to have freed many prisoners.
+
+V1 note 2: OLD: ..., which were written by his devotees after his death. NEW: ..., which were written by the Guru's devotees after his death.
+
+V1 note 4 (with V4 4): OLD: In the janamsakhi telling ... NEW: In one janamsakhi telling ...
+
+V4 1: CUT from The Guru and His Message: In the reign of the Mughal emperor Aurangzeb his descendants were still living at his abode on the Ravi, twelve *kos*, an old measure of distance, from Batala.
+MOVED, without the distance, to open Devotion and Pilgrimage:
+OLD: In the same reign of Aurangzeb, the sum of the worship of the followers of Baba Nanak, as the Guru was also called, was the recitation of their master's verses, which they sang to melody.
+NEW: In the reign of the Mughal emperor Aurangzeb, the Guru's descendants were still living at his abode on the Ravi. Among the followers of Baba Nanak, as the Guru was also called, the sum of worship then was the recitation of their master's verses, which they sang to melody.
+("the Guru's descendants", not V4's "his descendants", because the sentence now follows the 2017 plaque.)
+
+V4 2: MOVED. The aarti introduction, original and rendering now follow the bani and Mardana paragraph, ahead of "His verses are sung outside the gurdwaras too."
+
+V4 3: OLD: His verses set out divine unity, and on the oneness of God he sang: NEW: Of the oneness of God he sang:
+
+V4 4 (first): OLD: In the janamsakhi telling he came to Saidpur twice. The first time was early in his travels, on the first of his journeys. The second time, the stories tell, was on his way home from the fourth, at the time of Babur's third incursion into India.
+NEW: In one janamsakhi telling he came to Saidpur twice: once early in his travels, on the first of his journeys, and again, the stories tell, on his way home from the fourth, at the time of Babur's third incursion into India.
+
+V4 4 (second), changed: OLD: When Babur invaded the Punjab a third time, Saidpur was sacked by his armies, and its people were carried off.
+NEW: Saidpur was sacked by Babur's armies, and its people were carried off.
+(The repetition of "third" is gone. V4's "That time" is rejected; see REJECTED.)
+
+V4 5: OLD: ...while he poured in the grain and sang the praises of the One God. These, tradition holds, were the hymns lamenting the horrors visited upon the land, preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur".
+NEW: ...while he poured in the grain and sang. His songs, tradition holds, praised the One God and lamented the horrors visited upon the land; they are preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur".
+
+V4 6: OLD: The *Babar-vani* is the Guru's own lament, a long poem written at the time ...
+NEW: Beside the stories of the miracle stands the Guru's own lament. The *Babar-vani* is a long poem written at the time ...
+(V4's "Beyond the legend" changed to "Beside the stories of the miracle", which does not set the poem against legend as fact against fiction.)
+
+V4 7: OLD: ... Pilgrims come to the shrine on the great anniversaries, often in the same round as the neighbouring Eminabad shrines of Rori Sahib and Bhai Lalo's well. Sikhs living abroad came to Pakistan's Sikh shrines for festivals such as Visakhi and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims.
+NEW: ... Pakistan's Sikh shrines drew thousands of Indian pilgrims, and Sikhs living abroad, for festivals such as Visakhi and the birthday of Guru Nanak. Pilgrims come to the shrine on the great anniversaries, often in the same round as the neighbouring Eminabad shrines of Rori Sahib and Bhai Lalo's well.
+
+V4 8: OLD: ... the songs of Bhai Mardana, who holds a *rubab*, a stringed instrument, while Bhai Bala stands behind them ...
+NEW: ... the songs of Mardana, who holds a *rubab*, a stringed instrument, while Bala stands behind them ...
+
+V4 9: OLD: with a Khalsa flag, a Sikh flag, on top NEW: with a Sikh flag on top
+OLD: still stood, locked, under its Khalsa flag. NEW: still stood, locked, under its flag.
+
+Paragraph length, after the V4 1 move: the langar sentence MOVED from the end of the worship paragraph to open the closing paragraph. Otherwise the worship paragraph would have six sentences.
+OLD close: Tradition remembers him at the millstone, ... NEW close: The tradition of *langar*, the free communal kitchen, is believed to have begun with Guru Nanak. Tradition remembers him at the millstone, ...
+
+REJECTED
+
+- V4 4 "That time Saidpur was sacked by Babur's armies": rejected. It would state that the Guru's janamsakhi return through Saidpur coincided with the sack. The team version sets those two side by side only in its disagreement on the date. V1 r2 note 3 already found "When" a little more explicit than v1. The new sentence states the sack without any time join.
+- V4 1 "his descendants": changed to "the Guru's descendants" (referent).
+- V4 6 "Beyond the legend": changed (see APPLIED).
+- V1 note 6 (trimming the Ang numbers in the bibliography's last line): not applied. The Bibliography is copied verbatim from v1, as the brief requires; this is the coordinator's choice.
+- V4 NOTES not applied: a gloss on the janeu (the team version gives the thread only in Khalid's reconstruction of the boy's refusal, which v1 ruled out); the aarti fragment and the Overview's first sentence (taste).
+
+LENGTH (the V4 1 cut of the distance phrase took the prose to 0.56; added back, each in the team version)
+
+- "the first Guru of the Sikhs" in the first sentence of The Guru and His Message (team version, Dhillon, p. 9: "the first Guru of the Sikhs"). This also meets V4's note that "the fifth Guru" needs a line of Gurus.
+- "in every sense of the word" (team version, Dhillon, p. 12: "a householder in every sense of the word").
+- "He composed verses in Hindi on the truth of God." (team version, Bhandari, p. 520: "the Guru composed Hindi verses on the truth of God").

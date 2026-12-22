@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Only the three round 2 sentences changed (diff confirmed: lines 53, 61, 63); all three r2 V3 issues are resolved.
+2. Line 63: "دڑازہ میں واقع سچل سرمست کا دربار" now attaches Daraza to the darbar, so the ambiguity is gone; agreement (دربار ... دکھایا گیا ہے) correct, ان still refers clearly to Krishna in the same sentence.
+3. Line 53: "سب سے اہم دو روایات دڑازہ اور جھوک کی تھیں" has natural Urdu order and a full noun phrase; plural agreement (روایات ... تھیں) correct. روایات now occurs twice in the sentence ("صوفی روایات میں سب سے اہم دو روایات"); in this partitive construction it reads as ordinary Urdu rather than a fault. Taste only: "ہندوؤں میں بہت مقبول صوفی روایات میں سے سب سے اہم دو دڑازہ اور جھوک کی تھیں" would avoid it, but is not required.
+4. Line 61: quotation marks on "مقبول منزل" now mark it as a proper name, consistent with "روحانی راہ" and "سائی سچل" in the next paragraph; same straight quote style as the rest of the file; no other punctuation change.
+5. No new agreement, referent, repetition or punctuation fault introduced. Taste points from round 2 (three sentences opening with سچل, قصہ twice, عقیدت مند in consecutive sentences) are untouched and remain taste.

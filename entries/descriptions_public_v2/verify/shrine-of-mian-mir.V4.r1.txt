@@ -1,0 +1,55 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "*Mian* is used in the local language as a mark of respect, in the sense of *sahib*." -> explains one unfamiliar word with another the reader does not know either. -> "*Mian* is a mark of respect in the local language."
+
+2. [catalogue] "His father, Qazi Sain Ditta, was a man of religious standing respected throughout Sindh, and his mother was Bibi Fatima, daughter of Qazi Qadan. He had four brothers and two sisters, and one of the sisters, Bibi Jamal Khatun, was herself counted among the saints." -> a family register that comes before the story starts; the grandfather and the sibling count do nothing for the reader. -> "His father, Qazi Sain Ditta, was a man of religious standing respected throughout Sindh, and his mother was Bibi Fatima. One of his two sisters, Bibi Jamal Khatun, was herself counted among the saints."
+
+3. [names / stumble] "His mother is remembered among the saintly mothers who, like those of Shaikh Abdul Haqq Muhaddis Dehlavi and Khwaja Baqi Billah, played a part in making their sons great Sufis." -> two names the reader has never heard of and never meets again. -> "His mother is remembered among the saintly mothers who played a part in making their sons great Sufis."
+
+4. [stumble] "his master is remembered at the shrine as Shaikh Siyustani and is most often named Shaikh Khizr Sistani." -> two near-identical names for one man make the reader think there are two masters. -> "his master is most often named Shaikh Khizr Sistani."
+
+5. [names] "In Lahore he studied the sciences of his day with Mawlana Saad Allah Lahori, who also taught Shah Husain, and with Akhund Nemat Allah." -> three names, one of them (Shah Husain) unexplained, and none of them comes back. -> "In Lahore he went on to study the sciences of his day."
+
+6. [unexplained] "in her renunciation she was called the Rabia of her time" -> the reader does not know who Rabia was, so the comparison is lost on them. -> "she was famed for her renunciation"
+
+7. [jargon cluster] "to submit to the *Sharia*, the religious law, to walk the path of *tariqat*, the Sufi way, in search of *marifat*, the inner knowledge of God, and so to reach *haqiqat*, the Truth." -> seven foreign terms in two sentences reads like a glossary and buries the teaching. -> "to submit to the religious law, to walk the Sufi way in search of the inner knowledge of God, and so to reach *haqiqat*, the Truth."
+
+8. [stumble] "The emperor Jahangir sought the saint out, and the two held a long interview, for which Mian Mir, notwithstanding his great age and weakness, took the trouble to come to the emperor." -> "sought the saint out" and then the saint goes to the emperor: the reader cannot tell who travelled. -> "The emperor Jahangir asked to meet the saint, and Mian Mir, notwithstanding his great age and weakness, took the trouble to come to him for a long interview."
+
+9. [order] The two Sikh paragraphs ("The most famous tradition attached to Mian Mir binds his memory to the Sikh faith..." and "The Sikh memory of the Gurus' ordeals tells of him too...") come after Dara Shikoh's execution in 1659, which jumps the story back half a century and leaves the reader's best-known episode stranded. -> REORDER: move both paragraphs to follow the Jahangir paragraph ("...dismissed with courtesy to their own concerns."), so the section runs emperors, Gurus, disciples, Dara Shikoh, and ends on the tragedy of 1659.
+
+10. [repetition] "Mian Mir himself received Sikhs, Hindus and Christians with the same courtesy and reverence he showed his fellow Muslims, and treated them all as children of the one God." -> the third time this is said (Overview; "Above all he treated every human being..."). -> CUT
+
+11. [stumble] "It is told that Mullah Shah came from Kashmir to Lahore, where his search did not succeed; on the road to Agra he learned Mian Mir's name from a stranger and regretted that he had not met him in Lahore, and he returned from Agra and presented himself before the saint." -> the journey is hard to follow (Lahore, Agra, back from Agra). -> "It is told that Mullah Shah came from Kashmir to Lahore, where his search did not succeed; only on the road to Agra did he learn Mian Mir's name from a stranger, and he turned back and presented himself before the saint."
+
+12. [catalogue] "Mian Mir called his disciple by a title of his own, Muhammad Shah." -> a stray name between the initiation and the master's praise; it interrupts the climax. -> CUT
+
+13. [stumble] "The saint's disciples were thousands of people" -> "The saint's disciples numbered in the thousands"
+
+14. [repetition] "Dara Shikoh gave his life to the search for the unity underlying Islam and the mystical traditions of India." -> repeats almost word for word what the reader was told two paragraphs earlier ("famed for seeking the common ground between Islam and the mystical traditions of India"). -> CUT (the paragraph then opens "His sister, the princess Jahanara, ...")
+
+15. [stumble / repetition] "The plan was cut short when Alamgir Aurangzeb overcame his father and imprisoned him, and had his brother Dara Shikoh killed." and "only on a petition to Alamgir was it taken up again" -> the reader has just been told of Aurangzeb and Dara Shikoh's death; "Alamgir" reads as a new person. -> "The plan was cut short when Aurangzeb seized the throne." and "only on a petition to Aurangzeb was it taken up again"
+
+16. [dates] "He died in the reign of Shah Jahan, in 1635 (1045 AH), the year most accounts give and the Auqaf Department holds, though a few place his death in 1645." -> a scholar's dating note at the emotional moment of the death; the Auqaf Department has not been introduced yet. -> "He died in the reign of Shah Jahan, in 1635 by most accounts, though a few place his death in 1645."
+
+17. [measurements / drag] "In the nineteenth century the tomb stood on a grand square platform, or *chabutra*, with a marble stair on the south, and the marble work of its interior was built in Dara Shikoh's time. The grave stood on a marble platform a foot high, its *ta'wiz*, the raised marker over the grave, of marble and always covered with costly cloths." -> a surveyor's description in the closing stretch, two more foreign terms. -> "Its marble interior was the work of Dara Shikoh's time, and in the nineteenth century the saint's marble grave was always covered with costly cloths."
+
+18. [names / drag] "and accomplished disciples of Mian Mir lie by the tomb, among them Haji Sulaiman and Shaikh Abu al-Khair. The locality around it bears the saint's name." -> two more unknown names, then a stray fact; the paragraph's strong first sentence is let down by a list. -> "and others of his disciples lie by the tomb."
+
+19. [drag / fact sheet] "Much of its valuable stone was carried off by the builders of Maharaja Ranjit Singh, who prized the material, yet through every change of rule the shrine endured as a place of devotion. Under British rule it came under the care of the department of ancient monuments, and in 1985 it was formally declared a protected site by the Punjab Auqaf Department, the department of religious endowments, which administers it to this day together with the shrine's traditional *sajjada nashins*. Late in the twentieth century the shrine had fallen to pieces; it was then restored, and extended and renovated as a mosque with Friday congregational prayer." -> an administrative chronology just before the living shrine; "endured" and "had fallen to pieces" also pull against each other. -> "Much of its valuable stone was carried off by the builders of Maharaja Ranjit Singh, who prized the material, and late in the twentieth century the shrine had fallen into ruin before it was restored and extended, with a mosque for Friday prayer. Through every change of rule it endured as a place of devotion, and today it is administered by the Punjab Auqaf Department, the department of religious endowments, together with the shrine's traditional *sajjada nashins*."
+
+20. [stumble] "it draws on the order of one to three thousand visitors, who come to recite the *Fatiha*, the opening chapter of the Qur'an, to tie vows" -> "on the order of" is clumsy, and "tie vows" is an unexplained practice. -> "it draws between one and three thousand visitors, who come to recite the *Fatiha*, the opening chapter of the Qur'an, to make vows"
+
+21. [drag / unexplained] "A modern story is set at the shrine too. Captain Wahid Bakhsh Sahab and Hazrat Shahidullah Sahab once went to visit the tomb, ... and repeated it many times." -> two people the reader has never heard of, in an anecdote whose point (London or Medina) is left for the reader to guess, placed just before the close. -> CUT the whole paragraph.
+
+22. [stumble] "the saint appeared to him and, with complete attention, bestowed on him a *shughl*" -> "with complete attention" reads oddly in English. -> "the saint appeared to him and bestowed on him a *shughl*"
+
+NOTES:
+- Length after these fixes is roughly 18,700 characters of prose, above the 18,000 floor; no further large cuts are needed.
+- The opening works: it says plainly what, whose and why people come, and its second paragraph's teaser about the forbidden dome pays off well with the couplet. "Qadiri order" is used before it is explained (paragraph on the *silsila*). The reader manages, but it is worth noticing.
+- The heart of the piece, "The Way of Poverty", is the best writing in it: the sackcloth, the staff, "I am not a beggar; I am rich", the refusal to write. The quotations are few but well chosen and well introduced; the Persian couplet is the right closing quotation. The prince's verse is given only in paraphrase, which is fine.
+- The betel-leaf ecstasy may make some readers wince; keep it or not as a matter of taste.
+- The ʿurs is dated 7 February while the death is given as 7 Rabi al-Awwal; a careful reader may wonder why. Nothing can be added to explain it, but the editor should know the question will arise.
+- The "Emperors, Princes and Gurus" section is long, about ten paragraphs. With fixes 9, 12 and 14 it reads as a sequence rather than a roster, and its length is earned by the Dara Shikoh story.
+- The closing paragraph is good and short; the article should stop there, as it does.

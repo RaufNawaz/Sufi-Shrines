@@ -1,0 +1,15 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [repetition / pleonasm, changed sentence] "چشتی سلسلے پر تحقیق کرنے والے دو محققین کے بقول" -> My round 1 fix removed the ambiguity but brought in a pleonasm: a محقق is by definition someone who does تحقیق, so "تحقیق کرنے والے محققین" says the same thing twice. -> سلسلۂ چشتیہ پر کام کرنے والے دو محققین کے بقول خواجہ سلیمان نے "ادارے قائم کر کے علم پر زور دیا اور یوں سلسلے کو مستحکم کیا"۔
+2. [repetition, changed sentences] "پنجاب کے دوسرے مزارات کے بھی اپنے اپنے دستور ہیں۔ صوبے کے دیگر مزارات کے گدی نشینوں کی طرح پاکپتن کے بابا فرید کے جانشین" -> The repetition is still there. Swapping in "صوبے کے دیگر" only changes the synonym, so "دوسرے مزارات" and "دیگر مزارات" still come in back-to-back sentences. "پاکپتن کے بابا فرید کے جانشین" also stacks three کے. -> پنجاب کے دوسرے مزارات کے بھی اپنے اپنے دستور ہیں۔ صوبے کے دیگر گدی نشینوں کی طرح پاکپتن میں بابا فرید کے جانشین اور ان کے معاونین بھی عام لوگوں کو تعویذ لکھ کر دیتے ہیں، اور یہ رسم تیرہویں صدی سے جوں کی توں چلی آ رہی ہے۔
+
+NOTES:
+- "پیر شیر محمد کے زمانے میں اور اس سے کچھ پہلے کی دہائیوں میں": the second "میں" is redundant. "پیر شیر محمد کے زمانے اور اس سے کچھ پہلے کی دہائیوں میں" reads more smoothly.
+- "پنجاب کی صوفی روایت بدل رہی تھی۔ ... صوفی روایت کی ادبی ثقافت": "صوفی روایت" appears in two consecutive sentences. The second could be "تو اس کی ادبی ثقافت".
+- "سال میں ایک بار صاحبِ مزار کی برسی پر عرس": برسی is already yearly, so "سال میں ایک بار" can go.
+- "پنجاب اور سندھ میں بھی": nothing in the paragraph before explains what the "بھی" refers back to. It is harmless, but it could be dropped.
+- "مدح میں منقبتیں": منقبت already means a poem in praise of a saint. The phrase sits inside a quotation, so I leave it as taste.
+- Several notes from round 1 still stand as taste only: "شاخ" twice in one sentence, "قصہ" in place of "نظم" for "ہیر رانجھا", and "سکھ مت کے بانی" as a gloss on گرو نانک.
+- I checked every other changed sentence and they now read naturally: the قادری اور چشتی sentence, the ان صوفی سلسلوں میں ... جن کے ذریعے sentence, "یہ وہی بزرگ ہیں", "پنجاب کے شاعر وارث شاہ ... اس خطے کے اولیاء", "سلام پیش کرنے", "جوق در جوق آتے ہیں", and "بابا فرید کی مدح کی گئی ہے اور انہیں شکر گنج کہا گیا ہے".
+- The mechanics are all correct: only Urdu punctuation, Western digits, no Latin letters and no dashes. The asterisks are balanced and the verse line is untouched.

@@ -1,0 +1,13 @@
+VERDICT: FAIL
+ISSUES:
+1. [unidiomatic collocation] "اس کی محراب دوسری مساجد کے مقابلے میں کچھ جنوب کی طرف جھکی ہوئی تھی" -> "محراب جھکی ہوئی تھی" says the arch itself was physically tilting or leaning. The point is its orientation, so "رخ" is the right word, and it also sets up the next clause ("اس کا رخ قبلے کی طرف نہیں"). -> "اس کی محراب کا رخ دوسری مساجد کے مقابلے میں کچھ جنوب کی طرف تھا، اور لاہور کے علماء نے اعتراض کیا کہ وہ قبلے کی طرف نہیں۔"
+2. [izafat chain, ambiguous] "جنہوں نے انہیں جنید بغدادی کے مکتب کے صحو پر مبنی تصوف سے جوڑا" -> in the chain "کے مکتب کے صحو" the first reading is "the sobriety of Junaid's school", and "پر مبنی تصوف" then hangs off it. The sentence needs a second reading to parse. -> "ان کے اصل رہنما شام کے ابو الفضل محمد ختلی تھے، جنہوں نے انہیں جنید بغدادی کے مکتب کے اس تصوف سے جوڑا جس کی بنیاد صحو پر ہے۔"
+NOTES: All round 1 fixes read well, and the adapted ones (6, 12, 14, 16) are natural Urdu. A few points are taste only.
+- Para 90 has "رکھے رہتے تھے ... رکھے رہتے تھے ... تلاوت کرتے رہتے تھے" in two consecutive sentences. The second could be "رحلوں پر رکھے ہوتے تھے، جہاں لوگ ان کی تلاوت کرتے".
+- "آٹھوں اطراف" reads more naturally as "آٹھوں طرف".
+- In para 96, the tail "اور دوسرے ملکوں کے زائرین بھی" trails after the verb. Folding it in would read more smoothly: "افغانستان اور دوسرے ملکوں سے بھی".
+- "رمضان کی آخری دس راتیں" could be "رمضان کا آخری عشرہ".
+- In para 82, "اس نورانی صورت نے ... مالا مال کیا" is fine grammatically. Once the figure is named as علی ہجویری, an honorific "انہوں نے" might sit better.
+- "شاہ حسین" introduced as "مادھو لال حسین کے مزار والے بزرگ" is slightly colloquial. "جن کا مزار مادھو لال حسین کے نام سے مشہور ہے" is an option.
+- The round 1 notes on "شہر اپنے مرحومین کو ... لاتا ہے" and on the Faruq Ahmad time order still stand as taste.
+Mechanical checks: no Latin letters, no em or en dashes, no Eastern digits and no Latin , ; ? were found. The asterisks are balanced (6), and the verse is untouched.

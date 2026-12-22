@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Diff (python difflib) of /home/claude/backup/gurdwara-sri-kiara-sahib.r3.md against the current article: exactly one line changes (paragraph at line 22), and the only change within it is "its religious shrines" -> "the religious shrines there". This matches r3.changes.txt exactly. No other text moved.
+- Support: the team version (Khalid, *Walking with Nanak*, p. 37, folio 19) has "Whenever he would visit an area he would visit its religious shrines, Muslim, Hindu and of any other denomination." "Wherever he went ... the religious shrines there" renders that sense faithfully. The "it is said" hedge and the full list "Muslim, Hindu and of any other denomination" are kept. No new fact or fault is introduced.
+- Round 3 V1 issue 1 (dangling "its") is resolved with the exact fix proposed.
+- No em or en dashes in the article.

@@ -1,0 +1,16 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 stumble / 3 no lead] The Saint: "Accounts differ over whom the shrine honours. Its full name, the shrine of Pir Mangho, Hazrat Haji Syed Sakhi Sultan, calls him ..." -> the reader is told accounts differ and then never hears a second account, so the sentence reads as a loose end and the full name seems to settle what was just called uncertain. -> Replace the two sentences with: "Accounts differ over who he was, but the shrine's full name, Pir Mangho, Hazrat Haji Syed Sakhi Sultan, calls him a holy man (*Hazrat*) who made the pilgrimage to Mecca (*Haji*), a descendant of the Prophet Muhammad (*Syed*), and *Sakhi*, the generous one."
+
+2. [7 stumble] The Sheedi Festival: "and in Sindh too they were set free when slavery was abolished." -> "too" points back to some other place where they were freed, which the article never mentions; the reader looks for it. -> Replace with: "and in Sindh they were set free when slavery was abolished."
+
+3. [2 drags / 3 no lead] Drum paragraph: "The drumming has its context in the community's music and ritual." -> an abstract throat-clearing sentence that says nothing the next sentence does not; it also makes the paragraph start away from the festival it follows. -> CUT it, and let the paragraph read: "Sheedi drums, the *mugarmān*, are themselves held sacred by Sheedi communities, "who use them in their shrines and for rituals"."
+
+NOTES:
+- All ten round 1 fixes read well: The Saint is now one compact paragraph, the crocodile section runs pond -> springs -> legend, the festival section has lost its repetitions, and the ending lands instead of re-listing.
+- The spiritual heart remains thin (no story, teaching or saying of the saint), and none of the three quotations is in his voice; a limit of the material, not something a fix can supply. "The pir of the crocodiles" carries what warmth there is, and is well placed.
+- Many Strands still carries two hedges in one sentence ("a possibility, not an established fact" and "how widely ... is uncertain"); the notes record why both stay, and it now reads as caution rather than drag. Taste.
+- "Tradition weaves the crocodiles and the springs into the miracles of the saint himself" promises miracles it does not tell; acceptable as a bridge to the quotation, but a reader may wish for one.
+- Mangho Pir / Pir Mangho alternation, "Mor Sahib" unglossed, "African rooted" unhyphenated: taste, already ruled on.
+- Opening remains good: plain, vivid, says where, whose and why people come.

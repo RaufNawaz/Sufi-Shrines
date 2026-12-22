@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- r2 issue 1 (death sentence) is fixed. "He died in Lahore on 21 April 1938. Pakistan came into being nine years later, in August 1947, and the new nation enshrined him..." now reads straight through at the first pass, and "He did not live to see it" still lands.
+- r2 issue 2 (repeated "youth") is fixed. "from his youth onward. As a young man Iqbal described..." The echo is gone and the new sentence opens naturally.
+- r2 issue 3 (Safa) is fixed. "the hill of Safa at Mecca" lets the image work: love arrives at the holy place before reason has set out. The sentence that carries it is still long, with a fronted object ("Rumi's contrast ... he took up"), but that was true before and the reader gets through it.
+- r2 issue 4 (Konya echo) is fixed. "remembered beside his master as well as in Lahore" closes the paragraph cleanly and pays off "took Rumi as his guide".
+- r2 issue 5 (closing paragraph lead) is fixed. "Far beyond the tomb" marks the turn from the grave to the nation, so the anniversaries now read as a widening rather than a restart. Optional: the paragraph comes back to "his tomb" in its last sentence. That reads as a deliberate return, not a stumble, so I would leave it.
+- r2 issue 6 (Minar-e-Pakistan) is fixed. "within sight of the tower of the Minar-e-Pakistan" tells a new reader what they are looking at, and the sentence does not get heavier.
+- The extra edit (the Avicenna poem) reads well. "There too stands his poem setting the philosopher Avicenna against Rumi, in which the bookworm ... lacks real experience of life and love" is clearer than the colon version, because the reader now knows the bookworm comes from a poem.
+- The r2 notes on the untranslated titles (Khizr-e-Rah, Payam-e-Mashriq) still stand as optional. I am not raising them again as issues.

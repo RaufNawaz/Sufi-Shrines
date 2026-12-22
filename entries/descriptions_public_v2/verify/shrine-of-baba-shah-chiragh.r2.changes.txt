@@ -1,0 +1,35 @@
+OLD: Accounts of the saint's descent differ in detail, but the grandfather most often named is Sayyid Abdul Qadir Thalith, who also lies in a tomb around Lahore.
+NEW: Accounts of the saint's descent differ in detail, but the grandfather most often named is Sayyid Abdul Qadir Thalith, who is also buried in the Lahore area.
+
+OLD: Shah Chiragh was a title, most often taken to be that of the man named Sayyid Abdul Razzaq, son of Sayyid Abdul Wahab Gilani, though accounts differ, as they do over who gave it to him.
+NEW: Shah Chiragh was a title. It is most often taken to belong to Sayyid Abdul Razzaq, son of Sayyid Abdul Wahab Gilani, though accounts differ on that, as they do over who gave it to him.
+
+OLD: A disciple is remembered too.
+NEW: The name of Shah Chiragh is also tied to a disciple.
+
+OLD: Shah Dargahi Qadri, a man given to visions and miracles, to sincerity and purity, to abstinence and discipline, was the *murid*, the pledged disciple, of a Hazrat Shah Chiragh Gilani Lahori, though it is not settled that this master was the saint of the Mall.
+NEW: Shah Dargahi Qadri, a man given to visions and miracles, to sincerity and purity, to abstinence and discipline, was the *murid*, the pledged disciple, of a master called Shah Chiragh Gilani of Lahore, though it is not settled that this master was the saint of this shrine.
+
+OLD: Accounts of the date of Shah Chiragh's death differ, but he is most often said to have died on the twenty second of Dhu al-Qa'da, the eleventh month of the Islamic year, in 1068 AH.
+NEW: Accounts of the date of Shah Chiragh's death differ, but he is most often said to have died on the twenty second of Dhu al-Qa'da, the eleventh month of the Islamic year, in 1068 AH, a year of the Islamic calendar.
+
+OLD: Its closing line names the poet and gives the saint a title:
+NEW: Its closing line reads:
+
+OLD: The tomb was built by order of the emperor Aurangzeb, Alamgir, who, it has been said, gave importance to some Qadiri Sufis mindful of the *sharia*, the religious law; Shah Chiragh was one of them.
+NEW: The tomb was built by order of the emperor Aurangzeb, also called Alamgir, who, it has been said, gave importance to some Qadiri Sufis mindful of the *sharia*, the religious law; Shah Chiragh was one of them.
+
+OLD: (none; end of the graves paragraph, after "... had once been a small garden.")
+NEW: Another saint, Mauj Darya Bukhari, whose own shrine stands nearby, is said to lie inside Shah Chiragh's mausoleum complex too.
+
+OLD: Under Muslim rule the family had stood very high, and because its lineage joined that of Piran-e-Pir Muhi-ud-Din, honoured as the pir of pirs, the master of masters, people held its members in great respect.
+NEW: Under Muslim rule the family had stood very high, and because its lineage joined that of Muhi-ud-Din, honoured as Piran-e-Pir, the master of masters, people held its members in great respect.
+
+OLD: The shrine had a *sajjada nashin*, the custodian who sits on the saint's prayer carpet. For a long time, too, a *faqir*, a Sufi of spiritual poverty, had kept the tomb, held its *ʿurs*, the yearly commemoration of the saint's death, and taken its income. Every Thursday music sounded at the tomb of Hazrat Shah Chiragh.
+NEW: In the nineteenth century music sounded at Shah Chiragh's tomb every Thursday. The shrine then had a *sajjada nashin*, the custodian who sits on the saint's prayer carpet, and for a long time a *faqir*, a Sufi of spiritual poverty, had tended the tomb, held its *ʿurs*, the yearly commemoration of the saint's death, and taken its income.
+
+OLD: In the time of the Sikhs, before British rule, the mosque and the rest of the shrine had held land, but by the nineteenth century little of it was left.
+NEW: In the time of the Sikhs, before British rule, the mosque and the rest of the shrine had held land, but in the nineteenth century, under British rule, little of it was left.
+
+OLD: The shrine of Mauj Darya Bukhari stands nearby, and his grave is said to lie inside Shah Chiragh's mausoleum complex. [in the closing paragraph]
+NEW: (cut here; moved, rephrased, to the end of the graves paragraph, above)

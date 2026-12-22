@@ -1,0 +1,11 @@
+OLD: its poetry is focused on Ali, on the saint
+NEW: its poetry is focused on the caliph Ali, on the saint
+
+OLD: His tomb has always been greatly venerated by Sufis and Muslims alike.
+NEW: Hujwiri's tomb has always been greatly venerated by Sufis and Muslims alike.
+
+OLD: He spoke of the power of the saints himself.
+NEW: Hujwiri spoke of the power of the saints himself.
+
+
+MOVED (V4 r3 issue 2, words unchanged): the paragraph beginning 'In the 1980s the shrine was transformed' now stands before the paragraph beginning 'Today, unlike most of the shrines of the Punjab'.

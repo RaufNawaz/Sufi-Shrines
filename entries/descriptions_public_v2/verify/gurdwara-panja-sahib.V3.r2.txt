@@ -1,0 +1,17 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Round 1 issues, each re-read in context:
+   1 (tense): "یہ جلوس اب ... رہنے لگا تھا" now reads correctly as a change already made. Resolved.
+   2 (reference): "چشموں کا پانی تالابوں میں جمع ہوتا ہے اور عقیدت مند ان میں اشنان کرتے ہیں": there is no dangling "ان تالابوں" now, and "ان میں" plainly refers to تالابوں. Resolved.
+   3 (word order): "گرو نانک کے وہ عقیدت بھرے اشعار جن میں ... رنگ ہے *بانی* کہلاتے ہیں": the relative clause now sits beside its noun. The agreement is correct (اشعار ... کہلاتے ہیں, بانی ... مرتب کی). Resolved.
+   4 (quotation framing): "مگر اوتار کور نے سن رکھا تھا کہ ... جائے گا، اور اس پر کہا:" now has a speaking verb, and the ergative subject اوتار کور نے carries correctly to کہا. Leaving out انہوں نے is fine. Resolved.
+   5 (quotation framing): "لڑکوں کو یہ کہہ کر تالاب سے باہر نکالتے رہے:" is resolved.
+   6 (repetition): "کچھ عرصہ قبل تک ... چند برس پہلے تک" is resolved.
+   7 (repetition): "یہ لنگر ہال ... نئی بنی ہوئی دو منزلہ عمارت میں تھا" is idiomatic, and the gender agreement (عمارت ... نئی بنی ہوئی) is correct. Resolved.
+   8 (repetition of روایت): resolved. The new sentence brings back two minor echoes, as a matter of taste and not an error. (a) The verb "بیان کی جاتی ہے" is followed in the next sentence by "عام طور پر بیان کیا جاتا ہے". (b) "یہ واقعہ ... پیش آیا ... اور اس واقعے کا زمانہ" uses واقعہ twice in one sentence, although the second use resolves what would otherwise be an ambiguous اس. An optional polish, which is also closer to the English "it" (the Guru's coming): "عام طور پر کہا جاتا ہے کہ گرو سولہویں صدی کے اوائل میں اپنی ایک اُداسی کے دوران یہاں آئے، جب وہ اپنے جاں نثار مسلمان مطرب بھائی مردانہ کے ساتھ سفر کر رہے تھے، اور اس واقعے کا زمانہ اکثر 1521 کے لگ بھگ بتایا جاتا ہے۔"
+   Note on یہی پیروکار: the split, with "اورنگ زیب کے زمانے کے یہ پیروکار", makes the referent clear.
+   "بریک لگائی" is the usual Pakistani usage.
+2. A full re-read found no remaining calque, agreement, postposition, tense or pronoun error.
+3. Taste, not errors (all are v1 wording that passed earlier): on line 19, "زائرین اسے چھونے" comes after a clause whose subject is "چشمے کا پانی", so "اسے" leans toward the water. Context makes it the rock, but "اس چٹان کو چھونے" would remove any doubt. The round 1 taste notes still stand and are optional: پورا شہر حسن ابدال, اکا دکا, کی یاد میں, the double کا in صحن کا ... فرش, the repeated اس یاتری, and the closing یکجا کرتا ہے.
+4. Mechanics: 22 asterisks (balanced). There are no Latin letters, no dashes and no Eastern digits, and the Gurmukhi verse is byte-identical to the English.

@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+- The opening now says plainly what the place is, whose it is and why people come. The Nath section reads as a story, and the Rizvi quotation is well introduced and carries the weight of Peshawar's place in the order.
+- "Pir" is still never explained. The round 1 fix was rejected because the team version gives no gloss, so this stays as taste. A reader will probably infer it from "Baba Pir Ratan Nath" and the dargah gloss.
+- "A Name with Many Identities" still reads a little like an aside after the temple section. Its placement was an agreed editorial choice and the section is short, so it does not drag.
+- In the temple section, "Across Khyber Pakhtunkhwa, Hindu festivals are celebrated with much pomp." is limp, and it is the article's first mention of the province. If one small cut is ever wanted within the 0.55 floor, this sentence is the one to cut.
+- The closing paragraph's "out of all proportion" and "whose austerities once echoed across these hills" lean towards colour. As a single short closing paragraph they are acceptable.
+- The spiritual heart of Ratan Nath himself stays thin ("peace, truth and compassion"), and none of the quotations are his own words. That reflects the material, not the telling.

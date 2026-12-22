@@ -1,0 +1,15 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. "Behind the *qawwals* stood the langar hall, offering free food to all." (The Shrine, the paragraph on the kitchen). The team version gives this as something Khalid saw on one visit, standing behind the qawwals across from the *karir* tree. v1 kept that framing: "On one visit the *langar* hall stood behind the *qawwals*". In v2 the sentence now comes straight after the paragraph on the Chishti Sabiri order's own *sama* room. That makes it state a general fact, and "the *qawwals*" can be read as that order's singers. The sentence is still supported, but it would be more precise as: "On one visit the *langar* hall stood behind the *qawwals* by the *karir* tree, offering free food to all."
+2. "Most of Baba Farid's "daughter" shrines were founded by his own descendants" drops v1's "in the Punjab" (Eaton: "most of the 'daughter' shrines of Baba Farid in the Punjab"). This is harmless, but you could restore "in the Punjab" for precision.
+3. "the Diwan" first appears in the Badr al-Din Ishaq sentence ("when the Diwan went to its own *ʿurs*"). It is only explained in the next paragraph ("Its keepers..."). This is a reader point for V4, not a fidelity fault.
+4. Two juxtapositions carry no explicit identification, as v1 recorded in its notes, and neither is asserted: "Gharib Nawaz" follows straight after the Khwaja Mu'in al-Din sentence, and "Sultan Muhammad" (the grandson's tomb) follows by "Sultan Muhammad ibn Tughluq bestowed the city of Ajodhan". Both are acceptable as written.
+5. The zakat parable rests on a quotation whose spelling "Sharia'a" carries [OCR?], which the team version corrects in brackets. The content is clean, and v1's V1 accepted it (v1 notes, point 8). Acceptable.
+6. Quotation checks:
+   - Every English quotation of six or more words occurs verbatim in the team version. Only punctuation differs: a full stop moved inside the closing quotation mark, and the crow rendering's em dash became a comma under the no-dash rule. All are attributed to the right person.
+   - The two Punjabi couplets in Urdu script match the team version byte for byte.
+   - The Gurmukhi original "ਅਜੁ ਨ ਸੁਤੀ ਕੰਤ ਸਿਉ / ਅੰਗੁ ਮੁੜੇ ਮੁੜਿ ਜਾਇ ॥" is carried by the v1 file, and its rendering matches Khalid verbatim.
+7. The consensus choices hold: birth c. 1173 with "accounts differ"; death 1266 with no rival year named; the grandfather as Qazi Shuaib; the father and mother under "most often"; Kothewal; seven *khalifas* "most often"; Sabir framed as tradition; the authorship of the *shlokas* "no consensus". No source narration, process language or uncertain reading was found. The spiritual heart and core identity are intact: love and poverty, austerity, *sama*, the verse, the Gate of Paradise and the *ʿurs*.

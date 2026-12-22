@@ -1,0 +1,29 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Changed and moved sentences, checked against the team version. A diff against verify/shrine-of-bahauddin-zakariya.r3.backup.md shows that only the 20 listed changes moved. Each one is supported, and every nearby pronoun resolves correctly:
+- (1) Overview: "pilgrims come to it throughout the year to seek blessing and to honour the saint" is the team version's Devotion line, "Pilgrims come throughout the year to recite the Fatiha, seek blessing, and honour the saint".
+- (2) "Left unsatisfied, Hamid ad-Din wrote in a second letter that the answer to his question had come to him instead from God." This keeps the v1 consensus wording, which claims neither a reply nor no reply. "Instead from God" is the letter's "The answer ... came instead from God". "To his question" glosses the answer's referent and adds no fact.
+- (3) "Hamid ad-Din was at the same assembly, and Bahauddin defended his wealth ...". Rizvi has the two meet at Delhi during the *mahzar* and then gives the defence. Dropping "there" removes the one point of over-precision raised in r3 note 2.
+- (4, 5) "before Shaikh Bahauddin" and "Abu Bakr went on to praise the Shaikh's *khanqah*". The team version identifies the qawwal's Shaikh Baha ad-Din with the saint on his name and on the singer coming from Multan, and v1 note 8 kept that identification, so the normalised spelling adds nothing. "Abu Bakr" removes the risk of reading the Shaikh as praising himself. "Hospice" rendered as *khanqah* is the same place.
+- (6) "Besides his son Sadr al-Din, Bahauddin had five eminent *khalifas*." Sharib has "Besides his son" and names that son, Sadr al-Din Arif, as khalifa and *sajjada nashin*. Hasan Afghan is one of Sharib's five. "Could neither read nor write" is Rizvi's "illiterate". The gift saying follows Rizvi closely, and "He" refers back to the Shaikh.
+- (7, 9) The Lal Shahbaz and *qalandar* sentences now open the Iraqi paragraph, after the hail paragraph, which ends on Jalal al-Din at Uch. "The Shaikh" and "initiated by him" can only mean Bahauddin. Rizvi states the dislike and its exceptions in the same place, and those exceptions are Iraqi and Lal Shahbaz, so the new order follows the source. The clause "accounts of the relations between the two men differ" still governs Lal Shahbaz, as the consensus requires.
+- (8, 10, 19) "Iraqi's fellow disciples were shocked ... but the Shaikh ruled for Iraqi. He declared Iraqi's training complete ...". This is Rizvi's sequence, and "He" is the Shaikh. Naming Iraqi at the head of the paragraph fixes the referent.
+- (12) "accounts of the year differ. The day was the seventh of Safar ...". The day stands in its own sentence, joined to no year, per the v1 consensus, and "the year" refers clearly to 1267. "Passed away on reading a sealed letter" is Bhandari's "died on reading a sealed letter", still under "is said".
+- (13) Emperor: "with the imperial camp near Multan, once went to visit the tomb and there sought ...". This is Bhandari, with no name, date or alms (the alms rest on an unsettled phrase and stay out).
+- (14, 15, 16) "Bulleh Shah's lyrics invoke the Five Pirs too" is Shackle's "The same lyrics invoke him among the Five Pirs". "Often refers with reverence to Multan as a holy city and to Bahauddin Zakariya" is Rafat's sentence, with his "founder" left out per the consensus. "A later addition to Bulleh Shah's verse" removes the r3 note 3 ambiguity.
+- (17) The two shrine paragraphs are joined. "It is one of the most popular Muslim shrines" now follows "It remains a working shrine", so "It" refers to the same shrine.
+- (18) The new order of trial, ship, sayings on wealth and *zuhd* changes no content. "One story tells how riches came to him" follows "Bahauddin was left without a reply", and "him" is unambiguous. The ship stays framed as a story ("the story ends").
+- (20) "to recite the *Fatiha*, the opening chapter of the Quran, at his tomb" is supported.
+2. Taste, not a failure: "Iraqi in turn wrote verse in praise of his master". "In turn" faintly suggests that the verse answered the master's favours. The team version only says that Iraqi wrote the verse for him. It is a connective, not a claim. If exactness is wanted: "Iraqi wrote verse in praise of his master:". Recorded, not required.
+3. Taste: "His own sayings on wealth were remembered too." is followed directly by "Among the sayings remembered from him is a definition of renunciation." The word "remembered" now comes twice in a row. It is not a fidelity matter.
+4. Overall sweep of the unchanged text, against the team version and the v1 consensus choices:
+- Birth, death and the day of death; the route of study; the eighteen days; Shaikh al-Islam; Nishapur; the house's means; the table; music; Hamid ad-Din; the trial; Iraqi's years and investiture; Lal Shahbaz; the estate; Pithoro; the Five Pirs: all hold.
+- Every quotation is verbatim and correctly attributed: the Persian line, the serpent saying, Iraqi's "If thou shouldst ask ...", and Shackle's "Come, Ranjha ..." with his credit only.
+- Legends stay framed as legends.
+- No [OCR?] or uncertain reading is used (Aliya Shah, Umar, the seventy days, "and at home", the *tanka* sums, the alms and the *manqabat* couplets all stay out).
+- There is no citation, source narration or process language.
+- The core identity and the spiritual heart are intact: the Suhrawardi master of Multan, wealth held without attachment, the sayings on *zuhd*, the disciples, and the living shrine.
+- check_description_revision.py --english-only: ok, 0.57 of v1, 1 quotation, no paragraph over 1,000 characters.

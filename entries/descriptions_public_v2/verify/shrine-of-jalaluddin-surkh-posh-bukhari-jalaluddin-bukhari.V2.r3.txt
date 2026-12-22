@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Diff of verify/ID.ur.r2.backup.md against the current ID.ur.md: only line 33 differs. Within it, only the first sentence changed. Replacing the OLD sentence from ID.ur.r3.changes.txt with the NEW one in the backup gives the current file byte for byte. Each sentence occurs exactly once.
+- Changed sentence, English para 4: "On the same visit women, it seemed, were not allowed, and looked on from the boundary." Urdu: "اسی سفر میں ایسا لگا کہ عورتوں کو اندر جانے کی اجازت نہیں تھی؛ وہ احاطے کی حد سے دیکھ رہی تھیں۔"
+  - "ایسا لگا کہ" restores the hedge "it seemed". This resolves V2 r2 issue 1.
+  - The hedge covers only "not allowed". "Looked on from the boundary" is stated as fact, as in the English.
+  - "On the same visit" is "اسی سفر میں", and "looked on" is "دیکھ رہی تھیں".
+  - Nothing is added. "اندر جانے کی" makes the sense of "not allowed" explicit. It was there in earlier rounds and adds no fact.
+- The current text has no Latin letters, no dashes, no Eastern digits and no stray asterisks.

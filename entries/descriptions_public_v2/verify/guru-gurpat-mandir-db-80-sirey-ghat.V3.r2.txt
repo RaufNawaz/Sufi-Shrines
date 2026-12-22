@@ -1,0 +1,12 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: taste.
+Confirming round, changed sentences only, one worker for V2 and V3.
+Diff check: diff of /home/claude/bak/guru-gurpat-mandir-db-80-sirey-ghat.ur.r1.md against the current .ur.md changes exactly five lines (11, 19, 39, 45, 51). The change list has six OLD/NEW pairs (two of them on line 45). Applying them to the backup reproduces the current file exactly. No other text changed.
+Each new sentence is natural, correct Urdu with no new fault (no doubled phrase, no gender or agreement slip):
+1. "ان کی روحانی خدمت کے دوران ... سہرا بھی انہی کے سر باندھا جاتا ہے۔" The hanging reflexive is gone. ان کی resolves to گرپت صاحب, who is named in the sentence before. Having ان کی and انہی کے in one sentence is acceptable. Optional (taste): "گرپت صاحب کی روحانی خدمت کے دوران". This is not an issue, because the name already appears just before and again two sentences later.
+2. "سندھ میں ان برادریوں کی تعداد بہت زیادہ ہے، اور وہاں ان کے مندروں میں ... آویزاں ہوتی ہیں۔" The referent is now clear. Agreement is correct (تعداد ... ہے; تصویریں ... ہوتی ہیں).
+3. "حکومت نے پورے سندھ میں بڑے پیمانے پر مندروں کی بحالی کے اخراجات اٹھائے۔" The calque is gone, and this is idiomatic.
+4. "برادری کے بیان کے مطابق ... 1931 کی ہے، یعنی ہندو تقویم وکرم سموت کے حساب سے سن 1988 کی۔" This is idiomatic. عمارت (feminine) ... کی ہے ... کی agrees.
+5. "وزیر دیوان گدومل نے اسے "..." پیش کیا۔" The verb is now at the end of the sentence, which is natural Urdu order.
+Rejected r1 items: on the Urdu alone, "اسے ہمیشہ سے اپنے صوفیانہ ورثے پر ناز تھا" is grammatical, idiomatic narrative past (compare "اسے ہمیشہ سے شوق تھا"), and it suits the 1739 anecdote that follows. "پاکستان سے آئے" is correct Urdu. The vagueness about the destination reflects the English source and is not a fluency fault. Both rejections are sound and are not issues.

@@ -1,0 +1,24 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff result. I diffed the current file against verify/madho-lal-hussain.r3.backup.md with python difflib at sentence, word and paragraph level. Both files have 92 non-empty lines, and the headings and section order are unchanged. Every difference matches an item on verify/madho-lal-hussain.r3.changes.txt:
+   - the *faqr* sentence (V4 1)
+   - the Hir and Ranjha sentence moved to the front of its paragraph, with "also" dropped (V4 2)
+   - the Amritsar sentence moved to before "His poems were sung ..." (V4 3)
+   - the dross sentence (taste note)
+   - "So closely were their names woven together that, when ..." split into two sentences (V4 5)
+   - "He wrote" changed to "Pir Muhammad wrote" (V4 6)
+   - the paragraph "The shrine took shape ... pass through." now follows the "The devotion here ..." paragraph. This is the same as moving the devotion paragraph up (V4 7).
+   Apart from these, the set of sentences is identical. The word-level difference is only the words named in those edits. Nothing else changed or moved.
+2. V4 1. "kept in his sayings on *faqr*, spiritual poverty, which take the word apart letter by letter" is supported. The team version says that Chishti "preserves his sayings on the word *faqr*, letter by letter". "which" points to the sayings, and the *f*/*q*/*r* sentence that follows still fits. Nothing is added.
+3. V4 2. The team version (Khalid) says the poem "also had a reference to the love legend". Dropping "also" changes the order only, not the claim. "The poem" now comes straight after the quoted line *O mother ...*, so it points to the right thing. In "Pathana Khan sings it", "it" still means the song. The legend is still told as the poem's reference, not as fact.
+4. V4 3. The "It is even said" hedge is intact, so the Amritsar story is still framed as unverifiable, as Alam has it. "his poetry" points to Shah Hussain. In the next sentence, "them" in "collected them" still points to "His poems". The Diwana sentence matches the Rafat introduction.
+5. V4 5. "Their names, too, were woven together." is supported. The team version says "So closely were their names woven together". The saint's reply is still hedged with "is said to have told him". "too" reads naturally after the paragraph on Madho's Muslim name and his Hindu name.
+6. V4 6. "Pir Muhammad" repeats the name given in the sentence before ("commonly known as Pir Muhammad"). This matches Kanhaiya Lal in the team version: "Pir Muhammad wrote a Persian verse book ... *Haqiqat al-Fuqara*". Naming him fixes the referent.
+7. Taste note (dross). "and made him a complete and perfected saint" is a shorter wording with no change in meaning. "him" is Madho, the person last named, and the claim still sits under "It is told, too".
+8. V4 7. The moved paragraphs read correctly in their new places:
+   - "The devotion here" now follows the devotees at the twin graves.
+   - Inside the moved paragraph, the local-belief and "it is said" hedges are intact. "To this day he is seen as one of the patron saints of Lahore" follows Kugle's "To this day", and "he" points to the saint.
+   - "The shrine took shape ..." now leads into "The shrine's crowning event ...", which flows well. "its custodians" and "it" point to the shrine.
+   - No referent is broken.
+9. No added fact, certainty or colour. Every consensus hedge in entries/descriptions_public/madho-lal-hussain.notes.md is intact, including the scribe clause, Kugle's "To this day", and the hedge on whether Madho became a Muslim. Not applying V4 4 is correct: the team version does not tie *wahdat al-wujud* to Hir becoming Ranjha.

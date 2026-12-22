@@ -1,0 +1,31 @@
+V4 r2 issue 1
+OLD: Syed Shah Jamal was a Hussaini Syed, a descendant of the Prophet.
+NEW: Syed Shah Jamal was a Syed, a descendant of the Prophet.
+
+V4 r2 issue 2
+OLD: resisting the emperor's syncretic creed, the Din-i-Ilahi
+NEW: resisting the emperor's own blended creed, the Din-i-Ilahi
+
+V4 r2 issue 3 (a)
+OLD: the year the shrine keeps is 1671, and his death is commemorated on the 4th of Rabi-ul-Sani in the Islamic calendar.
+NEW: the year the shrine keeps is 1671.
+
+V4 r2 issue 3 (b)
+OLD: It is held from the 3rd to the 5th of Rabi-ul-Sani,
+NEW: It is held from the 3rd to the 5th of Rabi-ul-Sani in the Islamic calendar,
+
+V4 r2 issue 4
+OLD: Since 1960 it has been in the care of the government's Auqaf Department
+NEW: Since 1960 it has been in the care of the government
+
+V4 r2 issue 5
+OLD: expressions of popular Sufi devotion in the Punjab. The neighbourhood around it still bears his name.
+NEW: expressions of popular Sufi devotion in the Punjab.
+
+V1 r2 note (precision: the princess legend is also the shrine's)
+OLD: In a version told at the shrine itself,
+NEW: In another version told at the shrine,
+
+V1 r2 note (precision: the hedge covers the austerities too)
+OLD: The *Damdama*, which Shah Jamal is said to have built himself, was one of the places of his austerities.
+NEW: Shah Jamal is said to have built the *Damdama* himself and to have used it as one of the places of his austerities.

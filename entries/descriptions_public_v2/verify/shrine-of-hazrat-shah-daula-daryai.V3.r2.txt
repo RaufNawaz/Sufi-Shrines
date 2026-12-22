@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- All seven round-1 issues are fixed and the accepted notes read naturally. The new sentences ("اپنی خانقاہ اس جگہ قائم کی جس کا پرانا نام گڑھی شاہ دولہ تھا", "ہر طبقے کے لوگ اس مقبرے پر حاضری دیتے تھے، اور 1870 کی دہائی تک یہ ایک زیارت گاہ بن چکا تھا") are clean.
+- "ان کے لنگر، ناداروں کو خیرات، اور جانوروں اور معذور لوگوں کی دیکھ بھال کی بھی شہرت ہے": "ناداروں کو خیرات" sits a little oddly in a list of nouns governed by "کی ... شہرت". "ناداروں میں خیرات بانٹنے" would make the list smoother. Taste.
+- "سرکاری تحویل نہ تو ... تصورات کو پوری طرح بدل سکی اور نہ مجاور کے اس اختیار کو": "بدلنا" is stretched over "اختیار". "... بدل سکی اور نہ مجاور کے اس اختیار کو ختم کر سکی جو اسے مزار پر حاصل تھا" would be tighter, if it keeps the intended meaning. Taste.
+- "حاتم کی عمر بھر کی سخاوت بھی، جو ضرب المثل ہے، ..." works, though "حاتم کی ضرب المثل سخاوت بھی، جو عمر بھر جاری رہی، ..." would cut the commas around the inserted clause. Taste.

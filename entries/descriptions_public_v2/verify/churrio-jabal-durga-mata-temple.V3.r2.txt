@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All three r1 issues are resolved, and none of the changes adds a new fault. 1. "اسے موٹے طور پر قدیم کہنا ہی مناسب ہے۔ اس کی ابتدا تھر کی طویل ہندو تاریخ میں کہیں کھو چکی ہے۔": the Latin semicolon is gone, and the two short sentences read naturally. 2. "چوڑی کے معنی رکھنے والے لفظ سے نکلا ہے": correct and clear. "چوڑی کے لیے مستعمل لفظ سے نکلا ہے" would be a little tighter, but the current wording is fine. 3. "عقیدت مند دیوی کو چنری چڑھاتے ہیں، اور درگا کے ایک مندر میں ...": the pronoun ambiguity and the repeated درگا are both gone, and دیوی plainly refers to درگا ماتا in the sentence before. The r1 taste notes (تھرپارکر کے لیے، the three sentences opening with یہ، یاتری) were not acted on, which is acceptable.

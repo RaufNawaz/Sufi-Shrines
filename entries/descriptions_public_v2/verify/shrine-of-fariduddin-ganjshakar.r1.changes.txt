@@ -1,0 +1,52 @@
+Round 1 changes, shrine-of-fariduddin-ganjshakar (V1 r1 PASS with notes; V4 r1 FAIL, 39 issues). Backup of the pre-round English: verify/shrine-of-fariduddin-ganjshakar.r1.backup.md. Each replacement checked against the team version; fidelity wins over the reader.
+
+V4 1  adapted: "His father, most often named Shaikh Jamal al-Din Sulaiman, died while he was still a small child; his mother is most often named Qursum Khatun. He had an elder brother, Azz al-Din Mahmud, a younger brother, Najib al-Din, and a sister, Hajira." Maternal grandfather, "the Trusting in God", "unique in their age" and Jamila Khatun cut; the father keeps v1's "most often" and the mother's and siblings' names stay (family, per the 9 November ruling). The Jamal al-Din confusion is met by issue 10.
+V4 2  applied: "His own given name was Mas'ud." (Attar clause cut; spelling now matches "what Mas'ud could do").
+V4 3  applied: "She was remembered as a woman whose prayers were answered and whose every word came to pass." (gnostic and "By the 1870s" cut).
+V4 4  adapted: "Later, in Delhi, the master he was yet to find consoled him". V4's "Years later" declined: the team version gives the place, Delhi, not an interval.
+V4 5  declined: the gloss "whose title means 'the beneficial'" is not in the team version (RULE 2: no title meaning from outside knowledge). The sentence stands as v1 has it.
+V4 6  applied: the travels sentence cut.
+V4 7  adapted: "When the Chishti master Khwaja Mu'in al-Din visited Delhi" applied (the team version calls him Mu'in ad-Din Chishti). "Mu'in al-Din prayed" declined, because the v1 consensus (notes point 13) does not identify Gharib Nawaz with Mu'in al-Din. The second name is removed instead: "In one story a prayer was made that God would accept their Farid ... and a voice came from the unseen in answer".
+V4 8  adapted: "and once to have kept a fast unbroken even by night." ("once", as Sharib has it; the fast of David and the Chishti Sabiri twelve years cut).
+V4 9  adapted, not cut: the majzub sentence rewritten so that it parses: "Tradition adds another reason: a *majzub*, ... named Mian Saranga Hansvi, wept that the crowds around the saint kept him from even the sight of him, and for his sake the saint left Delhi for Hansi." (Lahori; kept to hold length and the v1 "Tradition adds" consensus).
+V4 10 applied: "his deep affection for his disciple Jamal al-Din of Hansi" (the team version calls him "the Baba's senior disciple").
+V4 11 applied, checked: "By his master's will, his master's relics were handed over to him" (Rizvi, "In accordance with the Khwaja's will"); "left no room for rivalry with the man who succeeded the Khwaja in Delhi" (Rizvi, "His successor in Delhi was Shaikh Badru'd-Din"); V4's "his master's successor" reworded to avoid a clash with the preceding "marked him as his master's successor".
+V4 12 applied: "His school was so poor that its students could not even afford a proper meal." (Khalid: students could not afford a proper meal.)
+V4 13 adapted: "He never made the *hajj*, the pilgrimage to Mecca, and nor did Qutbuddin before him or Nizamuddin after him: having embraced poverty, they were not, strictly speaking, able to go." V4's "Having embraced poverty, he never made" declined as bending the source's reason ("not technically able"); "strictly speaking" keeps that sense; Nasir al-Din cut.
+V4 14 applied: the starving child paragraph opens "He married and had a large family, and it was at Ajodhan that his children were born;"; the later family paragraph opens "Accounts of his family give him between two and four wives." Bibi Kulsum and Nasr Allah cut. The second son's name (Shihab al-Din) also cut, against the clash V4 notes in 15.
+V4 15 adapted: "A sorcerer's son is said to have worked magic against him, and the saint forgave him his offence." V4's merge of the magician and the sorcerer's son into one man declined: Rizvi's magician and Sharib's sorcerer's son are not said to be the same. Shihab al-Din's name cut.
+V4 16 applied: "Holiness, he said, ..." cut.
+V4 17 applied: Ulugh Beg sentence cut; the lead sentence becomes "Where he dealt with the powerful at all, it was to plead for others." (the two remaining episodes are both pleas).
+V4 18 applied: "the soldiers of the sultan's army".
+V4 19 applied: "One who came was a merchant on the road between Kirman and Lahore"; the paragraph ends at "held discussions with him."
+V4 20 applied: the unseen Turk story cut; "When a man named Arif was entrusted".
+V4 21 applied: the mother's vanishing moved to follow "Ajodhan did not welcome him ..."; its first sentence names Najib al-Din, already introduced.
+V4 22 applied: the Khwaja Yaqub saying cut; "Of his three daughters, Bibi Sharifa, ..."; "One daughter was married ..., and another, Bibi Fatima, is remembered as the daughter ..." (the names list goes, so Bibi Fatima is introduced in place).
+V4 23 applied: the pir sentence after "his head shaved."; then "The saint offered him a bed in the *jama'at-khana*, and the training was severe: the method ..."
+V4 24 applied: the prostration and diploma sentence and the Burhan al-Din Gharib sentence cut; "the cowpeas that Nizamuddin had pawned his turban to buy"; "a maund being a measure of weight". The relic sentence split in two so the paragraph keeps three sentences.
+V4 25 adapted: "whom Baba Farid honoured by calling her Mother of the Faithful." V4's "addressed with high honour" declined as dropping the title the team version gives; the new wording tells the reader it is an honour.
+V4 26 adapted: the paragraph opens "Ala al-Din Ali Ahmad Sabir, it is said, ..." and ends "Accounts of Sabir are not settled, and all this is told as tradition." This keeps the v1 consensus framing (not settled, tradition) at the end, as V4 asked.
+V4 27 applied: the three Chishti giants sentence cut.
+V4 28 applied: the repentance and *kulah* sentences cut; the study and the dervish paragraphs merged (five sentences).
+V4 29 applied: the zikr sentence ends "some of them in Indian languages."
+V4 30 applied: the Quran, *Awarif* and *Lawa'ih* sentence cut.
+V4 31 applied: "At one *ʿurs* the evening *sama* was filled with the songs of Amir Khusrau and of Baba Farid himself, and the song called his most popular *qawwali* runs:"
+V4 32 adapted: "wrote poetry that calls on "Farida" by name" (V4's "calls out" made idiomatic).
+V4 33 applied: "His tomb remains among the most visited *darbars*, saints' shrines, in Pakistan." (the 1870s anchor cut).
+V4 34 applied: "the death of the saint's grandson Ala al-Din in 1335, Sultan Muhammad commissioned two engineers to build the grandson's tomb".
+V4 35 applied: the daughter shrines paragraph moved after the Chishti caste paragraph, after the Diwan is introduced (also V1 note 3).
+V4 36 applied: "When the Diwan arrived, he went on, the *qawwali* turned to entertainment for the crowd, and the disciples fixed their attention on the saint himself." ("mob entertainment" plainly rephrased.)
+V4 37 applied: the woman disciple's day, Wahid Bakhsh's week and the Kuala Lumpur sentence cut; the 1977 Shahidullah Faridi sentence kept (see NOTES below).
+V4 38 applied: the sugar sentence cut.
+V4 39 applied: the 1911 recollection opens the stampede paragraph; the dreams of the black goat cut. The martyrs paragraph gains "In both deaths, for them, loss had become martyrdom." (Rozehnal: "In both cases, death has been transformed into martyrdom"), so that it is not left as two sentences.
+
+V1 note 1 applied: "On one visit the *langar* hall stood behind the *qawwals* by the *karir* tree, offering free food to all."
+V1 note 2 applied: "most of Baba Farid's "daughter" shrines in the Punjab were founded ..."
+V1 note 3 applied: met by moving the daughter shrines paragraph (V4 35).
+
+V4 NOTES:
+- Dream and voice paragraphs compressed from four to two. (1) Shahidullah Faridi is introduced: the name Faridi, the 1977 answer, the "real universities". (2) "Baba Farid is said to go on speaking after death": Nizamuddin's dream, Muhammad Ghaws, Shahidullah's dream, Wahid Bakhsh's "You are my books!". The Malaysian pilgrim of 1979 is cut. "Baba Farid" now names the subject, so "He" does not point back to Shahidullah.
+- The run of wonders in The Master of Ajodhan is tightened by issues 15, 17, 19, 20 and 22. The anger stories (three) and hidden knowledge (Arif, Najib al-Din) are kept.
+- Restored to stay above 0.57 (life and shrine, none from the Setting): the majzub sentence (V4 9, rewritten); v1's Qandahar clause ("and over whether his master first sent him away to complete his studies at Qandahar", as its own sentence); "the last in February 1265"; the forgery reason for the Hansi seal; the third of the five human pillars; the bookstalls in the lanes around the tomb; the old cultivator against prostration; the Diwan's gifts at Badr al-Din Ishaq's *ʿurs*; a new paragraph on the day kept elsewhere (Nizamuddin's shrine in Delhi; Shaikh Faiz Bakhsh in Lahore; the nineteenth century meditation circuit; Hasan Nizami's walk); "for the Chishti Sabiri order it is a retreat of a week"; "On the eve of the *ʿurs* in 2001 tens of thousands of devotees flooded the provincial town of Pakpattan."
+
+Checker after round 1: ok, v1 86714 -> v2 49805 (0.57; 0.574 unrounded), 7 quotations, exit 0. No dash in the prose.

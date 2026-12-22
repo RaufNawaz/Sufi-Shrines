@@ -1,0 +1,39 @@
+Confirming round (round 2), V3 Urdu fluency. Diff result: I diffed bhit-bhit-shah.ur.md against verify/bhit-bhit-shah.ur.r1.backup.md with python difflib. Both files have 107 lines, and only the paragraphs named in verify/bhit-bhit-shah.ur.r1.changes.txt changed. When all 23 listed OLD->NEW pairs are applied to the backup, the result matches the current file except for one unlisted movement inside a listed sentence: in the 1940 relics sentence, "بھٹ میں" was moved from after "تبرکات" to after "اسی برس". Nothing else moved.
+
+VERDICT: FAIL
+
+ISSUES:
+1. [ambiguous reference, introduced by the round 1 fix] "اسی برس بھٹ میں شاعر کے کئی تبرکات محفوظ تھے:" -> "اسی برس" has to reach back three sentences to "1940 میں بھی یہاں لوگوں کا ہجوم رہتا تھا". In between comes "1970 کی دہائی تک مزار پر ایک مینار بن چکا تھا", so the reader takes "that same year" to be in the 1970s. The fix should name the year again, and "ابھی تک" keeps the sense of "still" without repeating "1940 میں بھی". -> 1940 میں شاعر کے کئی تبرکات ابھی تک بھٹ میں محفوظ تھے: ان کا لمبا عصا، ان کی پگڑی، ان کے پہننے کا ایک کپڑا، اور ناریل کے خول کا وہ کشکول جس میں وہ کفایت سے کھاتے پیتے تھے۔
+
+Round 1 issues: all 20 are resolved. Each changed sentence was read in context, and apart from issue 1 above none introduces a new fault in gender, agreement, pronoun or postposition.
+- 1 "شاہ لطیف کی گھریلو زندگی": the portrait now clearly belongs to Shah Latif, and the "وہ" that follows resolves to him.
+- 2 "ان عورتوں نے": resolved.
+- 3 "ہتھیلی پر رکھ کر ... ہاتھ سے دودھ پیا": the object is supplied and the palm/hands mismatch is gone.
+- 4 "داستان کے مطابق ہنگلاج میں ... کرامت ظاہر ہوئی اور پھر انہیں وہاں سے بھاگنا پڑا": idiomatic. The intransitive "ظاہر ہوئی" with "سے" is correct, and "انہیں ... بھاگنا پڑا" is correct.
+- 5 "اس سے بھی بڑھ کر زحمت کا باعث ہو گا": the comparative is now complete.
+- 6 "یاترا پر نکلنے کی تحریک دیتا ہے": natural (the writer's adaptation).
+- 7 "منظم اور مربوط": resolved.
+- 8 "جسمانی خواہشات کی نکاسی کا ذریعہ": idiomatic, and the feminine "نکاسی" agrees with "کی".
+- 9 "قرآنی پس منظر کی بنا پر": resolved.
+- 10 "کام کاج کے دوران گائے جا کر پھیلے": grammatical and clear. The masculine plural "گائے" agrees with "ابیات" (see NOTES).
+- 11 "صوفی کے بارے میں یہ قول انہی سے منسوب کیا جاتا ہے:": natural, and "انہی" resolves to the poet named in the sentence before.
+- 12 "اسے ... کہا گیا ہے، مگر وہ ... پاک ہو جاتا ہے": correct.
+- 13 "اگرچہ ...، تاہم ...": correct.
+- 14 "شاہ جو راگ سنتے ہیں، یعنی شاہ لطیف کا وہ کلام جو گا کر پیش کیا جاتا ہے۔": the object and verb are no longer split.
+- 15 "پھر مریدوں نے اسے لکھ لیا اور درگاہ پر ... محفوظ کیا": the repetition is gone.
+- 16 "ان میں، مسلمان سندھیوں میں اور دوسروں میں": clear.
+- 17 "ہندوستان کے سبھی ہندو صوفی ... کہتے ہیں": natural, and the plural verb agrees.
+- 18 "شاہ لطیف کا مٹیاری کے سادات سے ٹکراؤ ہوا۔": the repetition of "مقابل" is gone, and the masculine "ٹکراؤ" agrees with "ہوا".
+- 19 "بھی" is removed.
+- 20 The relative clause now sits next to "الف".
+Of the notes applied: "امام حسین" is fine. The 1940 change is issue 1 above.
+
+Mechanical checks: no Latin letters, no em or en dashes, 12 asterisks (balanced), Western digits only, and the verse lines are unchanged.
+
+NOTES (taste, not applied):
+- "زحمت کا باعث" now occurs twice in one sentence ("اتنی زحمت کا باعث ہے تو ... اس سے بھی بڑھ کر زحمت کا باعث ہو گا"). The parallel is deliberate and reads acceptably. A lighter alternative would be "تو جوان ہو کر اس سے کہیں زیادہ زحمت دے گا".
+- "یاترا" now occurs three times in the Putu paragraph ("یاترا پر نکلنے", "اس یاترا کو", "ان کی یاترا کی"). One could become "سفر" or "زیارت".
+- "گائے جا کر پھیلے" is a slightly stiff passive conjunctive. A smoother version would be "کام کاج کے دوران گائے جاتے رہے اور یوں پھیلتے گئے".
+- The Hinglaj paragraph now says the flight twice ("وہاں سے بھاگنا پڑا" in the summary, then "وہاں سے بھاگ نکلے"). The summary-then-detail order makes this acceptable, though the second could be "ولی فرار ہو گئے".
+- The article uses both "حضرت حسین" (paragraph on Karbala) and "امام حسین" (Kedaro paragraph). Both are normal, and the writer kept "حضرت" to avoid repeating امام next to "تیسرے شیعہ امام".
+- In the Hindu Sufis sentence, "ان کے ستسنگوں" follows "شاہ لطیف کے کلام". The subject "ہندو صوفی" makes the referent clear enough. "اپنے ستسنگوں" would remove any doubt.

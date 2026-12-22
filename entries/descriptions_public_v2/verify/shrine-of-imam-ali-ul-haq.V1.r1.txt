@@ -1,0 +1,12 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [embellishment / unsupported detail] "By tradition, their graves lie around his own." -> The team version says only that the shrine's corridors and stairways open "onto several graves — those, by tradition, of unnamed companions who fell with the saint", and that the saint's own tomb is approached through a mirrored gateway. It never places the companions' graves around the saint's tomb; "around his own" invents a spatial arrangement. (The sentence is new in v2; v1 did not carry it.) -> Replace with: "By tradition, their graves lie within his shrine."
+
+NOTES:
+- "So devotees come to offer prayers, to tie votive threads and to ask for blessings." The team version puts the two sentences next to each other but does not say the one causes the other. "So" is a mild connective that the charisma sentence reasonably supports, so it does not fail the row. If the writer wants exact fidelity, "Devotees come to offer prayers, to tie votive threads and to ask for blessings." is safer.
+- "a chronicler described it as "a place where divine lights are made manifest", visited by small and great alike": verbatim from the team version (Bhandari's words, given there without quotation marks). The attribution to an unnamed chronicler is correct, and the time anchor (reign of Aurangzeb) is firm from his bibliography item. Accepted.
+- "in one writer's words, "giving it a rich Sufi tradition"": verbatim (Dhillon), unnamed. The PUBLIC_DESCRIPTION_BRIEF rule 2 allows this form. It is said of the region, not tied to the Imam. Accepted.
+- Every consensus choice in the v1 notes is followed: the local medieval dating with the three or four centuries clause, no tenth century account, no Zain al-Abidin or Zanjani, "most tell that he fell in battle", no death at prayer, the names Ali al-Haq and Ali al-Haq Sialkoti, the Bari Imam distinction, and the Waqa'i Sialkot dated 1071 AH kept as an account, not as his date. "Accounts of who he was and of his companions differ" takes up V1 round 2's recorded note correctly.
+- No uncertain readings are used: no Lahiq, no Chishti tomb words, no "by chance". There is no source narration, archive or process language, no dashes and no coined hyphens. The core identity is intact: who he is, where, the warrior saint and martyr tradition, why people come (intercession, baraka), and the shrine, ʿurs and langar.
+- Checker (--english-only): ok, 0.66 of v1, 2 quotations. The fix above does not change the length materially.

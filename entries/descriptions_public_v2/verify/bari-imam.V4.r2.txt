@@ -1,0 +1,12 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7/1] The Saint, para 3: "By 1875 he was counted among the Qadiri saints under the name Shah Latif Bari Qadiri, and his holy tomb was famous. That Shah Latif is identified with the saint of Nurpur Shahan through a later life of him, *Hayat-e Bari Imam*, and through a meeting with the saint in the Pothohar." -> Round 1's cut was refused, so this keeps the hedge and only rephrases it. The trouble is how it reads. The first sentence says flatly that it is "he", and the second then backs away with "That Shah Latif is identified with". A new reader trips on "That Shah Latif" and on "a later life of him" (life meaning biography). "a meeting with the saint in the Pothohar" also leaves unclear who met whom, and it is the first, unexplained use of "Pothohar". -> Replace with: "By 1875 a saint named Shah Latif Bari Qadiri was counted among the Qadiri saints, and his holy tomb was famous. A later biography, *Hayat-e Bari Imam*, and an account of a meeting with him in the Pothohar identify him with the saint of Nurpur Shahan."
+
+NOTES:
+- The round 1 fixes that were accepted work. The legend now comes before the procession it explains. The death has its own place and closes the life. The Mama Ji material is down to one paragraph, and the ending stops cleanly instead of dragging. The opening says plainly what the place is, whose it is and why people come.
+- Agha Sayyid Mir Jani Shah is a name that appears once and never returns. Cutting "and the later Sufi master Agha Sayyid Mir Jani Shah" would make the paragraph lighter, but it would leave out one of the organisers, so it is the editor's call.
+- "Sayyid Shah Latif Majzub" reads more easily now that *majzub* is explained in the paragraph before. "Mama Ji Sarkar" and "Chan Agha Badshah" are unexplained honorifics, but they work as names.
+- "in the lamp house of his *langar*" is a little clumsy ("his" here means Mama Ji's). It was kept to hold the length, which is fair.
+- The three quotations are still thin, and none gives Bari Imam's own voice. They are Chan Agha's vow and two descriptive phrases about Mama Ji. This cannot be fixed without more material.
+- The close repeats "guardian" from the Overview. That is acceptable as an echo at the end.

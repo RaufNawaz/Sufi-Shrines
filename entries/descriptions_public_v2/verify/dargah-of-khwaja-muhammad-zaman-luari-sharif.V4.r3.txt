@@ -1,0 +1,20 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 stumble / house rule] (A Master of the Same Name) "Shah Abdul Latif praised the eye-glass in his verse, but Muhammad Zaman Lanwari turned the image round. He was the master "who explained outward science as an eye-glass that stands between the eye and the goal of seeing"." -> the prose "eye-glass" breaks the no hyphen rule (the one inside the quotation is verbatim and must stay). Also, the image is turned round before the reader has been told what he did with it. -> Replace with: "He was the master "who explained outward science as an eye-glass that stands between the eye and the goal of seeing". Shah Abdul Latif had praised that image in his verse, but Muhammad Zaman Lanwari turned it round."
+
+2. [7 stumble] (The Saint) "He is also known as Makhdoom Muhammad Zaman Naqshbandi" against (A Master of the Same Name) "called Makhdum Muhammad Zaman ... The name fits" -> the two spellings undercut the claim that "the name fits", and a reader who notices the difference may think they are two names. -> Replace "Makhdoom Muhammad Zaman Naqshbandi" with "Makhdum Muhammad Zaman Naqshbandi".
+
+3. [7 stumble] (Sindh in His Time) "The holy men of the province held a place in its order." -> in an article about a Sufi order, "its order" reads at first as a religious order; the sentence is also vague. -> Replace with: "The holy men of the province held a place in its social order."
+
+4. [1 catalogue] (Luari Sharif and the Naqshbandis of Sindh) "the main author among them was Makhdum Muhammad Hashim (1692 to 1762), who was *qazi*, or judge, in Thatta." -> the dates serve no part of the story; the man is a side figure, and the reader already has the saint's own dates to keep in mind. -> Replace with: "the main author among them was Makhdum Muhammad Hashim, who was *qazi*, or judge, in Thatta."
+
+NOTES:
+- Round 2 fixes all read well. The new section order works: the article now moves from his life to his world, then his order, then the eye-glass saying, then the shrine. The ending is short and does not drag.
+- The Naqshbandi section is still the most textbook stretch ("changed the spiritual climate to a certain extent", "led to the conclusion that"). It never says how Muhammad Zaman himself relates to Muhammad Hashim's campaign. That is a gap in the material, so nothing can fix it here.
+- "Access to the complex has at times been restricted, and a police post has stood at its entrance since the 1980s." makes a reader ask why. With no reason in the source, it could be cut if the length floor allows.
+- The cloth on trees paragraph is about Sindh in general, not Luari, and "as is usual almost everywhere in the Islamic world" widens it further. Keep it for length, since it is the only devotional practice shown.
+- "and by the title Khwaja Kalan" and "Sultan al-Aulia" remain names a reader will skim. Taste.
+- "a village close to Badin in southern Sindh" repeats the Overview; "notably Luari Sharif." would do if length allows.
+- The Arabic saying on affliction is context, not his voice, and its lead sentence ("can be called the most important period") is stiff. Acceptable given how little of his own is quoted.
+- As before, none of his eighty five poems is quoted, and his spiritual stance rests on one hedged saying. That is the material, not the writing.

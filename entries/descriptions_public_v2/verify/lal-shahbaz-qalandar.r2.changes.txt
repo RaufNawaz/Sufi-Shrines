@@ -1,0 +1,125 @@
+lal-shahbaz-qalandar: round 2 changes (V1 r2 FAIL, 3 issues; V4 r2 FAIL, 15 issues; V1 optional notes d1 to d3)
+Backup of the pre-round text: verify/lal-shahbaz-qalandar.r2.backup.md
+
+[V1-1, V4-4]
+OLD: both Zulfiqar Ali Bhutto and his daughter took a personal part
+NEW: both Benazir Bhutto and her father, Zulfiqar Ali Bhutto, took a personal part
+
+[V4-4]
+OLD: although the state that built them is predominantly Sunni
+NEW: although the state that built it is predominantly Sunni
+
+[V1-1, V4-4]
+OLD: It has been remodelled again and again since,
+NEW: The shrine has been remodelled again and again since,
+
+[V4-3]
+OLD: A *lingam*, the emblem of Shiva, is said to have stood long ago inside the shrine.
+NEW: (cut)
+
+[V4-3 (gloss moved), V4-7]
+OLD: during early repairs in the 1970s the doorbells were removed, and so was what some locals describe as an object like a Shiva *lingam*.
+NEW: during early repairs in the 1970s the bells at the doors were removed, and so was what some locals describe as an object like a Shiva *lingam*, the emblem of Shiva.
+
+[V4-1]
+OLD: The *durbar* is the octagonal audience hall, with three tall doors
+NEW: The heart of the shrine is the octagonal audience hall, with three tall doors
+
+[V4-1]
+OLD: women are discouraged from being inside the durbar during it.
+NEW: women are discouraged from being inside the hall during it.
+
+[V1-2, V4-2]
+OLD: In a corner of the hall lies a little grave, the tomb of one of the earliest disciples of Lal. Over the tomb hung the *guluband*, a heart shaped necklace that belonged to the saint.
+NEW: Over the saint's own tomb hung the *guluband*, a heart shaped necklace that belonged to him. In a corner of the hall lies a little grave, the tomb of one of the earliest disciples of Lal.
+
+[V1-3, V4-1]
+OLD: As the cleaning draws to a close, the manager walks over to the three doors of the durbar and sprinkles rose water on those watching from outside. Then, with a loud wave of chants, people flock in to touch and kiss the freshly dressed tomb,
+NEW: As the cleaning drew to a close, the Auqaf manager walked over to the three doors of the hall and sprinkled rose water on those watching from outside. Then, with a loud wave of chants, people flocked in to touch and kiss the freshly dressed tomb,
+
+[V4-5]
+OLD: Hindu and Muslim communities, local and from afar, visit the shrine regularly, and both take part in the worship of the saint. Thronged all year round, the shrine has always been a strikingly inclusive place, drawing Muslims and Hindus alike and women in great numbers,
+NEW: Thronged all year round by Hindu and Muslim communities, local and from afar, who both take part in the worship of the saint, the shrine has always been a strikingly inclusive place, drawing women in great numbers,
+
+[V4-6]
+OLD: the second day's *mehndi* procession starts from the kafi
+NEW: the second day's *mehndi*, or henna, procession starts from the kafi
+
+[V4-8]
+OLD: every piece of Bodlo's butchered body rose from the skulls of those who had eaten him.
+NEW: every piece of Bodlo's butchered body rose up.
+
+[V4-9]
+OLD: arranged for a Punjabi film; it was composed by Ashiq Hussain, and Noor Jahan,
+NEW: arranged for a Punjabi film, with music composed by Ashiq Hussain, and Noor Jahan,
+
+[V4-9]
+OLD: The brothers who directed and produced the film number went on
+NEW: The Bukhari brothers, who directed and produced the film number, went on
+
+[V4-10]
+OLD: sing at the shrine of Shahbaz Qalandar, the only place in Sindh where they still come, and make
+NEW: sing at the shrine of Shahbaz Qalandar and make
+
+[V4-11]
+OLD: When the three days are over, many *faqirs* go on to Lahut in Balochistan, or follow others to the shrines of Karachi.
+NEW: (cut)
+
+[V4-11]
+OLD: in the narrow streets of the town.
+NEW: in the narrow streets of the town. When the three days are over, many *faqirs* go on to Lahut in Balochistan, or follow others to the shrines of Karachi.
+
+[V4-11]
+OLD: The state relies on its working relationship with the town's elite to organise the great events of the year, among them the town's ritual processions at the time of the saint's fair and in the holy month of Muharram.
+NEW: (cut)
+
+[V4-11]
+OLD: honorary or real, is reaffirmed.
+NEW: honorary or real, is reaffirmed. The state relies on its working relationship with the town's elite to organise the great events of the year, among them the town's ritual processions at the time of the saint's fair and in the holy month of Muharram.
+
+[V4-12]
+OLD: The *mehndi* is led on the first day, the 18th of Shaʿban, by the dominant group of *sayyids*, the Lakkiyaris, and on the second and third days by Hindus.
+NEW: The *mehndi* is led on the first day, the 18th of Shaʿban, by the dominant group of *sayyids*, the Lakkiyaris, whose head, Murad Shah, Gul Muhammad's eldest son, now leads it in his father's place; on the second and third days it is led by Hindus.
+
+[V4-12]
+OLD: Today Gul Muhammad's eldest son, Murad Shah, the head of the Lakkiyaris, leads the first day's *mehndi* in his father's place.
+NEW: (cut)
+
+[V4-13, V1 d2]
+OLD: Mulchand Faqir was not initiated by any local Sufi master: his only connection with Sufism at Sehwan ran directly through Lal Shahbaz Qalandar. He lived as a recluse, probably leaving his dwelling only to perform the saint's *mehndi*, which he did until his death in 1962, and in Sehwan he is known as a *mehndibardar*, a bearer of the henna. After Partition, when most of Sehwan's Hindus left for India, Mulchand chose to stay. Through his ritual role his family was fully part of the town's dominant groups, and the Hindu Sufi Sobhraj Faqir, who loved the *dhamal* and often danced it with Mulchand, wished to end his life at Sehwan, and did so.
+NEW: Mulchand Faqir was not initiated by any local Sufi master: his only connection with Sufism at Sehwan ran directly through Lal Shahbaz Qalandar. After Partition, when most of Sehwan's Hindus left for India, Mulchand chose to stay; through its ritual role in the *mehndi*, his family was fully part of the town's dominant groups. He lived as a recluse, probably leaving his dwelling only to perform the saint's *mehndi*, which he did until his death in 1962, and in Sehwan he is known as a *mehndibardar*, a bearer of the henna. The Hindu Sufi Sobhraj Faqir, who loved the *dhamal* and often danced it with Mulchand, wished to end his life at Sehwan, and did so.
+
+[V4-14]
+OLD: Ramchand is the *sajjada nashin*, literally the one who sits on the prayer carpet, of Mulchand Kafi
+NEW: Ramchand is the *sajjada nashin*, the head (literally, the one who sits on the prayer carpet), of Mulchand Kafi
+
+[V4-15]
+OLD: At Sehwan, a Hindu disciple of Lal Shahbaz Qalandar initiates Muslims into the path, or *tariqa*, of the *qalandars* that bears his name.
+NEW: (cut)
+
+[V4-15]
+OLD: with Hindus playing a leading ritual role.
+NEW: with Hindus playing a leading ritual role. And at Sehwan a Hindu disciple of Lal Shahbaz Qalandar initiates Muslims into the path, or *tariqa*, of the *qalandars* that bears his name.
+
+[V1 d1]
+OLD: There he lived as a *qalandar*,
+NEW: At Sehwan he lived as a *qalandar*,
+
+[V1 d3]
+OLD: To them he was the famous scholar and saint of Sehwan.
+NEW: He was known as the famous scholar and saint of Sehwan.
+
+[R4, after V4-11]
+OLD: ... who do not want to miss the show. Its order reflects the balance ... (one paragraph of 1,014 characters)
+NEW: paragraph break before "Its order reflects the balance ...", so the protocol sentence and the moved state sentence stand as their own paragraph (no wording changed)
+
+Rejected or modified
+- V4-3 modified: the "long ago" lingam sentence is cut as asked. The later 1970s passage keeps the lingam at its own certainty ("what some locals describe as an object like a Shiva lingam") and now carries the gloss "the emblem of Shiva", so nothing clashes and the term is still explained.
+- V4-8 applied: the team version's "rose from the skulls of those who had consumed him" follows an elided dismemberment; "rose up" keeps the legend's sense without it.
+- V4-9 modified: the team version says the folk number was "musically arranged for a Punjabi film" and "composed by Ashiq Hussain", so "with music composed by Ashiq Hussain" holds. The brothers are named as in the team version ("The Bukhari brothers, the director-producer duo responsible for the film number"): "The Bukhari brothers, who directed and produced the film number," rather than "the film".
+- V4-12 applied within the team version: Murad Shah, Gul Muhammad's eldest son, "has replaced him to lead the mehndi of the first day", and the second and third days are led by Hindus.
+- V1-2 and V4-2: the swap is used, with V1's "Over the saint's own tomb ... belonged to him" for clarity.
+- V1-3 and V4-1: the past tense from V1 with "hall" from V4, and "the Auqaf manager".
+- V1 note d4 (karamat): skipped as instructed.
+- V4 note on a subheading in The Shrine and the Dhamal: not applied, since it would make seven sections (limit six).
+- V4 note on the doubled "told" in the burial paragraph: not applied; "it is told in Sehwan" frames the legend.

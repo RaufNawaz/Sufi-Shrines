@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- The round 1 fixes read well. The Overview now explains the unity of being, the Layla paragraph is clean, and the last section has four short paragraphs that move.
+- The malfuzat paragraph still spends its middle on the Urdu translator and his introduction, so it is more about the book than about Farid. That was kept for fidelity and it is short. Taste.
+- "In one of the lyric's lines the poet names himself." ends the Layla paragraph on a small dead end after the best line in the article. It could be cut, but the length floor leaves no room. Taste.
+- "Koreja", "Khwaja" and "Bhittai" are left unglossed. The closing sentence's own structure ("the poet who raised his mother tongue") tells the reader enough about Bhittai, and Koreja passes as part of a family name. Taste.
+- A reader may still wonder whether Surraiya Multanikar's pir is Ghulam Farid himself. "The pir's prayer" softens this but does not settle it. Taste.
+- "in matters of the spirit he was their critic" is slightly odd. "He was their critic" would do. Taste.

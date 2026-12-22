@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The diff shows changes only on lines 11, 13, 15, 17, 25, 29 and 39. Every change matches one of the 11 items in the change list, and nothing else moved.
+2. "came to where the Guru, the successor of Baba Nanak, had halted" | "جہاں گرو ٹھہرے ہوئے تھے۔ یہ گرو بابا نانک کے جانشین تھے۔": same referent and same fact. "بابا نانک نے، جنہیں گرو نانک بھی کہا جاتا ہے": the English says "Baba Nanak" is the other name for Guru Nanak, and the Urdu says "Guru Nanak" is the other name for Baba Nanak. Both say the two names are one person, so this is acceptable, and نے stays attached to بابا نانک.
+3. "he appointed Hargobind as the sixth Guru", moved to the end of the paragraph: no fact changed. Because it is named explicitly (گرو ارجن نے), the referent is clear. Placed after the death sentence, it could suggest a slightly later time, but the English gives no sequence either.
+4. "the mark of blessing was counted treason by the emperor" | "بادشاہ نے دعا کے اس نشان کو غداری شمار کیا": this is now close to the English, and the version that said the Guru made the mark is gone. It is still inside "اسی روایت کے مطابق".
+5. "passed into the other world" | "اس دنیا سے رخصت ہو گئے": this says "left this world" instead of "entered the other". It means the same thing.
+6. "his militarism" | "ان کے عسکری رجحان": "militaristic tendency" is a little softer than "militarism", but it is acceptable inside the critics' claim.
+7. "in 1604 he compiled the bani ... as part of the Adi Granth" | "آدی گرنتھ میں ... مرتب کیا": this means "compiled in the Adi Granth" and keeps the meaning.
+8. Paragraph on the festival: the past habitual (پہنچتے، ٹھہرتے تھے، ہوتا، نکلتا) fits the English, which describes recurring practice after "were kept locked all year round". "صحیفے کی بلا توقف تلاوت" correctly matches "the unbroken reading of the scripture". تلاوت has a slight Islamic flavour, a style point only.

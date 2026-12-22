@@ -1,0 +1,100 @@
+Round 2 changes, shaktipeeth-shri-hinglaj-mata-mandir (V4 r2 issues, V1 r2 optional notes), applied 12 November 2026
+
+[V4 1]
+OLD: also called Hingula Devi and, affectionately, *Nani Mandir*.
+NEW: also called Hingula Devi; the temple itself is known, affectionately, as *Nani Mandir*.
+
+[V4 2 (moved)]
+OLD: A Charan saying puts it in a single line, speaking of the *darshan*, the sight of the Goddess: "From the moment a Charan is born, Mother Hinglaj waits for him to come for the darśan".
+NEW: now follows: until in the end the shrine is buried.
+
+[V4 3]
+OLD: By 1842 they revered it as the shrine of Bibi Nani
+NEW: By 1842 they revered the shrine as that of Bibi Nani
+
+[V4 4]
+OLD: guided by his son, Hussain. From its beginning the committee
+NEW: guided by his son, Hussain.
+
+From its beginning the committee
+
+[V4 5]
+OLD: used mostly for *puja* and *arti*,
+NEW: used mostly for *puja*, worship, and *arti*,
+
+[V4 6]
+OLD: The passage through it is the heart of the pilgrimage. In the central rite of the shrine, pilgrims crawl through the small tunnel that signifies the womb of the Goddess.
+NEW: Crawling through it is the central rite of the shrine and the heart of the pilgrimage.
+
+[V4 6]
+OLD: the climax of the journey now as well as then.
+NEW: the climax of the journey now as in the past.
+
+[V4 6 (moved)]
+OLD: Pilgrims enter it with a partner. ...
+NEW: paragraph now precedes: The crawl is an act of rebirth ...
+
+[V4 8]
+OLD: In Aurangzeb's reign the difficulty
+NEW: In the reign of the Mughal emperor Aurangzeb the difficulty
+
+[V4 7 (reorder)]
+OLD: The Pilgrimage: route, hardship, approach, valley, camels, ascetics, Rama 1, Rama 2, merchant, protected road, Giresh
+NEW: route, hardship, protected road, Giresh, Rama 1, Rama 2, merchant, approach to the sanctuary, valley, camels, ascetics (no words changed)
+
+[V4 9]
+OLD: Those who came home earned a title. Asked why they travel to the shrine, by car or on foot, pilgrims by far most often answer "this is our hajj", *yah hajj hai hamara*. The epithet Hinglaji, the equal of the title Hajji, is given
+NEW: Asked why they travel to the shrine, by car or on foot, pilgrims by far most often answer "this is our hajj", *yah hajj hai hamara*. Those who came home earned a title to match: the epithet Hinglaji, the equal of the title Hajji, is given
+
+[V4 10]
+OLD: published in 1957 by Abadhut, made the journey known to a wider public together with the film made from it in 1959, and the film above all cast Hinglaj into popular culture. In the novel the pilgrims go to the shrine early in the morning, bathe and put on fresh clothes to enter the womb of the Mother. In the novel, in 1946, pilgrims gather at the Nagnath *akhara*, a lodge of ascetics, in Karachi, from which members of the local Nath community guide pilgrims once or twice a year to the shrine.
+
+As leader of the group Abadhut enters first. Inside the tunnel he has
+NEW: published in 1957 by Abadhut, did so together with the film made from it in 1959, and the film above all cast Hinglaj into popular culture. In the novel, in 1946, pilgrims gather at the Nagnath *akhara*, a lodge of ascetics, in Karachi, from which members of the local Nath community guide pilgrims once or twice a year to the shrine.
+
+At the shrine they go early in the morning, bathe and put on fresh clothes to enter the womb of the Mother. As leader of the group Abadhut enters the tunnel first. Inside it he has
+
+[V4 11]
+OLD: The Aghori Baba advises him
+NEW: An Aghori ascetic, the Aghori Baba, advises him
+
+[V4 11]
+OLD: by Ramachandra on his journey
+NEW: by Ramachandra, that is Rama, on his journey
+
+[V4 12]
+OLD: One of the *surs*, the sections, of Shah Abdul Latif's poetry is written
+NEW: One of the *surs*, the sections, in the poetry of Shah Abdul Latif, a mystic poet of Sindh, is written
+
+[V4 12]
+OLD: For the poet, East is the eternal spiritual homeland, and so the pilgrims to Hinglaj are said to go East, that is, to find illumination.
+NEW: For the poet, East is the eternal spiritual homeland, and to go East is to find illumination.
+
+[V4 13 (moved)]
+OLD: One Devipujak of Karachi, Bhao Tulsi, went to Hinglaj exactly once in his life, in the middle of the 1970s, holding that the journey should be made only once in a lifetime, while the young men of his community have been there, most of them several times.
+NEW: now follows: into a yearly festival held in one place.
+
+[V4 14 (moved)]
+OLD: The *upanayana samskara*, the rite of the sacred thread, and the *guru dakshina*, the offering to one's teacher, are traditionally performed in and around Hinglaj, and among the Lohana communities of Lasbela the sacred thread is given to the young at the River Hingol.
+NEW: now follows: Many of the Lohana communities of Lasbela worship her as their clan goddess.
+
+[V4 15]
+OLD: whenever the Mother is kept from her sacrifice, she causes
+NEW: whenever the Goddess is kept from her sacrifice, she causes
+
+[V4 16]
+OLD: Anoop Dan dreamt that
+NEW: one devotee, Anoop Dan, dreamt that
+
+[V1 r2 note]
+OLD: The Kohlis, with the Meghvar and the Bhil, form
+NEW: The Kohlis, with other scheduled castes such as the Meghvar and the Bhil, form
+
+[V1 r2 note]
+OLD: For them Kali is the guard of the Goddess Hinglaj, who must be appeased before they go on, and without her blessing the whole
+NEW: For them Kali is the guard of the Goddess Hinglaj and must be appeased before they go on, and without Kali's blessing the whole
+
+[R5 (checker) after V4 11]
+OLD: to speak of what he has seen, and shows the group
+NEW: to speak of what he has seen. He also shows the group
+

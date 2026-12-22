@@ -1,0 +1,39 @@
+Coordinator's round 2 edits (late round, in the verifiers' wording where usable)
+
+1. (V4 r2 issue 1)
+OLD: which draws great crowds of devotees who come to honour the saint and seek his blessing.
+NEW: which draws great crowds of devotees.
+
+2. (V4 r2 issue 2)
+OLD: A Sufi is a Muslim mystic, and a *pir* is a Sufi spiritual guide; he stood in two Sufi orders, the Qadiri and the Chishti.
+NEW: A Sufi is a Muslim mystic, and a *pir* is a Sufi spiritual guide. Pir Sher Muhammad stood in two Sufi orders, the Qadiri and the Chishti.
+
+3. (V4 r2 issue 3, V4's wording)
+OLD: Both of these orders had spread in the Punjab as a whole before his time. After the Muslim conquest of northern India, a strong Sufi presence was quickly established in the province with the coming of figures of the main Sufi orders.
+
+The first of his two orders was the Qadiri,
+NEW: Both of these orders had spread in the Punjab before his time, for a strong Sufi presence had been established in the province soon after the Muslim conquest of northern India. The first of them was the Qadiri,
+
+4. (V4 r2 issue 4, V4's wording)
+OLD: One of its branches, the Nizami, came to prominence in the eighteenth century, principally in Delhi, the Deccan and the Punjab. Its Nizami Fakhri branch spread
+NEW: One of its branches, the Nizami, came to prominence in the eighteenth century, and its Nizami Fakhri line spread
+
+5. (V1 r2 note 2, V1's wording)
+OLD: With the British conquest of the Punjab in the 1840s, its literary culture came to be overlaid
+NEW: With the British conquest of the Punjab in the 1840s, the literary culture of the Sufi tradition came to be overlaid
+
+6. (V4 r2 issue 5, cut)
+OLD:  The Punjab's *qawwali* has a character of its own, since its tunes tend to be organised by their rhythm according to stress.
+NEW: (cut)
+
+7. (V4 r2 issue 6 (reorder of the place name))
+OLD: The successors of Baba Farid and his assistants,
+NEW: The successors of Baba Farid of Pakpattan and his assistants,
+
+8. (V4 r2 issues 6 and 7, V4's wording)
+OLD: One of the Punjab's poets praised its saints as well. Waris Shah opens his *Hir and Ranjha* with an invocation that praises Baba Farid of Pakpattan, whom it calls Shakarganj:
+NEW: One of the Punjab's poets, Waris Shah, praised its saints as well: he opens his poem *Hir and Ranjha* with an invocation that praises Baba Farid, whom it calls Shakarganj:
+
+9. (V4 r2 issue 8, rephrased: V4's 'In these same decades' would date his discipleship, which the team version does not)
+OLD: Pir Sher Muhammad drew disciples from across the Punjab and beyond,
+NEW: Pir Sher Muhammad, for his part, drew disciples from across the Punjab and beyond,

@@ -1,0 +1,17 @@
+Round 3 coordinator edits (V4 r3), replace once each; backup of the round 3 text kept for the confirming diff.
+
+OLD: Through Taunsvi the Chishti order spread across the Punjab in a great revival. Two historians of the Chishti order sum up his work: Taunsvi "consolidated the order by stressing learning through establishment of institutions".
+
+At Sial Sharif Shamsuddin carried that tradition forward and rose to be among the foremost Chishti *shaykhs*, or masters, of his age.
+NEW: Through Taunsvi the Chishti order spread across the Punjab in a great revival; in the words of two historians of the order, he "consolidated the order by stressing learning through establishment of institutions".
+
+This was the tradition Shamsuddin carried forward at Sial Sharif, where he rose to be among the foremost Chishti masters of his age.
+WHY: V4 r3 issues 1 and 2, as worded
+
+OLD: Chief among the saints he trained was Meher Ali Shah of Golra Sharif, who would shape the religious life of the region into the twentieth century. Shamsuddin died in 1883, though accounts of the year differ, and was buried at Sial Sharif.
+NEW: Shamsuddin died in 1883, though accounts of the year differ, and was buried at Sial Sharif. Chief among the saints he had trained was Meher Ali Shah of Golra Sharif, who would shape the religious life of the region into the twentieth century.
+WHY: V4 r3 issue 4, narrowed: reorder only, "carry his teaching on" left out (not in the team version)
+
+OLD: His shrine at Sial Sharif is a large complex kept by his successors, its *sajjada-nashins*, custodians whose title means those who sit on the prayer carpet. Daily prayers are kept within it, its *langar* is maintained, and devotees
+NEW: His shrine at Sial Sharif is a large complex. It is kept by his successors, the *sajjada-nashins*, a title meaning those who sit on the prayer carpet. Within it the daily prayers go on and the *langar* is still kept, and devotees
+WHY: V4 r3 issues 6 and 5; issue 5 in V4's own fallback wording ("feeds visitors" is not in the team version)

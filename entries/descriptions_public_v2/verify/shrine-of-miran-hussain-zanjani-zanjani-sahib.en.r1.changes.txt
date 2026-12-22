@@ -1,0 +1,53 @@
+Round 1 changes (V1 r1, V4 r1). Backup: /home/claude/scratch_shrine-of-miran-hussain-zanjani-zanjani-sahib_en_r1.md
+
+V1 1 (applied, V1's wording)
+OLD: Accounts differ over when and how he came, but he is remembered
+NEW: Accounts differ over his dates and over how he came, but he is remembered
+
+V4 1 (applied in part)
+OLD: He came, it is said, around 998, on the instruction of his spiritual master, Sheikh Abu al-Fazal Khatil. In the words of one historian, the master "ordered his disciple, Shaikh Husain Zinjani to move to the Panjab", and later sent Ali Hujwiri after him. Zanjani is also said to have come together with another saint from Zanjan, Sayyid Yaqub Zanjani, known as Sadr Diwan.
+NEW: His spiritual master, it is said, was Sheikh Abu al-Fazal Khatil, and in the words of one historian the master "ordered his disciple, Shaikh Husain Zinjani to move to the Panjab", and later sent Ali Hujwiri, the saint remembered as Data Ganj Bakhsh, after him. Zanjani came to Lahore, it is said, around 998, together with another saint from Zanjan, Sayyid Yaqub Zanjani, known as Sadr Diwan.
+(V4's wording put the site's name Khatil inside the historian's words, who spells him Khattali, and left the master outside the "it is said" hedge; the master is named in its own hedged clause instead.)
+
+V4 2 (applied)
+OLD: and his family's descent is traced from Imam Musa Kazim through the Zanjan line.
+NEW: and his family's descent is traced through the Zanjan line.
+(Fidelity: an omission, not core identity; the descent from the Prophet stays. Floor: 0.61 after all changes.)
+
+V4 3 (applied in part)
+OLD: buried alongside his brother, Hazrat Musa Hussain Zanjani, whose own shrine lies nearby. It has been argued that two men of the same name have been run together, but
+NEW: buried alongside his brother, Musa Hussain Zanjani, whose own shrine lies nearby. It has been argued that the accounts run together two men of the same name, but
+REJECTED in part: "who also has a shrine of his own nearby" (the team version's own wording "whose own shrine lies nearby" kept, to say only what it says); "Some have argued" (the argument is one editor's; "some" implies several).
+
+V4 4 (applied)
+OLD: Data Ganj Bakhsh joined the funeral and saw to the shrouding and the burial at Chah Miran. On seeing the bier, it is said, he understood how far his *murshid*, his spiritual guide, had seen.
+NEW: On seeing the bier, it is said, Hujwiri understood how far his *murshid*, his spiritual guide, had seen. He joined the funeral and saw to the shrouding and the burial at Chah Miran.
+
+V4 5 (applied: moved to the closing paragraph, see 9)
+OLD: ... accounts differ over whether he found the saint alive. In the nineteenth century Zanjani's *karamat*, the miraculous deeds of a saint, were said to be famous by the thousand.
+NEW: ... accounts differ over whether he found the saint alive.
+
+V4 6 (applied in part; paragraph joined to the next)
+OLD: The tomb has a modest footprint that belies its historical significance: a grave on a simple raised platform, with no dome, within what was once a garden named for the saint. Today it lies in Miran Husain Park, in Chah Miran, on the historic bank of the River Ravi near the old walled city.
+NEW: The grave stands within what was once a garden named for the saint, and today it lies in Miran Husain Park, in Chah Miran, on the historic bank of the River Ravi near the old walled city.
+REJECTED in part: "a garden named for the saint, today Miran Husain Park" identifies the old garden with the park, which the team version does not do.
+
+V4 7 (applied)
+OLD: In the nineteenth century the place was known as the *khanqah*, the Sufi lodge, of Hazrat Sayyid Husain Zanjani, on the south side of the village of Khoi Miran.
+NEW: In the nineteenth century the place was known as the saint's *khanqah*, the Sufi lodge.
+OLD: ... to live in. The building was small, but the place was ancient, and the man buried there was counted among the earliest elders of Lahore.
+NEW: ... to live in.
+
+V4 8 (applied in part)
+OLD: In the nineteenth century the shrine was in the possession of Karam Ali Shah, the *gaddi nashin*, or holder of the seat, of the line of Sadr Diwan Sahib, and only a few faqirs lived there.
+NEW: The shrine was then held by Karam Ali Shah, the *gaddi nashin*, or holder of the seat, of the line of Sadr Diwan, the saint said to have come to Lahore with Zanjani, and only a few faqirs lived there.
+OLD: An *ʿurs* was held at the grave once every year in the nineteenth century, and the yearly *ʿurs* still draws local devotees today.
+NEW: An *ʿurs* was held at the grave every year then too, and it still draws local devotees today.
+REJECTED in part: "the saint who had come with Zanjani from Zanjan" (joins two statements into a shared journey from Zanjan and drops the hedge; v1's "said to have come to Lahore with Zanjani" used); "The yearly *ʿurs* has outlasted it" (a contrast the team version does not draw).
+
+V4 9 (applied)
+OLD: ... came from abroad to the land of Hind, and as the master of masters. His name still travels with the story of Data Ganj Bakhsh, whose arrival in Lahore is told through Zanjani's funeral, and the locality of Chah Miran around his grave is named in his honour.
+NEW: ... came from abroad to the land of Hind, as India was called, and as the master of masters. His *karamat*, the miraculous deeds of a saint, were said to be famous by the thousand. His name still travels with the story of Data Ganj Bakhsh, whose arrival in Lahore is told through Zanjani's funeral.
+(Split into separate sentences rather than V4's one long sentence.)
+
+Checker (--english-only): ok, v1 7687 -> v2 4671 (0.61), 2 quotations, exit 0.

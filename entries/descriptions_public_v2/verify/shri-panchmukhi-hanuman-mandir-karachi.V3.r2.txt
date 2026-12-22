@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All six round 1 changes read naturally in context. "آدھا انسان آدھا شیر نرسمہا" now agrees correctly. "ہر چہرہ کسی سمت کی طرف رخ کیے ہوئے ہے" removes the ambiguity. In the Abu Hanifa sentence, the comma between "مٹ جاتی ہیں" and "ابو حنیفہ" is acceptable as a sequence of clauses; an "اور" there would be a matter of taste. The Kolachi split and the land-loss sentence are smooth. "ظاہر ہونے والی" now matches the introduction. The taste notes from round 1 still stand as taste only.

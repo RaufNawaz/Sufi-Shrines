@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Diff result (python difflib, current madho-lal-hussain.ur.md against verify/madho-lal-hussain.ur.r2.backup.md): both files have 140 lines; exactly one line differs (line 128). A word-level diff of that line shows a single insertion, "جوق در جوق", before "آنے والے عقیدت مند", and nothing else. This matches the one OLD/NEW entry in verify/madho-lal-hussain.ur.r2.changes.txt. Nothing outside the listed change was altered.
+- Fidelity: English "offered by the daily throngs of devotees" is now "جو روزانہ جوق در جوق آنے والے عقیدت مند چڑھاتے ہیں". "daily" is روزانہ, "throngs" is جوق در جوق (in crowds, in great numbers), and "offered" is چڑھاتے ہیں. The r2 omission is fixed, and nothing has been added or lost. The wording is the same as the correction V2 r2 proposed.
+- Unchanged text was not re-reviewed.

@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- The NEW sentence is right: "ملتان کے ممتاز ترین مذہبی گھرانوں میں شمار ہونے والے موسیٰ پاک گیلانی خاندان کے جدِ امجد بھی وہی ہیں۔" keeps every element of "the ancestor of the Musa Pak Gilani family, one of Multan's most eminent religious families" (ancestor, family name, Multan, most eminent, religious). The participle phrase now attaches clearly to "خاندان", so the round 1 ambiguity is gone, and nothing is added or lost.
+- Diff against the round 1 copy (/tmp/claude-0/S.ur.bak): only this one sentence in the Overview paragraph changed; every other line is byte identical.
+- Full paragraph by paragraph re-check against the English: facts, names, titles, numbers (1577, 998, 1001, 1870s, sixteenth and fifteenth centuries), places, relationships and qualifiers ("it is said", "accounts differ", "tradition", "may tie" rendered "اگر ہے تو صرف") all match; the chronogram verse is identical; headings correspond. Dropped glosses (Fatiha, darbar, qawwali, urs, bai'at, masnad, ulama) are deliberate under the brief.
+- Round 1 style notes (فرزندِ دلبند, repeated پاکیزگی and روحانیت, "وہاں کے" after اوچ شریف) still stand as optional style only.

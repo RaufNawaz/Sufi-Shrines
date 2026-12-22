@@ -1,0 +1,66 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [6/4 opening] "Within it rest Shah Hussain, the great Malamati Sufi, or Muslim mystic, and father of the Punjabi *kafi*, the short sung mystical lyric, and beside him Madho Lal, the Hindu youth he loved and whose name he joined for ever to his own." -> "Malamati" is left unexplained until the middle of the life, and "whose name he joined for ever to his own" repeats "whose name joins two men" from the sentence before. -> "Within it rest Shah Hussain, the great Sufi, or Muslim mystic, and father of the Punjabi *kafi*, the short sung mystical lyric, and beside him Madho Lal, the Hindu youth he loved."
+
+2. [1 encyclopedic] "In the Punjab, new Muslims from the weaver castes joined the Islamic community slightly later than in Hindustan, where the mystic poet Kabir, a century earlier, shows the same blend of Sufi and *bhakti*, Hindu devotional, ideals." -> A social-history aside that slows the opening of the life; "Hindustan" against "the Punjab" will confuse a general reader. Keep Kabir, since the last paragraph needs him. -> "A century earlier, the weaver poet Kabir had shown the same blend of Sufi and *bhakti*, Hindu devotional, ideals."
+
+3. [7 stumble / 3 order] "He is said to have committed the Quran to memory by the age of seven, and at fifteen to have begun teaching..." (para 3 of The Saint) against "he knew only six *paras*, or parts, of it by heart" (para 4) -> The reader is told he knew the whole Quran at seven, then that as a child he knew only six parts. Paragraph 3 also runs backwards: teaching at fifteen comes first, then "As a boy he went to the local mosque." -> Replace para 3 with: "As a boy he went to the local mosque, which also served as a *madrasa*, a school of religious learning, and his teacher there was named Abu Bakr. He was a child of unusual gifts and piety, and at fifteen, it is said, he began teaching the recitation of the Quran, *tajweed*, and preaching, leading the congregational prayers and the long *Taraweeh* prayers of Ramadan, the month of fasting." (CUT "by the age of seven" and "His studies took in the memorising of the Quran, Arabic, and the interpretation of scripture and law.")
+
+4. [4/1 term catalogue] "He was a dervish, a Sufi who has embraced the ascetic path, who had travelled across Arabia, Mesopotamia, Persia and Afghanistan. He was famous as a man of *hal*, the inner state, and of *jazb*, the pull of divine attraction. He loved *wajd*, ecstasy, and *sama*, spiritual listening to music, and he was counted the *qutb*, the axis or pole of the saints, of his age." -> Five glossed terms in three sentences: a glossary, not a portrait. -> "He was a dervish, a Sufi who has embraced the ascetic path, who had travelled across Arabia, Mesopotamia, Persia and Afghanistan. He was famous as a man of ecstasy who loved *sama*, spiritual listening to music, and he was counted the greatest saint of his age."
+
+5. [1/4 names and terms] "Bahlol took him under his wing and made him his *murid*, a disciple pledged to a Sufi guide. He honoured him with the *khirqa*, the cloak, of *khilafat*, the authority to guide others in his name, before he took his leave; Hussain became his *khalifa*, his deputy. Bahlol's own shrine stands at Tiba Shah Behlol, and Hussain showed Shaykh Musa Khokhar the utmost respect, because the two were brothers under the same *pir*, or spiritual guide." -> Three more terms, plus a shrine and a fellow disciple who never return. -> "Bahlol took him under his wing and made him his *murid*, a disciple pledged to a Sufi guide, and before he took his leave he gave him the cloak of a *khalifa*, his deputy, with the authority to guide others in his name."
+
+6. [2 drag / repetition] "His nights went in recitation, his days in the lesson on the commentary of the Quran, and his hours of stillness were kept at the riverbank and at the tomb of Data Ganj Bakhsh, without variation even in illness." -> Repeats the twelve years at Data's tomb from the paragraph before. -> "His nights went in recitation and his days in the lesson on the commentary of the Quran."
+
+7. [4/1] "Saad Allah, who himself often voiced the Malamati school and was said to walk the Sufi path in the Malamati manner, argued with him not to take the verse literally, insisting that its tone was sarcastic." -> "Malamati" appears twice, still unexplained, and spoils the turning point. -> "Saad Allah argued with him not to take the verse literally, insisting that its tone was sarcastic."
+
+8. [2 drag / repetition] "He had a great fondness for dance and song, and he kept himself hidden in the dress of *faqr*, poverty." -> The fourth paragraph in a row on dancing, singing and the red dress, and the wine flask comes up for the third time. -> CUT.
+
+9. [7 stumble] "Hussain silently produced a hair from his very own beard, and Hassu conceded" -> "his very own beard" reads as Hussain's own beard, which ruins the point of the story. -> "Hussain silently produced a hair from Hassu's own beard, and Hassu conceded"
+
+10. [1 filler] "His wonders are counted beyond number, too many to write down in a lifetime, and they are very famous among Muslims." -> A hagiographic claim that delays the story. -> CUT (the paragraph then begins "Once, it is said, the headman...").
+
+11. [2 repetition] "Tradition tells that he met the police chief with a miracle: the chains kept falling from his ankles, no matter how the police chief struggled to secure them." -> The opening scene of the trials has already shown the chains falling. -> CUT.
+
+12. [1 catalogue / 3 non sequitur] "The Mughal armies conquered Thatta in Sindh, and Hussain's reputation spread." and "Dara Shikoh named him in his memorial to the saints, the *Hasanat al-Arifin*." -> The conquest of Thatta does not follow from anything, and Dara Shikoh is a name with nothing to anchor it. -> CUT both sentences.
+
+13. [1/4] "Even Shaykh Muhammad Tahir Lahori, a *khalifa* of the Mujaddid Alf-e Sani, the Renewer of the Second Millennium, who held extremely strictly to the religious law," -> A title within a title buries the point. -> "Even Shaykh Muhammad Tahir Lahori, who held extremely strictly to the religious law,"
+
+14. [1/2] "In Punjabi a fakir is the mendicant, the dervish, the beggar or the pauper." -> A dictionary entry in the middle of the poem's signature. -> CUT.
+
+15. [5/4/7] "Pathana Khan sings it in Siraiki, the language of the southern Punjab, and at the shrine of Mai Heer in Jhang a lone musician was heard singing it on his harmonium. The poem also carries the love legend of Hir and Ranjha" -> Two unexplained names follow the best-loved quotation, and Hir and Ranjha arrive before the article says who they are. -> "The singer Pathana Khan sings it in Siraiki, the language of the southern Punjab. The poem also carries the Punjab's great love legend of Hir and Ranjha"
+
+16. [2 repetition] "The speaking voice is a woman's, and in places a working weaver girl's, caught in cotton and tied to the loom." -> The woman's voice was already set out two paragraphs earlier. -> "In places the voice is a working weaver girl's, caught in cotton and tied to the loom."
+
+17. [1 encyclopedic] "He is the first known representative of a tradition typical of the religious poetry of the Punjab and Sind, the setting of folk tales within mystical thought." and "In the Punjab and Sind the mystical poets favour the motif of spinning and weaving, natural in a land that grows cotton, and the tragic heroines of the folk tales, Hir, Sassui, Sohni and many others, represent the human soul in search of the beloved." -> Literary-survey sentences, with names (Sassui, Sohni) left unexplained. The paragraph's story is Hir becoming Ranjha. -> CUT both.
+
+18. [4 repetition] "His *kafis*, stanzaic poems built on the themes of folklore, were easy to understand" -> The kafi has already been defined three times. -> "His *kafis* were easy to understand"
+
+19. [1 numbers] "He found 138 *kafis* in a collection printed in Lahore around 1900 in the Gurmukhi script, in which the Sikhs write Punjabi, and twenty five more in a manuscript dated 1804, the oldest textual record of his work." -> A count of numbers that do not serve the story. -> "He found them in a collection printed in Lahore in the Gurmukhi script, in which the Sikhs write Punjabi, and in a manuscript dated 1804, the oldest textual record of his work."
+
+20. [1 list] "Madho was very beautiful and, it is said, eccentrically proud, a Brahmin's son, a playful teaser and cold of heart." -> A list, and the third mention of Brahmin in three sentences. -> "Madho was very beautiful and, it is said, proud, playful and cold of heart."
+
+21. [7 stumble] "A spy, it is said, first reported a scene that ended with the pair kissing each other like milk and sugar and the two friends becoming one; told to go back and verify the truth, he returned to find two terrifying lions sitting face to face." -> Whose spy, sent by whom, and why lions? A general reader cannot follow it. -> CUT.
+
+22. [3 order] Paragraph "Slowly the two became inseparable..." comes before "Devotional tradition preserves a famous miracle of their bond..." -> The two are already living together when the next paragraph says "From then on the love was mutual and complete." -> REORDER: move the Ganga Snan paragraph ("Devotional tradition preserves...could not bear to be parted.") so that it comes directly after the Basant verse, before "Slowly the two became inseparable".
+
+23. [2 repetition] "he came to the saint with sincere devotion, became his *murid*, and through his training became a perfect *wali*, and he is said to have been given the name" -> "Perfect wali" is said again two sentences later ("a complete and perfected saint"). -> "he came to the saint with sincere devotion, became his *murid*, and he is said to have been given the name"
+
+24. [1/2] "He was buried by the Ravi at a place he had chosen himself, on a Friday, it is said, the last day of Jumada al-Thani, the sixth month of the Islamic year, and the mourning" and "where a *jogi*, a Hindu ascetic, dwelt" -> Repeats the riverbank burial just told, adds a calendar date and an ascetic who plays no part. -> "He was buried there by the Ravi, and the mourning" and "the grave was carried to Baghbanpura. There, the story goes," (CUT ", where a *jogi*, a Hindu ascetic, dwelt").
+
+25. [2 drag at Madho's vigil] "Among those close to him was Shaykh Mahmud, commonly known as Pir Muhammad, whose father had been a companion of Shah Hussain. He wrote a Persian poem on the saint's life, the *Haqiqat al-Fuqara*, or Truth of the Saints, in which he set down the wonders he had witnessed, and it set the pattern for the lives of the saint written ever since." and "Tradition counts sixteen famed *khalifas* of the saint, the deputies who carry on a master's line, in four groups of four, and Madho, his master's beloved and desired one, was the first of the four called Diwans." -> Source history and a count of deputies interrupt the close of the love story; "Diwans" is unexplained. -> CUT both. (If the length floor binds, keep the Pir Muhammad sentences and cut only the khalifas sentence.)
+
+26. [1/2 building catalogue] The whole paragraph "In that century the shrine was a *khanqah*, a Sufi lodge, ... honours the saint as the master of gnosis." -> Platforms, waist-high minarets, a lamp stand and a governor's mosque: the building inventory the brief says to cut hardest, and it sits between the living shrine and the festival. -> CUT the paragraph.
+
+27. [4 repetition] "the Qalandars, who completely abandon legal norms and social conventions, are still associated with him." -> The Qalandars were already defined in the life. -> "the Qalandars are still associated with him."
+
+28. [4 term] Madho Lal section, vigil paragraph: "became the saint's *sajjada nashin*" -> The term is glossed only once, much earlier, in the notebook passage; repeat the gloss here for a reader who has lost it. -> "became the saint's *sajjada nashin*, the custodian who sits on the saint's prayer carpet,"
+
+Net cuts total roughly 3,200 characters, within the room above the 0.55 floor. If the count runs over, restore the Pir Muhammad sentences (issue 25) first.
+
+NOTES:
+- These are matters of taste. The quotations work: six verses for a poet saint, each introduced, and the police verse and the "white garb" kafi carry his spirit best. "Above all he refuses the title of master:" slightly gives away the line that follows; it could read "Above all he refuses to be called master:".
+- "in Hussain's case his humility cuts like an axe" is a striking image, but it sits oddly in an explanatory paragraph.
+- "in turn he became a saint who protected Mughal rule" pulls against "stood aloof from worldly power" two paragraphs later; a reader may pause there.
+- The long shrine and festival section reads well once the old layout paragraph goes. The close (the parable, Kabir and Nanak, the lamps) lands and stops in time.

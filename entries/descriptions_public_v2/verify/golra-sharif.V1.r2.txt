@@ -1,0 +1,13 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- The round 1 issue is fixed. "Among his disciples was Hasan Nizami." no longer adds the narrator's reading. The Hasan Nizami quotation, "of his own will and believing he had a spiritual sign from Baba Farid", is verbatim and is attributed correctly.
+- The round 1 note on "among others" has been taken up. "from the Persian verses of Rumi, among others, to the Punjabi poetry of Meher Ali Shah" no longer presents a partial list as complete, and it stays true to the team version's list. "Qawwals move fluidly between linguistic registers" is verbatim, under the unnamed attribution the brief allows ("As one account of their art puts it").
+- Overview, "one of the most influential Sufi saints": the team version says "Chishti saints". "Sufi" is broader but correct, and the Chishti order is stated and glossed in The Saint, so the core identity is kept. Using "Chishti" here would match the source more closely.
+- Overview, "gatherings of devotional music": acceptable as a simplification of "gatherings of *naat* and qawwali", which The Shrine Today gives in full. "devotional poetry and music" would be more exact.
+- "In one Rawalpindi home, a living room wall carries "popular prints of the saints", Pir Meher Ali Shah of Golra among them.": the quotation is verbatim, and "among them" correctly allows for the other prints. Supported.
+- "Meher Ali Shah initiated him and in time made him a *khalifa*, one of his successors." and "Among his successors at the shrine was Pir Ghulam Mohyuddin, known as Babuji": the two senses of "successor" are kept apart, as the recorded consensus choice requires. The other consensus choices are also followed: 1859 with "though accounts of the year differ", death in 1937, and Sialvi as his direct *pir*.
+- The Chishti gloss "founded by Moinuddin Chishti" comes from the glossary, not from the team version. The brief allows glossary glosses, and v1 passed the same wording.
+- "It was here at Golra": "It was at Golra" would be plainer (taste).
+- Last paragraph: a comma is missing after "the living line of his successors", before "his influence endures" (punctuation only).
+- The Bibliography is verbatim from the team version. Nothing rests on an uncertain reading, and there is no citation, source narration or process language. The cuts to the Khilafat movement, the Taunsa branch, the second line of affiliation, the manuscripts and the setting are allowed. The spiritual heart is kept: Sharia joined to the Sufi path, love of the Prophet, his *naat* sung by *qawwals*, and the shrine's prayers, *langar* and ʿurs.

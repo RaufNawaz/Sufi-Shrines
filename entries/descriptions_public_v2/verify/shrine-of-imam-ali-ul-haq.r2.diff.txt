@@ -1,0 +1,24 @@
+--- /home/claude/backup/shrine-of-imam-ali-ul-haq.en.r2.md	2026-11-10 15:15:27.879535744 +0000
++++ entries/descriptions_public_v2/shrine-of-imam-ali-ul-haq.md	2026-11-10 15:15:39.747578944 +0000
+@@ -18,17 +18,17 @@
+ 
+ Pilgrims were coming to the tomb long before the present day. In the reign of the Mughal emperor Aurangzeb, a chronicler described it as "a place where divine lights are made manifest", visited by small and great alike.
+ 
+-The shrine is the focus of an *ʿurs*, the yearly commemoration of the saint's death. On such occasions the surrounding lanes fill with pilgrims, and the customary features of a Punjabi shrine festival accompany the gathering: devotional music, the recitation of poetry, and the distribution of *langar*, the food of the free communal kitchen. Like many of the province's major *darbars*, the shrine is administered under the auspices of the Punjab Auqaf Department, the government's department of religious endowments.
++The shrine is the focus of an *ʿurs*, the yearly commemoration of the saint's death. Then the surrounding lanes fill with pilgrims, and the customary features of a Punjabi shrine festival accompany the gathering: devotional music, the recitation of poetry, and the distribution of *langar*, the food of the free communal kitchen. Like many of the province's major *darbars*, the shrine is administered under the auspices of the Punjab Auqaf Department, the government's department of religious endowments.
+ 
+ ## Imam Sahib's Place in Sialkot
+ 
+-Sialkot is an ancient city of the Rachna *doab*, a tract of land between two rivers. Its earliest recorded mention is found in ancient Greek texts going as far back as 322 BC, which call it Sagala. Many Sufi missionaries settled in the region, making it predominantly Muslim and giving it a rich tradition of Sufism.
++Sialkot is an ancient city of the Rachna *doab*, a tract of land between two rivers. Many Sufi missionaries settled in the region, making it predominantly Muslim and giving it a rich tradition of Sufism.
+ 
+-The city was also a seat of learning and a gathering place of scholars. Under the emperor Akbar, Maulana Kamal al-Din Husain came from Kashmir and established teaching there. Under Shah Jahan, Maulvi Abd al-Hakim spread the sciences and drew students to his *madrasa*, his religious school, and his son Maulvi Abdullah ran it after him and was called the imam of his time. In the Mughal period Sialkot was one of the centres of Islamic scholarship, and Ahmad Sirhindi studied there.
++The city was also a seat of learning. Under the emperor Akbar, Maulana Kamal al-Din Husain came from Kashmir and established teaching there. Under Shah Jahan, Maulvi Abd al-Hakim spread the sciences and drew students to his *madrasa*, his religious school, and his son Maulvi Abdullah ran it after him and was called the imam of his time. In the Mughal period Sialkot was one of the centres of Islamic scholarship.
+ 
+ Of all the city's holy men and scholars, it is Imam Sahib who is regarded as the spiritual founder of Muslim Sialkot, and his memory is woven into the civic and religious identity of the city itself; local commemorations periodically recall his role in its history. He occupies a place there comparable to that of a patron saint: the figure to whom the city's Muslim character is popularly traced, and whose martyrdom sanctifies its very ground.
+ 
+-That so little of his life is settled, not even the century in which he lived, has done nothing to diminish his standing in local devotion. This may be characteristic of the earliest layer of Punjabi Muslim sacred history, in which the memory of the warrior saint who "opened" a region to Islam is kept more in devotion and story than in dated record. Even so, that memory has long been written down: an account of his martyrdom, the *Waqa'i Sialkot* of Muhammad Muqim, is dated 1071 AH, a year of the Islamic calendar. His shrine remains a living centre of pilgrimage and one of the defining landmarks of old Sialkot.
++That so little of his life is settled, not even the century in which he lived, has done nothing to diminish his standing in local devotion. This may be characteristic of the earliest layer of Punjabi Muslim sacred history, in which the memory of the warrior saint who "opened" a region to Islam is kept more in devotion and story than in dated record. Even so, that memory has long been written down: an account of his martyrdom, the *Waqa'i Sialkot* of Muhammad Muqim, is dated to the year 1071 of the Islamic calendar. His shrine remains a living centre of pilgrimage and one of the defining landmarks of old Sialkot.
+ 
+ ## Bibliography
+ 

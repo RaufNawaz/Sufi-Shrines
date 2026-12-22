@@ -1,0 +1,23 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Changed sentences since round 2 (all four hold):
+   - "The Nizami branch of the order, to which Taunsvi belonged, had come to prominence in the eighteenth century, and in the nineteenth it spread through the upper Punjab by way of his disciples." This is round 2's fix, word for word. It rests on "The Nizami Chishtis came to prominence in the eighteenth century", "the Chishti Nizami Fakhri line ... came through Hazrat Khwaja Sulaiman Taunsvi" and "the expansion of the Nizami branch of Chishti Sufism through disciples of Shaykh Sulayman Taunsawi in the upper Punjab". It no longer credits the eighteenth-century rise to Taunsvi.
+   - "Taunsvi also urged his followers to take part in resistance against Sikh aggression in the Punjab, yet he worked to keep cordial relations with Punjabi Hindus." Supported by "urged his followers to participate in resistance against Sikh aggression in the Punjab" and "the effort of Shah Sulayman to maintain cordial relations with Punjabi Hindus". Naming him directly does not create a merged chain, because the sentence is about Taunsvi alone.
+   - "he taught and guided them and kept a great *langar*". This rests on "taught, guided disciples, and kept a great langar". The fidelity is fine. Grammatically, "them" points back to "disciples" inside the gloss of *khanqah*. That is a V4 matter, not a V1 one.
+   - The merged shrine paragraph ("Within it the daily prayers go on and the *langar* is still kept, and devotees gather there for *naat* ... and for *qawwali* ...") matches "It maintains the daily prayers, gatherings of naat and qawwali, and the free kitchen".
+2. The unchanged sentences were rechecked and are all supported:
+   - "the Chishti master of Taunsa Sharif" is a fair reading of "Khwaja Sulaiman Taunsvi", together with "the Chishti revival that flowed from Taunsa Sharif" and his academy at Taunsa.
+   - "Chief among them" rests on the team version's "above all Meher Ali Shah of Golra".
+   - "Through Taunsvi, Shamsuddin inherited ..." stays within "Heir to the great Chishti revival that flowed from Taunsa Sharif" and "a spiritual heir within the line of Khwaja Sulaiman Taunsvi". It does not make him Taunsvi's disciple.
+3. The consensus choices hold:
+   - 1883 appears only with "though accounts of the year of his death differ".
+   - 1799 is stated plainly.
+   - The site's name forms are used.
+   - Meher Ali Shah is called Shamsuddin's "direct *pir*".
+   - No chain is drawn from Taunsvi to Shamsuddin to Golra.
+4. The one quotation, "consolidated the order by stressing learning through establishment of institutions", is verbatim. It is correctly given to "two historians of the order", without surnames, which the brief allows.
+5. The glosses are definitions, not claims about this site: Khwaja, Sufis, Chishti order, *darbar*, *urs*, *khanqah*, *langar*, *pir*, *sajjada-nashins*, *naat* and *qawwali*.
+6. There are no uncertain readings, citations, source narration, signposting or archive language.
+7. The core identity is intact: who he was, where the shrine is, which tradition he belonged to, why people come (pilgrimage and the *urs*), and his teaching, guidance and *langar*.
+8. The Bibliography matches the team version word for word and in the same order.

@@ -1,0 +1,49 @@
+Round 2 changes to entries/descriptions_public_v2/gurdwara-rori-sahib.md (backup: scratchpad gurdwara-rori-sahib.r2.bak.md). V4 3 is a MOVE: the three Mardana sentences cut from the travels paragraph and placed, joined, before the kirtan sentence.
+
+[V4 7]
+OLD: and this one marks the earthly travels of Guru Nanak, the founder of the Sikh faith, remembering two figures: the Guru
+NEW: and this one marks the earthly travels of Guru Nanak, the founder of the Sikh faith. It remembers two figures: the Guru
+
+[V4 8]
+OLD: and whenever he visited an area he would visit its religious shrines
+NEW: and in every area he visited he would go to its religious shrines
+
+[V1 1]
+OLD: His advice to the two companions who travelled with him was
+NEW: His advice to his two companions was
+
+[V4 4]
+OLD: on the way home from the fourth, going on to Kartarpur.
+NEW: on the way home from the fourth.
+
+[V1 note 2]
+OLD: the episode fixed Eminabad in Sikh memory
+NEW: the Lalo episode fixed Eminabad in Sikh memory
+
+[V4 2]
+OLD: It is the poem most closely tied to Eminabad, written when Babur attacked the Punjab and destroyed Eminabad and Lahore on the way, and in it Nanak lays the blame of Babur's wrath at God's feet.
+NEW: They are the verses most closely tied to Eminabad, and in them Nanak lays the blame of Babur's wrath at God's feet.
+
+[V4 3 (cut from second paragraph; MOVED)]
+OLD:  so that he would often sob into his pillow. He and Nanak spent a lifetime on the road. Mardana died before the Guru. Accounts of where he died differ, and no grave marks the spot where he was buried.
+NEW:  so that he would often sob into his pillow.
+
+[V4 3 (MOVED here, joined) and V1 note 1]
+OLD: The tradition of *kirtan*, the devotional singing of hymns, comes from Bhai Mardana. From his time until Partition, the division of the subcontinent in 1947, his descendants and other Muslim *kirtan* performers performed at Sikh gurdwaras; Partition disrupted the tradition.
+NEW: He and Nanak spent a lifetime on the road, and Mardana died before the Guru; accounts of where he died differ, and no grave marks the spot where he was buried. The tradition of *kirtan*, the devotional singing of hymns, comes from Bhai Mardana. Ever since his time, his descendants and other Muslim *kirtan* performers have performed at Sikh gurdwaras, a tradition that Partition, the division of the subcontinent in 1947, disrupted.
+
+[V4 6]
+OLD: the sum of the worship of the followers of Baba Nanak, as the Guru was also called, was the recitation of their master's verses, which they sang in song and melody.
+NEW: the sum of that worship among the followers of Baba Nanak, as the Guru was also called, was the recitation of their master's verses in song and melody.
+
+[V4 5]
+OLD: The building is reported to have been damaged by fire in the disorder that followed, and for decades it stood largely neglected, and a bazaar
+NEW: The building is reported to have been damaged by fire in the disorder that followed. For decades it stood largely neglected, and a bazaar
+
+[V4 1]
+OLD:  Sikh pilgrims came every year, and security officials came to be posted there at all times.
+NEW: 
+
+[referent, writer: after the move the sentence follows the aarti verse, so "He" was ambiguous]
+OLD: He and Nanak spent a lifetime on the road, and Mardana died before the Guru;
+NEW: Mardana and Nanak spent a lifetime on the road, and Mardana died before the Guru;

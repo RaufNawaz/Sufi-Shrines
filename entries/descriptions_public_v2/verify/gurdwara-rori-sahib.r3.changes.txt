@@ -1,0 +1,7 @@
+Round 3 changes, applied by the coordinator in the verifiers' own wording (V4 r3 issue 1; V1 r3 note 1):
+
+OLD: Whoever arrived at midnight speaking Baba Nanak's name his followers treated as a brother and a friend and served, even a stranger, a thief, a highwayman or an evildoer.
+NEW: His followers treated whoever arrived at midnight speaking Baba Nanak's name as a brother and a friend and served them, even a stranger, a thief, a highwayman or an evildoer.
+
+OLD: Mardana and Nanak spent a lifetime on the road, and Mardana died
+NEW: In the stories, Mardana and Nanak spent a lifetime on the road, and Mardana died

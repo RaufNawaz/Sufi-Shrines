@@ -1,0 +1,44 @@
+bari-imam: Urdu round 1 fixes (V2 r1 and V3 r1)
+Before: /home/claude/bin/bari-imam.ur.before.r1.md
+
+1. Answers V3 issue 6 (gloss of a familiar word; repeated نبی کریمؐ). Verifier's wording. Dropping the Sayyid gloss is allowed by the brief (an Urdu reader knows سادات); the descent claim and its hedge (روایت کے مطابق = "tradition traces") are kept.
+OLD: سادات نبی کریمؐ کی اولاد ہیں، اور روایت کے مطابق باری امام کا نسب بھی نبی کریمؐ تک پہنچتا ہے۔
+NEW: روایت کے مطابق باری امام کا نسب نبی کریمؐ تک پہنچتا ہے۔
+
+2. Answers V3 issue 2 (ambiguous pronoun after the identification sentence). Verifier's wording. Checked against the English: the praise comes from the 1875 notice of Shah Latif Bari Qadiri; naming him keeps the identification as a reported identification rather than stating the praise of Bari Imam more certainly (as the v2 notes require).
+OLD: ان کی بڑی مدح و ستائش کی جاتی تھی، اور پنجاب کے مشائخ میں ...
+NEW: شاہ لطیف باری قادری کی بڑی مدح و ستائش کی جاتی تھی، اور پنجاب کے مشائخ میں ...
+
+3. Answers V3 NOTE (pair introduced before being named; "a father and his son"). Applied for clarity, in the note's wording.
+OLD: روایت ہے کہ باپ اور بیٹا دونوں باری امام سے ملے تھے۔
+NEW: روایت ہے کہ ایک باپ اور بیٹا دونوں باری امام سے ملے تھے۔
+
+4. Answers V3 issue 3 (scope of کی طرح ... بھی over the 2005 date). DEPARTS from V3's wording: V3's fix adds "دہشت گردی کی زد میں آیا" (terrorism), a word and a claim the English does not have ("Like other great shrines it suffered a grievous suicide bombing in 2005, during the ʿurs"). Own fix: "like other great shrines" now governs only the bombing, and the date and urs go in a separate clause.
+OLD: دوسرے بڑے مزارات کی طرح یہ مزار بھی 2005 میں عرس کے دوران ایک المناک خودکش حملے کا نشانہ بنا۔
+NEW: دوسرے بڑے مزارات کی طرح یہ مزار بھی ایک المناک خودکش حملے کا نشانہ بنا؛ یہ حملہ 2005 میں عرس کے دوران ہوا۔
+
+5. Answers V2 issue 1 (hedge must govern the vow too). V2's first corrected wording (one sentence under کہا جاتا ہے کہ).
+OLD: کہا جاتا ہے کہ ایک بار وہ باری امام کی ولایت کو نہ پہچان سکے اور ان کی شان میں گستاخی کر بیٹھے۔ غلطی کا احساس ہونے پر چن آغا نے "عہد کیا ...
+NEW: کہا جاتا ہے کہ ایک بار وہ باری امام کی ولایت کو نہ پہچان سکے اور ان کی شان میں گستاخی کر بیٹھے، اور غلطی کا احساس ہونے پر انہوں نے "عہد کیا ...
+
+6. Answers V3 issue 4 (calque "نادم چن آغا"; scope of کی اولاد). DEPARTS from V3's wording: V3 drops "the repentant" (a qualifier the English has) and adds "دونوں کی", which settles whether the descendants are of both men, an ambiguity the English (and team version) leaves open (v2 notes, round 1 rejections, V4 issue 6). Own fix: the calqued epithet becomes an Urdu relative phrase tied back to the legend (انہی), and the scope of اولاد stays as open as the English.
+OLD: یہ جلوس نادم چن آغا اور بعد کے زمانے کے پیر آغا سید میر جانی شاہ کی اولاد کے زیرِ اہتمام نکلتا ہے۔
+NEW: یہ جلوس اپنی غلطی پر پشیمان ہونے والے انہی چن آغا اور بعد کے زمانے کے پیر آغا سید میر جانی شاہ کی اولاد کے زیرِ اہتمام نکلتا ہے۔
+
+7. Answers V3 issue 5 (unidiomatic "دن آتے ہیں"). Verifier's wording; "five days" kept as پانچ روزہ.
+OLD: جلوس کے بعد عرس کے پانچ دن آتے ہیں۔
+NEW: جلوس کے بعد پانچ روزہ عرس منایا جاتا ہے۔
+
+8. Answers V3 issue 7 (piled locatives). Verifier's wording; ملک to پاکستان matches the English "the country's".
+OLD: نورپور شاہاں میں اس سید زاہد کا مزار جدید اسلام آباد کے سائے میں ملک میں عوامی عقیدت کے سب سے بڑے مراکز میں سے ایک بن چکا ہے۔
+NEW: جدید اسلام آباد کے سائے تلے، نورپور شاہاں میں اس سید زاہد کا مزار پاکستان میں عوامی عقیدت کے سب سے بڑے مراکز میں سے ایک بن چکا ہے۔
+
+9. Answers V3 issue 1 and V2 note 2 (honorific plural agreement). Verifier's wording.
+OLD: ... جو مارگلہ کی پہاڑیوں سے دارالحکومت کی نگہبانی کرتا ہے۔
+NEW: ... جو مارگلہ کی پہاڑیوں سے دارالحکومت کی نگہبانی کرتے ہیں۔
+
+Not applied (taste, or would change meaning):
+- V2 note 3 (مستند روایت for "established tradition"): مستند means authoritative and would raise the certainty; V2 itself calls the current wording fine.
+- V2 note 1 (ان بزرگ سے): V2 calls the current wording acceptable.
+- V3 notes on سرپرست بزرگ, repeated نگہبان, the close repeating the introduction, چڑھائی چڑھ کر, ہزاروں twice, چودہ سولہ, بزرگِ کبیر: taste.
+- V3 note on "ایک حکایت بیان کی جاتی ہے۔ کہا جاتا ہے کہ": the English has both ("A legend is told ... He is said to have"), and کہا جاتا ہے now carries the hedge over the vow (change 5).

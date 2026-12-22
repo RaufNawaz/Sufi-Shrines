@@ -1,0 +1,27 @@
+Round 2 changes, gurdwara-panjvi-chati-patshahi (backup of the pre-fix English: /home/claude/bak/gurdwara-panjvi-chati-patshahi.md.r2). V1 r2 PASS, no issues; its notes are confirmations or optional wordings, not applied (no change beyond V4's issues, per the round 2 instruction). All six V4 issues applied in V4's exact wording; each checked against the team version.
+
+V4 1: applied (reorder).
+OLD: ... which Guru Nanak had collected at Pak Pattan. [paragraph break] He himself has the greatest number of hymns in the Guru Granth Sahib, and the Adi Granth played a significant part in the growth of a separate Sikh identity. A meeting with an emperor is also remembered.
+NEW: ... which Guru Nanak had collected at Pak Pattan. He himself has the greatest number of hymns in the Guru Granth Sahib, and the Adi Granth played a significant part in the growth of a separate Sikh identity. [paragraph break] A meeting with an emperor is also remembered.
+
+V4 2: applied (the team version uses Baba Nanak for Guru Nanak).
+OLD: the Hindi verses that Baba Nanak had composed on the knowledge of God
+NEW: the Hindi verses that Baba Nanak, as Guru Nanak is also called, had composed on the knowledge of God
+
+V4 3: applied.
+OLD: ... the emperor's eldest son; he appointed Hargobind as the sixth Guru, and in 1606 he was put to death. / In his memoirs Jahangir called the Guru "this insignificant fellow" and ordered that he be put to death.
+NEW: ... the emperor's eldest son; he appointed Hargobind as the sixth Guru. / In his memoirs Jahangir called the Guru "this insignificant fellow" and ordered that he be put to death, in 1606.
+
+V4 4: applied (v1 consensus clause kept word for word, moved).
+OLD: Sikh belief tells the end as a miracle: on the fifth day the Guru took a dip in the waters of the Ravi and did not emerge, and so passed into the other world. Accounts of his end differ.
+NEW: Accounts of his end differ; Sikh belief tells it as a miracle: on the fifth day the Guru took a dip in the waters of the Ravi and did not emerge, and so passed into the other world.
+
+V4 5: applied.
+OLD: Within the enclosure there are two shrines, standing together within a common boundary wall:
+NEW: The gurdwara holds two shrines, standing together within a common boundary wall:
+
+V4 6: applied (reorder; the closing paragraph is now the one sentence).
+OLD: ... In the early twenty first century the town's Sikh community numbered about two hundred households, ... considerable Sikh population. In Nanak's town, the gurdwara is a shrine to ...
+NEW: ... the piece of the Waan tree, for blessings. In the early twenty first century the town's Sikh community numbered about two hundred households, ... considerable Sikh population. [paragraph] ... [closing paragraph] In Nanak's town, the gurdwara is a shrine to the Guru who gathered the scripture and the Guru who first bore the sword.
+
+V4 notes: taste, not applied (no change beyond the issues at this round).

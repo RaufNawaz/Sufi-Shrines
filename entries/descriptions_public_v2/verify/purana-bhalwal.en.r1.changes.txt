@@ -1,0 +1,53 @@
+purana-bhalwal: English round 1 changes (against V1 r1 FAIL and V4 r1 FAIL)
+Backup of the round 1 English: verify/purana-bhalwal.en.r1.bak
+Checker after: ok, v1 7422 -> v2 4480 prose chars without verse (0.60), 1 quotation, exit 0 (before: 5136, 0.69, 2 quotations)
+
+[V4 1]
+OLD: At Purana Bhalwal, ... stands the shrine of Hazrat Shah Sulaiman Nuri.
+NEW: At Purana Bhalwal, ... stands the shrine of Shah Sulaiman Nuri.
+
+[V4 2, partly]
+OLD: His father is remembered as Shaikh Abdullah, known as Mian Mangu, or simply Mangu, and is said to have lived in the village of Bhalwal.
+NEW: His father is remembered as Shaikh Abdullah, known as Mian Mangu, and is said to have lived in the village of Bhalwal.
+CUT: Accounts of the family's caste differ.
+CUT: Besides Nuri, the saint is also known as Shah Sulaiman Qadri.
+
+[V4 3, reorder and rephrase; identity not asserted]
+MOVED: the Shah Maruf Chishti paragraph now comes before the Shah Maroof Khushabi paragraph.
+OLD: In the history of the Sufi orders, his spiritual line is most often traced from Shah Maruf Chishti, a master who held authority to initiate disciples in both the Qadiri and the Chishti orders. Shah Sulaiman is counted his *khalifa*, a spiritual deputy of his master. Shah Maruf is said to have marked Sulaiman out while he was still a child.
+NEW: In the histories of the Sufi orders, his line is most often traced from Shah Maruf Chishti, a master who held authority to initiate disciples in both the Qadiri and the Chishti orders. Shah Maruf is said to have marked Sulaiman out while he was still a child, and Shah Sulaiman is counted his *khalifa*, or spiritual deputy.
+UNCHANGED (V4's "this guide" rejected): At the shrine his spiritual guide, or *pir*, is remembered as Shah Maroof Khushabi of the nearby town of Khushab.
+
+[V4 4]
+CUT: The saint's own way of devotion is remembered too.
+
+[V4 5]
+CUT: His whole life was spent in guiding students.
+
+[V4 6]
+OLD: Haji Muhammad Naushah Ganj Bakhsh, also known as Shaikh Haji Muhammad Qadri, was brought to him by Mulla Karim al-Din. With Naushah Ganj Bakhsh the Naushahi way began, and in the 1870s its *faqirs*, or mystics, in the Punjab were counted in the thousands.
+NEW: Haji Muhammad Naushah Ganj Bakhsh was brought to him, and with Naushah Ganj Bakhsh the Naushahi way began. In the 1870s its *faqirs*, or mystics, in the Punjab were counted in the thousands.
+
+[V4 7, moved and rephrased; consensus clauses kept]
+MOVED: the death paragraph now follows the sama and bai'at paragraph; the Naushah paragraph closes the section.
+OLD: Tradition gives him a remarkably long life, from the early sixteenth century until 1604. Accounts of the year of his death differ; the year the shrine keeps is 1604, which falls in the Hijri year 1012.
+NEW: Tradition gives him a long life, from the early sixteenth century until 1604. That is the year the shrine keeps for his death, though accounts of the year differ.
+
+[V4 8]
+CUT: As the newer town of Bhalwal grew up around the railway, the shrine anchored the older village of Purana, or 'old', Bhalwal.
+
+[V1 1 (with V1 minor note on the drum); V4 9 rejected]
+OLD: In the Punjab this music has a character of its own, its tunes shaped by stress and its drum marking the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*.
+NEW: In the Punjab this music's tunes tend to be shaped by stress, and its drum accents the beats of the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*.
+
+[V4 10, recast without V4's added colour]
+OLD: The gathering draws on the devotional traditions of the Punjab, which honour the masters of the Sufi path in song. As one scholar of Sufism put it of Sind and the Punjab, "Both provinces have also produced hymns extolling the great masters of the mystical orders", above all ʿAbd al-Qadir Gilani, the founder of Shah Sulaiman's own order. Their imagery "could easily be understood by everybody in the village".
+NEW: The gathering draws on the devotional traditions of the Punjab, where, as in Sind, hymns praise the great masters of the mystical orders. Above all they praise ʿAbd al-Qadir Gilani, the founder of the order to which Shah Sulaiman belonged, in imagery that, as one scholar of Sufism put it, "could easily be understood by everybody in the village".
+
+[V4 11]
+OLD: The shrine is in active use today, cared for by the descendants and devotees of the saint and, like many such sites, under the general oversight of the provincial Auqaf administration, the government department of religious endowments.
+NEW: The shrine is in active use today, cared for by the descendants and devotees of the saint.
+
+[V4 12 rephrased; V1 minor note on "great saints"]
+OLD: Shah Sulaiman never won the fame of the great saints Data Ganj Bakhsh or Baba Farid beyond his own region.
+NEW: Shah Sulaiman never won the wide fame of saints such as Data Ganj Bakhsh or Baba Farid, who are known far beyond their own regions.

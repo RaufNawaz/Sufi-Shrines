@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+- All four round 3 fixes are in and read well. The life now closes on Hafiz Jamal and Multan rather than on Taunsvi, the sayings sentence no longer ends the paragraph on a list of compilers, and the last section starts with the tomb itself and with visitors instead of repeating the Overview.
+- The spiritual heart is still the weakest part, and cutting or rephrasing cannot fix it. The reader learns that the Chishti order took root in Multan through him, but not what he taught, how he lived, or one line of the *Siharfi* he is "remembered above all for". Both quotations are a scholar's words about other poets and other shrines. If the team version ever gives a verse or saying of his own, that is the change that would most improve the piece. I am flagging it, not prescribing it.
+- "Poetry in the City of Saints", second paragraph (Sachal, Shams-i Tabriz, Rumi, 'Iraqi, Bahauddin Zakariya), is vivid but reads as a detour from Hafiz Jamal. The length floor keeps it in, and the "city of saints" framing carries it. A small reorder would give a smoother link from the paragraph before: "For the mystical poets who wrote in the vernacular languages, as one scholar of mystical poetry put it, "Mecca and Medina (and for the Sindhi and Panjabi, also Multan) are inside the heart"." Taste.
+- "Farid ad-Din" (The Saint) and "Fariduddin Shakarganj" (Poetry) may read as two people. The identification was rejected earlier for accuracy, so I do not raise it again.
+- "In the days of Guru Nanak" is still an unexplained name and a jump of centuries in the last section. It was kept for accuracy, and the sentence's point (Multan as a sacred space for every faith) still comes through.
+- "Hafiz" and "Khwaja" are still unexplained titles. Explaining them would mean adding a fact, so I leave them. "Ranjit Singh" and "the Mahrattas" are bare names, but the context carries them.
+- "their branch of the Chishtis" (twice) never says which branch. A reader can follow it, but it is a little vague. Taste.
+- The closing paragraph echoes the Overview, but it is short and ends cleanly. Taste.

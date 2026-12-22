@@ -1,0 +1,12 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope: the r1 diff applied in reverse to the current file reproduces the r1 text, and re-diffing gives exactly the five hunks in .ur.r1.diff.txt (paragraph lines 7, 17, 19, 29, 33), which contain the eight listed changes and nothing else. No other line moved. Asterisks still balanced (8), no Latin letters.
+2. Change 1, "تاہم انہیں زیادہ تر نئی راہ کھولنے والے ابیات مانا جاتا ہے": "most often counted pioneering" kept; زیادہ تر holds the "most often" strength (no softening to عام طور پر), and the "but" of the English stays as تاہم. Faithful.
+3. Change 2, "دنیا سے لگاؤ کے مقابل": "attachment to the world", exact.
+4. Change 3, dropped خود: "he was himself a murid" carries only emphasis; nothing factual lost.
+5. Change 4, "اپنی جگہ ایک نامور روحانی رہنما": اپنی جگہ is the Urdu idiom for "in his own right" and adds nothing (unlike اپنے زمانے کے). Faithful.
+6. Change 5, "ایک روایت کا تعلق بلڑی سے بہت دور کے ایک واقعے سے ہے۔": the "far from Bulri" sense is kept and the hedge stays (روایت here, کہا جاتا ہے in the next sentence, as English "One story ... is said to"). But the sentence no longer names Shah Abdul Karim, so the "him" of "takes him" is carried only by انہیں in the next sentence, whose nearest named person is now Makhdoom Nooh. The facts are still there on a natural reading; the referent is raised as V3 issue 1, and its correction (naming Shah Abdul Karim in this sentence) also restores the English "him" exactly.
+7. Change 6, "یہ مزار شاہ عبداللطیف ہی نے تعمیر کرایا تھا": "his descendant" is already given in the paragraph's first sentence (ان کی نسل کے شاہ عبداللطیف), so dropping it loses nothing; کہا جاتا ہے keeps "is said". ہی works as "that same" Shah Abdul Latif and does not add a claim of exclusivity in context. Faithful.
+8. Change 7, "ایک صنف بھی غالباً انہی کی ایجاد ہے، جو بعد کے ادوار میں بہت مقبول ہوئی": "probably" kept as غالباً, "too" as بھی, "became very popular in later times" exact.
+9. Change 8, "پیدا ہوئے اور انہوں نے زندگی کا بیشتر حصہ بلڑی میں گزارا": the contrast that لیکن added is gone; "most of his life" is بیشتر, correct (not "much of").

@@ -1,0 +1,7 @@
+Round 3 late round edits by the coordinator (replace once script; V1 r3 PASS, V4 r3 FAIL on four wording points). Applied in V4's own wording:
+V4 1: APPLIED. "Tradition places his birth around 1500 to 1505, and he is generally dated to the sixteenth century, though accounts of the century differ." -> "Tradition places his birth around 1500 to 1505, in the sixteenth century, though not every account agrees on the century." (Same facts, same century hedge as the v1 consensus.)
+V4 2: APPLIED. Cut ", and by his town he is known as Makhdoom Nooh of Hala" (a name variant; costs 55 characters; ratio stays 0.56).
+V4 3: APPLIED. The two sentences joined: "Yet alongside the scholar stood the mystic, and in his work the *dhikr*, ... is called a high priced pearl." ("itself" dropped.)
+V4 4: APPLIED. "he is counted in Sindh among the most revered saints and scholars of the province" -> "he is counted among the most revered saints and scholars of Sindh".
+V1 r3 note on the place of "Accounts of where his shrine stands differ." not applied, to keep the round minimal.
+Checker --english-only: ok, 0.56 of v1.

@@ -1,0 +1,35 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [5 quotation paraphrased before quoting] "Above all he refuses to be called master:" followed by "*One called Shah Hussein is a fakir, / don't call him a master*" -> The line before the verse now gives away the verse almost word for word. This came from my own round 1 taste note, and it was wrong; the brief forbids paraphrasing a line just before it is quoted. -> "Above all he turns on his own title:"
+
+2. [1/4 term catalogue] "In the nineteenth century the shrine's *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet, held a notebook in the saint's own hand on the letters of *darvesh*, the dervish. In it *d* stands for *dard-e dil*, the pain of the heart, and *sh* for *shukr-e haqq*, thanks to God." -> The paragraph on his sayings already glosses seven Punjabi and Persian terms. These two sentences add four more, jump to the nineteenth century, and bring in a custodian before the reader has heard of one. The f, q, r teaching gives the reader what matters. The term *sajjada nashin* is glossed again in the vigil paragraph, where it belongs. -> CUT both sentences.
+
+3. [7 stumble] "the lowly fakir, a fakir without *ma'an*, or pride" (and "Again and again the poems speak in the poet's own name" one paragraph after "Almost all of them close with the poet naming himself") -> The prose spells the word *faqir* everywhere else ("rebel *faqir*", "the humble faqir of the Lord"). Then two lines later it turns into "fakir", and a reader wonders whether it is a different word. -> "In almost every closing line he is *fakir nimana*, the lowly faqir, a faqir without *ma'an*, or pride, worthless, wretched, of the lowest order." (The transliterated *fakir nimana* and the translator's "fakir" in the verse stay as they are.)
+
+4. [7 stumble / 1 catalogue] "it was a Sikh scholar of Punjabi, Dr Mohan Singh Diwana, who collected them from the bards and published them in the 1940s, without whom they would have been lost. He found them in a collection printed in Lahore around 1900 in the Gurmukhi script, in which the Sikhs write Punjabi, and in a manuscript dated 1804, the oldest textual record of his work." -> The reader is told the scholar collected the poems from singers, then that he found them in print and in a manuscript, and has to stop and reconcile the two. The second sentence is also textual history that does not serve the story. -> CUT "He found them in a collection printed in Lahore around 1900 in the Gurmukhi script, in which the Sikhs write Punjabi, and in a manuscript dated 1804, the oldest textual record of his work."
+
+5. [2 drag at the end] "In the same century the Deputy Commissioner made the fair of lamps a commercial fair; many merchants brought goods for sale, and the crowd stayed two days in the gardens." -> The shrine section runs to seven paragraphs. This sentence is the kind of town and fair history the brief says to cut hardest, and it delays the paragraph's real point, that the fair still gathers people of every faith. -> CUT.
+
+6. [1/4 unexplained name] "His was a family of weavers that had once been Hindu, and the conversion is most often placed in the time of Sultan Firoz Shah Tughlaq." -> The sultan is a name with no date or place attached, and he never comes back. A general reader cannot place him. -> "His was a family of weavers that had once been Hindu."
+
+7. [2 repetition] "In the streets his life of blame took public forms of abandon: singing, drumming and dancing, wine drinking ..." followed at once by "With his band of devoted friends and followers he sang and played musical instruments while dancing through the streets of sixteenth century Lahore" -> Four paragraphs in a row describe his public abandon, and these two sentences repeat each other back to back. The middle of the life sags here. -> "With his band of devoted friends and followers he danced through the streets of sixteenth century Lahore, a rebel *faqir*, ..."
+
+8. [7 stumble] "The Punjabi mystical verse that flowed from it is still sung by ordinary people four centuries on." -> "It" is the place, so the verse seems to flow from the shrine rather than from the man. -> "The Punjabi mystical verse of its saint is still sung by ordinary people four centuries on."
+
+9. [7 stumble] "Hassu had utter love for Lal Hussain and used to say that Hassu is Husain and Husain is Hassu" -> The saint's name is spelled two ways in one sentence, and "Husain" is used later for the grandson of the Prophet at Karbala. A reader may take them for two different men. -> "used to say that Hassu is Hussain and Hussain is Hassu"
+
+10. [1 date] "died in 1646, the year 1056 of the Islamic calendar, at the age of seventy three." -> A second calendar date at the emotional close of the love story adds nothing for the reader. -> "died in 1646, at the age of seventy three."
+
+11. [4 title] "stands the shrine of Hazrat Madho Lal Hussain" -> "Hazrat" is the first word of the article a reader meets without explanation, and it is never explained. -> "stands the shrine of Madho Lal Hussain"
+
+Net cuts total about 840 characters (2: 305, 4: 189, 5: 171, 6: 82, 7: about 45, 10: 39, 11: 7). That leaves the article at about 0.556, just above the 0.55 floor. If the count runs short, drop issue 5 first and keep the rest.
+
+NOTES:
+- Taste: "Before leaving, Bahlol instructed him" comes right after "before he took his leave he honoured him". "Bahlol also instructed him" would avoid the echo. In the same paragraph, "until in the end, it is said, the reward came to him" leaves the reader asking what reward.
+- Taste: "On Basant Panchami, the festival that welcomes the spring, near Holi, the Hindu festival of colours" is clumsy, because "near Holi" reads as a place. "close in season to Holi" would be clearer.
+- Taste: "To this day he is seen as one of the patron saints of Lahore, and in the city today the Qalandars are still associated with him" says "to this day", "today" and "still" in one sentence. One of them would do.
+- Taste: Bulleh Shah, Sultan Bahu and Khwaja Farid in the first poetry paragraph, and Guru Nanak in the close, are names a newcomer will not know. Each is brief and sits in a clear frame, so I leave them.
+- Taste: Shaykh Muhammad Tahir Lahori's wish to go to Hussain's "tomb" sits in a paragraph about the saint's life, and some readers will pause over it.
+- Not re-asked: the order inseparable, then the Ganga miracle, then "From then on the love was mutual"; the hedges on dates and on Madho in the poems; Kabir and the weavers of Hindustan.
+- The six verses are well chosen for a poet saint. The police verse, the mother kafi and the "white garb" kafi carry his spirit best. The story now moves cleanly from scholar to ecstatic, through the trials and the poetry, to the love and the vigil, and the close lands.

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Saint, para 2: English "by tradition Shah Abdul Latif was his descendant in the fourth generation, and Shah Abdul Latif's father, Shah Habib, came of Shah Abdul Karim's line" is one sentence; the Urdu sets Shah Habib's descent in a separate plain sentence (شاہ عبداللطیف کے والد شاہ حبیب بھی شاہ عبدالکریم ہی کی اولاد میں سے تھے۔). The lineage itself is not in dispute in the English, so this is acceptable; joining it to the preceding sentence with اور would keep the English shape exactly.
+2. The Saint, para 1: "He spent most of his life at Bulri" is joined to the birth sentence with لیکن, which adds a slight contrast the English does not mark; و or a full stop would be closer. Style only.
+3. The Shrine and Its Devotion: "the Shah Karim mero" is rendered شاہ کریم کا *میرو*; the کا is an Urdu possessive inside a Sindhi name. Acceptable as Urdu idiom; شاہ کریم *میرو* would keep the name as the English gives it.
+4. The Poet, second verse rendering: "a jar poised on woman-water-carrier" is پنہارن کا سنبھلا ہوا گھڑا ("the water-carrier's balanced jar"); پنہارن پر ٹکا ہوا گھڑا would keep "on" without adding anything. Meaning preserved.
+5. Dropped glosses (Sayyid, murid, dargah, ʿurs, malfuzat, jogi, madrasa) and removed italics on ordinary words are per the brief, not omissions. The English verse appears only as English renderings, so the Urdu renderings in italics are correct; line count and sense of both verses match.

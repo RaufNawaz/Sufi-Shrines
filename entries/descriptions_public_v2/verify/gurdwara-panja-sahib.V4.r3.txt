@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. V4 r2 issue 1 is resolved. "Nanak's *aarti* ... begins:" leaves no doubt whose hymn the verse is, and it follows on from "Nanak's *bani*" in the sentence before. Having "Nanak's" twice in a row is a little repetitive but clear, and the repetition is what removes the ambiguity. It is recorded only and needs no change.
+2. V4 r2 issue 2 (with V1 r2 issue 1) is resolved. The sentence now makes its point first ("performed his *sewa* by keeping watch over the water"), and the exclamation closes it after a colon, so the reader no longer trips mid-clause. "In 2011" at the start marks it as a separate moment from the saffron headscarf pilgrim, and it reads as a natural last image of service at the pool before the closing paragraph.
+3. V4 r2 issue 3 is resolved. "at the shrine" now plainly means this gurdwara, coming right after "near the gurdwara", and the sentence reads smoothly.
+4. No new stumble was found in the three paragraphs read in full.

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Verse and Memory: "one of the outstanding Persian poets of Sindh" | "سندھ کے ممتاز ترین فارسی شاعروں میں" -> the superlative ترین is slightly stronger than the English; "سندھ کے ممتاز فارسی شاعروں میں" matches it more exactly.
+2. Final paragraph: "an early martyr for the rights of the peasant" | "اولین شہیدوں میں شمار" -> اولین leans toward "the first"; "ابتدائی شہیدوں میں" is closer, though the sense is acceptable.
+3. Hindu followers: "came to play a pivotal role" | "کلیدی اہمیت اختیار کر گیا" -> fine; "کلیدی کردار ادا کرنے لگا" would track "role" more literally.
+4. Rakhiyyal Shah is spelled رکھیل شاہ; confirm against urdu-i18n/urdu-dictionary.json if the name is listed there.
+5. Dropped glosses (Sufi/mystic, khanqah, dargah, sajjada nashin, ʿurs, kafi, kalam, Hazrat, melo), the dropped translator credit under the Persian line and removed italics on ordinary words follow the brief and are not omissions.

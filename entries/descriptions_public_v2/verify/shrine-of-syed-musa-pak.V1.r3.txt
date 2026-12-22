@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. "The order had reached the Punjab with the first of the Qadiri line to arrive, who settled at Uch." This is supported. The team version says that Sayyid Muhammad Ghaus was "its first to arrive" in the Punjab and "settled at Uch". Uch is now the place where he settled, not his route, so the round 2 issue is fixed. No name or family wording is given, so the next paragraph's "Gilani Uchi" does not make him Musa Pak's ancestor. The sentence stays about the order, as the team caveat requires.
+2. "It is only the name, and what the board says, that may tie that grave at Uch to this saint." This keeps the v1 consensus hedge. "may" matches the team's "may bear on this saint", and "the name and ... what the board says" matches "rests on the name and on the board's statement". "only" fits the team version: it gives no other link, and Khalid adds "It's unclear who he was". "that grave at Uch" points clearly back to the grave clause in the sentence before. It adds no fact and no source talk.
+3. "he was given the honorific name Jamal al-Din Abu al-Hasan". The team version says "title". A title conferred as a name is honorific, so "honorific name" says what kind of thing it is without adding a fact. The spelling Abu al-Hasan follows the team's later entry. This is acceptable.
+4. "he was a shaikh of the Qadiri order". This is a spelling change only. The team version has "shaykh" here but "shaikh" elsewhere, and the meaning is unchanged.
+5. No new fault in the sentences around the changes. The Uch paragraph still places the burial in Multan, gives Khalid's verbatim quotation and states the board correctly.

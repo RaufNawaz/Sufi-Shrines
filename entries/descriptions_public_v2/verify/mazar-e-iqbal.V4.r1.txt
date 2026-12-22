@@ -1,0 +1,45 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "Accounts of his birthplace differ, but it is generally given as the city of Sialkot, in the Punjab, and it was in Sialkot that he spent his boyhood." -> The article hesitates in its second sentence about the life. That is scholarly hedging, and it makes the start feel uncertain. -> "Muhammad Iqbal was born on 9 November 1877, by most accounts in the Punjab city of Sialkot, where he spent his boyhood."
+
+2. [encyclopedic/stumble] ", a descent the tomb's records still register, in the old style, as "Sheikh/Brahman"" -> This is an archival detail that a general reader will trip over, and it does nothing for the story. -> CUT (end the sentence at "settled in the plains.")
+
+3. [stumble] "After the estrangement of his first marriage he married Sardar Begum and Mukhtar Begum, in the years around 1910 to 1913, and became the father of children, among them his son Javid" -> As written, it sounds as if he married two women at the same moment. "Became the father of children" is also clumsy. -> "After the estrangement of his first marriage he married twice more, Sardar Begum and Mukhtar Begum, in the years around 1910 to 1913, and his children included his son Javid"
+
+4. [stumble] "He died in Lahore in 1938, on 21 April, the date the nation observes, though accounts of the day differ." -> The hedge undercuts the death scene, which is the emotional peak of the life section. -> "He died in Lahore on 21 April 1938."
+
+5. [catalogue] "Together they are gathered for readers as the *Kulliyat-e-Iqbal*, the collected works." -> This is bibliography in the middle of a list of titles. -> CUT
+
+6. [unexplained] "the anthem that first made his name a household word, *Tarana-e-Hindi*, and" -> The reader is never told what the anthem is or what it was for. It is mentioned once and then dropped. -> "From his early period comes the children's morning prayer that generations have sung at school assembly:"
+
+7. [no lead / order] Para "Nowhere is his union of art and thought ... Mosque of Córdoba ... Another of his emblems is the tulip..." -> The tulip is an emblem like the shaheen, but it is cut off from the shaheen by the Córdoba sentence. As a result the paragraph jumps from one subject to another. -> REORDER: open the paragraph with the two tulip sentences ("Another of his emblems is the tulip ... to realise himself."). Follow them with "Nowhere is his union of art and thought more complete than in *Masjid-e-Qurtuba* ... in the Urdu language."
+
+8. [encyclopedic/stumble] "In 1936, hoping to be cured of an ailment, he wrote a poem in praise of the Prophet, as he tells in a letter, on the advice of a dream apparition of Sir Sayyid Ahmad Khan." -> Sir Sayyid is never introduced. The sentence also contradicts "he never wrote a formal naʿt" two sentences earlier. -> CUT
+
+9. [unexplained/stumble] "Even his early Urdu poems, such as *Jawab-e-Shikwa*, contain verses in praise of the Prophet, and his last verses are devoted to the Hijaz, the country he never visited." -> The reader is not told what the Hijaz is. The poem was already introduced above, so "such as" reads oddly. -> "Even early poems such as *Jawab-e-Shikwa* contain verses in praise of the Prophet, and his last verses are devoted to the Hijaz, the Prophet's homeland in Arabia, which he never visited."
+
+10. [encyclopedic] "He read Rumi's "I died as mineral" passage as a statement of evolution, a reading that reached him through Maulana Shibli's Urdu biography of Rumi of 1903, which deeply influenced his ideas." -> This tracks a source and quotes a passage the reader never sees. It turns the heart of the Rumi relationship into a footnote. -> CUT
+
+11. [catalogue/drag] "Iqbal inserted many of Rumi's lines into his own works, chiefly into his *mathnawis*, long poems in rhyming couplets, which he wrote in the same metre as Rumi's *Mathnawi*." -> This is literary-historical detail in the middle of the longest section, which already drags. -> CUT
+
+12. [stumble] "There too stands his poem contrasting the philosopher Avicenna and Rumi, with the bookworm that dwells in Avicenna's pages and so lacks real experience of life and love." -> The syntax tangles, and the bookworm image is lost. -> "There too he set the philosopher Avicenna against Rumi: the bookworm that dwells in Avicenna's pages lacks real experience of life and love."
+
+13. [catalogue] "His English lectures, printed at Lahore in 1930 as *Six Lectures on the Reconstruction of Religious Thought in Islam* and many times since as *The Reconstruction of Religious Thought in Islam*, remain" -> Giving the publishing history and two titles reads like a catalogue entry. -> "His English lectures, *The Reconstruction of Religious Thought in Islam* (1930), remain"
+
+14. [encyclopedic/unexplained] "The mystic Hallaj stayed with him from his youth onward. ... A former critic, he finally understood ... He came to know Hallaj's work through Louis Massignon's books." -> Hallaj is never placed for the reader. The Massignon source note is clutter, and "A former critic" stumbles. -> Open with "The martyred mystic Hallaj, whose cry *ana al-haqq*, "I am the Truth", haunts Sufi poetry, stayed with him from his youth onward." (this reorders the cry to the top). Change the later sentence to "In the end he understood that cry as the Infinite entering into the loving embrace of the Finite." CUT "He came to know Hallaj's work through Louis Massignon's books." (If "martyred" is felt to add a fact, use "The mystic Hallaj, whose cry ..." instead.)
+
+15. [drag/repetition] "The poet of Islamic revival rests between the greatest mosque and the greatest fort of the old Mughal capital, and close by the Minar-e-Pakistan, raised to mark the demand for the country he imagined." -> This is the third time the tomb's location has been given (Overview, the paragraph before, here), and a fourth follows in the next section. -> CUT. Start the Konya passage without "Iqbal has a second memorial." as a stand-alone sentence: "By the 1970s a second memorial, a *maqam* of Muhammad Iqbal, a place bearing his name, had been raised in the garden of Rumi's tomb at Konya, so that..."
+
+16. [drag/repetition] "Hemmed in by the Badshahi Mosque, the Lahore Fort and the Minar-e-Pakistan, the mausoleum lies within the single most visited heritage precinct in the country, and it draws" -> This is the fourth time the location is given. -> "The mausoleum lies within the single most visited heritage precinct in the country and draws"
+
+17. [drag/repetition] "On Pakistan's national days and on Iqbal's death anniversary, floral wreaths and a ceremonial *chadar*..." and, in the final paragraph, "His death anniversary on 21 April, and above all Iqbal Day ... at the mausoleum heads of state and visiting foreign dignitaries lay wreaths." -> The wreaths, anniversaries and ceremonies are told twice. This makes the closing section sag. -> In the final paragraph, CUT ", and at the mausoleum heads of state and visiting foreign dignitaries lay wreaths". Also CUT "Whole institutions and an entire field of scholarship, *Iqbaliyat*, the study of Iqbal, are devoted to his thought." so the close runs straight to the last sentence.
+
+18. [unexplained] "that the guests had been Khwaja Moinuddin Chishti of Ajmer and the seller" -> Data Ganj Bakhsh is glossed but Moinuddin Chishti is not, so the payoff of the legend is lost on a new reader. -> "that the guests had been Khwaja Moinuddin Chishti, the saint of Ajmer, and the seller"
+
+NOTES:
+- "The Thinker" is still six long paragraphs, and it is where the article feels most like a lecture. Fixes 10 to 14 lighten it without changing its order. The prayer-and-longing paragraph is the best way to end that section and should stay last.
+- The list of three titles at the end of "The Poet's Life" repeats the Overview's "Thinker of Pakistan". Consider cutting "and Mufakkir-e-Pakistan, the Thinker of Pakistan" there.
+- "from sperm to man" (Thinker, para 2) may jar some readers. "from the seed to man" would be a rephrase only if the editor accepts it as the same sense.
+- The marriage sentences in the boyhood paragraph are faintly off-topic, but they set up "the estrangement" later. Keep them.
+- There are five verse quotations, plus the Javid Nama line and the lassi-seller's line. That is right for Iqbal. The candle prayer and the khudi couplet are the strongest. The ghazal's introduction slightly pre-states the verse ("the yearning of the servant for the vision of God"). That is acceptable but could be trimmed to "the longing that runs through all his work finds one of its most quoted forms".

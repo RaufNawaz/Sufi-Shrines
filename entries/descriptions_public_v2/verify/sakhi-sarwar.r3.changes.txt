@@ -1,0 +1,5 @@
+OLD: In the nineteenth century, when his pilgrims set out, there were ten days of great festivity, and they halted for a night at the sarai, a travellers' inn, west of Jahangir's tomb in Lahore.
+NEW: In the nineteenth century, when his pilgrims set out, they halted for a night at the sarai, a travellers' inn, west of Jahangir's tomb in Lahore, and there were ten days of great festivity.
+
+OLD: In the hills the saint's tomb stands with a mosque and other buildings around it.
+NEW: In the hills the saint's tomb stands together with a mosque and other buildings.

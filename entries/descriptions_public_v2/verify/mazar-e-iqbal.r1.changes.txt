@@ -1,0 +1,104 @@
+mazar-e-iqbal round 1 changes (V1 r1 PASS with notes; V4 r1 FAIL, 18 issues). Backup of the text before the changes: verify/mazar-e-iqbal.r1.backup.md.
+
+1. [V4 1]
+OLD: Muhammad Iqbal was born on 9 November 1877. Accounts of his birthplace differ, but it is generally given as the city of Sialkot, in the Punjab, and it was in Sialkot that he spent his boyhood.
+NEW: Muhammad Iqbal was born on 9 November 1877; his birthplace is generally given as the Punjab city of Sialkot, where he spent his boyhood.
+
+2. [V4 2]
+OLD: settled in the plains, a descent the tomb's records still register, in the old style, as "Sheikh/Brahman".
+NEW: settled in the plains.
+
+3. [V4 3]
+OLD: he married Sardar Begum and Mukhtar Begum, in the years around 1910 to 1913, and became the father of children, among them his son Javid,
+NEW: he married twice more, Sardar Begum and Mukhtar Begum, in the years around 1910 to 1913, and his children included his son Javid,
+
+4. [V4 4]
+OLD: He died in Lahore in 1938, on 21 April, the date the nation observes, though accounts of the day differ. It was nine years
+NEW: He died in Lahore on 21 April 1938. It was nine years
+
+5. [V4 5]
+OLD: Together they are gathered for readers as the *Kulliyat-e-Iqbal*, the collected works.
+NEW: (cut)
+
+6. [V4 6]
+OLD: From his early period come the anthem that first made his name a household word, *Tarana-e-Hindi*, and the children's morning prayer
+NEW: From his early period comes the children's morning prayer
+
+7. [V4 7]
+OLD: Nowhere is his union of art and thought more complete than in *Masjid-e-Qurtuba* ("The Mosque of Córdoba"), composed after he visited the great mosque in Spain: a sustained meditation on time, love and the deathless work of the man of God, widely held to be among the finest poems in the Urdu language. Another of his emblems is the tulip, *lāla*, the independent, vigorous plant that appears in the middle of the desert, resembling in its shape and colour the flames that Moses saw on Mount Sinai. Set against the traditional rose that lives in carefully trimmed gardens, it becomes a symbol of man's striving against heavy odds to realise himself.
+NEW: Another of his emblems is the tulip, *lāla*, the independent, vigorous plant that appears in the middle of the desert, resembling in its shape and colour the flames that Moses saw on Mount Sinai. Set against the traditional rose that lives in carefully trimmed gardens, it becomes a symbol of man's striving against heavy odds to realise himself. Nowhere is his union of art and thought more complete than in *Masjid-e-Qurtuba* ("The Mosque of Córdoba"), composed after he visited the great mosque in Spain: a sustained meditation on time, love and the deathless work of the man of God, widely held to be among the finest poems in the Urdu language.
+
+8. [V4 8]
+OLD: In 1936, hoping to be cured of an ailment, he wrote a poem in praise of the Prophet, as he tells in a letter, on the advice of a dream apparition of Sir Sayyid Ahmad Khan.
+NEW: (cut)
+
+9. [V4 9]
+OLD: Even his early Urdu poems, such as *Jawab-e-Shikwa*, contain verses in praise of the Prophet, and his last verses are devoted to the Hijaz, the country he never visited.
+NEW: Even early poems such as *Jawab-e-Shikwa* contain verses in praise of the Prophet, and his last verses are devoted to the Hijaz, the Prophet's homeland in Arabia, which he never visited.
+
+10. [V4 10]
+OLD: He read Rumi's "I died as mineral" passage as a statement of evolution, a reading that reached him through Maulana Shibli's Urdu biography of Rumi of 1903, which deeply influenced his ideas.
+NEW: (cut)
+
+11. [V4 11]
+OLD: Iqbal inserted many of Rumi's lines into his own works, chiefly into his *mathnawis*, long poems in rhyming couplets, which he wrote in the same metre as Rumi's *Mathnawi*.
+NEW: (cut)
+
+12. [V4 12]
+OLD: There too stands his poem contrasting the philosopher Avicenna and Rumi, with the bookworm that dwells in Avicenna's pages and so lacks real experience of life and love.
+NEW: There too he set the philosopher Avicenna against Rumi: the bookworm that dwells in Avicenna's pages lacks real experience of life and love.
+
+13. [V4 13]
+OLD: His English lectures, printed at Lahore in 1930 as *Six Lectures on the Reconstruction of Religious Thought in Islam* and many times since as *The Reconstruction of Religious Thought in Islam*, remain
+NEW: His English lectures, printed at Lahore in 1930 and later as *The Reconstruction of Religious Thought in Islam*, remain
+
+14. [V4 14a]
+OLD: The mystic Hallaj stayed with him from his youth onward.
+NEW: The mystic Hallaj, whose name looms large in Persian and Urdu poetry, stayed with him from his youth onward.
+
+15. [V4 14b]
+OLD: A former critic, he finally understood Hallaj's cry *ana al-haqq*, "I am the Truth", as the Infinite entering into the loving embrace of the Finite. He came to know Hallaj's work through Louis Massignon's books.
+NEW: In the end he understood Hallaj's cry *ana al-haqq*, "I am the Truth", as the Infinite entering into the loving embrace of the Finite.
+
+16. [V4 15]
+OLD: The tomb is a protected national monument, maintained by the Government of Punjab, and a ceremonial guard furnished by the Pakistan Rangers is posted at its entrance; the changing of the guard is itself a small daily ceremony that visitors gather to watch. The poet of Islamic revival rests between the greatest mosque and the greatest fort of the old Mughal capital, and close by the Minar-e-Pakistan, raised to mark the demand for the country he imagined. Iqbal has a second memorial. By the 1970s a *maqam* of Muhammad Iqbal, a place bearing his name, had been raised in the garden of Rumi's tomb at Konya, so that the poet who took Rumi as his guide is remembered in the garden of his master's tomb as well as in his own city.
+NEW: The tomb is a protected national monument, maintained by the Government of Punjab. A ceremonial guard furnished by the Pakistan Rangers is posted at its entrance, and the changing of the guard is itself a small daily ceremony that visitors gather to watch. By the 1970s a second memorial, a *maqam* of Muhammad Iqbal, a place bearing his name, had been raised in the garden of Rumi's tomb at Konya, so that the poet who took Rumi as his guide is remembered in the garden of his master's tomb as well as in Lahore.
+
+17. [V4 16]
+OLD: Hemmed in by the Badshahi Mosque, the Lahore Fort and the Minar-e-Pakistan, the mausoleum lies within the single most visited heritage precinct in the country, and it draws
+NEW: The mausoleum lies within the single most visited heritage precinct in the country and draws
+
+18. [V4 17 + V4 4]
+OLD: His death anniversary on 21 April, and above all Iqbal Day on his birthday, 9 November, are observed across the country with ceremonies, seminars and recitations of his verse, and at the mausoleum heads of state and visiting foreign dignitaries lay wreaths.
+NEW: His death anniversary on 21 April, the date the nation keeps though accounts of the day differ, and above all Iqbal Day on his birthday, 9 November, are observed across the country with ceremonies, seminars and recitations of his verse.
+
+19. [V4 17b]
+OLD: Whole institutions and an entire field of scholarship, *Iqbaliyat*, the study of Iqbal, are devoted to his thought.
+NEW: (cut)
+
+20. [V4 18]
+OLD: Khwaja Moinuddin Chishti of Ajmer and the seller
+NEW: Khwaja Moinuddin Chishti, the saint of Ajmer, and the seller
+
+21. [R5 (after V4 18)]
+OLD: He took no payment, saying, "I have an old account with Iqbal." When Ali Baksh later pressed his master to explain, Iqbal is said to have revealed under a promise of secrecy, kept until the poet's death, that
+NEW: He took no payment and said, "I have an old account with Iqbal." When Ali Baksh later pressed his master to explain, Iqbal is said to have revealed under a promise of secrecy kept until the poet's death that
+
+22. [Length (V4 14 support)]
+OLD: as the Infinite entering into the loving embrace of the Finite.
+NEW: as the Infinite entering into the loving embrace of the Finite. In the *Javid Nama* he treated Hallaj as a sort of medieval forerunner of himself, holding up his dynamic idea of love and faith as an ideal for every free Muslim.
+
+Modified or rejected, and why:
+- V4 1 modified: V4's 'by most accounts' not used. v1 consensus is 'generally given as' Sialkot (basis (a); only one source dissents), so the wording is now 'his birthplace is generally given as the Punjab city of Sialkot'. The explicit 'Accounts ... differ' clause is dropped. 'Generally' carries the hedge.
+- V4 4 modified: the death sentence is now 'He died in Lahore on 21 April 1938.' The consensus clause moves to the closing paragraph, where 21 April is observed: 'the date the nation keeps though accounts of the day differ'. This keeps v1's basis (a) choice without stalling the death scene.
+- V4 6 applied as a cut. The team version says nothing more about Tarana-e-Hindi than 'the anthem that first made his name a household word', so nothing can be added to explain it.
+- V4 8 applied as a cut, for the unintroduced Sir Sayyid. V4's 'contradiction' reasoning is not accepted: a naʿt is a formal genre, and the 1936 poem is not called one.
+- V4 13 modified: '(1930)' alone would give the 1930 printing the later title. The 1930 printing was titled Six Lectures on the Reconstruction... (v1 consensus, basis (c)), so the wording is 'printed at Lahore in 1930 and later as The Reconstruction of Religious Thought in Islam'.
+- V4 14 modified: 'martyred' not used, because the team version never says Hallaj was executed or martyred. 'haunts Sufi poetry' is replaced by the team version's own 'looms large in Persian and Urdu poetry'. The cry is kept in the later sentence ('In the end he understood Hallaj's cry ana al-haqq ...') so that the youth and later views still lead into it. Massignon is cut as given.
+- V4 15: 'as well as in Lahore' per V1 note 4. The guard sentence is split in two so the paragraph keeps three sentences.
+- V4 17: both cuts applied. The closing sentence now carries the moved death date clause (see V4 4).
+- Added for length and to place Hallaj for the reader: the Javid Nama sentence on Hallaj as a medieval forerunner (v1 wording, team version 'Iqbal has even treated Hallaj as a sort of medieval forerunner of himself ...'). Length is 0.58 after it; it would be 0.575 without it.
+- R5: 'saying,' became 'and said,' and the commas around 'kept until the poet's death' were dropped. The checker joins the quote sentence to the next one (it ends in a quotation mark), and V4 18's gloss had added two commas.
+- V4 notes not applied (taste): the Mufakkir title at the end of the life section; 'from sperm to man' (team version wording); the trim of the ghazal's introduction (V1 accepts it as v1 wording).
+
+Checker after the changes: ok    mazar-e-iqbal  v1 36321 -> v2 21188 prose chars without verse (0.58), 7 quotations, exit 0.

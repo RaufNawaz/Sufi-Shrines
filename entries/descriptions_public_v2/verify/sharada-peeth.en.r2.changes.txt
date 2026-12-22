@@ -1,0 +1,23 @@
+V4 r2 issue 5
+OLD: Sharada Peeth is the hallowed ruin of what was once among the most illustrious temples and centres of learning in the Indian subcontinent.
+NEW: Sharada Peeth is what remains of one of the most illustrious temples and centres of learning in the Indian subcontinent.
+
+V4 r2 issue 2 (a)
+OLD: and by Kashmiri tradition among the eighteen greatest of them.
+NEW: and by Kashmiri tradition among the eighteen greatest of them. The great Hindu philosopher Adi Shankara, in his hymn listing the eighteen seats, named Sharada in Kashmir among them.
+
+V4 r2 issue 2 (b)
+OLD:  Such was the seat's renown that the great Hindu philosopher Adi Shankara, in his hymn listing the eighteen seats, named Sharada in Kashmir among them.
+NEW: 
+
+V4 r2 issue 1
+OLD: In a painting on the wall of another temple, Saraswati is pictured as
+NEW: Elsewhere, on the wall of another temple, a painting pictures Saraswati as
+
+V4 r2 issue 4
+OLD: After the twelfth century that foremost place in learning faded
+NEW: After the twelfth century Sharada's standing as a seat of learning faded
+
+V4 r2 issue 3, in V1 r2's wording (the team version does not say who proposed the corridor)
+OLD: have campaigned for access to the site and for its preservation, with proposals for a pilgrimage corridor to the site.
+NEW: have campaigned for access and for the site's preservation, and there have been proposals for a pilgrimage corridor to it.

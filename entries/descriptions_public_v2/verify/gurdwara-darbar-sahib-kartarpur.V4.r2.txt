@@ -1,0 +1,28 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 stumble / 2 repetition] "Yet it was beside the Ravi that he finally settled, and the janamsakhis, the cycles of tales told of the first Guru's life, remember how the place began. / The janamsakhis tell that he came to the region between the rivers Ravi and Beas and chose land on the banks of the Ravi" -> The round 1 reorder fixed the order but left "the Ravi" three times across the join and "the janamsakhis" twice in a row. The first paragraph's "beside the Ravi" gives away what the next paragraph tells. -> Replace the last sentence of the first paragraph with: "Yet in the end he settled, and the janamsakhis, the cycles of tales told of the first Guru's life, remember where and how." and open the next paragraph: "They tell that he came to the region between the rivers Ravi and Beas and chose land on the banks of the Ravi for his permanent home."
+
+2. [7 stumble] "A farmer of Pakhoke village, Ajit Randhawa, with a group of other farmers, pledged the land ... His parents came to live there, and so did the parents of Mardana" -> With Ajit Randhawa the last named man, "His parents" reads as his. -> "The Guru's parents came to live there, and so did the parents of Mardana, the singer of his verses."
+
+3. [7 stumble] "In the kitchen everyone who could drew water, ground wheat, gathered wood, cooked, served and scrubbed" -> A garden path: the reader takes "could drew" for a misprint before finding the verb. -> "Everyone who was able worked in the kitchen, drawing water, grinding wheat, gathering wood, cooking, serving and scrubbing, and people brought whatever they could for the evening meal."
+
+4. [7 stumble] "One of the janamsakhi stories tells of a Brahmin who came while the *dera* was being built, and of his "kitchen" there. A cubit of consecrated ground was dug and bones were found, and the Brahmin relented and asked to share in the *langar*." -> Even after round 1 a reader cannot follow it: whose kitchen, who dug, why bones change his mind. Since the clearer wording was ruled out on fidelity grounds, and the paragraph already makes the point about caste and the shared meal, the only fix left is to cut it. -> CUT (about 45 words; if the team version can be read to support a clearer telling, that is better than the cut).
+
+5. [3 lead / 7 stumble] "In one of the stories of the settlement, Moola Keer, one of the earliest settlers, covered for a guest who had stolen his wife's jewellery, and the thief confessed after the *kirtan*." -> The reader meets a stranger, a theft and a cover up before learning why this belongs in a paragraph about hymn singing; the point (the confession after the *kirtan*) comes last. Put the point first, no new matter. -> "In one of the stories of the settlement, a thief confessed after the *kirtan*: Moola Keer, one of the earliest settlers, had covered for a guest who had stolen his wife's jewellery."
+
+6. [4 unexplained / 7 stumble] "the janamsakhis tell that he was on pilgrimage to Jwalamukhi when he reached Kartarpur" -> Jwalamukhi means nothing to a general reader, and "Lehna became his disciple after the Guru had settled there" only repeats the sentence before it. -> "The Guru's successor came to him at Kartarpur. Lehna, the janamsakhis tell, was on pilgrimage when he reached it, and he stayed on, working in the fields, on a building site and in the *langar*."
+
+7. [7 stumble] "He asked Guru Angad to move to Khadur rather than stay at Kartarpur, to avoid the ire of his sons." -> "his sons" can be read as Angad's. -> "to avoid the ire of Guru Nanak's sons."
+
+8. [4 unexplained / 7 stumble] "Today the *Guru Granth Sahib*, the Sikh scripture, is installed and read within" -> Earlier the Sikh scripture was the Adi Granth; now a second name gets the same gloss, and the reader wonders whether these are two books. -> "Today the Sikh scripture is installed and read within, and *langar* is served to all who come."
+
+NOTES:
+- Net cuts above come to about 60 words of roughly 1,700 in the prose, well under 5 per cent; everything else is rephrasing or reordering.
+- The marriage date (24 September 1487) still reads as a stray date in a story, but round 1 settled it; leave it.
+- Quotations: two, both the Guru's own hymns, each introduced and not paraphrased before it. Right for the material. "On the oneness of God he sang:" is a thin lead in; acceptable.
+- "a *samadhi*, a memorial shrine" next to "The shrine" makes "shrine" twice in one sentence; "The site is understood to hold" would ease it, if the team likes.
+- "its keepers prepared their first *langar* there at that time" may puzzle a reader just told this is where the *langar* began; it means the first since the renovation, which the text cannot say without adding.
+- "had the line erred by only a few centimetres" against "a few kilometres away" still jars slightly; taste.
+- The Gurdwara section's first paragraph is closer to a fact sheet than the rest, but it is short and leads into the scene before the corridor; acceptable.
+- The ending now closes well: the corridor, then the Guru's way of life. It does not drag.

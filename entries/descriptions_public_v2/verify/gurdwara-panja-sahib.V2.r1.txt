@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Verse lines (both Gurmukhi passages) are byte-identical to the English (checked by diff). The five headings correspond in order (تعارف / گرو کی آمد / گوردوارہ / 1922 کا ساکا / حسن ابدال میں بیساکھی).
+2. Every hedge in the legend survives as a hedge: روایت ہے، کہا جاتا ہے، بیان کیا جاتا ہے، کہانی آگے بتاتی ہے، مشہور ہے; likewise "accounts differ" (روایتیں مختلف ہیں: twice in The Gurdwara, and for the number of journeys and the date of the visit), "most often" (زیادہ تر), "often dated to around 1521" (اکثر 1521 کے لگ بھگ), "about thirty" (تقریباً تیس), "some twenty four" (کوئی چوبیس), "about seven thousand / about two thousand" (تقریباً / لگ بھگ).
+3. Dropped glosses (gurdwara, langar, rubab, darshan "the sight", sangat "the congregation") are familiar words and are deliberate under the brief, not omissions.
+4. Overview P2 "It has mountains on one side": Urdu makes the subject گوردوارے, which is the referent; fine.
+5. Guru's Visit P2 "his name recalling an origin in Kandahar" -> ان کا نام ان کے قندھاری الاصل ہونے کی طرف اشارہ کرتا ہے: equivalent; the sentence is moved after the spring clause, which reads a little detached from the name it explains, but carries no change of meaning.

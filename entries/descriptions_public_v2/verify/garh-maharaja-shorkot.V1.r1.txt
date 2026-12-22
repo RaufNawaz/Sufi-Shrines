@@ -1,0 +1,16 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [precision] "He wrote in prose as well." The team version never calls his books prose. It says he wrote many books on the mystical path (the site), many works on tawhid in Arabic and Persian (Lahori), and a list of twenty four titles (Sharib), and it quotes prose passages from them. The inference is mild and not misleading, but the sentence then also mentions a diwan, which is verse. Optional, closer to the source: "He wrote books as well."
+2. [framing] "By the 1870s it was said that thousands had benefited from the grace of his path". Lahori states the thousands as fact and the birds as part of the same claim. Wrapping both in "it was said" softens the claim rather than overstating it, so this is acceptable. The anchor is firm (Lahori, 1875).
+3. [framing] "and there was no one who did not acknowledge his sanctity" repeats Lahori's own words in the narrator's voice under the "By then" (1870s) anchor. It is supported, the same as in v1, which passed.
+4. [quotation] The site's jasmine rendering and Schimmel's stanza differ from the team version only where em dashes were turned into commas ("Alif, Allah, is"; ", o Hu!"). This follows the no dash rule and v1's recorded choice (v1 notes, Points for V1, 14). Every other italic paragraph and the Punjabi line match the team version exactly. The Alam credit, "(translated by Naveed Alam)", is right ("in Alam's own translation"). The saint's words on his mother ("God's mercy be on my mother, that she named me 'Bahu'.") match exactly and are rightly attributed to him.
+5. [consensus] Every consensus choice checked against v1's notes holds:
+   - Birth year 1630, death year 1691, the father as Bayazid Muhammad, the name from his mother and the Sarwari Qadiri name each carry a one clause "accounts differ".
+   - Garh Maharaja carries "Accounts of where his grave has lain differ".
+   - The chain opens with "a Sayyid Abd al-Rahman" and is not identified with the Delhi master. Its ten links are counted correctly.
+   - The incorrupt body is a framed wonder in its own paragraph, not counted as one of the site's moves.
+   - "eight sons", with the youngest dead in childhood, follows Sharib's count.
+6. [cuts] The cuts are within the brief: the teaching against rag, the learning dispute, the Setting, Momin Shah Gilani, the sons' names and the twenty four titles (only the count is kept). The spiritual heart and core identity survive: who he was, Garh Maharaja and Shorkot in Jhang, the Qadiri and Sarwari Qadiri tradition, Hoo and dhikr, love over learning, the master who plants God in the heart, dispossession and tawakkul, and the singing, qawwali, langar and ʿurs at the shrine.

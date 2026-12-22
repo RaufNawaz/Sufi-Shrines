@@ -1,0 +1,23 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "He died in Lahore on 21 April 1938. It was nine years before Pakistan came into being in August 1947, and the new nation enshrined him as its ideological founder." -> At first, "It was nine years before" reads as if it refers to his death. The reader has to read the sentence twice, and this happens at the emotional peak of the life. -> "He died in Lahore on 21 April 1938. Pakistan came into being nine years later, in August 1947, and the new nation enshrined him as its ideological founder."
+
+2. [stumble] "stayed with him from his youth onward. In his youth Iqbal described Hallaj as a pantheist" -> "His youth" appears twice in a row. The second sentence also gives a new reader nothing to go on. -> "stayed with him from his youth onward. As a young man Iqbal described Hallaj as a pantheist"
+
+3. [unexplained] "when Love has already reached the hill of Safa" -> The reader has never heard of Safa. The image (love arrives before reason can set out) fails if the destination means nothing. -> "when Love has already reached the hill of Safa at Mecca"
+
+4. [stumble] "had been raised in the garden of Rumi's tomb at Konya, so that the poet who took Rumi as his guide is remembered in the garden of his master's tomb as well as in Lahore." -> "Garden of ... tomb" appears twice in one sentence, so it reads as an echo, not a payoff. -> "had been raised in the garden of Rumi's tomb at Konya, so that the poet who took Rumi as his guide is remembered beside his master as well as in Lahore."
+
+5. [no lead / drag] "Pakistan keeps Iqbal's memory as a kind of national trust. His death anniversary on 21 April ... are observed across the country with ceremonies" -> The opening paragraph of this section has already given the anniversaries, wreaths and ceremonies at the grave. When the last paragraph returns to the anniversaries without a turn, the close seems to restart rather than widen out. -> "Far beyond the tomb, Pakistan keeps Iqbal's memory as a kind of national trust." (rest of the paragraph unchanged; the birthplace and death-date hedges stay as they are)
+
+6. [unexplained] "within sight of the Minar-e-Pakistan" -> In the opening, a new reader cannot tell what the Minar-e-Pakistan is, and the article never explains it. -> "within sight of the tower of the Minar-e-Pakistan"
+
+NOTES:
+- "The Thinker" is still the heaviest stretch at eight paragraphs, but each now leads into the next (self -> Rumi -> Europe -> prose -> quarrel with Sufism -> Hallaj -> prayer and longing). Ending the section on longing is right. I would not reorder it.
+- Some titles appear untranslated even though their neighbours are glossed: "*Khizr-e-Rah*" and "*Payam-e-Mashriq*". A reader can get past them, but giving them a gloss in the same way as the others, if the team text supports one, would smooth the reading.
+- The introduction to the ghazal ("the yearning of the servant for the vision of God") partly says what the couplet says. Here it does useful work, because the couplet is obscure without it. Acceptable.
+- The list of three titles at the end of "The Poet's Life" repeats "Thinker of Pakistan" from the Overview. This is mild and acceptable as a rounding-off.
+- "from sperm to man" may jar some readers. It is a matter of taste.
+- The quotations are right for Iqbal: five verse couplets, plus the Javid Nama line, the Hallaj cry and the lassi-seller's line. The candle prayer, the shaheen and the khudi couplet carry his spirit best.
+- The Ali Baksh legend is well placed: it is set up in the life and pays off in the homage section. Its closing sentence makes the strongest turn in the article.

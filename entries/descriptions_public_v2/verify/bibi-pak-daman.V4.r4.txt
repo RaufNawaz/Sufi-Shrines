@@ -1,0 +1,12 @@
+V4 reader (magazine editor, general audience), round 4 (confirming): entries/descriptions_public_v2/bibi-pak-daman.md
+
+Diff check: only one line differs from the round 3 backup, and it is the one listed change ("Her husband" -> "Sayyida Ruqayya's husband", The Journey from Karbala, first paragraph). Nothing else moved.
+
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The referent is now plain. Coming straight after "The women's ordeal had begun even before that day", the sentence "Sayyida Ruqayya's husband, Muslim ibn Aqeel, was the emissary ..." tells the reader whose husband this is. Because she was introduced as his wife in "Who the Bibis Were", the name also links the two sections.
+- The paragraph now names "Sayyida Ruqayya" twice (here and in "charged Sayyida Ruqayya to depart"). The two mentions are three sentences apart and the repetition does not grate, as I noted in round 3.
+- The possessive "Sayyida Ruqayya's husband, Muslim ibn Aqeel, was the emissary whom ..." is a little long at the start of the sentence, but it reads cleanly in one pass. No new stumble.

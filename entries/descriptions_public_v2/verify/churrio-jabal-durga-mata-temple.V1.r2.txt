@@ -1,0 +1,19 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue 1 is applied in the exact wording proposed: "Hindu devotees offer the goddess a *chunri*, a cloth worn over the head, and at a shrine of Durga these are bought in and around the shrine itself." The chunri now has the general subject the team version gives it ("Hindu devotees ... offer the goddess a head-cloth"; "Durga Mata is offered chunries bought from in and around the shrine"). It is no longer tied to the Navratri pilgrims.
+- Durga worship in general is not placed at this temple. The general paragraphs open with "worshipped far beyond Tharparkar". Their places are named elsewhere or left indefinite: "at Holi in Multan", "a shrine of Durga" (twice), "Jwalamukhi, now in Himachal Pradesh". The turn to this temple is marked by "Churrio Jabal itself is above all a place of pilgrimage". Nothing says Navratri, the uniform shirts, the chunri or the Holi call belong to Churrio Jabal, and no Navratri contrast is drawn with Maha Shivratri, as the v1 consensus requires. "the shrine of Durga Mata" inside the wishes quotation is the team version's own wording, which the v1 consensus already accepted. Because "a shrine of Durga" comes earlier in the same sentence, it is not read as this temple.
+- Changed sentences checked against the team version:
+  - "during which devotees \"stay up for nine consecutive nights praying to the goddess Durga\"": the quoted run is verbatim (team: "for which devotees stay up for nine consecutive nights praying to the goddess Durga"), and "during which" keeps the meaning.
+  - "In this season Hindu pilgrims travel to a shrine of Durga, wearing uniform shirts, in the belief \"that by travelling to the shrine of Durga Mata all their wishes would come true\"": the quotation is verbatim. The belief belongs to Hindu devotees, as in the team version. The Navratri season and the uniform shirts follow the Maryabad passage, as v1 had them.
+  - "Her names are raised aloud in celebration: at Holi in Multan ...": the call and its answers are verbatim. The plural "names" is supported, since both Durga Mata and Sheranwali are called.
+  - "the great night of the god Shiva" is a definitional gloss.
+  - "sustained by the Hindus of Tharparkar, by many accounts approaching half of the district's people" is supported, with the hedge kept.
+  - "the craft of making the glass bangles" cuts "lac", which is a permitted omission. The rest stays true.
+  - "The temple is a powerful emblem" now matches the team version's "is".
+- The cut material is all omission and leaves nothing misleading: the Kali and Hinglaj forms, "Durga Mata, Mata Durga", the nine incarnations, the priest's line, the Kunwari pooja, and the sentence on Sindh and southern Punjab.
+- Overview, taste only: "a living centre of devotion for Tharparkar" moves the devotion from the team version's "the substantial Hindu population that still inhabits Tharparkar" to the district as a whole. The next clause, "where Hindus remain a large share of the people", carries the sense, so it is not misleading. "for the Hindus of Tharparkar, one of the few districts ..." would be exact.
+- The core identity is kept: a hilltop temple of Durga in the Karoonjhar range at Nagarparkar, Tharparkar, Sindh; Hindu pilgrimage; Maha Shivratri with its vigils and bhajans; the immersion of ashes; protection sought from the goddess; and the temple's survival as a living place of worship.
+- No citation, source narration or archive language remains, and there are no em or en dashes. "The precise age of the temple is not securely documented" is the team version's own sentence, kept under the v1 consensus (Time anchors). The bibliography is the team version's, item for item and in order. None of the uncertain readings from the Persian history are used.

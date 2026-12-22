@@ -1,0 +1,112 @@
+Round 1 English changes for gurudwara-janam-asthan-nankana-sahib (V4 r1 issues and V1 r1 notes), applied by the writer. Backup: verify/gurudwara-janam-asthan-nankana-sahib.en.r1.backup.md
+
+1. [V4 1 (modified)]
+OLD: His parents came from the Khattri community, and Nanak belonged to the Bedi caste. The settlement lay within the estates of a local Muslim landholding family, and Mehta Kalu kept the accounts of the Bhatti family under Rai Bular, son of Rai Bhoe, a Bhatti Rajput who had become a Muslim.
+NEW: The settlement lay within the estates of a local Muslim landholding family, and Mehta Kalu kept the accounts of the Bhatti family under its chief, Rai Bular, whose father, Rai Bhoe, a Bhatti Rajput, had become a Muslim.
+
+2. [V4 1 (modified)]
+OLD: and Nanak spent time every day with Rai Bhoe, who looked upon him as his Guru.
+NEW: and Nanak spent time every day with Rai Bular's father, Rai Bhoe, who looked upon him as his Guru.
+
+3. [V4 2]
+OLD: It is told, too, that the village astrologer, Pandit Hardyal, foretold the child's greatness. A Muslim tradition, which Sikhs do not accept, holds that Nanak was born by the blessing of the saint Baba Naulakha Hazari: his parents, it is believed, came to the saint's shrine, and the saint blessed them, after which Nanak was born.
+NEW: It is told, too, that the village astrologer foretold the child's greatness. A Muslim tradition, which Sikhs do not accept, holds that his parents came to the shrine of the saint Baba Naulakha Hazari and that Nanak was born by his blessing.
+
+4. [V4 3 (modified)]
+OLD: When the boy was seven his father took him to receive instruction in Hinduism, and two years later attempts were made to teach him Persian. He seems to have learnt both Sanskrit and Persian. In those days Sa'di's *Karima* and *Gulistan*, as well as the verse of the Sufis, the Muslim mystics, were taught to Hindu and Muslim youths alike.
+NEW: When the boy was seven his father took him to receive instruction in Hinduism, and two years later attempts were made to teach him Persian; he seems to have learnt both Sanskrit and Persian. In those days the writings of Sa'di, the Persian poet, as well as the verse of the Sufis, the Muslim mystics, were taught to Hindu and Muslim youths alike.
+
+5. [V4 4 (modified)]
+OLD: It is told that when Nanak turned eighteen his father asked him to take up a trade and gave him twenty rupees, and that Nanak left the town with Bhai Mardana, who would later travel with him. The tale is remembered as the *Sacha Sauda*, the "true bargain".
+
+Behind the gurdwara, away from the hub of the town, rises an archaeological mound. A settlement once stood there; it was destroyed, after which Rai Bhoi di Talwandi was built within a boundary wall, so that Nanak was born in the new town. As a young man he used to spend a great deal of time on the mound in conversation with the yogis, *sadhus* and dervishes who passed through Talwandi, and he is believed to have frequented it in the six or seven years between the *Sacha Sauda* and his move to Sultanpur. It is a steep climb with no proper path, covered with shrubs of *karir*, a thorny desert bush, with shards of broken pottery underfoot.
+NEW: At eighteen, it is told, his father asked him to take up a trade and gave him twenty rupees, and Nanak left the town with Bhai Mardana, who would later travel with him; the episode is remembered as the *Sacha Sauda*, the "true bargain". Some six or seven years later he left Talwandi for Sultanpur.
+
+In those years, it is believed, he began to frequent a mound that still rises behind the gurdwara, away from the hub of the town. A settlement once stood there; it was destroyed, after which Rai Bhoi di Talwandi was built within a boundary wall, so that Nanak was born in the new town. As a young man he spent a great deal of time on the mound in conversation with the yogis, *sadhus* and dervishes who passed through Talwandi. It is a steep climb with no proper path, covered with shrubs of *karir*, a thorny desert bush, with shards of broken pottery underfoot.
+
+6. [V4 4, 5]
+OLD: From Talwandi Nanak went to Sultanpur, some sixty kilometres away, as keeper of the stores of Nawab Daulat Khan. He married Sulakhini, daughter of Mul Chand and Chando Rani of the town of Batala, though accounts of the marriage differ, and they had two sons, Sri Chand, born on 8 September 1494, and Lakhmi Das, born on 12 February 1497.
+NEW: At Sultanpur, some sixty kilometres from Talwandi, he became keeper of the stores of Nawab Daulat Khan. He married Sulakhini, from the town of Batala, though accounts of the marriage differ, and they had two sons, Sri Chand and Lakhmi Das.
+
+7. [V4 4 (follow on)]
+OLD: At Sultanpur, the Janamsakhis tell, he vanished in the stream
+NEW: There, the Janamsakhis tell, he vanished in the stream
+
+8. [V4 7 (modified)]
+OLD: was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604. The Guru Granth Sahib carries also the poetry
+NEW: was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604. The *Guru Granth Sahib*, the scripture that Sikhs revere as their eternal living Guru, carries also the poetry
+
+9. [V4 7]
+OLD: the raised platform where the *Guru Granth Sahib*, the scripture that Sikhs revere as their eternal living Guru, is recited,
+NEW: the raised platform where the *Guru Granth Sahib* is recited,
+
+10. [V4 8]
+OLD: In the Janamsakhis he meets saints long dead, and at Panipat, it is told, he held discussions with the spirit of Shaikh Sharafu'd-Din Abu 'Ali Qalandar.
+NEW: In the Janamsakhis he meets saints long dead and holds discussions with their spirits.
+
+11. [V4 9]
+OLD: When Babur invaded, it is told, the Guru was taken prisoner, and he was freed because the conqueror was so impressed with his hymns.
+NEW: When the conqueror Babur invaded, it is told, the Guru was taken prisoner, and he was freed because Babur was so impressed with his hymns.
+
+12. [V4 10 (modified)]
+OLD: and in one story he tells Karori, who calls his cure a miracle, that there is no such thing. In one hymn the Guru tells of the failure of the miracle workers against Babur's army:
+NEW: and in one story, when a cure is called a miracle, he answers that there is no such thing. Of Babur's invasion he sang in one hymn:
+
+13. [V4 11 (modified)]
+OLD: He died on 22 September 1539 at Kartarpur, a small village also in present day Pakistan; accounts of when he died differ. On his deathbed he appointed not his son but his most loyal student as his spiritual successor. His son Lakhmi Das was worthy, but spiritual fortune was not his lot, and at the hour of his death Nanak gave a Khattri named Lehna the title of Guru Angad and made him his successor.
+NEW: He died in 1539 at Kartarpur, a small village also in present day Pakistan, though accounts of when he died differ. His son Lakhmi Das was worthy, but spiritual fortune was not his lot: at the hour of his death Nanak passed over his sons and gave his most loyal student, Lehna, the title of Guru Angad, making him his successor.
+
+14. [V4 12 (modified)]
+OLD: In Aurangzeb's time his followers counted
+NEW: Long after his death, in the time of the Mughal emperor Aurangzeb, his followers counted
+
+15. [V1 note 6]
+OLD: The shrine also remembers a bloodletting.
+NEW: The shrine is remembered, too, for a bloodletting.
+
+16. [V4 13 (modified)]
+OLD: On 20 February 1921 a peaceful *jatha*, or band, of Akali reformers entered the Janam Asthan unarmed. It was led by Bhai Lachhman Singh Dharowali, though accounts of its leadership differ. Mahant Narayan Das had armed retainers waiting, though accounts of who they were differ, and the reformers were fired upon and cut down. Bhai Lachhman Singh, it is recounted, was tied to a tree and burned, and Bhai Daleep Singh was thrown into a brick kiln that once stood within the premises of the gurdwaras. Scores of Sikhs were killed; accounts of the toll differ, but tradition speaks of at least eighty six martyrs.
+NEW: On 20 February 1921 a peaceful *jatha*, or band, of reformers known as Akalis entered the Janam Asthan unarmed, led by Bhai Lachhman Singh Dharowali. Mahant Narayan Das had armed retainers waiting, and the reformers were fired upon and cut down. Bhai Lachhman Singh, it is recounted, was tied to a tree and burned, and Bhai Daleep Singh was thrown into a brick kiln that once stood within the premises of the gurdwaras. Scores of Sikhs were killed. Accounts differ over who led the band, who the armed retainers were and how many died, but tradition speaks of at least eighty six martyrs.
+
+17. [V4 14]
+OLD:  In the glass room hung a painting of the boy Nanak shaded by a cobra, and another of Baba Nanak with Bhai Mardana playing the *rubab*, a plucked string instrument.
+NEW: (cut)
+
+18. [V4 15 (modified: reorder)]
+OLD: In 1978 Rajbir moved to Nankana with his cousin, within two months of a passionate speech by Dr. Jagjit Singh Chauhan, who had invited Pakistani Sikhs to move to Nankana Sahib and take care of its gurdwaras. There were hardly any Sikhs there at that time, he recalled, and by 2011, at seventy, he was one of the oldest employees of the Janam Asthan.
+
+The town's Sikhs were not indigenous to it but recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population. Most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims, and their arrival gave a boost of confidence to Sikhs who had until then been dominated by the Muslim majority. In 2011 the head *granthi*, the reader and keeper of the Guru Granth Sahib, was Lalit Singh, a young man in his late thirties whose family had lived there since the late 1970s. He was considered the most learned man in religion among the town's Sikhs, and he led the community prayers most of the time.
+NEW: The town's Sikhs were not indigenous to it but recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population. Most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims, and their arrival gave a boost of confidence to Sikhs who had until then been dominated by the Muslim majority.
+
+In 1978 Rajbir moved to Nankana with his cousin, within two months of a passionate speech by Dr. Jagjit Singh Chauhan, who had invited Pakistani Sikhs to move to Nankana Sahib and take care of its gurdwaras. There were hardly any Sikhs there at that time, he recalled, and by 2011, at seventy, he was one of the oldest employees of the Janam Asthan.
+
+In 2011 the head *granthi*, the reader and keeper of the Guru Granth Sahib, was Lalit Singh, a young man in his late thirties whose family had lived there since the late 1970s. He was considered the most learned man in religion among the town's Sikhs, and he led the community prayers most of the time.
+
+19. [V4 16]
+OLD: On the night of Guru Gobind Singh's birthday in January 2011,
+NEW: On the night of the birthday of Guru Gobind Singh, one of the ten Gurus, in January 2011,
+
+20. [V4 16 (modified)]
+OLD: Udham called out "Jo bole so nihal!"
+NEW: One voice called out "Jo bole so nihal!"
+
+21. [V4 17 (modified), V1 note 2]
+OLD: The cultural tradition of the Punjab was being revived by a group of Pathan men living in the Punjab.
+NEW: So Lohri, a cultural tradition of the Punjab, was being revived by a group of Pathans, people of Pashto speech, living in the Punjab.
+
+22. [V4 18 (modified), V1 note 1]
+OLD: On the Sikh New Year, 14 March 2011, Rajbir Singh stood
+NEW: Pakistani Sikhs keep the original Nanakshahi calendar, which is why in 2011 the Sikh New Year was celebrated at Nankana on 14 March, while Indian Sikhs continue to celebrate it on 13 April. That day Rajbir Singh stood
+
+23. [V4 18 (modified), V1 note 1]
+OLD: Ajay Kumar, from Sukkur in Sindh, called his people Sikhs but not Singhs; his party had come to hold prayers in memory of Baba Thara Singh, and had arranged the *Akhand Path*, the *langar*, and the sweets and biscuits given as *prasad*, the consecrated food. Pakistani Sikhs keep the original Nanakshahi calendar, which is why the New Year was celebrated there on 14 March, while Indian Sikhs continue to celebrate it on 13 April.
+NEW: Ajay Kumar's party, from Sukkur in Sindh, had come to hold prayers, and had arranged the concluding *Akhand Path*, the *langar*, and the sweets and biscuits given as *prasad*, the consecrated food.
+
+24. [V4 19 (modified)]
+OLD: As the cradle of the faith and the site of one of its defining modern martyrdoms, Gurudwara Janam Asthan holds a singular place in the Sikh imagination, a home to which the community continually returns. Devotion to the Guru reaches beyond the Sikhs. The Nanak Panthis, Hindus who believe in the teachings of Guru Nanak but not in the Khalsa, the order of initiated Sikhs, keep portraits of Guru Nanak in their temples in Sindh and southern Punjab, and the singer Abida Parvin has named Guru Nanak among the poets she sings, with Shah Hussain, Bulle Shah and Baba Farid.
+
+The birthplace is remembered far from it. At Manora in Karachi, Jeeta Singh held a small festival every November, when the festival of Guru Nanak is celebrated at Nankana Sahib, and insisted that Nanak never came to Manora: he was from Punjab, from Nankana Sahib.
+NEW: The birthplace is remembered far from it. At Manora in Karachi, Jeeta Singh held a small festival every November, when the festival of Guru Nanak is celebrated at Nankana Sahib, insisting that the Guru was from Punjab, from Nankana Sahib.
+
+Devotion to the Guru reaches beyond the Sikhs. The Nanak Panthis, Hindus who believe in the teachings of Guru Nanak but not in the Khalsa, the order of initiated Sikhs, keep portraits of Guru Nanak in their temples in Sindh and southern Punjab. The singer Abida Parvin has named Guru Nanak among the poets she sings, beside Baba Farid, the Sufi saint, and others such as Shah Hussain and Bulle Shah.
+

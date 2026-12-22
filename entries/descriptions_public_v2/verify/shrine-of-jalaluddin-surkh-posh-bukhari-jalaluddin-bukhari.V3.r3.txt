@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Diff of verify/ID.ur.r2.backup.md against the current ID.ur.md: only the first sentence of line 33 changed, exactly as listed in ID.ur.r3.changes.txt. The rest of the text is byte for byte identical.
+- "اسی سفر میں ایسا لگا کہ عورتوں کو اندر جانے کی اجازت نہیں تھی؛ وہ احاطے کی حد سے دیکھ رہی تھیں۔" is natural, correct Urdu.
+  - "ایسا لگا کہ" is idiomatic for an impression.
+  - The tense and the feminine plural agreement in "دیکھ رہی تھیں" are right.
+  - The Arabic semicolon "؛" joins the two clauses cleanly. The next sentence, "وہاں موجود ایک شخص...", follows on smoothly.
+- The change introduces no new fault.
+- Taste only: "؛" could be "، اور" or a full stop. The semicolon is fine as it stands.

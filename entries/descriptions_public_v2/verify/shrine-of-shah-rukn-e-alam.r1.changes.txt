@@ -1,0 +1,92 @@
+1. [V4 #10]
+OLD: it was his grandfather who gave him the name Rukn al-Din.
+NEW: it was his grandfather who gave him the name Rukn-ud-Din.
+
+2. [V4 #6 (modified)]
+OLD: By the age of twenty five he possessed the outward and inward perfections, and at table he ate little, but he ate well.
+NEW: By the age of twenty five he possessed the perfections, outward and inward. At table he ate little, but what he ate, he ate well.
+
+3. [V4 #1]
+OLD: Nizam al-Din came out of his *khanqah* to receive him, and when
+NEW: Nizam al-Din came out of his *khanqah* to receive Rukn-ud-Din, and when
+
+4. [V4 #1]
+OLD: Once, although he had a serious problem with his leg, he ordered his men
+NEW: Once, although Rukn-ud-Din had a serious problem with his leg, he ordered his men
+
+5. [V4 #1]
+OLD: When Nizam al-Din fell ill, he came from Multan to visit him,
+NEW: When Nizam al-Din fell ill, Rukn-ud-Din came from Multan to visit him,
+
+6. [V4 #2 (reorder) + V1 note c]
+OLD: Following the tradition set by his father and grandfather, his *khanqah* at Multan was a busy meeting place for distinguished visitors from many countries west of the Indus. His fame reached as far as Alexandria, spread by the merchants who came to Multan. In 1333 the traveller Ibn Battuta, who had been advised to see him, reached Multan and stayed with one of the shaikh's disciples.
+
+His generosity reached far, the story goes. A devotee used to receive four loaves from his house, and when he went to Mecca he complained that there he received none. A dervish told him that the shaikh came there every Friday night, and showed him the spot. He found the shaikh and saluted him, and from then on four loaves and two bowls of curry reached him without fail.
+
+He did not scorn wealth. *Qalandars*, wandering dervishes, asked him for sherbet when he visited Delhi, and other dervishes for money, and he satisfied them. Shaikh Nasir al-Din Chiragh Dihlawi related what he said then, words that show how he saw the duty of a Sufi master: "The leaders of the community should possess three things." The first was property, to satisfy such demands; the second knowledge, to hold scholarly discussions with the *ulama*, the scholars of religion; and the third *hal*, mystical enlightenment, to impress dervishes. To this Nasir al-Din added that money was not necessary, and that only knowledge and *hal* were essential.
+NEW: He did not scorn wealth. *Qalandars*, wandering dervishes, asked him for sherbet when he visited Delhi, and other dervishes for money, and he satisfied them. Shaikh Nasir al-Din Chiragh Dihlawi related what he said then: "The leaders of the community should possess three things." The first was property, to satisfy such demands; the second knowledge, to hold scholarly discussions with the *ulama*, the scholars of religion; and the third *hal*, mystical enlightenment, to impress dervishes. To this Nasir al-Din added that money was not necessary, and that only knowledge and *hal* were essential.
+
+Rukn-ud-Din's generosity reached far, the story goes. A devotee used to receive four loaves from his house, and when he went to Mecca he complained that there he received none. A dervish told him that the shaikh came there every Friday night, and showed him the spot. He found the shaikh and saluted him, and from then on four loaves and two bowls of curry reached him without fail.
+
+Following the tradition set by his father and grandfather, the shaikh's *khanqah* at Multan was a busy meeting place for distinguished visitors from many countries west of the Indus. His fame reached as far as Alexandria, spread by the merchants who came to Multan. In 1333 the traveller Ibn Battuta, who had been advised to see him, reached Multan and stayed with one of the shaikh's disciples.
+
+7. [V1 #2 + V4 #2 referent]
+OLD: At the centre of his teaching stood humility before God. He urged his disciples
+NEW: Rukn-ud-Din urged his disciples
+
+8. [V1 note d]
+OLD: and he taught it on a verse that confesses the soul's weakness:
+NEW: as in the verse:
+
+9. [V1 note d]
+OLD: and he grounded this in another verse:
+NEW: as another verse says:
+
+10. [V4 #3 (modified)]
+OLD: Judgement, he taught too, rests on a person's attribute and not on his form, and each person will be gathered in the hereafter in the form that answers to his attribute.
+NEW: He taught too that a person is judged by his attributes and not by his outward form, and that in the hereafter each person will be gathered in the form that answers to his attributes.
+
+11. [V1 #1 + V4 #5 (modified)]
+OLD: Of all who learned from him, Makhdum Jahaniyan Jahangasht, Sayyid Jalal al-Din Bukhari, shows most clearly the bond between master and disciple.
+NEW: His best-known disciple was Sayyid Jalal al-Din Bukhari, called Makhdum Jahaniyan Jahangasht.
+
+12. [V4 #4 (cut; lead in dropped, paragraph merged)]
+OLD: he resigned it at his master's command.
+
+The shaikh watched over the young man. When there was friction between Makhdum Jahaniyan's father and Shaikh Jamal al-Din Khandan, the shaikh put him on his own boat and sent him to Uch, and on receiving the message the father went at once to Jamal al-Din Khandan and embraced him. Once Makhdum Jahaniyan lay
+NEW: he resigned it at his master's command.
+
+Once Makhdum Jahaniyan lay
+
+13. [V4 #7]
+OLD: the last cycle of the supererogatory prayers
+NEW: the last cycle of the voluntary prayers
+
+14. [V4 #9 + #8 (modified)]
+OLD: By the 1870s his tomb was a place of pilgrimage for the people, and it remains a centre of continuous devotion. Pilgrims come to recite the *Fatiha*, the opening chapter of the Quran, to seek his intercession, and to honour a saint whose *baraka*, or blessing, is felt to guard the city.
+NEW: The tomb is a centre of continuous devotion. Pilgrims come to recite the *Fatiha*, the opening chapter of the Quran, and to seek the saint's intercession.
+
+15. [length floor (restored from v1)]
+OLD: reached Multan and stayed with one of the shaikh's disciples.
+NEW: reached Multan and stayed with one of the shaikh's disciples, and his conversation with the shaikh reached even to political matters.
+
+16. [length floor (restored from v1)]
+OLD: She was a *hafiza*, a woman who has memorised the whole Quran, and a *murid*
+NEW: She was a worshipper and an ascetic who feared God, a *hafiza*, a woman who has memorised the whole Quran, and a *murid*
+
+17. [referent check after V4 #1]
+OLD: came near Multan, the people asked him for prayers.
+NEW: came near Multan, the people asked the shaikh for prayers.
+
+REJECTED or MODIFIED, with reasons:
+- V4 #3 modified: "inner qualities" and "raised" would gloss beyond the team version; kept its "attribute" (plural) and "gathered", with "outward form" and "judged" for plainness; dropped "the truth appears only in the hereafter" clause as before.
+- V4 #5 modified, V1 #1 governs: V1's "His best-known disciple was"; names ordered as the team version gives them ("Sayyid Jalal al-Din Bukhari, called Makhdum Jahaniyan Jahangasht") so they do not read as two people.
+- V4 #6 modified: "every perfection" would add a quantifier; "the perfections, outward and inward" kept.
+- V4 #8 modified: "seek his baraka" is not the team version's wording; the baraka clause is cut instead (the Overview keeps the blessing that guards the city), and "the saint's intercession" names the referent.
+- V4 #9 applied as a cut of the 1870s anchor; "remains" not used, "The tomb is" is the site's present tense.
+- V4 #4: the lead in "The shaikh watched over the young man." also cut, since without the boat it no longer leads into the threshold episode (the disciple's act); the two anecdotes merged into the paragraph before.
+- V1 note b not applied (optional, V1 accepts it). V1 notes e, f, g: no change needed (f's sentence is cut; g is handled by V4 #8).
+
+18. [V4 #4 follow up: paragraph merge]
+OLD: he resigned it at his master's command.\n\nOnce Makhdum Jahaniyan lay
+NEW: he resigned it at his master's command. Once Makhdum Jahaniyan lay

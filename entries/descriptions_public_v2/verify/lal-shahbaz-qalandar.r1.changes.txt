@@ -1,0 +1,51 @@
+lal-shahbaz-qalandar: round 1 changes (V4 r1 FAIL, 36 issues; V1 r1 PASS, notes e applied)
+Backup of the pre-round text: verify/lal-shahbaz-qalandar.r1.backup.md
+Checker after round 1 (--english-only): ok, v1 59507 -> v2 33963 prose chars without verse (0.57), 3 quotations, exit 0.
+
+V4 issues
+1. Applied ("His ʿurs, the yearly commemoration of his death,").
+2. Modified. "through Ali, and so of the ahl-e bayt" applied. "an important figure for the Ismailis" became "an important figure of the Ismailis, a branch of the Shiʿi faith", which keeps the team version's "important figure of the Ismaʿili line".
+3. Modified. "an age of great Sufis" adds "great", so the text reads "He lived in an age when other Sufi masters preached divine love and union".
+4. Modified. "initiates Muslims into the path, or tariqa, of the qalandars that bears his name". The team version's path is "Qalandariyya shahbaziyya", a path of the qalandars named for Shahbaz, so "his path" alone would claim more than it says. The Qalandariyya radiance clause is cut.
+5. Applied (Sayyid Ali Sarmast cut; v1 added him for completeness, and he does not carry the story).
+6. Applied.
+7. Applied.
+8. Modified. "For generations" is added time-depth, and "ascribed" would change v1's consensus word "credited". Now: "In a later age the madrasas, the religious schools, of Sindh began their course of study with works credited to him: first his Mizan-i-sarf, then his books on how words are formed and on the permutation of letters. To them he was the famous scholar and saint of Sehwan."
+9. Modified per the coordinator's fidelity rule. Cut: the road clause (the Multan route is already out, so nothing is left to merge), the master clause (the "often said" hedge is kept), the toll clause ("scores" is the site's figure and covers both counts), the succession clause (both accounts agree on Ramchand from 1981), and the companions sentence. Kept but varied: arrival, "He came there, by the date considered more reliable, in 1272." ("most likely" rejected as more certainty than the team version gives); death, "though the year is told in more than one way, it is most often given as 1274"; ʿurs, "Its timing is told in more than one way, but it is held over three days". Kept as is: birthplace and names, both v1 consensus clauses.
+10. Modified. The repeated sanctity sentence is moved (see length restorations), the "a year after he arrived" clause is cut, and the death year keeps its hedge (see 9).
+11. Applied, then restored for length, as V4's own note allows (the springs sentence back after Lal-bagh).
+12. Modified. "one shrine serves both faiths, and its saint has more than one name" applied. The fair sentence, "Its one annual fair is shared too, with Hindus playing a leading ritual role.", now closes the two-names paragraph (V1 note e2).
+13. Modified. "in his falcon form" is not added to the flight of the legends, since the team version gives the falcon form only for the pictures. The minor-miracles clause is cut. The collage and the falcon form stay with the pictures: "in such pictures Lal appears flying above in his popular falcon form". "digitally set into a collage" is not used, since the team version separates the collage from the digital manipulation.
+14. Applied (both cuts).
+15. Modified. The 125,000 shrines sentence is cut. The Koh-Qaf fairies were cut, then restored for length (V4's note), placed after the vertebrae image.
+16. Modified. "Zaheda, a faqir woman" is rejected: the team version does not call her one. Now "One woman, Zaheda, held that a faqir woman ...". "In the hall of his tomb" and the cut of the granted prayer applied.
+17. Applied as V4's second option: one italic quotation with an ellipsis line (" / … / ") joining the two verbatim parts.
+18. Modified. "under the Mughal emperors" kept as "in the Mughal period" (the team version's wording).
+19. Applied.
+20. Applied (paragraph cut); the earliest disciple's grave restored in one sentence for length ("In a corner of the hall lies a little grave ...").
+21. Applied (moved after the ghusl paragraph; "The rite has narrowed").
+22. Modified per coordinator: "until his death in 1993" ("revered as a holy man" rejected as colour).
+23. Modified. The Konya sentence is cut. "Bodlo Bahar" is not renamed "Bodlo": under the v1 consensus the two are given in their own words, never stated to be one man, so the sentence keeps "Bodlo Bahar, the main follower of Lal Shahbaz, who has a shrine nearby".
+24. Applied. Sobhraj Faqir was later restored in Mulchand's paragraph, where Mulchand is now introduced. Rakhiyyal Shah stays cut.
+25. Applied.
+26. Applied.
+27. Modified. Both paragraphs are moved to follow the ghusl closing paragraph (the rose water and Friday), not the keys paragraph, so the bathing scene is not broken. The British-era clause is cut. "In 1960" is kept as "In June 1960" (v1 consensus). The state-national sentence is moved to the end of the takeover paragraph. Restored for length: the Sabzwari and Lakkiyari stories of descent. The first paragraph was split in two (R4).
+28. Applied. The order is now: attack, Amma and the dead, security, then the dhamal of the next evening. Security is in the past tense (V1 note e5).
+29. Applied. The team version gives 1947 ("disappeared during the partition in 1947"; "From 1947 onwards"), so 1947 is given at the first mention and dropped from the Lal Kunwar sentence.
+30. Modified. Five names reduced to two: "under the direction of Mulchand Faqir, of the Navani family, and the third day's from the house of the Kanungos; these two Hindu families had performed the mehndi for centuries" (the team version: the Navanis "one of the two Hindu families with the Kanungos who used to perform mehndi since centuries"). Gul Muhammad kept as Murad Shah's father (V1 note e1).
+31. Applied (dates folded in as "until his death in 1962"; Dalpat Sufi cut).
+32. Applied ("Ramchand, of Mulchand's family"; the Amil and Thakur sentence cut).
+33. Applied ("until they later migrated to India", keeping v1's "Later" without a year).
+34. Modified to keep the team version's passive: "every year a daughter of the Khuhnbatis, a caste of saffron dyers with a priestly role in the saint's mystical nuptials, was married to the grave".
+35. Modified. "One of them" would make Rochaldas one of the Hindus who left, which the team version does not say. Now "In India, Rochaldas, in whose recorded sayings ... dreamed shortly before his death that the saint appeared to him."
+36. Applied.
+
+V1 notes e (all applied)
+e1. "Today Gul Muhammad's eldest son, Murad Shah, the head of the Lakkiyaris, leads ..."
+e2. The fair sentence moved into the two-names paragraph (with V4 12).
+e3. "the mehndi of Lal Shahbaz, led in Rochaldas's darbar, keeps a direct link ..."
+e4. "Lal appeared in several films"
+e5. Security in the past tense: "Afterwards simply walking in became an ordeal ... offerings ... were thoroughly screened, while a section of the police force was assigned to protect the shrine."
+
+Length restorations (team version facts; the cuts took the prose to 0.53)
+The springs and Shivratri at Chhoti Nali; the Koh-Qaf fairies; "He won a great reputation for sanctity ..." (moved to open the Legends); Mulchand's family's place among the dominant groups, and Sobhraj Faqir; Sehwan and the Shiʿa in the 1990s; the earliest disciple's grave; the drums lying in the courtyard by day; shadi; the Muharram processions and the town's elite; more than twenty five shrines attacked since 2005; the Sabzwari and Lakkiyari stories; the kafi as a place of sung verses; the ceremonies of the cycle of life at Mulchand Kafi and the second day's procession as its main event; Hindu and Muslim communities taking part in the worship; Reshma's belief that the saint has blessed her; Lal Das's disciples' dargah; the Auqaf manager leading the closing prayer; Ashiq Hussain; the lotevalis' only place in Sindh. "the kafi of Lal Das" gained "the keeper of the saint's lamps" so the reader knows him.

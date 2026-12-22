@@ -1,0 +1,44 @@
+madho-lal-hussain, round 1 changes (V1 r1 PASS with optional notes 1 to 6; V4 r1 FAIL, 28 issues)
+Backup of the pre-round English: verify/madho-lal-hussain.r1.backup.md (en:c6321c81). New English en:c34f3b86.
+Checker (--english-only) after the round: ok, v1 56495 -> v2 32254 prose chars without verse (0.57), 1 quotations, exit 0.
+
+V4 issues
+1. applied as worded ("the great Sufi"; "and whose name he joined for ever to his own" cut).
+2. modified: kept the weaver context, which gives "the same blend" its referent, and glossed Hindustan instead: "The weavers of the Punjab came into Islam slightly later than those of Hindustan, beyond the Punjab, where the mystic poet Kabir had shown the same blend ... a century earlier." V4's "the weaver poet Kabir" not used: the team version calls Kabir "the mystic poet", not a weaver.
+3. modified: "by the age of seven" cut (the six paras of the wonder stand, as in the team version's telling; the v1 consensus "by seven" is dropped, not contradicted). Order fixed in time: the mosque and Abu Bakr, then Bahlol's glance, then the Ramadan wonder, then "After that recitation Bahlol made him *imam*" (restored from v1, team version), then teaching at fifteen "it is said". The studies sentence ("His studies took in ...") kept, restored for length; it does not clash once the age is gone.
+4. modified per coordinator: "He was famous as a man of *wajd*, ecstasy, and of *sama*, spiritual listening to music, and he was counted the *qutb*, the pole of the saints, of his age." *hal* and *jazb* dropped; V4's "the greatest saint of his age" not used (stronger than *qutb*); V1 note 1 ("loved" -> "famous ... for") folded in.
+5. modified: "before he took his leave he honoured him with the cloak of a *khalifa*, his deputy, with the authority to guide others in his name" (the team version: honoured with the *khirqa* of *khilafat*); Tiba Shah Behlol and Musa Khokhar cut as asked. Merged into the master paragraph so it is not a one sentence paragraph.
+6. applied.
+7. applied.
+8. applied; the gloss of *faqr* moves to the sayings paragraph ("*faqr*, spiritual poverty", glossary.csv).
+9. applied with V1 note 5: "When challenged again, Hussain silently produced a hair from Hassu's own beard". The team version has "a hair from his very own beard" after the child "plucked some hairs from Shaykh Hassu's beard"; the story's point (the hair proves Hussain was the child) makes it Hassu's beard.
+10. applied.
+11. applied (the chains are in the opening scene).
+12. applied (Thatta and Dara Shikoh cut).
+13. applied.
+14. applied.
+15. modified per coordinator and V1 note 3: "The singer Pathana Khan sings it in Siraiki ...; at a shrine in Jhang a lone musician was heard singing it on his harmonium" (the musician kept for length, Mai Heer's name dropped so no name is left unexplained); "The poem also carries a reference to the love legend of Hir and Ranjha, the folk heroes of the Punjab:" ("the Punjab's great love legend" not used: colour).
+16. applied.
+17. applied (both sentences cut); the Hir paragraph now opens "The heroine he most often becomes is Hir." since Hir and Ranjha are introduced earlier.
+18. applied.
+19. applied; "around 1900" kept.
+20. modified: "proud, a playful teaser and cold of heart" (keeps the team version's "playful teaser"; "eccentrically" and "a Brahmin's son" cut).
+21. applied (spy legend cut). The love's ambiguity stays in "Accounts differ over the nature of that love", the saint's answer, and "Their open passion, it is said, ruined Hussain's reputation". The courtship wonder sentence is folded into the Basant paragraph; "The festival eased their separation ..." cut so that paragraph stays at five sentences.
+22. modified: the team version's own order is inseparable -> Ganga miracle -> "From then, the love was mutual and complete", so the paragraphs are not swapped. Instead the sentence that caused the clash ("Their open passion ... the two came to live together") moves to the end of the Ganga paragraph, after "could not bear to be parted"; the team version has them living together after the courtship's culmination, so this order is supported.
+23. applied.
+24. applied ("He was buried there by the Ravi"; the Friday date and the *jogi* cut).
+25. modified: the *khalifas* sentence cut; the Pir Muhammad sentences kept (V4's own fallback, the length floor binds). Madho's death now has its own closing paragraph, joined by the Bihishti Darwaza promise (moved from the shrine section) and "one of the saint's *khalifas*, the deputies who carry on a master's line".
+26. applied (nineteenth century enclosure paragraph cut).
+27. applied.
+28. applied: "the saint's *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet". glossary.csv has no row for *sajjada nashin*; the gloss repeats the article's own earlier gloss (v1's plain sense).
+Taste note "Above all he refuses to be called master:" applied. Other taste notes not applied.
+
+V1 optional notes
+1. applied (with V4 4).
+2. applied: "The poems name the trade too: in them he calls himself Hussain the weaver, who earned no profit."
+3. applied (with V4 15).
+4. restored: "Accounts of his scribe differ, but most say that Prince Salim ordered one of his courtiers, Bahar Khan, ... and that work is now lost." The two scribe sentences moved to the paragraph on how the poems were written down (the opening poetry paragraph had six sentences).
+5. applied (with V4 9).
+6. applied: "another spring fair".
+
+Restored from the team version for length (the cuts took the prose to 0.55): "His studies took in ..."; "After that recitation Bahlol made him *imam*"; Bahlol's travels "across the wide expanse of the Islamic world of the fifteenth century"; "His compositions are *kafis* par excellence ... the *raga*"; the custodians' first structure after 1600 and the nineteenth century building; the mosque "where the five daily prayers are held" and "space within it is hard to come by"; "In this the darbar is not only the tomb of a great saint but a living argument about what devotion, and what love, can mean"; the festival "reckoned among the greatest festivals of the Punjab", "for generations ... one of the city's defining occasions", "ancient associations with the neighbouring Shalimar Gardens"; the crowds "from the daily thousands ... drawn from far and wide"; Ranjit Singh's bungalow "to the north and west", "taking offerings from all the nobles and giving robes of honour"; the Deputy Commissioner's commercial fair "in the same century".

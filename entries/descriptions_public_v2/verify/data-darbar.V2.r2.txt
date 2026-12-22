@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Round 1 issue 1 is fixed: "اور یہ مشاہدے کے ایک بلند مرحلے کی نشانی ہے" now matches "an advanced stage of contemplation".
+- I checked all 20 round 1 changes (4 V2, 16 V3) against the English. None of them changes a fact, a qualifier or a reference. The caliphs sentence, the Wahid Bakhsh translation sentence, the Chishti Sabiri reading order, the samaʿ sentences, the Husain Zanjani objection, the mujawirs and the funeral rain all keep their meaning.
+- Changed sentence [V3 13]: in "داتا صاحب نے ان کے کفن دفن کا انتظام کیا، اور کہا جاتا ہے کہ تب ان پر پیر کے حکم کی حکمت کھلی", the second "ان" comes right after "ان کے کفن", which means Husain Zanjani. Because داتا صاحب is the subject and the pir's command was his, the sentence still reads correctly. If the editors want it unambiguous, they could write "تب داتا صاحب پر" or "تب خود ان پر".
+- Changed sentence [V3 6]: "ان کے مریدوں نے شائع کیا" says "his disciples", where the English says "by disciples". The context makes "his" the natural reading, so this adds nothing.
+- Changed sentence [V3 9]: the second clause drops "آج". The present tense "گائی جاتی ہے" carries the same meaning, and "آج بھی" stays in the first clause.
+- These are deliberate, not omissions: the gloss of "Data Ganj Bakhsh" and the translation of the book's title ("The Unveiling of the Veiled") are not carried over, the Nicholson credit is dropped, and italics are removed from ordinary words.
+- Everything else matches across the whole text. That covers all dates and numbers, every hedge ("it is said", "it is told", "the story goes", "tradition holds", "accounts differ", "by the usual reckoning", "about", "some", "most accounts", "may be hidden"), every legend kept as a legend, and the headings. The couplet is identical.

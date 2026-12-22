@@ -1,0 +1,19 @@
+Confirming round (round 3), V2 Urdu fidelity. Diff result: I diffed bhit-bhit-shah.ur.md against verify/bhit-bhit-shah.ur.r2.backup.md with python difflib. Both files have 107 lines, and only line 87 changed. In the backup the OLD string "اسی برس بھٹ میں شاعر کے کئی تبرکات محفوظ تھے:" occurs exactly once. Replacing it with the NEW string from verify/bhit-bhit-shah.ur.r2.changes.txt reproduces the current file byte for byte, so only the listed edit moved.
+
+VERDICT: PASS
+
+ISSUES: none
+
+The changed sentence, checked against the English (line 87 of bhit-bhit-shah.md):
+English: "In 1940 several relics of the poet were still kept at Bhit: his long walking stick, his turban, a piece of cloth he wore, and the beggar's bowl of coconut husk from which he ate and drank frugally."
+Urdu: "1940 میں شاعر کے کئی تبرکات ابھی تک بھٹ میں محفوظ تھے: ان کا لمبا عصا، ..."
+- "In 1940" = "1940 میں". The year is stated again, so it can no longer be read as a year in the 1970s. Round 2's issue is resolved.
+- "several relics of the poet" = "شاعر کے کئی تبرکات"
+- "still" = "ابھی تک", which restores the sense that round 1 dropped.
+- "were kept at Bhit" = "بھٹ میں محفوظ تھے"
+- The list after the colon is unchanged from the version earlier rounds approved.
+Nothing is added or lost, and no hedge or referent shifts.
+
+NOTES:
+- "1940" now appears twice in the paragraph, once in the first sentence ("1940 میں بھی یہاں لوگوں کا ہجوم رہتا تھا") and once in the last. This follows the English, which also names 1940 in both places, so it is faithful and not a fault.
+- Mechanical checks on the whole file: no Latin letters, no en or em dashes, 12 asterisks (balanced), and Western digits only.

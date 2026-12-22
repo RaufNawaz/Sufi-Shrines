@@ -1,0 +1,5 @@
+Urdu round 2 coordinator edit, in the verifier's own wording.
+
+V2 r2 issue 1 / V3 r2 issue 1
+OLD: اسی برس بھٹ میں شاعر کے کئی تبرکات محفوظ تھے:
+NEW: 1940 میں شاعر کے کئی تبرکات ابھی تک بھٹ میں محفوظ تھے:

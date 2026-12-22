@@ -1,0 +1,6 @@
+Round 2 fixes (coordinator, V4 r2; V1 r2 PASS)
+1. applied: the Pithoro Pir quotation sentence moved, unchanged, to the end of the "Such figures belong to a wider pattern" paragraph, after Sufism is explained and just before "The same historian".
+2. applied: "the priests of Jhulelal;" cut ("The Thakurs were settled in different cities of Sindh, ...").
+3. applied: "the Hindu share in the Sufi orders" (the article explains Sufism; the team version's "Muslim orders" are the Sufi orders).
+4. rejected: hyphenating "nineteenth century" and "twenty first century": the house rule (Rauf) is no hyphens or dashes of any kind in prose.
+5. applied: heading "## Saints Shared by Two Faiths".

@@ -1,0 +1,17 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [calque / repetition] "شاہ ابو المعالی کے لیے داؤد بندگی چچا بھی تھے، سسر بھی اور پیر و مرشد بھی، اور ابو المعالی ان سے بیعت ہو کر ان کے مرید بنے تھے۔" -> "کے لیے ... تھے" is a calque of English "to him he was". The second clause also repeats what "پیر و مرشد" has just said, and "مرید" now comes three times in two sentences. -> "داؤد بندگی شاہ ابو المعالی کے چچا بھی تھے، سسر بھی اور پیر و مرشد بھی؛ ابو المعالی نے انہی کے ہاتھ پر بیعت کی تھی۔"
+2. [tangled sentence / repetition] "اس دورے میں رہنمائی کرنے والے مؤرخ اقبال قیصر کو ان نشانوں میں جین مندروں کے ممتاز پجاریوں کے ان قدموں کے نشانوں کی مشابہت نظر آئی جو وہاں تعظیم کا محور بن جاتے ہیں۔" -> The sentence has a long chain of genitives and uses "ان نشانوں ... ان قدموں کے نشانوں" twice, so the reader cannot tell at once which footprints are being compared with which. -> "اس دورے میں رہنمائی کرنے والے مؤرخ اقبال قیصر کو یہ نقوش جین مندروں میں ممتاز پجاریوں کے ان قدموں کے نشانوں سے مشابہ نظر آئے جو وہاں تعظیم کا محور بن جاتے ہیں۔"
+3. [calque] "ولی داؤد بندگی کی قبر کے گرد چکر لگاتے ہوئے" -> "ولی داؤد بندگی" renders English "the saint Daud Bandagi" word for word. An Urdu writer would put an honorific before the name. -> "حضرت داؤد بندگی کی قبر کے گرد چکر لگاتے ہوئے ملنگ ایک جگہ رکا، جہاں اس نے سنگِ مرمر کے ایک چھوٹے سے چبوترے پر کندہ صاحبِ مزار کے قدموں کے نشان چومے۔"
+4. [unidiomatic collocation / repetition] "ان کے مریدوں میں شاہ ابو المعالی بھی تھے، اور مریدوں ہی کے واسطے سے داؤد بندگی کا نام بعد کے مشائخ کے شجروں میں جاری ہے۔" -> In Urdu a سلسلہ is "جاری", but a name is not; a name "چلا آتا ہے" or "شامل ہے". The word "مریدوں" also repeats within the same sentence. -> "شاہ ابو المعالی بھی انہی کے مرید تھے، اور مریدوں ہی کے واسطے سے داؤد بندگی کا نام بعد کے مشائخ کے شجروں میں چلا آتا ہے۔"
+5. [unidiomatic] "آج یا کل وہ ابو المعالی کو مقدس اور عالی بارگاہ تک پہنچا دیں گے، اور ابو المعالی وقت کا انتظار کریں۔" -> "آج یا کل" is a literal rendering of English "today or tomorrow"; the Urdu idiom is "آج نہیں تو کل". The name ابو المعالی also comes twice inside the same reported speech. -> "کہا جاتا ہے کہ مرشد نے کشف کے ذریعے مرید کا حال جان لیا اور فارسی میں یہ کہہ کر ان کی دلجوئی کی کہ آج نہیں تو کل وہ انہیں مقدس اور عالی بارگاہ تک پہنچا دیں گے، اس لیے وہ وقت کا انتظار کریں۔"
+
+NOTES:
+- "کہا جاتا ہے" appears four times (lines 7, 13, 21, 23). Varying one or two of them, for example with "بیان کیا جاتا ہے" or "منقول ہے", would help the prose.
+- "ان کا دربار آج بھی" opens a sentence in both the introduction and the closing paragraph. The echo is acceptable, but it can be varied.
+- In "داؤد بندگی کی شہرت سب سے بڑھ کر ان کے مرید لاہور کے شاہ ابو المعالی کی نسبت سے ہے" the two descriptions are stacked before the name. "سب سے بڑھ کر لاہور کے شاہ ابو المعالی کے مرشد کی حیثیت سے" would read more smoothly.
+- "1513ء سے 1575ء تک بقیدِ حیات رہے" is correct, but "جن کا زمانہ 1513ء سے 1575ء تک ہے" is lighter.
+- "تصوف کی راہ کے علومِ باطنی" is a little heavy; "تصوف کے علومِ باطنی" is enough.
+- The book title "نغماتِ داؤدی" could be italicized, if that is the house style for titles.
+- Punctuation is clean: Urdu ، ۔ ؛, no Latin letters, no dashes.

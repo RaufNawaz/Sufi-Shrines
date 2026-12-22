@@ -1,0 +1,20 @@
+VERDICT: FAIL
+ISSUES:
+1. [lost hedge] English (The Shrine and Its Devotion, para 4): "On the same visit women, it seemed, were not allowed, and looked on from the boundary." | Urdu: "اسی سفر میں معلوم ہوا کہ عورتوں کو اندر جانے کی اجازت نہیں تھی، اور وہ احاطے کی حد سے دیکھ رہی تھیں۔" -> The round 1 V3 fix took out یوں. Without it, "معلوم ہوا کہ" means "it was found out that", so the traveller's impression ("it seemed") now reads as an established fact. In the backup, "یوں معلوم ہوا" carried the hedge. -> اسی سفر میں ایسا لگا کہ عورتوں کو اندر جانے کی اجازت نہیں تھی؛ وہ احاطے کی حد سے دیکھ رہی تھیں۔
+NOTES:
+- The diff of verify/ID.ur.r1.backup.md against the current ID.ur.md shows 11 changed lines: 7, 9, 11, 15, 19, 21, 23, 27, 31, 33 and 43. Every change matches an OLD/NEW pair in ID.ur.r1.changes.txt, and nothing outside those pairs changed. The headings, quotations and other paragraphs are byte for byte identical.
+- The round 1 V2 issue is resolved. "جڑیں قائم کیں" now says he rooted, that is established, the Suhrawardi way at Uch. It no longer says he strengthened something already there.
+- V2 note 1 is applied. "ہندوستان میں" now governs the deference clause, as in the English.
+- V2 note 2 is applied. The burial at Uch is stated outright, "most accounts" governs only the grave, and the shrine stands there, all as in the English.
+- The other changed sentences are faithful to the English:
+  - The Zakariya sentence: master, disciple and khalifa. Folding "followed a master" into the next sentence loses no fact.
+  - "سید جلال الدین کا قائم کیا ہوا خاندان": the family is his, not his sons'.
+  - "فیروز شاہ تغلق کے عہد کی دہلی" renders "the Delhi of Sultan Firuz Shah Tughluq".
+  - The death sentence keeps 19 Jumada al-Awwal, 690 Hijri, 1291 and the hedge on the year. "Full of years" is طویل عمر گزار کر.
+  - "طویل تاریخ کی ایک کڑی" renders "a link to the deep medieval history".
+  - "جس سیاح نے یہ سفر کیا تھا، اس کے بقول" renders "the traveller who made that visit".
+  - "اسی دور میں" keeps the Mongol timing.
+  - "قیام کر کے وعظ و ارشاد کرتے رہے" renders "remained ... preaching and guiding".
+  - "وہ 1308 میں پیدا ہوئے": وہ is the grandson, whose title is the subject of the sentence before, and the paragraph is about him.
+  - Bibi Jawindi: the reordered sentences keep "accounts differ" and "is said to have been the saint's great granddaughter". ان points to Bibi Jawindi, and سرخ پوش بخاری is named as the ancestor.
+- The saint, his grandson and the traveller are kept apart in every changed sentence. No number, name or qualifier was added or dropped. The Urdu has no Latin letters, no dashes, no Eastern digits and no asterisks.

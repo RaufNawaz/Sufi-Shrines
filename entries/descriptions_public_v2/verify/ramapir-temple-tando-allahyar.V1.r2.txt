@@ -1,0 +1,21 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue 1 is resolved. "As one scholar of Sindh's devotion puts it, recalling an observation made as early as 1851, "it is indeed the worship of the intercessors that constitutes the common religious idiom of Hindus and Muslims"" now attributes the quoted words to the scholar (Boivin), who is reporting the 1851 observation. The run is verbatim from the team version. The observer is not named, as v1 decided.
+- Both remaining quotations are verbatim in the team version and attributed correctly: "seem to draw with them a common model of holiness based on the renouncement" and the intercessors line. Both are Boivin's, and both are introduced as "one scholar of Sindh's devotion". Because the same phrase is used twice for the same man, a reader may take them as two different scholars. Nothing false is said. If wanted, the second could be "As the same scholar puts it, ...". This is optional.
+- Round 1 note on the Meghwars is resolved. "among the Meghwars, one of the low castes of Sindh, most of those who venerate Pithoro Pir also venerate Ramdev Pir" now gives the source's restrictive reading ("the majority of Meghwars who venerate Pithoro Pir also venerate Ramdeo Pir"). The "low castes" gloss rests on the team version's scheduled or low castes, "mostly Menghwars, Bhils and Kohlis". Dropping "though the reverse is less sure" is an allowed omission. It does not change what the sentence asserts.
+- Every changed sentence in en.r1.changes.txt is supported by the team version:
+  - "after the pilgrimage to Hinglaj" is the team version's yatra.
+  - The main temple sentence is now on its own. "whose legend traces its flame to Ramdevra" rests on the lamp legend. Consensus choice 2 is kept.
+  - The Gujarat and Rajasthan reorder rests on "the object of widespread worship in Gujarat and Rajasthan" and "venerated by the Nathpanthis of Gujarat".
+  - "the images of the two saints" rests on "an ideal of holiness that can be seen in their images" and "starting with the iconography".
+  - "Elsewhere in Sindh today ... temples dedicated to other gods, those worshipped across India" rests on "integrated into the temples dedicated to the pan-Indian divinities". Together with "At Tando Allahyar, though, he has a temple of his own", it carries consensus choice 3 as a contrast. It does not set the two side by side as a disagreement.
+  - "The building is traditionally dated to around 1859, in the British colonial period" rests on "dates from the British colonial period, traditionally placed in the mid-nineteenth century, around 1859". The date stays hedged as tradition.
+  - The cuts (the Nathpanth gloss, the mausoleums paragraph with its quotation, the Hinglaj and "living emblem" closing sentence) leave no sentence misleading. "Nathpanth" follows the earlier gloss of the Nathpanthis. The Hinglaj ranking stays in the Overview.
+- "That common ground between the faiths is old in Sindh" is still supported without the cut paragraph. It rests on the 1851 observation, on Hindus coming to the Sufi mausoleums "since the nineteenth century" and on the site's "older, more porous boundaries of devotion", all in the team version. It does not claim a history without tension, so consensus choice 6 holds.
+- "Over 90 per cent of Pakistan's Hindus belong to underprivileged tribes or subcastes ..." keeps v1's referent (Pakistan's Hindus) and says nothing specific about Tando Allahyar's Hindus. "often" stands for "frequently". This is acceptable.
+- Legends stay framed: "Tradition remembers", "tradition places him", "is said to have taken samadhi", "The temple's legend tells", "the legend continues", "the flame said to have been carried". The team version has no uncertain, illegible or [OCR?] readings.
+- There is no citation, source narration, signposting, archive or process language. The checker (--english-only) exits 0 at 0.64 with 2 quotations. The Bibliography is identical to the team version's.
+- The core identity and the spiritual heart are intact: who Ramdev Pir is, where the temple is, the Hindu tradition with his pir standing, why people come (the Ramapir Mela and devotion shared across faiths), and the message of the dignity of the poor and the irrelevance of caste.

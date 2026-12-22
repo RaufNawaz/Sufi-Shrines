@@ -1,0 +1,37 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 stumble / 4 unexplained] "Gor Khatri is identified with Gorakhtari, a place in Peshawar whose name matches its own. The spot has been associated with "the tower of Buddha's bowl", and like other Buddhist sites taken over by yogis, it became a centre of their activity. Gor Khatri was long a celebrated resort of the *Nath* yogis." -> The first sentence goes in a circle, so the reader can't tell whether Gorakhtari is a different place. "the tower of Buddha's bowl" arrives before the reader has been told the site was Buddhist. "Resort" sounds like a holiday spot. -> "Gor Khatri is identified with Gorakhtari, a place in Peshawar with a matching name. The spot was once a Buddhist site, associated with "the tower of Buddha's bowl", and like other Buddhist sites taken over by yogis, it became a centre of their activity. For centuries it was a famous gathering place of the *Nath* yogis."
+
+2. [7 stumble / 3 non-sequitur] "Near the city, Kor Khatri, the temple of the *jogis*, or yogis, was famous, and it was demolished in the reign of Shah Jahan." -> "Kor Khatri" is one letter away from Gor Khatri, so the reader can't tell whether this is the same temple. Nothing links it to the nineteenth-century temple that stands today, and it ends the section on a loose fact. -> CUT
+
+3. [3 repetition] "The yogis who gathered here were followers of Guru Gorakhnath. Guru Gorakhnath is one of the most influential figures" -> The name is repeated in two back-to-back sentences. -> "The yogis who gathered here were followers of Guru Gorakhnath, one of the most influential figures"
+
+4. [1 encyclopedic / 4 unexplained] "its rite of initiation was still current in the late twentieth century. In Persian writing the chief Hindu figure is the *jogi*, a word usually used for the Nathpanthis, a Shaiva school of renunciants who followed Gorakhnath." -> These are scholarly asides. They add a new term ("Nathpanthis") and break the line from ear-piercing to how the Naths lived. -> "whose initiates have their ears pierced." (end the sentence there, and CUT the "In Persian writing" sentence)
+
+5. [1 encyclopedic / 4 unexplained] "The *adhars*, in his teaching, are the main sources of the vital and psychical functions, which have to be controlled, and the Absolute Truth realised in the highest spiritual experience lies above existence and its negation." -> This is technical doctrine with no explanation, and it ends the section that should carry the spiritual heart on its most obscure sentence. -> CUT
+
+6. [1 list] "the Nameless One whose holiest names are Brahma, Shiva, Parmatma and Parmeswara" -> A list of four names the reader doesn't know contradicts "Nameless" without explaining why. -> "the Nameless One"
+
+7. [4 unexplained] "The yogis held Brahma, Vishnu and Mahesh to be both angels and disciples of Gorakhnath" -> The reader is never told that these are the great Hindu gods. "Mahesh" is new, though it means Shiva, who has already been named. -> "The yogis held even the great gods Brahma, Vishnu and Shiva to be his disciples" (Mahesh is another name for Shiva; if the team prefers to keep "Mahesh", write "Mahesh (Shiva)")
+
+8. [4 unexplained / 3 non-sequitur] "Baba Ratan was identified with Gorakhnath, and it was asserted that the Prophet had learnt yoga through him. Gorakh has also been seen as a counterpart of the awaited Mahdi of Muslim belief: a yogi becomes a Siddha only after meeting Gorakh." -> Baba Ratan is unexplained. The colon joins two ideas that don't follow from each other. The Mahdi is barely glossed. Both sentences repeat the previous claim without adding anything a reader can follow. -> CUT
+
+9. [4 unexplained / 1 catalogue] "In one version of the legend of Goga Pir, Gorakhnath sends an invisible army to help Goga Pir against Rai Pithora." -> Neither Goga Pir nor Rai Pithora is explained, and the sentence reads as an item in a list. -> CUT
+
+10. [4 unexplained] "It is said that by a boon attributed to Lakhavat the piled *khichri*" -> Lakhavat appears out of nowhere. -> "It is said that the piled *khichri*"
+
+11. [2 drags / 1 trivia] "Another story says that Gorakhnath himself brought a stone there from somewhere around Anil Kund." -> This is a vague, unexplained place and an extra legend in what is already a long digression to Balochistan. -> CUT
+
+12. [4 unexplained / 7 stumble] "the Sufi order founded by Moinuddin Chishti and prominent in South Asia" -> This drops one more name the reader doesn't need. -> "a Sufi order prominent in South Asia"
+
+13. [4 unexplained] "all the Shaikh's verses on the simile of the mirror and the polishing of the heart rest on ideas expressed by Ibn al-'Arabi and Gorakhnath." -> Ibn al-'Arabi is never explained, and the point of the sentence is Gorakhnath. -> "all the Shaikh's verses on the simile of the mirror and the polishing of the heart draw on Gorakhnath's ideas."
+
+14. [3 repetition / 7 stumble] "after roughly sixty years of silence Hindus could once again worship at the ancient shrine." -> This repeats "some six decades" from the paragraph before. "Ancient" sits oddly against a building just dated to 1851. -> "Hindus could once again worship there."
+
+NOTES:
+- The opening works: it says what the place is, whose it is, and that it is still used for worship. It could say more plainly that people come to worship Gorakhnath, but nothing in the text allows that to be added.
+- With cuts 7 to 11, the legends section reads as a story and no longer as a list of claims. Even so, the two Hinglaj paragraphs pull the reader a long way from Peshawar. If space is tight, the dhuni paragraph is the next candidate to cut.
+- There are five quotations, which is about right. The "perfect yogi", samadhi, Gorakh-through-the-Shaikh and Bulleh Shah lines all show the spirit well. The Hinglaj "Tradition has it" line is a source's sentence, not anyone's voice, and could just as well be plain prose. "Eleocarpus ganitrus" inside the Shaikh's quotation will puzzle readers, but it is verbatim, so it stays.
+- The close ends on a court ruling, not on why Gorakhnath still matters, and there is nothing on what a visitor sees or does. That is a limit of the material, not something to fix here. The last paragraph is short, which is good.
+- "saved his master, in whose service he had earlier lost an eye" hints at a story it never tells. It is a matter of taste whether to keep it.

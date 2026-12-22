@@ -1,0 +1,2 @@
+Round 3 fixes (coordinator; V1 r3 FAIL, V4 r3 PASS)
+1. applied (V1 r3 issue 1): the no settled date sentence moved out of the first paragraph of "Sheikh Tahir, the Living Saint" and now opens the second, so it stands beside the mystic Schimmel dates and in a separate paragraph from the Bahauddin Zakariyya lineage, as the v1 consensus requires. The round 2 reorder had joined them. V4's order (the quotation leading straight into the doctrine and the camel story) is kept.

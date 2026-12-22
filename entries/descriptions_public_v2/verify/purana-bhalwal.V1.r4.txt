@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- I diffed verify/purana-bhalwal.en.r3.bak against purana-bhalwal.md. The only difference is in the single line named in purana-bhalwal.en.r3.changes.txt: "with him" became "with Naushah". Nothing else moved, and the Bibliography is unchanged.
+- The source supports the change. The team version says the Naushahi way "began with him" of Naushah Ganj Bakhsh (Lahori, p. 70, folio 58), and calls him "Naushah Ganj Bakhsh, from whom the Naushahi way began".
+- The change fixes the r3 fault. The sentence now says plainly that the way began with Naushah, so it no longer reads as crediting Shah Sulaiman. This is exactly the fix I gave in r3.
+- The change adds no new fault. The short form "Naushah" comes straight after the full name "Haji Muhammad Naushah Ganj Bakhsh", so the reader knows who is meant. The team source also uses "Hazrat Naushah". In the next sentence, "its *faqirs*" still points to the Naushahi way. The change adds no source talk, dash or citation, and it leaves the v1 consensus clauses alone.

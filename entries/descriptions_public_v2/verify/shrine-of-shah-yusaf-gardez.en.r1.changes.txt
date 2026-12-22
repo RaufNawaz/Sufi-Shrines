@@ -1,0 +1,31 @@
+V4 r1 issue 1
+OLD: stands the shrine of Hazrat Shah Yusuf Gardez, Hazrat being a title of reverence given to saints.
+NEW: stands the shrine of Hazrat Shah Yusuf Gardez (Hazrat is a title of reverence given to saints).
+
+V4 r1 issues 2 and 3
+OLD: Sayyid Yusuf, called Shah Yusuf Gardez, is remembered as having come to Multan from Gardez, in what is now Afghanistan, at a time when Islam was still taking root in the region. He was a sayyid, a descendant of the Prophet Muhammad. Tradition places his arrival in the years around 1088.\n\nBy the middle of the eleventh century Sufism had made its way into the country around Multan, and it was into this world, tradition holds, that he came. He is remembered as a preacher whose presence helped make the city a centre of the faith even before the coming of the great Suhrawardi masters, the Sufis of the order, or line of teaching passed from master to disciple, founded by Shihab al-Din Suhrawardi.
+NEW: By the middle of the eleventh century Sufism had made its way into the country around Multan, at a time when Islam was still taking root in the region. Into this world, tradition holds, came Sayyid Yusuf, called Shah Yusuf Gardez, from Gardez, in what is now Afghanistan. Tradition places his arrival in the years around 1088. He was a sayyid, a descendant of the Prophet Muhammad, and he is remembered as a preacher whose presence helped make the city a centre of the faith even before the coming of the great Suhrawardi masters, a line of Sufi teachers passed down from master to disciple.
+
+V4 r1 issue 4
+OLD: known as *kashi*, one of the loveliest of the city's many shrines and among the oldest of its sacred monuments.
+NEW: known as *kashi*, and it is among the oldest of the city's sacred monuments.
+
+V4 r1 issues 5 and 6
+OLD: Devotees come to recite the Fatiha, the opening chapter of the Quran, and to seek the blessing of one of Multan's founding saints. His *ʿurs*, the yearly commemoration of the saint's death, gathers the faithful in the customary manner. In the reign of the Mughal emperor Aurangzeb he was already counted among the saints buried in Multan whose tombs were places of pilgrimage.
+NEW: In the reign of the Mughal emperor Aurangzeb he was already counted among the saints buried in Multan whose tombs were places of pilgrimage, and devotees still come to recite the Fatiha, the opening chapter of the Quran, and to seek the blessing of one of Multan's founding saints. His *ʿurs*, the yearly commemoration of the saint's death, gathers the faithful.
+
+V4 r1 issue 7
+OLD: Shah Yusuf Gardez holds an honoured place as the founder of the Gardezi sayyids and a pioneer of Sufism in the Indus valley. Tradition holds
+NEW: Tradition holds
+
+V1 r1 note 3 (full stop, hedge scope)
+OLD: as the ‘City of Saints’, and in the twelfth century
+NEW: as the ‘City of Saints’. In the twelfth century
+
+V4 r1 issue 8 (also V1 r1 note 2)
+OLD: Multan also had its place in the region's poetry, one that sets it beside the holiest cities of Islam. Writing of the poets of the vernacular languages,
+NEW: The name reached the region's poetry too. Writing of the poets of the region's own languages,
+
+V4 r1 issue 9
+OLD: Among the shrines of that city, his tomb remains
+NEW: Among the shrines of Multan, the tomb of Shah Yusuf Gardez remains

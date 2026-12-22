@@ -1,0 +1,14 @@
+Round 2 changes, shrine-of-makhdoom-nooh-hala (English)
+Sources: verify/shrine-of-makhdoom-nooh-hala.V1.r2.txt (PASS, no issues) and .V4.r2.txt (FAIL, 3 issues).
+
+V1: no issues. V1 note on "That annual commemoration" is the same point as V4 1 and is resolved by it. V1 notes otherwise confirm the text; nothing else changed.
+
+V4 1 (broken reference "That annual commemoration aside"): APPLIED as given. Now "Beyond the yearly *ʿurs*, the town around the mausoleum has long been associated with Sufi devotional music." The ʿurs is already in the Overview; no new fact.
+
+V4 2 (circular fame sentences): APPLIED, full version. The two sentences merged into "His lasting fame, though, rests above all on his scholarship: he is remembered as the first of the region's religious scholars to render the Holy Quran into Persian." "remembered as" kept (V1 r1 fix). Paragraph now 3 sentences; ratio stays above 0.56.
+
+V4 3 (trailing caveat): APPLIED IN PART. "Accounts of where his shrine stands differ." moved to follow "...twice compelled the relocation of his remains.", so the paragraph ends on the mausoleum at new Hala. The next sentence's "They" changed to "His remains" so its subject does not read as "Accounts"; no fact added.
+
+V4 notes: not adopted. The "itself" in the pearl line is left as is (optional, minimal round); the other notes say they cannot be fixed by cutting, reordering or rephrasing.
+
+Checker (--english-only) after: ok, v1 4220 -> v2 2461 prose chars without verse (0.58), 1 quotations

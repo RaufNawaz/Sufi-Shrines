@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The round 3 change ("and more left especially after the Karachi riots of January 1948") removes the contradiction and the repeated "Hindus", and reads cleanly between the 246,000 figure and the million estimate; "more left, especially after" with a comma would read a touch easier, but that is taste.

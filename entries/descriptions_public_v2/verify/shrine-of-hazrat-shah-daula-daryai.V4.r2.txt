@@ -1,0 +1,16 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [general reader] "Since the middle of the twentieth century it has been administered by the Punjab Auqaf, or Religious Affairs, Department, the government department of religious endowments." -> The double gloss, with a comma inside the department's name and then a second explanation, makes the reader stop and parse the sentence. -> "Since the middle of the twentieth century it has been administered by the Punjab Auqaf Department, the government department of religious endowments."
+
+2. [connective / chronology] The paragraph "By the 1870s he was counted among the famous saints of the Punjab, ... uniting in himself both outward and inward gifts." -> It sits in the middle of the life, between his settling in Gujrat and "In his lifetime his household was like the court of a king". The reader is sent two centuries forward and then back again before his death is told. -> REORDER: move this paragraph, unchanged, so that it follows "...and the phrase chosen for him was *Khuda Dost*, Friend of God." and closes The Saint. It then leads naturally into the next section's "What is most consistently remembered of Shah Daula is not doctrine but works of public benefit." Nothing is cut.
+
+3. [connective] "Most of those who come to the *dargah*, the shrine complex, are women, in contrast to the mosques, which are frequented by men." -> This one sentence paragraph stands alone, and the reader does not see that it introduces the child offering that follows. -> Join it to the next paragraph as its opening sentence, so that the paragraph reads "Most of those who come to the *dargah*, the shrine complex, are women, in contrast to the mosques, which are frequented by men. It was once the custom for parents who had sought a child through his intercession..." (the words are unchanged).
+
+NOTES:
+- Round 1 was handled well. The opening now says what the place is, whose it is and what it is known for. The Saint section reads as a story with a turning point at the deathbed, and the Builder section no longer repeats itself.
+- *faqir* is glossed early as "a mystic of the Sufi order founded by Shihab al-Din Suhrawardi". In the Chuhas section "passed on to a *faqir*" and "a band of faqirs" mean begging holy men, which is a different sense, so a reader may be puzzled for a moment. This is a matter of taste, and it cannot be fixed without adding meaning.
+- "justice and punishment" in the Overview is answered only obliquely later (the offended saint, the hand rising to judge). That is acceptable, but the writer may want to check that it reads as intended.
+- The closing paragraph's "best understood today through medical fact and compassion" repeats the Chuhas section's verdict. This was settled in round 1 and is left as taste.
+- Quotations: there are only two, as the team version allows. *Khuda Dost* carries the spirit. No change is possible under the no addition rule.
+- All three fixes rephrase or reorder, so the ratio is unaffected.

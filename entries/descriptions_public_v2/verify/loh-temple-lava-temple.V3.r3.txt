@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- A diff against /tmp/loh.ur.bak2 shows that only the Lohana sentence changed. The fix applied is the exact wording V3 r2 issue 1 proposed.
+- "بعض سندھی لوہانہ برادری کی ابتدا کی ایک کہانی سناتے ہیں جس میں رام کے بیٹے کو لاوا کہا گیا ہے اور انہی کے نام پر اس برادری کا نام پڑا۔" is correct and natural Urdu. کہانی سنانا is idiomatic. جس میں now points to a story the sentence actually names, so the r2 dangling "اس کہانی" is gone. The verbs agree: کہا گیا ہے is impersonal, and نام پڑا is masculine singular. انہی keeps the respectful plural that the article uses for Lava throughout.
+- The sentence now has two short clauses inside one relative clause, where the r2 version chained three links (کہ، اس کا، جنہیں). It reads comfortably and is well within the brief's three-clause limit.
+- Paragraph fit: the previous sentence ("لاوا کا نام لاہور سے باہر بھی پہنچا ہے۔") leads into this one cleanly. The repetition of لاوا across the two sentences is a deliberate link and is not a fault. اس برادری does not repeat برادری carelessly; it is a natural way to refer back.
+- Taste only: the two کی in "برادری کی ابتدا کی ایک کہانی" are acceptable and common in magazine prose. "لوہانہ برادری کی ابتدا کے بارے میں ایک کہانی" would avoid them, but it is longer and no better. ایک is natural here and is not a calque, because the "a story" hedge needs it.
+- No Latin letters or Latin punctuation appear, and the sentence ends with ۔.

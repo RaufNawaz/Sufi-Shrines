@@ -1,0 +1,9 @@
+Round 2 coordinator edits, replace once each.
+
+OLD: خواجہ سلیمان تونسوی کے سلسلے میں روحانی جانشین بنے۔
+NEW: خواجہ سلیمان تونسوی کے روحانی سلسلے کے وارث بنے۔
+WHY: V3 r2 issue 1, narrowed: "کے سلسلے میں" read as "regarding"; V3's "روحانی جانشینوں میں شمار ہوئے" would make him Taunsvi's own successor, against the English "heir in the line of" (V2 r2 note 4), so "heir of Taunsvi's spiritual line"
+
+OLD: خواجہ سلیمان تونسوی کی بدولت پورے پنجاب میں چشتی سلسلے کا ایک عظیم احیا ہوا اور یہ سلسلہ دور دور تک پھیلا۔
+NEW: خواجہ سلیمان تونسوی کی بدولت چشتی سلسلے کا ایک عظیم احیا ہوا اور یہ سلسلہ پورے پنجاب میں پھیل گیا۔
+WHY: V2 r2 note 1 (precision: "spread across the Punjab", not "far and wide"), in V2's wording

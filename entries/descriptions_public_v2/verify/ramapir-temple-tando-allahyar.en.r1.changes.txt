@@ -1,0 +1,43 @@
+ramapir-temple-tando-allahyar: v2 English, round 1 changes (V1 r1 FAIL, V4 r1 FAIL)
+Before: /home/claude/bin/ramapir-temple-tando-allahyar.before.r1.md
+Prose without verse: 6057 to 5499 chars of v1's 8622 (0.70 to 0.64).
+
+1. Overview (V4 issue 1)
+OLD: The temple is the focus of the annual *Ramapir Mela*, which is widely reckoned the second largest Hindu pilgrimage in Pakistan after the *yatra*, the pilgrimage journey, to Hinglaj.
+NEW: The temple is the focus of the annual *Ramapir Mela*, which is widely reckoned the second largest Hindu pilgrimage in Pakistan after the pilgrimage to Hinglaj.
+
+2. Ramdev Pir (V4 issue 2, rephrased not cut: v1 consensus "Where his main temple is")
+OLD: His principal shrine stands at Ramdevra, also called Runicha, in the Jaisalmer region of Rajasthan, though the temple at Tando Allahyar has also been called his main temple.
+NEW: His principal shrine stands at Ramdevra, also called Runicha, in the Jaisalmer region of Rajasthan. The temple at Tando Allahyar, whose legend traces its flame to Ramdevra, has also been called his main temple.
+
+3. Ramdev Pir (V4 issue 3, Rama Pir kept: v1 consensus "Names")
+OLD: In Sindh he is still known as Rama Pir, and he is also the object of widespread worship in Gujarat and Rajasthan. Among the untouchable castes of Sindh, who venerated the goddess Devi as well as heroes raised to the rank of gods, he was one of the most popular of these deified heroes. Yet he is also venerated by the *Nathpanthis*, the followers of the Nath tradition of yogis, in Gujarat.
+NEW: He is widely worshipped in Gujarat and Rajasthan, and in Gujarat the *Nathpanthis*, the followers of the Nath tradition of yogis, also venerate him. In Sindh, where he is still known as Rama Pir, the untouchable castes venerated the goddess Devi as well as heroes raised to the rank of gods, and he was one of the most popular of these deified heroes.
+
+4. Ramdev Pir (V4 issue 4; V1 note on the Meghwars)
+OLD: His cult overlaps with that of Pithoro Pir, another of these heroes. Most of the Meghwars, one of the low castes of Sindh, who venerate Pithoro Pir also venerate Ramdev Pir, though the reverse is less sure. What joins the two saints, it has been suggested, can be seen in their images. In the words of one scholar of Sindh's devotion, the figures of the two saints "seem to draw with them a common model of holiness based on the renouncement".
+NEW: His cult overlaps with that of Pithoro Pir, another of these heroes: among the Meghwars, one of the low castes of Sindh, most of those who venerate Pithoro Pir also venerate Ramdev Pir. In the words of one scholar of Sindh's devotion, the images of the two saints "seem to draw with them a common model of holiness based on the renouncement".
+
+5. The Temple and Its Flame (V4 issue 5, rephrased not cut: v1 consensus "How he is worshipped in Sindh")
+OLD: In Sindh today Ramdev Pir is also honoured within the temples dedicated to the gods worshipped across India; in Karachi, for example, a painting of him stands in the temple of Lakhshmi Narayan.
+NEW: Elsewhere in Sindh today Ramdev Pir is also honoured inside temples dedicated to other gods, those worshipped across India: in Karachi, for example, a painting of him stands in the temple of Lakhshmi Narayan.
+
+6. The Temple and Its Flame (V4 issue 6)
+OLD: The building itself dates from the British colonial period, and is traditionally placed in the middle of the nineteenth century, around 1859.
+NEW: The building is traditionally dated to around 1859, in the British colonial period.
+
+7. The Ramapir Mela (V4 issue 8)
+OLD: A number of its sacred figures have a dual identity, Muslim and Hindu: the Muslim side is always tied to Sufism, while the Hindu side usually belongs to the Nathpanth, the Nath tradition of yogis.
+NEW: A number of its sacred figures have a dual identity, Muslim and Hindu: the Muslim side is always tied to Sufism, while the Hindu side usually belongs to the Nathpanth.
+
+8. The Ramapir Mela (V1 issue 1, in V1's wording; V4 issue 7 set aside)
+OLD: A line written as early as 1851 names what the two communities share: "it is indeed the worship of the intercessors that constitutes the common religious idiom of Hindus and Muslims".
+NEW: As one scholar of Sindh's devotion puts it, recalling an observation made as early as 1851, "it is indeed the worship of the intercessors that constitutes the common religious idiom of Hindus and Muslims".
+
+9. The Ramapir Mela (V4 issue 9)
+OLD: Hindus of Sindh have come to the Sufi mausoleums since the nineteenth century. The large majority used to visit the Sufi shrines. This does not make them Sufis, but, as one scholar put it, "for them, the Sufis are a part of their religious legacy".
+NEW: (paragraph cut)
+
+10. The Ramapir Mela, closing (V4 issue 10)
+OLD: Second only to Hinglaj among the Hindu pilgrimages of the country, it is a living emblem of Sindh's syncretic religious temperament.
+NEW: (sentence cut)

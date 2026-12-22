@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All five applied changes are correct, natural Urdu and add no new fault. These are: ان سے فائدہ اٹھانے کے بجائے, آسودۂ خاک, اتنے زیادہ لوگ, جس میں ... اسی احاطے میں پکی اینٹوں کے, and جمعرات کی صبح. پکی اینٹوں next to پختہ اینٹوں works well: the meaning stays the same and the wording no longer repeats. I accept both rejections. واپس محلے میں پھینک دیں matches the English "quarter" and is acceptable Urdu, and کہا جاتا تھا is a valid past-tense report. The file has no Latin letters, uses Western digits only, and has 4 asterisks (2 balanced pairs). The repeated کہا جاتا ہے and the repeated حضرت مجدد are style points only.

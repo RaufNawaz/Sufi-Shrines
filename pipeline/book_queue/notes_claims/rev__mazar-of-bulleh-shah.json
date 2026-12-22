@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-09T23:29:32Z",
+  "expires_at": "2026-11-10T00:59:32Z",
+  "note": "v2 verify-ur [renewing own claim; previous holder sched-rev-2026-11-09d]",
+  "released_at": "2026-11-09T23:35:31Z",
+  "released_by": "sched-rev-2026-11-09d",
+  "session": "sched-rev-2026-11-09d",
+  "slug": "rev__mazar-of-bulleh-shah",
+  "status": "released"
+}

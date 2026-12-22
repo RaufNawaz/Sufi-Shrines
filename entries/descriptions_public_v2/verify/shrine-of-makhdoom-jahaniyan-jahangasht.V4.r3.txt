@@ -1,0 +1,19 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] Wonders and Death: "His mother brought him and asked pardon" -> the sentence before ends on the saint speaking and Sumra going mad, so a reader cannot tell whose mother this is; the saint's own mother is the natural first reading. -> exact fix: "Sumra's mother brought him and asked pardon"
+
+2. [stumble] Wonders and Death: "Nawahun was afterwards handed over to his brother, Sayyid Raju, and when he refused to embrace Islam he was executed." -> "his brother" most naturally means Nawahun's own brother, and "Sayyid Raju" is a new form of a name the reader met as "Raju Qattal", so the link to the saint's successor is lost at the grimmest moment of the piece. -> exact fix: "Nawahun was afterwards handed over to the saint's brother, Raju Qattal, and when he refused to embrace Islam he was executed."
+
+(Net change across both fixes: about 13 characters added, no cuts.)
+
+NOTES:
+- "On one visit to the town, the way to its group of thirteenth and fourteenth century shrines led through the market" still leaves the reader asking whose visit; it was adapted for fidelity in round 1, so it is left alone.
+- The close says "His memory lives on" and then "His memory is bound" two paragraphs apart; adapted wording, taste.
+- "Dervishes" and the title "Shaikh" are never glossed; most readers will manage, but a word at first use would help if a later pass allows it.
+- "the robe that had come to Ali from the Prophet": a reader who does not know who Ali is will pass over it; harmless.
+- Sha'ban appears in the birth date long before it is glossed as the eighth month in the Shab-i Barat passage; minor.
+- The overview's line about visiting rulers for the deprived is repeated almost verbatim at the end of the Khan Jahan story; it does lead neatly into "Dervishes, however," so it earns its place.
+- "Sumra", the governor, and "the Sumirahs of lower Sindh" a paragraph later may be taken for the same name; taste.
+- The Teaching section is still the driest stretch, a run of rulings, but it holds together and the Shab-i Barat quotation and "I am not a man" give it life.
+- The execution of Nawahun, told without comment, may jar a general reader; taste.

@@ -1,0 +1,7 @@
+V2 VERDICT: PASS
+V3 VERDICT: PASS
+DIFF CHECK: diff of /home/claude/bak/gurdwara-chakki-sahib.ur.r3.md against the current entries/descriptions_public_v2/gurdwara-chakki-sahib.ur.md shows one changed line only (line 51), and within it only the final sentence differs. A script applied the single OLD -> NEW pair from gurdwara-chakki-sahib.ur.r2.changes.txt to the backup. The OLD string occurred exactly once in the backup, and the result is byte-identical to the current Urdu. Nothing else moved.
+ISSUES: none
+NOTES:
+- "بڑے یادگاری دنوں پر یہاں آنے والے زائرین اکثر اسی پھیرے میں ایمن آباد کے پڑوسی مقامات روڑی صاحب اور بھائی لالو کے کنویں کی زیارت بھی کرتے ہیں۔" now matches the English "Pilgrims come to the shrine on the great anniversaries, often in the same round as the neighbouring Eminabad shrines of Rori Sahib and Bhai Lalo's well." The qualifier "great" is restored, and "often", "same round", "neighbouring Eminabad" and both named sites are all kept. Nothing is added. This fixes the round 2 V2 issue.
+- The sentence reads naturally. "بڑے یادگاری دنوں" is idiomatic, the plural agreement with "کرتے ہیں" is correct, and the wording still differs from the introduction, so the round 1 V3 fix holds.

@@ -1,0 +1,254 @@
+Round 1 changes, shaktipeeth-shri-hinglaj-mata-mandir (V1 r1 and V4 r1), applied 12 November 2026
+
+[V4 1]
+OLD: The Goddess goes by many names: Hinglaj Devi, Hinglaj Mata, Mata Hinglaj, the Mother. Among Muslims she is Bibi Nani, Nani Hinglaj or simply Nani.
+NEW: Devotees also call her the Mother, and among Muslims she is Bibi Nani or simply Nani.
+
+[V4 1]
+OLD:  For many, it is the oldest shrine in the entire Hindu tradition, so ancient and important that Hindus come even from India to visit it.
+NEW: 
+
+[V4 2]
+OLD: Accounts differ over which part of her fell here, but it is most often said to be the head, an association that gives the site especial preeminence among the seats.
+NEW: Accounts differ, but the head is the part most often named, an association that gives the site especial preeminence among the seats.
+
+[V4 2]
+OLD:  The Goddess who presides here is known by names such as Kottari, and her guardian *Bhairava*, the form of Shiva associated with the seat, is named Bhimalochana.
+NEW: 
+
+[V4 3]
+OLD: had two sons, Hingol and Sindur. Sindur looted China, whose people, worshippers of Shiva, petitioned the god. Shiva promised that within three days Ganesha would come and relieve them of their afflictions, and Ganesha came and killed the tyrant. Hingol, for his part, retreated
+NEW: had two sons; one, Sindur, was killed by Ganesha, and the other, Hingol, retreated
+
+[V4 4]
+OLD: Her answer, in the legend, names the shrine and makes her promise to it:
+NEW: Her answer, in the legend, gave the shrine its name:
+
+[V4 5]
+OLD: Others point out that it is named, as Hiṅgulā, Hiṅgulāja or Hiṅgulāṭa, in various Sanskrit texts.
+NEW: Others point out that it is named in various Sanskrit texts.
+
+[V4 6]
+OLD:  If he leaves the world without having visited the shrine, a stone falls from the Mother's mountain.
+NEW: 
+
+[V4 6]
+OLD:  She is their *adishakti*, the primordial energy that has spread through their community for many generations.
+NEW: 
+
+[V4 6; V1 note]
+OLD: A Charan saying holds the whole bond in a single line: "From the moment
+NEW: A Charan saying puts it in a single line, speaking of the *darshan*, the sight of the Goddess: "From the moment
+
+[V4 6]
+OLD: At the temple the *havan*, the offering into the sacred fire, is performed, and the *darshan*, the sight of the Goddess, is received.
+NEW: At the temple the *havan*, the offering into the sacred fire, is performed, and the *darshan* of the Goddess is received.
+
+[V4 7]
+OLD: fleeing the curse of Parashurama, were told by the sage Dadhichi to go
+NEW: fleeing a curse, were told by a sage to go
+
+[V4 8]
+OLD: Muslims venerate her too. Despite the upheavals of Partition, the shrine is venerated by the local Muslims of the region, who know it as *Nani Mandir* or Bibi Nani and regard it as a place of blessing. By 1842 Muslims revered it as the shrine of Bibi Nani, the lady Nani or the motherly lady. In 1904 Hindu and Muslim pilgrims alike resorted here, each claiming the protection of the presiding goddess or of the departed saint, according to their own faith.
+NEW: Muslims venerate her too. By 1842 they revered it as the shrine of Bibi Nani, the lady Nani or the motherly lady, and in 1904 Hindu and Muslim pilgrims alike resorted here, each claiming the protection of the presiding goddess or of the departed saint, according to their own faith. Despite the upheavals of Partition, the shrine is venerated by the local Muslims of the region, who know it as *Nani Mandir* or Bibi Nani and regard it as a place of blessing.
+
+[V4 9]
+OLD: widely frequented on Baqra Eid, on the Prophet's birthday and on Ashura.
+NEW: widely frequented on Baqra Eid, the Muslim feast of sacrifice, on the Prophet's birthday and on Ashura, the day of mourning in the month of Muharram.
+
+[V4 10]
+OLD: guided by his son, Hussain.
+
+The yearly gathering was the idea of one man, Vasrup Chand Tulsi, and from its beginning the committee
+NEW: guided by his son, Hussain. From its beginning the committee
+
+[V4 10]
+OLD: the tour to Chaurasi was still
+NEW: the tour to Chaurasi, the hills where the pond of Anil Kund lies, was still
+
+[V4 11]
+OLD: but the chief attractions appeared to be natural objects: a *kand*, or reservoir of water; a well of unfathomable depth above the temple; and a spot where the lie of the rock looked like a fortress.
+NEW: but the chief attractions appeared to be natural objects, among them a well of unfathomable depth above the temple.
+
+[V4 11]
+OLD: many names could be seen inside in Gujarati, Nastaliq, English and Bengali.
+NEW: many names could be seen inside in several languages and scripts.
+
+[V4 11]
+OLD:  On the eastern side a set of stairs leads to the inner courtyard, where larger groups gather for *puja*, worship, and for *bhajans*, devotional songs.
+NEW: 
+
+[V4 12]
+OLD:  A conical stone called 'Sadasheo', a Shiva *linga*, the emblem of Shiva, is gone: the committee removed it in the 1990s and threw it into the Sharan Kund.
+NEW: 
+
+[V1 note]
+OLD: One inscription, made after 1961, read:
+NEW: One inscription, made, it seems, after 1961, read:
+
+[V1 5]
+OLD: Muslim pilgrims read the same stone differently.
+NEW: Muslim pilgrims once read the oblong stone beneath the image differently.
+
+[V4 12]
+OLD: (paragraph moved)
+NEW: the Muslim reading paragraph now follows the second face paragraph
+
+[V4 13]
+OLD: Two doors, each around 90 centimetres high, form its entrance and exit, and visitors had to ask the priest or the volunteer workers to open them.
+NEW: Two low doors form its entrance and exit, and visitors had to ask the priest or the volunteer workers to open them.
+
+[V4 13]
+OLD:  By the middle of the twentieth it had been supported and stabilised by human hands, and later the committee extended it on both sides to make the full U under the platform.
+NEW: 
+
+[V4 14]
+OLD: signifies the womb of the Goddess, from which they are born again.
+NEW: signifies the womb of the Goddess.
+
+[V4 14]
+OLD: The crawl becomes an act of rebirth
+NEW: The crawl is an act of rebirth
+
+[V4 14]
+OLD: At Kanda Devi they choose
+NEW: Beforehand they choose
+
+[V4 14]
+OLD: The temple's priest tells the end of the pond as a miracle: after a child drowned in it, so much rain fell within fifteen days that a huge landslide filled the pond, and it disappeared only because a mother who had lost her child cried before the Goddess.
+NEW: The temple's priest tells the end of the pond as a miracle: a child drowned in it, the mother cried before the Goddess, and within fifteen days so much rain fell that a huge landslide filled the pond.
+
+[V4 15]
+OLD: Formerly, after the sacrifice to Kali, pilgrims
+NEW: Formerly, after the sacrifice at the shrine of Kali, just before the temple, pilgrims
+
+[V4 16]
+OLD: Hinglaj has drawn pilgrims from all over the subcontinent for several centuries, and some of their journeys are remembered by year: Hamir Gohil went there in 1301, Raja Bij Singh, an aristocrat from Rajasthan, in 1499, and Raja Madhu Singh in 1792. For centuries, too, it was famous
+NEW: Hinglaj has drawn pilgrims from all over the subcontinent for several centuries, and for centuries it was famous
+
+[V4 16]
+OLD:  In Aurangzeb's reign Hinglaj was reckoned seventy *kos*, an old measure of distance, from Thatta. The difficulty of the desert road and the scarcity of water then made it hard
+NEW:  In Aurangzeb's reign the difficulty of the desert road and the scarcity of water made it hard
+
+[V4 16]
+OLD: (paragraph moved)
+NEW: the hardship paragraph now follows the stations paragraph and precedes the approach to the sanctuary
+
+[V1 1]
+OLD: The temple stands in a valley of springs, ponds and caves, and each has its story.
+NEW: The temple stands in a valley of springs, ponds and caves.
+
+[V1 2; V4 17]
+OLD: The valley's holiness reaches its very animals: camels are not allowed to cross into it, since their feet, it is believed, would swell from the presence of the Goddess. A colonial visitor was told of a place called 'sath durwazu', which held the private rooms of the Goddess, where to spit or to defile the ground was a serious transgression. On the road, it is said, the Goddess Ashapura used to sit to welcome the pilgrims. New shrines
+NEW: Camels are not allowed to cross into the valley, since their feet, it is believed, would swell from the presence of the Goddess. New shrines
+
+[V1 3]
+OLD: Their strength, they say, is a flame
+NEW: Among their protections, they say, is a flame
+
+[V4 18]
+OLD:  In Pakistan the word *yatra* is used mostly by Hindu pilgrims, and its Urdu equivalent, *ziyarat*, is rarely used of Hinglaj.
+NEW: 
+
+[V4 18]
+OLD: In a Hindi novel by Devadatta Shastri the pilgrims crawl on all fours through a small door into a semicircular tunnel that leads to another door on the other side. When the pilgrim comes out, the Aghori Baba garlands him with a *mala*, a garland, and the rite is complete.
+NEW: (paragraph cut)
+
+[V1 4]
+OLD: published in 1957 by Abadhut, and the film made from it in 1959 cast Hinglaj into popular culture.
+NEW: published in 1957 by Abadhut, made the journey known to a wider public together with the film made from it in 1959, and the film above all cast Hinglaj into popular culture.
+
+[V1 note]
+OLD: suffer every possible discomfort; burning in the fire of love, they set out for the mountain.
+NEW: suffer every possible discomfort, and in another, burning in the fire of love, they set out for the mountain.
+
+[V4 19]
+OLD: The pilgrims of these verses are called Kapari, Nang, "naked", or simply Babu, and they are marked by slit ears and matted hair.
+NEW: The pilgrims of these verses are marked by slit ears and matted hair.
+
+[V1 note]
+OLD: In the end the poet turns the pilgrimage inward:
+NEW: The poet also turns the pilgrimage inward:
+
+[V4 19]
+OLD:  The poetry of Sachal Sarmast, too, names Hinglaj among the sacred places of the Hindus, with Kashi (Banaras), Sri Lanka and the Ganga. A retelling of the Janamsakhis, the traditional stories of the life of Guru Nanak, brings the Guru here as well: from Thatta he went west to Hinglaj.
+NEW: 
+
+[V4 20]
+OLD: in April, at the great *mela*, the festival; accounts of the festival's month differ, but April is the month most often given.
+NEW: in April, at the great *mela*, the festival, though accounts of its month differ.
+
+[V4 20; V1 note]
+OLD: The Kohlis, with other scheduled castes such as the Meghvar and the Bhil, form more than 90 percent of the festival's visitors. Four festivals matter most at the shrine: the two *Eids*, the great Muslim feasts, Muharram, and the spring *mela*.
+NEW: The Kohlis, with the Meghvar and the Bhil, form the biggest part of the festival's visitors.
+
+[V1 note]
+OLD: and many proxy shrines for Hinglaj stand in India in place of the shrine in Balochistan.
+NEW: and many proxy shrines for Hinglaj stand in India in place of the shrine in Balochistan, some of them founded long before the subcontinent was divided.
+
+Restorations from the team version (v1 wording) to keep the ratio above 0.57, and the checker's R5 fix:
+
+[R5 (checker), V4 3]
+OLD: The demon Vichitra, the legend tells, had two sons; one, Sindur, was killed by Ganesha, and the other, Hingol, retreated
+NEW: The demon Vichitra, the legend tells, had two sons. One, Sindur, was killed by Ganesha. The other, Hingol, retreated
+
+[restore (ratio)]
+OLD: and he pursued her from the Himalaya to the Indus and into Sindh.
+NEW: and he pursued her from the Himalaya to the Indus and into Sindhudesh, the land of Sindh.
+
+[restore (ratio)]
+OLD: As the temple's priest, Gopal Maharaj, told an interviewer in December 2010, no one constructed that roof: "it has naturally generated."
+NEW: As the temple's priest, Gopal Maharaj, told an interviewer in December 2010: "Every temple in the world is constructed with bricks and stones, but if you look at the roof of this place, you will realize that it has naturally generated. No one constructed it."
+
+[restore (ratio)]
+OLD: no story of the shrine is told there today from a Zikri point of view.
+NEW: no story of the shrine is told there today from a Zikri point of view. Having had no control over the renovations, the Zikris have had few chances to set their own reading of the image at the shrine.
+
+[restore (ratio)]
+OLD: and they honour such places as the *dhuni*, the sacred fire, of Guru Gorakh Nath.
+NEW: and they honour such places as Ganesh Deva, the Brahma Kund and the *dhuni*, the sacred fire, of Guru Gorakh Nath.
+
+[restore (ratio)]
+OLD: As leader of the group Abadhut enters first.
+NEW: In the novel, in 1946, pilgrims gather at the Nagnath *akhara*, a lodge of ascetics, in Karachi, from which members of the local Nath community guide pilgrims once or twice a year to the shrine. As leader of the group Abadhut enters first.
+
+[restore (ratio)]
+OLD: Yet the road brought not only modern transport but also a revival of walking to Hinglaj.
+NEW: Yet the road brought not only modern transport but also a revival of walking to Hinglaj. One Devipujak of Karachi, Bhao Tulsi, went to Hinglaj exactly once in his life, in the middle of the 1970s, holding that the journey should be made only once in a lifetime, while the young men of his community have been there, most of them several times.
+
+[restore (ratio)]
+OLD: Rites of passage are performed here too, and among the Lohana communities
+NEW: The *upanayana samskara*, the rite of the sacred thread, and the *guru dakshina*, the offering to one's teacher, are traditionally performed in and around Hinglaj, and among the Lohana communities
+
+[restore (ratio)]
+OLD: Yet sacrifice did not simply stop, and for the Devipujaks of Karachi the offering to Kali is a duty.
+NEW: Yet sacrifice did not simply stop. A rooster was sacrificed at the Kali Mata temple in 2010 and in later years, and members of the committee themselves secretly went on sacrificing goats in the mountains for the Goddess Kali. For the Devipujaks of Karachi the offering to Kali is a duty.
+
+[restore (ratio)]
+OLD: who moves the staff of the Pakistani embassy to issue them.
+NEW: who moves the staff of the Pakistani embassy to issue them, or makes airport security staff look away at the right moment.
+
+[R4 (checker)]
+OLD: to the shrine. As leader of the group Abadhut enters first.
+NEW: to the shrine.
+
+As leader of the group Abadhut enters first.
+
+[R4 (checker)]
+OLD: for the Goddess Kali. For the Devipujaks of Karachi
+NEW: for the Goddess Kali.
+
+For the Devipujaks of Karachi
+
+[restore (ratio)]
+OLD: the committee has been made up mainly of Lohanas of Lasbela.
+NEW: the committee has been made up mainly of Lohanas of Lasbela, and that community has a special influence on the stories and practices of the shrine today.
+
+[restore (ratio)]
+OLD: At the temple the *havan*, the offering into the sacred fire, is performed,
+NEW: At the temple the *yagya* and the *havan*, offerings into the sacred fire, are performed,
+
+[V4 16 follow on: referent after the move]
+OLD: Only after these observances do they approach the cave sanctuary itself.
+NEW: Only after the observances along the route do pilgrims approach the cave sanctuary itself.
+

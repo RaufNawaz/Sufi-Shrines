@@ -1,0 +1,5 @@
+VERDICT: PASS
+ISSUES:
+NOTES:
+- The changed sentence ("and in his long introduction he gave more than a third of 225 pages to explaining and defending *samaʿ*") sits well in the malfuzat paragraph and introduces no fault. It leaves it slightly unclear whether the 225 pages are the introduction or the whole book, and the figure itself does little for the story, but a reader takes the point: the introduction was long and a large share of it defended samaʿ. Taste.
+- Earlier taste notes from round 2 still stand: the translator material in the malfuzat paragraph, the small dead end of "In one of the lyric's lines the poet names himself.", and the unglossed "Koreja" and "Bhittai". Taste.

@@ -1,0 +1,16 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- Round 1 fixes read well. The opening now says plainly what Katas is, whose it is and why people come. The pond, the legend and the guide's warning flow into one another. Loss and Return ends on the restored pond. The 2011 Shivratri now runs in order from the banner through the dark night to the morning ablution, and the closing line lands cleanly.
+- Satghara (taste, small stumble): it is placed "a short distance to the south west" in The Tears of Shiva, yet The Temples Around the Pond calls it "the architectural and ceremonial heart of the complex" straight after the temples by the pond, so a reader may wonder whether it is part of the pond group or apart from it. An optional rephrase that looks back: "The Satghara temples, the seven temples of the Pandava legend, are the architectural and ceremonial heart of the complex, and are generally attributed to the Hindu Shahi rulers of the north western subcontinent."
+- Tripta (taste): "his mother Tripta and her husband" still reads oddly. "his mother Tripta and his father" says the same thing more naturally. Tilla Jogian goes unexplained, but it is only a place on their road and does not hold the reader up.
+- 2009 (taste): "pilgrims did not come to Katas for Shivratri in 2009" follows a passage about Indian pilgrims, but "pilgrims" alone could suggest that nobody came. If the source allows, "Indian pilgrims" would be clearer, especially as the next paragraph has Pakistani Hindus coming in 2010.
+- The gate paragraph ("Only five police officials stood at the gate ...") packs four events into one paragraph: the police, the turned back students, the buses and the hall. It could be split into two after "... wearing a \"Maha Shivratri\" tag.", which reorders without cutting.
+- The Night of Shiva runs to about ten paragraphs, including two quotations. That is long for a last section, but it tells one night as a story, which justifies it, and it no longer drags.
+- Prem Gupta is introduced only as someone "who first came in 2003", so his banner later may leave a reader asking who he is. That needs a fact, so leave it unless the source gives one.
+- "his counterpart Parvati" may puzzle a reader who met Sati as Shiva's consort earlier. This is taste and needs no change at the floor.
+- There are four quotations. None is a devotee's prayer, but "Pilgrims from hundreds of kilometres away came here to purify their lives." carries the heart, and the Shiva description and Diyal's complaint give the festival its texture. That is acceptable for a temple rather than a person.
+- House rule check: no hyphens or dashes in the prose, and spelling is British throughout.

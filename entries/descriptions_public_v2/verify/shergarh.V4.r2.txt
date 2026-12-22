@@ -1,0 +1,14 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [4/7 hard word left unexplained] "He took a full share of the exoteric sciences of the scholars from Maulana Ismail Lahori, and then turned to the inner sciences of the Sufi path." -> "Exoteric" is a word most general readers will not know, and it stops them in the first sentence about his education. The contrast with "inner sciences" works without it. -> "He took a full share of the outward sciences, the religious learning of the scholars, from Maulana Ismail Lahori, and then turned to the inner sciences of the Sufi path."
+
+2. [7 unclear pronoun] "Daud was Abul Muali's uncle, his father in law and his *pir*, his spiritual guide, and Abul Muali was his *murid*, a disciple pledged to him. He came from Delhi to Shergarh to enter his master's service, and spent thirty two years with him." -> Two men are in play and the last named is Daud ("pledged to him"), so "He came from Delhi" reads at first as the saint. -> "Abul Muali came from Delhi to Shergarh to enter his master's service, and spent thirty two years with him."
+
+3. [4/7 a new name at the close] "and through his disciples, Shah Abul Muali and Shah Abu Ishaq, his name runs on in the chains of later masters." -> Shah Abu Ishaq appears nowhere else in the article (his line was cut last round), so the closing sentence hands the reader a stranger. -> "and through his disciples, among them Shah Abul Muali, his name runs on in the chains of later masters."
+
+NOTES:
+- We still don't hear the saint in his own words. The only lines quoted are a visitor's about a malang and Iqbal Qaiser's remark about the footprints. The consolation to Abul Muali ("today or tomorrow he would bring Abul Muali into the holy and exalted presence") is the closest we get to his voice. "Holy and exalted presence" is left unexplained, so a reader may wonder whose presence is meant. The sources apparently give no more, so this is a matter of taste, not a fix.
+- The *hal*/*qal*, *shariat*/*tariqat* sentence is still dense, but its glosses hold it up.
+- "Reached completion on the path" is vague but harmless.
+- The structure works now. The opening is clear, the life builds to the master and disciple, the malang scene brings the shrine to life, and the close is short and stops.

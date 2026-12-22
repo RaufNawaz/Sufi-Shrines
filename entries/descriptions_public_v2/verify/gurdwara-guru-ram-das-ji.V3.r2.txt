@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: `diff` of .ur.md.bak_coord against .ur.md shows 8 changed lines: 17 (change 7), 19 (change 4), 21 (change 9), 23 (changes 2 and 8), 27 (change 5), 29 (change 1), 31 (change 6) and 33 (change 3). Each matches its listed OLD/NEW text exactly. There are no unlisted edits.
+2. Change 1 (courtyard): "صحن کے شمال مغربی کونے میں ایک کنواں تھا اور بیل کا ایک درخت بھی تھا" fixes the round 1 pronoun problem and follows the English order. One small point: the Urdu can be read as putting the bel tree in the north west corner as well. The English ("with a well in its north west corner and a bel") is just as open, so this is not a fidelity fault. If you want the tree clearly in the courtyard generally, you could write "...ایک کنواں تھا، صحن میں بیل کا ایک درخت بھی تھا، اور مشرق کی جانب...", but that would bring back the repetition.
+3. Change 4: "گرو گرنتھ صاحب میں بھی رام داس کا کلام نہایت عزیز رکھا جاتا ہے" resolves the round 1 "عزیز مقام" collocation. A passive "held dear" sits a little loosely with the locative "میں" (held dear inside the book). It is acceptable. A tighter option would be "...رام داس کے کلام کو نہایت محترم اور بلند مقام حاصل ہے".
+4. Change 3: "شریک ہوتے" without "تھے" after "ہوتا تھا" is normal literary habitual usage and is fine.
+5. Change 7: "کہا جاتا ہے" still covers only the grant. The relative clause "جس ... پر یہ بستی بسائی گئی" is background information and restores the English link to Ramdaspur.
+6. Change 8: joining the clauses with "جس پر" keeps Prithi Chand's anger under "اسی روایت کے مطابق", as "to Prithi Chand's anger" is in the English. The sentence is long but clear.
+7. Change 9: "اس گوردوارے کو ... کیونکہ یوں یہ گوردوارہ" repeats "گوردوارہ" in one sentence. Clarity is worth that small cost.
+8. Changes 2, 5 and 6 are correct and natural, and they resolve round 1 V3 issues 2, 5 and 6 without introducing a new fault.

@@ -1,0 +1,45 @@
+ramapir-temple-tando-allahyar: Urdu round 1 fixes (from V2.r1 and V3.r1). Backup: /home/claude/bin/ramapir-temple-tando-allahyar.ur.before.r1.md
+
+[V2 issue 1 (hedge must govern founding) + V2 note (یہاں before Tando Allahyar is named)]
+OLD: رام دیورا یہاں سے کوئی چار سو ساٹھ کلومیٹر شمال مشرق میں ہے۔ اس عقیدت مند نے ٹنڈو الہ یار میں دیے کی لو استھان میں رکھی
+NEW: رام دیورا ٹنڈو الہ یار سے کوئی چار سو ساٹھ کلومیٹر شمال مشرق میں ہے۔ روایت ہے کہ اسی عقیدت مند نے ٹنڈو الہ یار میں دیے کی لو استھان میں رکھی
+
+[V3 issue 1]
+OLD: جسے عام طور پر ہنگلاج کی یاترا کے بعد پاکستان میں ہندوؤں کی دوسری سب سے بڑی زیارت شمار کیا جاتا ہے۔
+NEW: جسے عام طور پر ہنگلاج کی یاترا کے بعد پاکستان میں ہندوؤں کی سب سے بڑی یاترا شمار کیا جاتا ہے۔
+
+[V3 issue 2]
+OLD: اس کی شہرت سب سے بڑھ کر اس سبب سے ہے کہ یہاں
+NEW: اس کی شہرت کا سب سے بڑا سبب یہ ہے کہ یہاں
+
+[V3 issue 3]
+OLD: رام دیورا کے مقام پر ہے، جس کا دوسرا نام رونیچہ ہے۔
+NEW: رام دیورا کے مقام پر ہے۔ اس مقام کا دوسرا نام رونیچہ ہے۔
+
+[V3 issue 4]
+OLD: رام دیو پیر ایسے سورماؤں میں سب سے زیادہ مقبول ہستیوں میں سے تھے۔
+NEW: ایسے سورماؤں میں رام دیو پیر کا شمار سب سے مقبول ہستیوں میں ہوتا تھا۔
+
+[V3 issues 5 and 6]
+OLD: سندھ کی عقیدت کے ایک محقق کے الفاظ میں دونوں سنتوں کی شبیہیں "بظاہر اپنے ساتھ تقدس کا ایک مشترک تصور لیے ہوئے ہیں، جس کی بنیاد ترکِ دنیا پر ہے"۔
+NEW: سندھ کی مذہبی روایات کے ایک محقق کے الفاظ میں دونوں سنتوں کی شبیہیں "بظاہر تقدس کے ایک مشترک تصور کی حامل ہیں، جس کی بنیاد ترکِ دنیا پر ہے"۔
+
+[V3 issue 7 (departure: شہر not added)]
+OLD: ٹنڈو الہ یار اور گرد و نواح کے ضلع میں بسنے والے ہندوؤں
+NEW: ٹنڈو الہ یار اور اس کے گرد پھیلے ضلع میں بسنے والے ہندوؤں
+
+[V3 issue 8]
+OLD: میں سندھ بھر اور اس سے باہر سے ہزاروں عقیدت مند
+NEW: میں پورے سندھ اور اس کے باہر سے ہزاروں عقیدت مند
+
+[V3 issue 9]
+OLD: کہا جاتا ہے کہ اس مندر کی لو رام دیورا سے لائی گئی تھی۔ یہ لو، دروازے تک ننگے پاؤں چل کر آنے والے یاتری، اور ہندو نذرانوں کے پہلو بہ پہلو رکھی گئی مسلمانوں کی چادریں، ان سب میں یہ مندر
+NEW: اس مندر کی لو، جس کے بارے میں کہا جاتا ہے کہ رام دیورا سے لائی گئی تھی، دروازے تک ننگے پاؤں چل کر آنے والے یاتری اور ہندو نذرانوں کے پہلو بہ پہلو رکھی گئی مسلمانوں کی چادریں، ان سب کے وسیلے سے یہ مندر
+
+Departures from the verifiers' wording:
+- V2 issue 1: V2's corrected sentence applied as given; in the same edit V2's NOTE was applied (یہاں replaced by ٹنڈو الہ یار سے, since یہاں came before the place was named). Meaning/clarity note.
+- V3 issue 7: V3 proposed "ٹنڈو الہ یار شہر اور اس کے گرد پھیلے ضلع". The word شہر was left out: the English says only "Tando Allahyar and the surrounding district", so adding "city" would add a characterisation the English does not make. The rest of V3's wording applied.
+- V3 issue 1: checked against the English "second largest ... after the pilgrimage to Hinglaj": "ہنگلاج کی یاترا کے بعد ... سب سے بڑی یاترا" keeps that ranking and the hedge "عام طور پر ... شمار"; applied as given.
+- V3 issue 9: checked against the English; the hedge "said to have been carried" is kept (کہا جاتا ہے); applied as given.
+
+V3 NOTES not applied (taste, no change of meaning): "نچلی ذاتوں میں سے ایک ذات ہیں" (current "میں سے ہیں" already means "one of"); the approximate distance in words (the English also writes it in words); the double اور in "صاحبِ کرامات اور غریبوں اور نچلی ذاتوں"; the run of یہ pronouns. Notes judged acceptable by V3 (سمادھی gloss, colon) left as they are.

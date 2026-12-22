@@ -1,0 +1,26 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The round 3 issue is fixed. The new sentence ("Sabir once sent Hasan the *qawwal* ... away with a few *gular* figs, which Hasan brought to Baba Farid at Ajodhan; the saint shared them among those present, and whoever ate of them, it is said, was rid of his grossness and gained inner light") matches Sharib's wording.
+- I diffed the round 3 backup against the current text. Every changed or moved sentence is supported by the team version, and the referents and tenses still work:
+  - **The three V1 notes:** "the Diwan mounted" in 2001, "Farid was taught at home", and "A hard story is told of the family's hunger". The last one now points back to "his family is said to have faced starvation many times" two paragraphs earlier.
+  - **Birth sign:** "the house of the *qazi*, who in this story is Farid's father" follows Sharib's "the qazi's house, Farid's father's".
+  - **Father and mother paragraph:**
+    - Rizvi: the father was a scholar, and the mother an exceedingly pious woman who prayed through long nightly vigils and had the greater influence.
+    - Sharib: the father died before the boy came to his senses.
+    - Both "most often" consensus hedges are kept.
+  - **Najib al-Din:** he is now introduced in the paragraph where his mother vanishes. Sharib makes him disciple and *khalifa*, Lahori the family's courier, and Rizvi has him sent to bring her from Hansi or Delhi.
+  - **Kugle's "inner spiritual heat":** it now follows "Some stories turn on his power, and on his anger", framed as "was felt to".
+  - **The cap *doha*:** "to give a cap as the mark of initiation is presumption" is the sense of Rizvi's line.
+  - **The division of the order:** the merged sentence follows Ernst and Lawrence.
+  - **The Gate:** "On the evening of the anniversary the Diwan opens the Gate" follows Rozehnal, in the present tense as he writes it. "Traditionally the Diwan personally unlocked it and passed through it" follows Eaton's "that day the Diwan personally unlocked and opened the gate, passed through it".
+  - **Removed sentences:** Muhammad Ghaws and Shaikh Faiz Bakhsh are gone, and nothing else depended on either.
+  - **Qawwali and langar paragraphs:** they were moved up, so "On one visit the *langar* hall stood behind the *qawwals*" now comes straight after the qawwali scene, and "the *qawwals*" has its referent.
+  - **The Overview:** "Nizamuddin Auliya, who would become the great Chishti saint of Delhi" combines the team version's "the great Nizamuddin Auliya" with "Nizamuddin Auliya of Delhi".
+- Minor (taste or flow, not fidelity):
+  - "The grandest building in the complex, however," now sits four paragraphs after "The tomb itself is a modest building", with the shops, qawwali and langar paragraphs in between, so the contrast is weaker. "however" could go.
+  - In the mother's vanishing, "she was no longer under the tree" uses "the tree" without anything earlier for it to refer to. This was already so in earlier rounds. "under a tree" would read more smoothly, but the team version itself says "under the tree".
+- Quotations: all are verbatim and correctly attributed, including the Punjabi verse originals and the Gurmukhi carried by the v1 file. The v1 consensus choices hold: birth c. 1173, Kothewal, Qazi Shuaib as grandfather, "most often" for the father and mother, death in Muharram 1266 with no rival year, age ninety to ninety five, seven *khalifas*, Sabir as tradition, the fabricated collections, no consensus on the shlokas, and the conversion claim doubted.
+- Legends stay framed as legends. Nothing rests on a reading marked [OCR?] or uncertain. There is no source talk or process language, and the spiritual heart and core identity are intact.

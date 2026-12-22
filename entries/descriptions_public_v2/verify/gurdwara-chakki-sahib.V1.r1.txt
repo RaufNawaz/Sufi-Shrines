@@ -1,0 +1,17 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. "Many Muslims acquainted with his teachings are devoted to him and visit his shrine." The wording follows the team version ("are devoted to him too and visit his shrine"), and v1 passed it. In v2 it now sits inside the Guru's life, in an article about Chakki Sahib, so a reader may take "his shrine" to mean this gurdwara, which the team version does not say. Optional precision fix: end the sentence at "are devoted to him." or write "visit the shrine of the Guru".
+2. "Long before Partition, in Aurangzeb's time, ..." The team version anchors the passage in Aurangzeb's time only. "Long before Partition" is true by date but is a connective the team version does not give. Optional fix: "In Aurangzeb's time, ..." (the v1 wording).
+3. "The first time was early in the first of his journeys" is v1's wording, which passed. The team version has "brings the Guru to Saidpur early, on the first of his journeys", which is closer to "early in his travels, on the first of his journeys". The difference is minor.
+4. "Tradition remembers him at the millstone, a captive among captives, still singing the praises of the One God." The tradition supports this ("the captives, Guru Nanak among them"; he "sang the praises of the One God"), and the sentence is framed as tradition. "A captive among captives" and "still" are the writer's phrasing, not added facts. Acceptable.
+5. Every requirement checked holds:
+   - Every quotation matches the team version word for word and is attributed correctly: "utterances concerning Babur"; "there is no such thing as a miracle"; "There is only one God. There is no Hindu, no Mussalman."; the historian's words at the house; the plaque.
+   - The Gurmukhi originals of the two verses are byte for byte as in the v1 file, and both English renderings match the team version.
+   - The v1 consensus choices are kept: 1520 or 1521; the meeting, with "accounts differ" and the doubt that they met; the renaming, with "accounts ... differ"; 1469 to 1539 "most often"; four journeys "most often", lasting "more than twenty years"; Babar-vani; Visakhi.
+   - Legends are framed as legends ("It is remembered", "is said", "Tradition").
+   - Nothing rests on a reading the team version marks uncertain.
+   - There is no source narration or archive talk, and no dashes in the prose.
+   - The spiritual heart and core identity are intact: the millstone, the captivity, the Babar-vani lament, the oneness of God, no Hindu and no Muslim, service and langar. The dropped Babar-vani line ("Coming in seventy-eight") is an intended cut.

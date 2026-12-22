@@ -1,0 +1,12 @@
+darbar-malik-ahmad-ayaz, round 3 changes (writer). Backup: /home/claude/scratch/darbar-malik-ahmad-ayaz.md.bak_r3
+Checker after changes: ok  v1 14437 -> v2 9008 prose chars without verse (0.62), 4 quotations, exit 0.
+
+V4 1  applied with change. The team version says only "After Mahmud's death Masud took the throne; in his reign his son Majdud, then a young boy, was made governor of the Punjab", so V4's "his successor Masud made a young son governor" is not used: it calls Masud Mahmud's successor in a word the team version does not use, and it makes Masud the one who appointed him. "established his hold over the Punjab" cut (not needed for sense).
+OLD: After Mahmud's death in 1030, Masud took the throne, and when Masud's young son was made governor of the Punjab, Ayaz was appointed his *atalik*, or tutor, and came with him. Later, when another of Masud's sons, Maudud, had taken the throne and established his hold over the Punjab, he tried hard to take Ayaz with him to Ghazni.
+NEW: In the reign of Masud, who took the throne after Mahmud's death in 1030, Masud's young son was made governor of the Punjab, and Ayaz came with him as his *atalik*, or tutor. Later, when another of Masud's sons, Maudud, had taken the throne, he tried hard to take Ayaz with him to Ghazni.
+
+V4 2  applied (a permitted cut).
+OLD: The water of the Darbar was polluted, and part of its ground was lost in the Sikh era
+NEW: Part of its ground was lost in the Sikh era
+
+V4 notes (taste)  not applied; nothing else changed.

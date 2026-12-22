@@ -1,0 +1,25 @@
+# shrine-of-shah-abdul-karim-bulri: English changes after V1 r2 PASS and V4 r2 FAIL, applied by the coordinator in the verifiers' wording (or as noted)
+
+1. [V4 r2 issue 6]
+OLD: a mystic of simple, laborious life and a pioneer of devotional verse in Sindhi.
+NEW: a mystic of simple, laborious life.
+
+2. [V4 r2 issue 4]
+OLD: He spent most of his life at Bulri, the place from which he takes his epithet.
+NEW: He spent most of his life at Bulri.
+
+3. [V4 r2 issue 2, reworded: V4's 'it still draws' would give today's pilgrims to the 1940 fair (rejected in round 1 for that reason)]
+OLD: held on the day of his *ʿurs*, and the *ʿurs* still draws thousands of pilgrims today.
+NEW: held on the day of his *ʿurs*, which still draws thousands of pilgrims today.
+
+4. [V4 r2 issue 3]
+OLD: Shah Abdul Karim's original continues: "The
+NEW: In Shah Abdul Karim's original, that line is followed by: "The
+
+5. [V4 r2 issue 5]
+OLD: The figure of the *jogi*, the Hindu ascetic, can be found in his poetry too. He used the image of the swan that dives deep for pearls more than a century before Shah Abdul Latif took it up.
+NEW: The figure of the *jogi*, the Hindu ascetic, is in his poetry too, and so is the image of the swan that dives deep for pearls, more than a century before Shah Abdul Latif took it up.
+
+6. [V4 r2 issue 1 (CUT)]
+OLD:  He also inserted some of his ancestor's lines into his own poetry.
+NEW: 

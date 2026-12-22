@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- Round 2 issues are resolved. The Uch sentence now reads as a plain statement of how far the evidence goes ("It is only the name, and what the board says, that may tie that grave at Uch to this saint"). It keeps the recorded "may" and no longer reads like an archivist's note. "Honorific name" tells the reader what Jamal al-Din Abu al-Hasan is. "Shaikh" is now spelled the same way throughout. V1's Uch change ("with the first of the Qadiri line to arrive, who settled at Uch") reads naturally in context.
+- The third paragraph of The Saint leans on hedges: "He is said to have had", "He is said, too", "it is said". The material asks for them, but three in a row is noticeable. This is taste.
+- "A separate work, *Bahr al-Sarair*, is devoted to his conditions and practices" is the one sentence that is close to a catalogue entry. It is short and follows from the sentence about his own book, so it does no harm.
+- *Shaheed* is glossed twice, in the Overview ("the martyr") and again at the start of the martyrdom paragraph. The second gloss is harmless for a reader who skims, but it could go.
+- Ghaus al-Azam left unidentified, the chronogram's echoing caption, the years given only in the Islamic calendar and "In the 1870s" are all recorded choices. They stay as noted in round 2.
+- As a whole, the article reads as a short, clear story. It covers who he was, his inner life, his succession, the disciple, his martyrdom and the two graves, then the living shrine, and it ends promptly. The spiritual heart is as full as the material allows.

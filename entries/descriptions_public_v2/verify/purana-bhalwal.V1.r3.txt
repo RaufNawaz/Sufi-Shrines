@@ -1,0 +1,15 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [introduced fault: ambiguous referent / misattribution] "Haji Muhammad Naushah Ganj Bakhsh was brought to him, and it was with him that the Naushahi way began." -> Both pronouns are "him". The first is Shah Sulaiman, so a reader naturally takes the second as Shah Sulaiman too, and the sentence then credits him with starting the Naushahi way. The team version says the way "began with him" of Naushah Ganj Bakhsh ("says that the Naushahi way ... began with him"; "Naushah Ganj Bakhsh, from whom the Naushahi way began"). The old wording named Naushah and had no such ambiguity. -> Exact fix: replace "and it was with him that the Naushahi way began." with "and it was with Naushah that the Naushahi way began."
+
+NOTES:
+- I diffed verify/purana-bhalwal.en.r2.bak against purana-bhalwal.md. The diff matches the eight OLD/NEW entries in purana-bhalwal.en.r2.changes.txt exactly, and nothing else moved. The Bibliography is unchanged.
+- "In the history of the Sufi orders": this is my r2 optional note applied. It is neutral and fine.
+- "the Chaj Doab, the fertile tract between the Jhelum and Chenab rivers": the team gloss is "between the Jhelum and the Chenab". Adding "rivers" only says what they are. Fine.
+- "Thousands are said to have entered his *bai'at* ... and to have advanced far on the path": this fairly renders "reached high degrees". The hedge "are said" still covers it. Fine.
+- "Then *qawwals* perform *qawwali*, the devotional music of the Sufis": this matches the team's "*qawwals* perform devotional song". Dropping the gloss for *qawwals* is fine.
+- "In the Punjab its drum accents the beats of the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*": dropping the hedged clause about tunes and stress is a permitted cut. The kept clause renders Qureshi's "more strongly accentual than in Uttar Pradesh", which was not hedged, so no hedge is lost. It is still said of the Punjab in general, not of this shrine. Minor point: "its" sits a little far from *qawwali*, with *langar* in between, but "drum" makes the meaning clear. "In the Punjab the drum of *qawwali* accents ..." would be clearer. This is optional.
+- "where hymns praise the great masters": dropping "as in Sind" is a permitted cut. Nothing becomes misleading, and the Schimmel quotation and "Above all" stay as they were.
+- The paragraphs are joined, and "saints such as Baba Farid, who are known far beyond their own regions" keeps one of the team's two examples. "who are" agrees with "saints". The trans-regional gloss and the keepers sentence (still without Auqaf) are unchanged in substance. Fine.
+- None of the changes adds source talk, a dash or a citation, and none touches the v1 consensus clauses (the two masters, the 1604 hedge, the father under "is remembered").

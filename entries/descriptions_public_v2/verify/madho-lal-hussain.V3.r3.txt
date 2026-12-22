@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Diff result (python difflib, current madho-lal-hussain.ur.md against verify/madho-lal-hussain.ur.r2.backup.md): both files have 140 lines; exactly one line differs (line 128). A word-level diff of that line shows a single insertion, "جوق در جوق", and nothing else. This matches the one OLD/NEW entry in verify/madho-lal-hussain.ur.r2.changes.txt.
+- Fluency: "جو روزانہ جوق در جوق آنے والے عقیدت مند چڑھاتے ہیں" is correct, idiomatic Urdu. جوق در جوق is the standard idiom for people arriving in crowds, it sits naturally before آنے والے, and the relative clause still agrees with ہاروں کے ڈھیر and چڑھاتے ہیں. The next sentence, "یہ لوگ ...", still follows smoothly. The change introduces no new spelling, grammar, register or punctuation fault.
+- Unchanged text was not re-reviewed.

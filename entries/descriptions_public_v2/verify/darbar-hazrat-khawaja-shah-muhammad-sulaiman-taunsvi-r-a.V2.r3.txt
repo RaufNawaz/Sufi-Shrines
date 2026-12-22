@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- diff of bak/<row>.ur.r2.md against the live .ur.md shows exactly three changed lines (paragraphs at lines 11, 13 and 15), matching the three entries in ur.r2.changes.txt and the coordinator diff; nothing else moved.
+- V2 r2 issue 1: "فخرِ جہاں کے لقب سے مشہور شیخ حضرت فخر الدین کا وصال ہوا تو" now renders "After the death of the master Fakhr al-Din, known as Fakhr-e Jahan" without the added چشتی; شیخ carries "the master", and the forty-day retreat, Delhi and return to Mahar are intact.
+- V3 r2 issue 1: "سولہ برس کی عمر میں انہیں خواجہ نور محمد مہاروی کے ہاتھ پر بیعت کا شرف حاصل ہوا" keeps age sixteen, the honour of bai'at, and "at Nur Muhammad's hands"; انہیں can only be Khwaja Muhammad Sulaiman, the subject of the previous sentence, since Maharvi is named in the same clause. No meaning lost.
+- V3 r2 issue 2: "بائیس برس کی عمر میں انہیں اپنے مرشد سے خرقۂ خلافت عطا ہوا" keeps age twenty two, "from his master" and the khirqa of khilafat. The English names Sulaiman here, but the Urdu referent is unambiguous (the previous sentence is "مرشد نے انہیں ..."), so dropping the name changes nothing in meaning. The following hedge "کہا جاتا ہے کہ یہ خرقہ خود نبی کریمؐ کی اجازت سے دیا گیا تھا" is untouched.

@@ -1,0 +1,11 @@
+OLD: this one keeps a tradition of Guru Nanak (1469 to 1539), the founder of the Sikh faith
+NEW: this one keeps a tradition of Guru Nanak, the founder of the Sikh faith
+
+OLD: Among them was the shrine of Baba Farid, whose poetry also stands in the Guru Granth Sahib, and Farid became
+NEW: Among them was the shrine of the poet Baba Farid, whose verse also stands in the Guru Granth Sahib; Farid became
+
+OLD: who endowed the shrine with twenty seven *ghumaon* of land, a Punjabi measure, and 260 rupees. He spent large sums on many gurdwaras across the Punjab, and attached vast tracts of land to them so that their revenues could support their functioning.
+NEW: who spent large sums on many gurdwaras across the Punjab and attached vast tracts of land to them so that their revenues could support their functioning. To Choa Sahib he gave twenty seven *ghumaon* of land, a Punjabi measure, and 260 rupees.
+
+OLD: reciting both the *banis* of Shri Guru Nanak and the *kalams*
+NEW: reciting both the *bani* of Guru Nanak and the *kalams*

@@ -1,0 +1,32 @@
+sial-sharif English, round 1 fixes (V1 r1 issues 1 and 2 and the Nizami note; V4 r1 issues 1 to 8, some narrowed)
+
+OLD: Khwaja, meaning master, is a common title for Sufi saints in South Asia, and the Sufis are the mystics of Islam. Shamsuddin Sialvi belonged to the Chishti order, a Sufi brotherhood founded by Moinuddin Chishti and prominent in South Asia. He guided a wide following and trained saints of the first rank, and his *darbar*, or shrine, remains a major place of pilgrimage in central Punjab.
+NEW: Khwaja, meaning master, is a title for Sufi saints, the mystics of Islam. He belonged to the Chishti order, a Sufi brotherhood prominent in South Asia, and he guided a wide following. His *darbar*, or shrine, remains a major place of pilgrimage in central Punjab, where great crowds of devotees gather for his annual *urs*, the commemoration of the saint's death.
+
+OLD: He was initiated into the Chishti order and became a spiritual heir within the line of Khwaja Sulaiman Taunsvi. Through Taunsvi the order spread more widely across the Punjab, in a great revival that flowed from Taunsa Sharif.
+
+Learning lay at the heart of that revival. In one historian's words, Taunsvi "consolidated the order by stressing learning through establishment of institutions", among them an academy at Taunsa and religious schools throughout the Punjab.
+NEW: He was initiated into the Chishti order and became a spiritual heir within the line of Khwaja Sulaiman Taunsvi, the Chishti master of Taunsa Sharif. Through Taunsvi the order's Nizami branch spread more widely across the Punjab, in a great revival that flowed from Taunsa. In the words of two historians of the Chishti order, Taunsvi "consolidated the order by stressing learning through establishment of institutions".
+
+OLD: Shamsuddin Sialvi was heir to that revival, and he rose to be among the foremost Chishti *shaykhs*, or masters, of his age.
+NEW: At Sial Sharif Shamsuddin carried that tradition forward and rose to be among the foremost Chishti *shaykhs*, or masters, of his age.
+
+OLD: Among those who took his guidance was Meher Ali Shah of Golra Sharif, whose direct *pir*, or spiritual guide, he was. Through Meher Ali Shah the line of Sial Sharif reached into the next generation of Punjabi Sufism. Shamsuddin Sialvi died in 1883, though accounts of the year of his death differ, and he was buried at Sial Sharif.
+NEW: Foremost among the saints he trained was Meher Ali Shah of Golra Sharif, who would shape the religious life of the region into the twentieth century. Shamsuddin was his direct *pir*, or spiritual guide. Shamsuddin Sialvi died in 1883 and was buried at Sial Sharif, though accounts of the year of his death differ.
+
+OLD: The shrine keeps the daily prayers and the free kitchen. It holds gatherings of *naat*, poetry in praise of the Prophet, and of *qawwali*, the devotional music of the Sufis. Its annual *urs*, the commemoration of the saint's death, gathers great crowds of devotees.
+NEW: Daily prayers are kept there, its *langar* is maintained, and devotees gather for *naat*, poetry in praise of the Prophet, and *qawwali*, the devotional music of the Sufis.
+
+OLD: Shamsuddin Sialvi holds an important place in the Chishti revival of the Punjab. His *khanqah* carried the tradition forward, and Meher Ali Shah, foremost among the saints it trained, would shape the religious life of the region into the twentieth century. The town of Sial Sharif
+NEW: The town of Sial Sharif
+
+Coordinator polish on the sentences above (repetition of 'foremost', of the name, of 'there'):
+
+OLD: Foremost among the saints he trained was
+NEW: Chief among the saints he trained was
+
+OLD: Shamsuddin Sialvi died in 1883 and was buried
+NEW: He died in 1883 and was buried
+
+OLD: Daily prayers are kept there, its *langar*
+NEW: Daily prayers are kept within it, its *langar*

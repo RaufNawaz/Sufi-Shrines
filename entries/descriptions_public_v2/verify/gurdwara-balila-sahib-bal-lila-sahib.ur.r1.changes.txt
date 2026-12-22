@@ -1,0 +1,58 @@
+Urdu round 1 changes: gurdwara-balila-sahib-bal-lila-sahib
+V2 r1 PASS (no issues; 3 notes). V3 r1 FAIL (11 issues). Backup: verify/gurdwara-balila-sahib-bal-lila-sahib.ur.r1.backup.md
+
+V3 1: APPLIED
+OLD: ... قدیم ہندو مندر میں باقاعدگی سے جایا کرتی تھیں؛ نانک کی پیدائش کن حالات میں ہوئی، اس بارے میں روایتیں مختلف ہیں۔
+NEW: ... قدیم ہندو مندر میں باقاعدگی سے جایا کرتی تھیں۔ نانک کی پیدائش کن حالات میں ہوئی، اس بارے میں روایتیں مختلف ہیں۔
+
+V3 2: APPLIED
+OLD: کہا جاتا ہے کہ ابتدائی برسوں ہی میں نانک میں روحانی کشف اور معمول سے ماورا عجائب کے آثار ظاہر ہونے لگے تھے۔
+NEW: کہا جاتا ہے کہ ابتدائی برسوں ہی میں نانک میں روحانی کشف اور خوارقِ عادت کے آثار ظاہر ہونے لگے تھے۔
+
+V3 3: MODIFIED
+OLD: اور کہا کہ لوگوں میں آدمی کا مقام "ہمارے اعمال اور صرف ہمارے اعمال" سے بنتا ہے۔
+NEW: اور کہا کہ لوگوں میں آدمی کو اس کا مقام "ہمارے اعمال اور صرف ہمارے اعمال" ہی دیتے ہیں۔
+Reason: V3's "ہمارا مقام" narrows the English "give a man his position among men" (a general man) to the speakers; the English itself joins a quoted first person to a third person frame. Recast so the quoted actions are the subject that gives "a man" his position, which reads naturally and keeps the English scope.
+
+V3 4: APPLIED
+OLD: ان کے والد نے انہیں کوئی کاروبار شروع کرنے کو کہا اور بیس روپے دیے، اور نانک بھائی مردانہ کو ساتھ لے کر قصبے سے نکل گئے۔
+NEW: ان کے والد نے انہیں بیس روپے دے کر کوئی کاروبار شروع کرنے کو کہا، اور نانک بھائی مردانہ کو ساتھ لے کر گاؤں سے نکل گئے۔
+Note: both facts (the request and the twenty rupees) kept; the "It is told" frame (روایت ہے کہ) still governs the whole sentence.
+
+V3 5: MODIFIED
+OLD: مردانہ نام کا ایک گویّا ان کا کلام گاتا اور لوگوں کو عقیدت کا اسیر بنا لیتا تھا۔
+NEW: مردانہ نام کے ایک گویّے ان کا کلام گاتے اور لوگوں کو عقیدت کا اسیر بنا لیتے تھے۔
+Reason: the honorific plural is applied, but V3's identification of the singer as "ان کے ساتھی بھائی مردانہ" is rejected: the English says only "a singer named Mardana" and deliberately keeps him apart from Bhai Mardana of the Sacha Sauda (v1 consensus, v2 notes); identifying them would add a fact.
+
+V3 6: MODIFIED
+OLD: ... گرو نانک نے خدا کی حقیقت پر ہندی میں اشعار کہے ... خدا کی وحدانیت کے بارے میں گرو نانک نے گایا:
+NEW: ... انہوں نے خدا کی حقیقت پر ہندی میں اشعار کہے ... وحدانیت کے بارے میں گرو نانک نے یوں گایا:
+Reason: the third sentence takes انہوں نے as V3 asks, and خدا is dropped from the last; but the last keeps the name گرو نانک, because it follows the sentence about the singer Mardana (now in the honorific plural), so V3's انہوں نے there would make Mardana the singer of the verse (changes who did what).
+
+V3 7: MODIFIED
+OLD: ننکانہ صاحب کے استھان بھی اس کی لپیٹ میں آئے۔
+NEW: ننکانہ صاحب کے استھان بھی اس کی زد میں آئے۔
+Reason: V3's first proposal "اس کا مرکز بنے" adds a claim (the shrines were the centre of the struggle) the English "caught up in" does not make; V3's neutral alternative "زد میں آئے" used instead.
+
+V3 8: APPLIED
+OLD: سکھ باشندے کرتار کا خاندان ننکانہ صاحب آ کر بسنے والے اولین خاندانوں میں سے تھا۔
+NEW: ننکانہ صاحب کے ایک سکھ باشندے کرتار کا خاندان یہاں آ کر بسنے والے اولین خاندانوں میں سے تھا۔
+
+V3 9: APPLIED
+OLD: بعد میں اور سکھ خاندان بھی آئے، ...
+NEW: بعد میں دوسرے سکھ خاندان بھی آئے، ...
+
+V3 10: APPLIED
+OLD: ایک زمانے میں خود بال لیلا کی مرمت بھی جاری تھی؛ یہ بات شہر کے ایک اور سکھ سرجیت نے بتائی۔
+NEW: شہر کے ایک اور سکھ باشندے سرجیت کے بقول ایک زمانے میں خود بال لیلا کی مرمت بھی جاری تھی۔
+
+V3 11: MODIFIED
+OLD: یہ یاتری تین دن ننکانہ میں ٹھہرے۔ تین دن تک *اکھنڈ پاٹھ* یعنی صحیفے کی بلا توقف قراءت ہوتی رہی، ... *نگر کیرتن* یعنی شبد پڑھتا ہوا جلوس نکلا۔
+NEW: یہ یاتری تین دن ننکانہ میں ٹھہرے۔ اس دوران تین روزہ *اکھنڈ پاٹھ* یعنی صحیفے کی بلا توقف قراءت ہوئی، ... *نگر کیرتن* یعنی شبد گاتا ہوا جلوس نکلا۔
+Reason: V3's "اس دوران" alone drops the English "Three days of Akhand Path" (the reading's own length); kept as تین روزہ, which avoids the repeated "تین دن". "شبد گاتا ہوا" from V3's note applied.
+
+Optional notes applied (meaning or precision):
+- V2 note 1: "ان گوردواروں کا انتظام" -> "گوردواروں کا انتظام" (general sense, as the English).
+- V2 note 3: "1506 میں نانک اور مردانہ تلونڈی پہنچے تو" -> "تلونڈی لوٹے تو" ("returned"); the later "ایک بار پھر تلونڈی لوٹے" -> "ایک بار پھر تلونڈی آئے" to avoid the repeat ("travelled back to Talwandi again" kept by ایک بار پھر).
+- V3 note "شبد گاتا ہوا": applied (see V3 11).
+Optional notes not applied (style only, no meaning change): V2 note 2 (dropped gloss, accepted by V2); V3 notes on the opening paragraph's closing clause and repeated "سکھ مذہب کے بانی", "اچھی خاصی جان پہچان", "بانیاں" (the English has the plural "banis"), splitting the final paragraph.

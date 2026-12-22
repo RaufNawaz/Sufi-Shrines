@@ -1,0 +1,86 @@
+Round 1 changes: shrine-of-mauj-darya-bukhari (V1 r1 FAIL 1 issue; V4 r1 FAIL 15 issues)
+Backup of the draft before these changes: verify/shrine-of-mauj-darya-bukhari.r1.backup.md
+
+V1 1: APPLIED
+  OLD: It shows the honour in which the saint was held, for it calls him "the choicest of those who have attained, the exemplar of the gnostics, accepted at the court of the Creator".
+  NEW: The inscription calls him "the choicest of those who have attained, the exemplar of the gnostics, accepted at the court of the Creator".
+
+V4 1: MODIFIED
+  OLD: One story turns on a *ber* tree, the jujube, in the courtyard of her house, while the saint was in the courtyard of the *khanqah*. Miran Muhammad Shah asked where she had got this bounty, and she answered that this wealth was her ancestral inheritance. A miracle of a *chadar*, a sheet of cloth, is told there too, after which, it is said, the Bukhari and Gilani Sayyids no longer married one another.
+  NEW: One story is told of a *ber* tree, the jujube, in the courtyard of her house, at a time when the saint was in the courtyard of the *khanqah*. When Miran Muhammad Shah asked where she had got this bounty, she answered that this wealth was her ancestral inheritance. A miracle of a *chadar*, a sheet of cloth, is told of her too, after which, it is said, the Bukhari and Gilani Sayyids no longer married one another.
+  REASON: "Two wonders are told of her house" not used: the team version does not call the ber tree story a wonder (in it the saint is "not the wonder-worker but the questioner"). "is told there too" replaced by "is told of her too", V1's own note wording, so no location is implied.
+
+V4 2: MODIFIED
+  OLD: the Wonders paragraph at the end of "## Devotion and Wonders", then "It is also reported that books about him by Muslim, Hindu and Sikh authors alike are widely read." as its own paragraph.
+  NEW: the Wonders paragraph moved unchanged into The Saint, after the langar paragraph; heading now "## Devotion"; the closing line joined to the end of the urs paragraph as "It is also said that books about him by Muslim, Hindu and Sikh authors alike are widely read."
+  REASON: "His memory is not confined to Muslims" not used: an evaluation the team version does not make. The hedge stays on the claim ("It is also said").
+
+V4 3: MODIFIED
+  OLD: the name paragraph after the quatrain, at Uch.
+  NEW: the paragraph moved unchanged to follow "...known as Mohalla Mauj Darya."
+  REASON: "The quarter takes the name by which the city knows him" not used: "the city knows him" by that name is not in the team version. v1's clause "Accounts of how he came by the name Mauj Darya differ" opens the paragraph as before.
+
+V4 4: MODIFIED
+  OLD: The emperor, it relates, was foretold through the saint's father of a windstorm and a lit lamp that would mark the saint's presence at the fort of Chittor. When both signs appeared and the Rajput army surrendered, Akbar became his disciple, and in the same tradition the saint's prayer and intercession are credited with securing the fort's surrender. After the campaign at Chittorgarh he came to Lahore at the emperor's request, and Akbar was his great devotee.
+  NEW: The emperor, it relates, was told beforehand, through the saint's father, that a windstorm and a lit lamp would mark the saint's presence at the fort of Chittor. When both signs appeared and the Rajput army surrendered, Akbar became his disciple; the same tradition credits the saint's prayer and intercession with that surrender. After the campaign at Chittor he came to Lahore at the emperor's request.
+  REASON: V4's "When both signs appeared, the Rajput army surrendered" makes the signs cause the surrender, which the team version does not say; the team version's conjunction ("when both signs appeared and the Rajput army surrendered, Akbar became his disciple") is kept.
+
+V4 5: MODIFIED
+  OLD intro: A Persian quatrain on his death names him Hazrat Miran Muhammad Shah, and in one line calls him a Suhrawardi *pir*, a spiritual guide:
+  NEW intro: A Persian quatrain on his death names him Hazrat Miran Muhammad Shah, and one of its lines remembers him by his order:
+  OLD rendering: *A line of the quatrain, which calls him a Suhrawardi pir.*
+  NEW rendering: *A line of the quatrain, which calls him a Suhrawardi pir, a spiritual guide.*
+  REASON: wording slightly changed ("one of its lines remembers him by his order" rather than "remembers his place in his order"); no nested asterisks in the italic rendering.
+
+V4 6: MODIFIED
+  OLD: The year it gives, written twice within it, is 1014 of the Hijri, or Islamic, calendar, one of the differing accounts of the year of his death:
+  NEW: This one gives 1014 of the Hijri, or Islamic, calendar, setting it down twice, and so records one of the differing years:
+  REASON: "writing it out twice" changed to "setting it down twice" (the year stands in figures within the verse).
+
+V4 7: APPLIED
+  OLD: He was a descendant of Jalaluddin Surkh-Posh Bukhari, whose name is given in more than one form, and his descent is traced through Syed Jalal-ud-Din Jahaniyan Jahangasht. Sanctity, nobility and the gift of miracles are held to have been his by inheritance.
+  NEW: Sanctity, nobility and the gift of miracles are held to have been his by inheritance: he descended from Jalaluddin Surkh-Posh Bukhari, whose name is given in more than one form, through Syed Jalal-ud-Din Jahaniyan Jahangasht.
+
+V4 8: APPLIED
+  OLD: In Akbar's reign he was famous as a God-fearing man of sanctity and miracles, devout and ascetic, and he is remembered, too,
+  NEW: In Akbar's reign he was known as a devout ascetic, and he is remembered, too,
+
+V4 9: APPLIED
+  OLD: Among his disciples was Shah Abdul Razzaq Makki, his *murid*, or pledged disciple. Abdul Razzaq Makki came to Lahore, took service with Akbar and then renounced the world, and from Mauj Darya, it is said, he received such grace that he became the *qutb*, the pole of the saints, of his age.
+  NEW: One of his *murids*, or pledged disciples, was Shah Abdul Razzaq Makki, who came to Lahore, took service with Akbar and then renounced the world. From Mauj Darya, it is said, he received such grace that he became the *qutb* of his age, the highest of its saints.
+  (gloss within data/glossary.csv: "highest spiritual station")
+
+V4 10: MODIFIED
+  OLD: Hazrat Meeran Muhammad Shah Bukhari / Sayyid Safi al-Din ... Shah Shihab al-Din / Shihab al-Din (three more times)
+  NEW: Hazrat Meeran (or Miran) Muhammad Shah Bukhari / Sayyid Safi-ud-Din ... Shah Shihab-ud-Din / Shihab-ud-Din
+  REASON: "Baha-ud-Din" not used: the team version spells this son only "Baha al-Din", and he is named once, so no clash arises. Safi-ud-Din and Shihab-ud-Din are both team version spellings.
+
+V4 11: APPLIED
+  OLD: The first wife objected to his second marriage. His second wife lived in a second household, where there were *havelis*, large houses, and he lived sometimes there and sometimes in Lahore.
+  NEW: His first wife objected to his second marriage, and the second wife kept a household of her own, with *havelis*, large houses; he lived sometimes there and sometimes in Lahore.
+
+V4 12: MODIFIED
+  OLD: by the custom of the law of Muhammad.
+  NEW: by the custom of Islamic law.
+  OLD: His son Sayyid Safi-ud-Din brought his body to Lahore.
+  NEW: His son Sayyid Safi-ud-Din brought his body back to Lahore.
+  REASON: "as Muslim custom prescribed" not used: it loses "law" from the team version's "the custom of the law of Muhammad"; "the custom of Islamic law" keeps both. The second part was applied as given.
+
+V4 13: MODIFIED
+  OLD: In the 1880s the tomb stood on a platform of baked brick, with its door on the south, and there were verses on each of its eight sides. Over the door a niche carried, in a bold hand, a Persian inscription recording that the tomb was built in the reign of Akbar Badshah.
+  NEW: In the 1880s there were verses on each of the tomb's eight sides, and a niche over its door carried, in a bold hand, a Persian inscription recording that the tomb was built in the reign of Akbar Badshah.
+  REASON: "verses ran along" changed to "there were verses on", the team version's wording.
+
+V4 14: MODIFIED
+  OLD: It is unusual among Lahore's shrines for its octagonal plan, with a low dome, corner towers at each of its eight angles, and a mixture of recessed blind arches and plain panelled facades, a style thought to echo Multani funerary tradition.
+  NEW: It is unusual among Lahore's shrines for its octagonal plan. Its eight sides, with a tower at each corner, rise to a low dome, and their faces mix recessed blind arches, set into the wall with no opening, with plain panels, in a style thought to echo the funerary tradition of Multan.
+  REASON: "small tower" not used ("small" is not in the team version); "funerary tradition" kept, since "the tombs of Multan" narrows it.
+
+V4 15: MODIFIED
+  OLD: held on the 17th to the 19th of Rabi-ul-Awal, with a Mela Chiraagha, ...
+  NEW: held on the 17th to the 19th of Rabi-ul-Awal, a month of the Islamic calendar. Its three days bring a Mela Chiraagha, ...
+  OLD: near the historic Jain Mandir,
+  NEW: near the historic Jain Mandir, a Jain temple,
+  REASON: the urs sentence split because the gloss raised it to eight commas (checker R5); "an old Jain temple" shortened to "a Jain temple" (the gloss of "Mandir" only; "historic" already stands).
+
+Checker after changes: ok    shrine-of-mauj-darya-bukhari  v1 13602 -> v2 8346 prose chars without verse (0.61), 2 quotations, exit 0.

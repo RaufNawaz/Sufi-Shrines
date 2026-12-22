@@ -1,0 +1,89 @@
+Urdu round 1 changes, mausoleum-of-waris-shah (V3 r1, 16 issues; V2 r1 PASS, its notes optional and not applied).
+
+Issue 1: APPLIED
+  OLD: شاعر بلھے شاہ ان کے ہم عصر اور عمر میں ان سے بڑے تھے، اور بلھے شاہ نے بھی ہیر رانجھا کی داستان کو پنجابی میں اپنایا۔
+  NEW: بلھے شاہ ان کے ہم عصر اور عمر میں ان سے بڑے تھے، اور انہوں نے بھی ہیر رانجھا کی داستان کو پنجابی میں نظم کیا۔
+
+Issue 2: APPLIED
+  OLD: انہوں نے قصور میں رہ کر دینی اور ادبی تعلیم پوری طرح حاصل کی، اور وہ دوسرے صوفی شعرا کی طرح فارسی اور عربی ادب کا وسیع مطالعہ رکھتے تھے۔
+  NEW: انہوں نے قصور میں رہ کر مکمل دینی اور ادبی تعلیم حاصل کی، اور دوسرے صوفی شعرا کی طرح فارسی اور عربی ادب پر وسیع نظر رکھتے تھے۔
+
+Issue 3a: APPLIED
+  OLD: انہوں نے پنجاب کی پرانی عشقیہ داستان اٹھائی، جو
+  NEW: انہوں نے پنجاب کی ایک پرانی عشقیہ داستان کو اپنا موضوع بنایا، جو
+
+Issue 3b: APPLIED
+  OLD: جب وارث شاہ نے یہ داستان اٹھائی تو
+  NEW: جب وارث شاہ نے اس داستان کو موضوع بنایا تو
+
+Issue 4: APPLIED
+  OLD: نظم کے خاتمے میں وارث شاہ قصور کا ذکر کرتے ہیں، جہاں انہوں نے تعلیم پائی تھی، اور کہتے ہیں کہ سارے بدحال پنجاب میں انہیں سب سے زیادہ فکر اسی شہر کی ہے، اور اپنے ایمان اور ضمیر کی۔
+  NEW: نظم کے خاتمے پر وارث شاہ قصور کا ذکر کرتے ہیں جہاں انہوں نے تعلیم پائی تھی۔ وہ کہتے ہیں کہ اس سارے بدحال پنجاب میں انہیں سب سے بڑھ کر اسی شہر کی اور اپنے ایمان و ضمیر کی فکر ہے۔
+
+Issue 5: MODIFIED (the suggested ایک مصرعے میں loses the English 'in one of them' (one of the similes); ایسے ہی ایک مصرعے میں keeps the link to the similes and gives یہ مصرع its antecedent; the image wording جاتا دکھایا گیا ہے taken)
+  OLD: اور ایک تشبیہ میں پنجاب قندھاریوں کے ہاتھ میں چلا گیا ہے۔
+  NEW: اور ایسے ہی ایک مصرعے میں پنجاب کو قندھاریوں کے ہاتھ میں جاتا دکھایا گیا ہے۔
+
+Issue 6a: APPLIED (urdu-i18n/urdu-dictionary.json spells it گنج شکر (Fariduddin Ganjshakar: فرید الدین گنج شکر); sibling v2 rows are mixed (langer-makhdoom, pir-sher-muhammad have شکر گنج, hafiz-muhammad-jamal-multani گنج شکر), so the dictionary form is used, three times)
+  OLD: بابا فرید شکر گنج
+  NEW: بابا فرید گنج شکر
+
+Issue 6b: APPLIED
+  OLD: جب شکر گنج نے
+  NEW: جب گنج شکر نے
+
+Issue 6c: APPLIED
+  OLD: کہ شکر گنج کی مدد
+  NEW: کہ گنج شکر کی مدد
+
+Issue 7: APPLIED
+  OLD: نظم کی ایک منت یہ ہے کہ
+  NEW: نظم میں ایک منت مانی جاتی ہے کہ
+
+Issue 8: APPLIED (the English 'in that sense' points back to mystical thought)
+  OLD: عام طور پر انہی معنوں میں سمجھا جاتا ہے۔
+  NEW: عام طور پر صوفیانہ معنوں میں سمجھا جاتا ہے۔
+
+Issue 9: APPLIED
+  OLD: اس داستان کی ایک تمثیلی کلید خود وارث شاہ کی تعبیر پیش کرتی ہے۔
+  NEW: اس داستان کی ایک تمثیلی کلید میں خود وارث شاہ کی تعبیر ملتی ہے۔
+
+Issue 10a: APPLIED
+  OLD: 1970 کی دہائی تک حال یہ ہو چکا تھا کہ پنجاب کے کسی گاؤں
+  NEW: 1970 کی دہائی تک پنجاب کے کسی گاؤں
+
+Issue 10b: APPLIED
+  OLD: 1980 کی دہائی کے اوائل تک یہ عالم ہو چکا تھا کہ جہاں کہیں
+  NEW: 1980 کی دہائی کے اوائل تک بھی جہاں کہیں
+
+Issue 11: APPLIED
+  OLD: اس کی سب سے مشہور مثال جدید شاعرہ امرتا پریتم ہیں، جنہوں نے
+  NEW: اس کی سب سے مشہور مثال جدید دور کی شاعرہ امرتا پریتم کی ہے، جنہوں نے
+
+Issue 12a: APPLIED
+  OLD: کئی سو بندوں میں نئے سرے سے بیان کی۔
+  NEW: کئی سو بندوں میں ازسرِنو بیان کی۔
+
+Issue 12b: APPLIED
+  OLD: جب وارث شاہ نے اٹھارہویں صدی میں اسے نئے سرے سے لکھا تو
+  NEW: جب وارث شاہ نے اٹھارہویں صدی میں اسے دوبارہ لکھا تو
+
+Issue 12c: MODIFIED (the suggested کہا جاتا ہے for 'Tradition holds' would weaken the hedge to 'it is said'; the repetition is removed from the first sentence instead ('woven from legend' as قصے کہانیوں کے تانے بانے), keeping روایت ہے for 'Tradition holds' (as V2 note 3 also suggests))
+  OLD: ان کا بڑا حصہ روایت کے تانے بانے سے بُنا گیا ہے۔
+  NEW: ان کا بڑا حصہ قصے کہانیوں کے تانے بانے سے بُنا گیا ہے۔
+
+Issue 13: APPLIED (register choice taken)
+  OLD: پنجابی زبان کا مسلّمہ کلاسیک ہے،
+  NEW: پنجابی زبان کا مسلّمہ کلاسیکی شاہکار ہے،
+
+Issue 14: APPLIED (register choice taken)
+  OLD: ایک ہی نابغانہ تصنیف پر
+  NEW: ایک ہی شاہکار تصنیف پر
+
+Issue 15: MODIFIED (the suggested تعمیرِ نو (rebuilding) adds a fact the English ('developed') does not state; kept تعمیر و توسیع and took the rest of the restructuring)
+  OLD: جنڈیالہ شیر خان میں وارث شاہ کے مقبرے کی وقت کے ساتھ تعمیر و توسیع کر کے اسے ایک باوقار احاطے کی صورت دی گئی ہے جو شاعر کے مرتبے کے شایانِ شان ہے۔
+  NEW: جنڈیالہ شیر خان میں وارث شاہ کے مقبرے کی وقت کے ساتھ ساتھ تعمیر و توسیع ہوتی رہی ہے، اور اب یہ ایک باوقار احاطہ ہے جو شاعر کے مرتبے کے شایانِ شان ہے۔
+
+Issue 16: APPLIED
+  OLD: اور خود وارث شاہ ہی اعلان کرتے ہیں
+  NEW: خود وارث شاہ اعلان کرتے ہیں

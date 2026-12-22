@@ -1,0 +1,21 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue 1 is resolved. "In the early twenty first century the town's Sikh community numbered about two hundred households, most of them recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population." now follows the *jathas* sentence. Kartar's "There was no Sikh left here after partition" has been cut. So the passage no longer suggests the town has had no Sikhs since 1947, and v1 judgement call 4 holds. Round 1 note 1 is also applied: "it is cared for" now has the gurdwara as its subject, inside the building paragraph.
+- The rejected round 1 fixes were each judged on their merits, and every rejection is sound:
+  - V4 5: "Accounts of the Gurus' visits differ in their details." and "Accounts of his end differ." are v1 consensus clauses under rule 4.
+  - V4 10: "the Golden Temple" is not in the team version.
+  - V4 11: the team version never calls the Adi Granth the first form of the Guru Granth Sahib.
+  - V4 12: "An earlier emperor" would date an emperor the team version leaves unnamed and undated. Calling the Guru only "the successor of Baba Nanak" follows v1 call 5.
+  - V4 15, in part: taste, not fidelity.
+- "His friend Mian Mir, it is told, asked the Guru's leave to bury his oppressors alive": the team version gives the friendship only as "the subject of several folk tales". "It is told" can be read as covering the whole sentence, so this is acceptable. A safer wording, if wanted: "Mian Mir, it is told, asked the Guru's leave ...".
+- "beside the shrine stands the *Nishan Sahib*": the paragraph has just described two shrines, so "the shrine" is slightly ambiguous. The team version puts the Nishan Sahib beside the main shrine. "beside the main shrine" would be exact, if wanted.
+- Order of the two accounts: the Waan tree telling ("It is told that ...", "In this telling ...") now comes first, in the Overview. The site's account (Hargobind's visit in 1613 and the *Gur Mela*) and the consensus clause now close The Sixth Guru. The established position and the one clause that accounts differ are both still there, and the tradition is still framed as tradition, so this is within rule 4 and v1 call 1. A reader does meet the joint visit long before "in time the site came to honour the fifth Guru as well".
+- All quotations were checked and are verbatim from the team version, each attributed to the right person:
+  - "of the Fifth and Sixth Kingships"
+  - "this insignificant fellow" (Jahangir)
+  - "My rosary shall be the sword belt and on my turban, I shall wear the emblem of royalty" (Guru Hargobind)
+- Nothing rests on an [OCR?] or damaged reading. The date 24 July 1606, "the Eternal Throne", Baba Gurditta and "a cordial relationship" all come from clean words, as in v1. There is no citation, source narration or process language. The Bibliography matches the team version's ten items, in order.
+- In the v2 notes file, the "Shape", "Quotations chosen", "Consensus choices" and "Unsure" sections still describe the pre-round-1 text. For example, they list the Nanak's Town section, Kartar's quotation, Jahangir's Goindwal line and "one of the most controversial" as kept. The coordinator may want to bring them in line with the current English. This is not a fault in the article.

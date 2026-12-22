@@ -1,0 +1,35 @@
+OLD: It honours Hazrat Syed Azizuddin, a scholar and mystic born in Baghdad, who is said to have spent twelve years in seclusion at Mecca, the years that gave him his title, Makki, before coming to Lahore in 575 AH, around 1178 CE, where he taught for some thirty six years.
+NEW: It honours Hazrat Syed Azizuddin, a scholar and mystic born in Baghdad. He is said to have spent twelve years in seclusion at Mecca, the years that gave him his title, Makki, before coming to Lahore in 575 AH, around 1178 CE. There he taught for some thirty six years.
+
+OLD: Hazrat Syed Azizuddin al-Hassani wal-Hussaini was born in Baghdad,
+NEW: Hazrat Syed Azizuddin was born in Baghdad,
+
+OLD: and came of a family of religious scholars that counted Junaid Baghdadi, Imam Ahmad bin Hanbal and Sheikh Abdul Qadir Jilani among its kin.
+NEW: and came of a family of religious scholars.
+
+OLD: He did not wish to leave the House of God,
+NEW: He did not wish to leave the Haram,
+
+OLD: When Ghori at last took Lahore, the king was taken prisoner and later killed. Ghori, it is said, came to the saint's door and told him that he had known he was there,
+NEW: When Ghori came back and at last took Lahore, the king was taken prisoner and later killed. Ghori, it is said, came to the saint's door and told him that he had known the saint was there,
+
+OLD: The saint went on teaching in Lahore until his death. Accounts of who he was and of the year of his death have not always agreed. The shrine remembers him as Hazrat Syed Azizuddin of Baghdad, and the year it keeps for his death, 612 AH or 1215 CE, is the one most accounts give.
+NEW: The saint went on teaching in Lahore until his death in 612 AH, or 1215 CE, the year the shrine keeps and the one most accounts give. Accounts of who he was and of when he died have not always agreed, but the shrine remembers him as Hazrat Syed Azizuddin of Baghdad.
+
+OLD: Kings, it is said, maintained the shrine after him and added to its beauty, and in 1958 the Auqaf Department took charge of it. Like Data Darbar itself, it is administered today by the Punjab Auqaf and Religious Affairs Department, the Punjab government's department of religious endowments, and its tradition is Syed and Ahl-e-Sunnat, the Sunni way. Beside the tomb stands the Hazrat Pir Makki Masjid, the mosque in which the saint is said to have settled on reaching Lahore. In the nineteenth century a brick wall higher than a man enclosed his grave, which stood on a platform, and its keeper was a woman *faqir*, one who has taken the Sufi path of poverty.
+NEW: Beside the tomb stands the Hazrat Pir Makki Masjid, the mosque in which the saint is said to have settled on reaching Lahore. In the nineteenth century a brick wall higher than a man enclosed his grave, which stood on a platform, and its keeper was a woman *faqir*, one who has taken the Sufi path of poverty. Kings, it is said, maintained the shrine after him and added to its beauty. Since 1958 it has been in the care of the Punjab Auqaf and Religious Affairs Department, the Punjab government's department of religious endowments, which also runs Data Darbar, and its tradition is Ahl-e-Sunnat, the Sunni way.
+
+OLD: The custom of paying respects here before going on to Data Darbar honours him as a spiritual forerunner in the same sacred place.
+NEW: Pilgrims who stop here before going on to Data Darbar honour him as a spiritual forerunner in the same sacred place.
+
+OLD: The great occasion is his annual *ʿurs*, held from the 9th to the 11th of Rabi-ul-Awal.
+NEW: His annual *ʿurs* is held from the 9th to the 11th of the Islamic month of Rabi-ul-Awal.
+
+OLD: Hujwiri's death is conventionally placed around 1072, a century before Peer Makki's arrival, so the story is devotional tradition rather than strict chronology.
+NEW: The story fits loosely with the dates, for Hujwiri's death is conventionally placed around 1072, a century before Peer Makki's arrival; it is devotional tradition rather than strict chronology.
+
+(Sources: V4 1, 2, 3 in part, 4, 5, 6 rephrased, 7, 8, 9 merged with V1 note 3; V1 note 2 in closer echo of v1.)
+
+REJECTED: V4 issue 3, second half (spell the lineage's master "Junaid" and call him "the classical Baghdad master of his own family"): it would identify the family's kinsman Junaid Baghdadi with the master Junayd, which the team version does not do (v1 judgement call 16). Applied instead by cutting all three kin names, so only Junayd remains.
+REJECTED: V4 issue 1, "Peer" left unexplained: V4's fix adds no gloss, and the split it proposes was applied as worded.
+NOT APPLIED: V1 note 1 (restore "Accounts differ on exactly where the tomb stands."): optional; with the Committee Bagh cut no rival location remains, so the clause would hedge against nothing the reader sees and did not fit naturally (V1 judged its absence not misleading).

@@ -1,0 +1,15 @@
+OLD: Even so, much remains uncertain.
+NEW: Even that dating is not settled.
+WHY: V4 r2 issue 1, V4's wording
+
+OLD: is credited with founding nearby Kasur.
+NEW: is credited with founding a nearby town.
+WHY: V4 r2 issue 2, V4's wording: the quotation is now the first place Kasur is named
+
+OLD: and in the nineteenth century the founder was named Lohu, a son of Raja Ramchandar.
+NEW: and in the nineteenth century the founder was also named Lohu, a son of Raja Ramchandar, Raja Ram Chand and Raja Ramchandar being Rama under other forms of his name.
+WHY: V4 r2 issue 3, reworded so the clause names the fathers, not Lo and Lohu; with V1 r2 note 5 ('also named')
+
+OLD: after 6 December 1992 a few prominent temples
+NEW: from December 1992 a few prominent temples
+WHY: V4 r2 issue 4; 'from' rather than V4's 'in', since the team version has the attacks after 6 December

@@ -1,0 +1,32 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Quotations: all ten verse lines (five couplets) match the team version byte for byte. Every English quotation matches it verbatim and is attributed to the right person: "Sheikh/Brahman", "I died as mineral", "I have an old account with Iqbal." and *You can deny God, but you cannot deny the Prophet!* "I am the Truth" is a gloss of *ana al-haqq* that is not in the team version. It is a translation of the term, already present in v1 (which passed V1), so I accept it. The checker's English-only run exits 0 (0.62 of v1, 7 quotations).
+2. Consensus choices are applied as v1 recorded them:
+   - birthplace: "generally given as the city of Sialkot", with accounts differing
+   - death: 1938, on 21 April, "the date the nation observes, though accounts of the day differ"
+   - the dissertation title, *Metaphysics in Persia*
+   - the lectures: 1930 *Six Lectures*, then "many times since"
+   - *jabr mahmud*: v2 drops it, which is fine
+   - Nietzsche: v2 drops "likewise" and the negative "not derived" clause. The remaining sentence claims no derivation, so it is not misleading.
+   - Konya *maqam*: "By the 1970s"
+3. Legends stay framed as legends:
+   - the white bird dream ("Devotional tradition tells")
+   - Mir Hassan's two classes in one year and Dagh's marvel ("is said")
+   - the refusal of treatment ("is said")
+   - the Afghan gifts ("traditionally said")
+   - the lassi story ("it is said", "is said to have revealed", "Such stories, whatever the historian may make of them")
+
+   One small point: the paragraph "Setting out, the servant found the lane bathed in an unearthly light..." opens without its own marker. It plainly continues the "it is said" story, so it is acceptable.
+4. Minor wording, carried unchanged from the verified v1:
+   - "The doctrine draws on the older vocabulary of the mystics" states as fact what the team version gives as a scholar's framing ("give the doctrine its setting in"). It is a light shift and acceptable.
+   - "as well as in his own city" for Lahore is a small inference: he lived and died in Lahore, though he was born in Sialkot. It is acceptable. "as well as in Lahore" would be more literal if the writer wants it.
+5. No citation, source narration or archive language survives. "as he tells in a letter" is Iqbal's own letter, part of the story, and not source narration.
+6. Glosses are definitional: imam, *mushairas*, *ghazal*, *naʿt*, *mathnawis*, *rak'as*, *chadar*, *darbar*, *salami*, *lassi*, *Iqbaliyat*. The Chishti order follows `data/glossary.csv` ("Sufi order prominent in South Asia").
+7. Nothing core is lost:
+   - who he was and where he lies
+   - why people come: the Fatiha, homage, the devotional aura
+   - his central teaching: *khudi*, *mard-e-momin*, love over intellect, Rumi, his devotion to the Prophet, prayer and longing
+   - the rites: wreaths, *chadar*, the guard, Iqbal Day
+
+   The cuts (the Lahore Resolution, Setting, Translators, the second eagle couplet, the Asrar and Mustafa lines) leave no sentence misleading.

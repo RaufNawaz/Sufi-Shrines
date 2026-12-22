@@ -1,0 +1,13 @@
+Urdu round 2 fixes, applied by the coordinator (brief, "Late rounds"): three V3 r2 issues, each replacing one exact string once. V2 passed round 2.
+
+V3 r2 issue 1 (V3's wording)
+OLD: رقاصہ کا بھیس بدل کر
+NEW: رقاصہ کا بھیس بنا کر
+
+V3 r2 issue 2 (V3's fix, keeping کلمہ because the English gives the word *kalmā*)
+OLD: بلھے شاہ نے اپنی صوفیانہ تلقین کا کلمہ شاہ عنایت ہی سے پایا۔
+NEW: بلھے شاہ کو تصوف کا کلمۂ تلقین شاہ عنایت ہی سے ملا۔
+
+V3 r2 issue 3 (V3's wording)
+OLD: اور ان کافیوں میں مرشد کی طرف اکثر "مالک" کہہ کر اشارہ کیا گیا ہے۔
+NEW: اور ان کافیوں میں مرشد کو جا بجا "مالک" کہہ کر پکارا گیا ہے۔

@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- All three round 1 issues are fixed as proposed: "اپنا چکر" (no Sudarshan), "بی بی نانی کا آستانہ" (not مزار), and the goat sentence without "علامتی نذر".
+- All round 1 fluency changes (V3 1 to 18) were checked against the English and keep the meaning. In V3 17a the dropped "شبیہ کے نیچے" is still carried by the sentence's opening "شبیہ کے نیچے دیوی کا گربھ"; V3 6 ("دیوی کی فوج") settles the referent round 1 noted; V3 12 drops the gloss "یعنی رام" after رام چندر, which is a familiar name to an Urdu reader.
+- V3 18: "In the end, in agony, Sita" is now "پھر ... سیتا نے بے حال ہو کر". "پھر" is a little weaker than "in the end", but the sequence is unchanged and the next sentence's "آخرکار" carries "At last". No change in fact.
+- V3 13: "Hinglaj Sheva Mandali" is written "ہنگلاج سیوا منڈلی", the standard spelling of the same name. Acceptable.
+- "burnt onto the forearm" is "بازو پر داغا جاتا تھا": بازو is broader than forearm. A small loss of precision; "کلائی سے اوپر بازو پر" or "ساعد پر" would be exact if wanted.
+- Verse rendering: "وہی جوگی یاترا کرتے ہیں" adds a little emphasis with وہی. It is a fair reading of the line's parallel structure and is not counted.
+- "For the Charans she is also the source of verse itself": the Urdu drops "also" (بھی). This is style only.
+- Dropped glosses (puja, arti, Hajj, faqir, pruhur, Ramachandra = Rama) and dropped italics on ordinary words follow the brief and are not counted.

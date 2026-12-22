@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- All seven round 1 changes are in place and read naturally: "باقیات کا نام ہے"، the split sentence "یہ وہی لکیر ہے جو ..."، the reordered Shiva sentence, "ممتاز ہندو فلسفی"، "ایک اور بڑے دیوتا"، the dropped "چنانچہ"، and "اس مقام تک". "عظیم" now appears three times across the article, which is acceptable.
+- "آج یہ ... بے چھت کھنڈر ہے۔ یہ وہی لکیر ہے جو ..." uses "یہ" for two different referents in consecutive sentences; "لکیر" resolves it at once, but "یہ لائن وہی لکیر ہے" or "لائن آف کنٹرول وہی لکیر ہے" would be a shade smoother.
+- "کسی دوسرے مندر کی دیوار پر بنی ایک تصویر میں" still feels loosely connected to its paragraph; the reader is not told why it is mentioned. This is editorial taste, since adding context would add facts.
+- "بھارتی جانب کپواڑہ کے مقام پر" could read "لائن آف کنٹرول کے بھارتی جانب کپواڑہ کے مقام پر" for clarity.
+- "روحانی قطب نما" and "بلند ترین کمالات کا مظہر" are slightly bookish; "روحانی مرکز" and "نقطۂ عروج" would be lighter. Taste.

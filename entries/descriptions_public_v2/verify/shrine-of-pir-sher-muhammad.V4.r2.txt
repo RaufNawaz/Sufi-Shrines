@@ -1,0 +1,28 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7, 2] "His darbar, or shrine, remains an important place of pilgrimage in central Punjab, where devotees come to honour the saint and seek his blessing." ... "which draws great crowds of devotees who come to honour the saint and seek his blessing." -> The Overview and the shrine section use the same clause word for word. The second time, it reads as filler. -> In the ʿurs sentence, CUT " who come to honour the saint and seek his blessing", which leaves: "Once a year comes the *ʿurs*, the commemoration of the anniversary of the saint's death, which draws great crowds of devotees."
+
+2. [7] "A Sufi is a Muslim mystic, and a *pir* is a Sufi spiritual guide; he stood in two Sufi orders, the Qadiri and the Chishti." -> The "he" follows two definitions, so it seems at first to refer to "a *pir*" in general. -> "A Sufi is a Muslim mystic, and a *pir* is a Sufi spiritual guide. Pir Sher Muhammad stood in two Sufi orders, the Qadiri and the Chishti."
+
+3. [3] "Both of these orders had spread in the Punjab as a whole before his time. After the Muslim conquest of northern India, a strong Sufi presence was quickly established in the province with the coming of figures of the main Sufi orders." -> This two-sentence paragraph still stands on its own as a fact sheet between the life and the orders, and "figures of the main Sufi orders" is vague. The cut was refused, so the point can be met by folding it into the next paragraph as its opening. -> CUT the paragraph as a separate paragraph and begin the Qadiri paragraph with: "Both of these orders had spread in the Punjab before his time, for a strong Sufi presence had been established in the province soon after the Muslim conquest of northern India. The first of them was the Qadiri, founded by ʿAbd al-Qadir Gilani." (and so on, as now).
+
+4. [1] "One of its branches, the Nizami, came to prominence in the eighteenth century, principally in Delhi, the Deccan and the Punjab. Its Nizami Fakhri branch spread in the Punjab chiefly through Khwaja Sulaiman Taunsvi." -> The list of Delhi and the Deccan serves nothing in a paragraph about the Punjab. "Its" could point to the Chishti order or to the Nizami branch, so the reader cannot tell which. -> "One of its branches, the Nizami, came to prominence in the eighteenth century, and its Nizami Fakhri line spread in the Punjab chiefly through Khwaja Sulaiman Taunsvi."
+
+5. [4, 7] "The Punjab's *qawwali* has a character of its own, since its tunes tend to be organised by their rhythm according to stress." -> A general reader cannot make sense of "organised by their rhythm according to stress", and it says nothing about this shrine or this saint. It is the stumble in the last section, where the article most needs to move. -> CUT the sentence.
+
+6. [4, 7] "The successors of Baba Farid and his assistants, in common with those of other shrines in the Punjab, write *taʿwidh* ..." -> The reader meets Baba Farid here as a bare name. He is placed only two paragraphs later ("Baba Farid of Pakpattan"). -> Reorder the place name to the first mention: "The successors of Baba Farid of Pakpattan and his assistants, in common with those of other shrines in the Punjab, write *taʿwidh* ..." Later, "praises Baba Farid of Pakpattan, whom it calls Shakarganj" becomes "praises Baba Farid, whom it calls Shakarganj".
+
+7. [7, 5] "One of the Punjab's poets praised its saints as well. Waris Shah opens his *Hir and Ranjha* with an invocation ..." -> "One of the Punjab's poets" and then his name in the next sentence names him twice over. A reader who has never heard of *Hir and Ranjha* cannot tell it is a poem. -> "One of the Punjab's poets, Waris Shah, praised its saints as well: he opens his poem *Hir and Ranjha* with an invocation that praises Baba Farid, whom it calls Shakarganj:"
+
+8. [3] "The lyrics of the province's Sufi poets were for the most part collected in printed form only in the late nineteenth century, within his lifetime. / Pir Sher Muhammad drew disciples from across the Punjab and beyond ..." -> The print-culture paragraph (its cut was refused) still ends in mid-air. The next paragraph starts as if it had not been there. A temporal hinge would tie it back to the life. -> Begin the next paragraph: "In these same decades Pir Sher Muhammad drew disciples from across the Punjab and beyond, and they carried his influence onward."
+
+NOTES: These fixes cut about 220 characters, and items 2, 3 and 7 add back a few dozen. That should stay above the 0.55 floor (5014 now against a floor of about 4713), but the checker should confirm it.
+
+What remains is taste and the limits of the material. The life has no turning point and none of his own words, so its spiritual heart rests on a single phrase: "a life of prayer, austerity and service, and ... the reforming, sober devotion he taught". If an ordering is possible within the length, moving that sentence up to follow his training would let the reader hold on to it through the order history.
+
+The Qadiri and Chishti paragraphs are still a lineage inventory (Sayyid Muhammad Ghaus, Uch, Muin al-Din Hasan Sijzi, Taunsa). The Taunsvi quotation would earn its place more clearly if a phrase tied it back to the saint's own training in both seminary and order.
+
+The Shakarganj verse still praises another saint. Introduced as above, it no longer confuses the reader about whose shrine this is.
+
+"successors", "Mian" and "Sharif" remain unglossed. The closing two sentences are clean and stop at the right place.

@@ -1,0 +1,44 @@
+shergarh English, round 1 fixes (V1 r1, V4 r1)
+
+OLD: The boy took a full share of the outward sciences from Maulana Ismail Lahori, and then turned to the inner sciences.
+NEW: He took a full share of the exoteric sciences of the scholars from Maulana Ismail Lahori, and then turned to the inner sciences of the Sufi path.
+
+OLD: It is told that once, while he was in *i'tikaf*, a retreat of secluded worship, Hazrat Baha al-Din Hajrawi came to meet him, and because of the retreat the meeting could not take place.
+NEW: It is told that once Hazrat Baha al-Din Hajrawi came to meet him while he was in *i'tikaf*, a retreat of secluded worship, and because of the retreat the meeting could not take place.
+
+OLD: From the abundance of his austerities a special bond, or *nisbat*, arose in him with Ghaus al-Azam, the title by which Shaikh Abd al-Qadir Jilani is honoured. With Ghaus al-Azam's inner permission, it is said, he presented himself to Sayyid Hamid Ganj Bakhsh, reached completion on the path, and received the *khirqa*, the Sufi robe, of *khilafat*, the rank of a spiritual deputy. He became one of Sayyid Hamid's two perfect *khalifas*, or deputies.
+NEW: From the abundance of his austerities, it is said, a special bond arose in him with Ghaus al-Azam, the title by which Shaikh Abd al-Qadir Jilani is honoured. With Ghaus al-Azam's inner permission he presented himself to Sayyid Hamid Ganj Bakhsh, who became his master. He reached completion on the path and received the Sufi robe that made him a *khalifa*, a spiritual deputy, one of Sayyid Hamid's two perfect *khalifas*.
+
+CUT: He was among the notable saints of the generation of Shah Hussain of Lahore.
+
+CUT: His death is remembered in two chronograms, phrases whose letters give a year, both marking 982 AH. The first is a phrase from which the date of his death appears:
+
+پیر حق پرست
+
+*A chronogram on the saint's death.*
+
+The second gives the same year:
+
+مشتاق منان
+
+*A second chronogram on the same death.*
+
+OLD: The master is said to have read his disciple's state by *kashf*, the inner unveiling of what is hidden. He consoled him with words spoken in Persian:
+NEW: The master is said to have read his disciple's state by *kashf*, the inner unveiling of what is hidden, and to have consoled him with words spoken in Persian:
+
+CUT: A second line of succession ran through Shah Abu Ishaq, Daud's *murid* and *khalifa*, and on through Shaikh Shams-ud-Din to Shah Bilawal.
+
+OLD: The shrine at Shergarh is a centre of pilgrimage kept by his successors, where devotees come to recite the *Fatiha*, the opening chapter of the Qur'an, and to seek the saint's blessing. By the 1870s his *mazar*, the tomb of a saint, was a place of pilgrimage for God's creatures, and every year a great crowd gathered there.
+NEW: By the 1870s his *mazar*, the tomb of a saint, drew a great crowd every year. Today the shrine, kept by his successors, is still a centre of pilgrimage, where devotees come to recite the *Fatiha*, the opening chapter of the Qur'an, and to seek the saint's blessing.
+
+OLD: Beside the grave, the footprints of the saint are engraved on a small marble platform. A visitor
+NEW: A visitor
+
+OLD: come to the shrine, and described the moment he arrived:
+NEW: come to the shrine. His head was shaved, his eyes were smeared with kohl, and he wore thin black clothes. The visitor described the moment he arrived:
+
+OLD: His head was shaved, his eyes were smeared with kohl, and he wore thin black clothes. What he did at the grave shows how devotees honour the saint's footprints:
+NEW: Then he went to the grave:
+
+OLD: and through his disciples his name runs on in the chains of later masters.
+NEW: and through his disciples, Shah Abul Muali and Shah Abu Ishaq, his name runs on in the chains of later masters.

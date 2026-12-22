@@ -1,0 +1,19 @@
+V4 r3 issue 1 (a): building sentences moved to the end of the death paragraph
+OLD: the year the shrine keeps is 1671.
+NEW: the year the shrine keeps is 1671. The shrine itself has been rebuilt since his day. The tomb now lies within a mosque of relatively modern construction, crowned by a single dome and four minarets, with a graveyard beside it.
+
+V4 r3 issue 1 (b): the remaining paragraph as worded by V4
+OLD: The shrine itself has been rebuilt since his day. The tomb now lies within a mosque of relatively modern construction, crowned by a single dome and four minarets, with a graveyard beside it. Since 1960 it has been in the care of the government, and a descendant of the saint serves as its *sajjada nashin*, the hereditary custodian. The shrine has its shadows:
+NEW: Since 1960 the shrine has been in the care of the government, and a descendant of the saint serves as its *sajjada nashin*, the hereditary custodian. It has its shadows:
+
+V4 r3 issue 2 (a)
+OLD: has been a living shrine for as long as anyone has written about it.
+NEW: has been a living shrine for as long as there are records of it.
+
+V4 r3 issue 2 (b), hyphen rejected under the house rule against coined hyphens; rephrased instead
+OLD: have made it one of the most written about expressions of popular Sufi devotion in the Punjab.
+NEW: have made it one of the expressions of popular Sufi devotion in the Punjab most often written about.
+
+V4 r2 and r3 note, repeated stumble (a cut only)
+OLD: A dishonest Hindu merchant was given
+NEW: A Hindu merchant was given

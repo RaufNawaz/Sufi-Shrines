@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The round 2 fix is in, in the wording asked for. The 1875 paragraph now reads cleanly. It names "a saint named Shah Latif Bari Qadiri" and then says plainly that a later biography and an account of a meeting identify him with the saint of Nurpur Shahan, so the hedge no longer trips the reader.
+- The article now reads as a story. The opening gives the place, the saint and why people come. The life runs from birth and descent through the Qadiri path, the settling in the hills, the ascetic life, the praise and the two meetings, and the death closes it. Then come the shrine and its ʿurs, the legend before the procession it sits beside, and one paragraph on a disciple's devotion. A short close stops cleanly.
+- "Pothohar" first appears without explanation, but "the country of Pothohar" in the next paragraph shows the reader it is a region. That is enough.
+- "Kazmi", "Mama Ji Sarkar" and "Chan Agha Badshah" are unexplained, but they work as names. "Agha Sayyid Mir Jani Shah" appears once and never returns. Cutting him is still the editor's call (see round 2).
+- The quotations are still thin, and none is in the saint's own voice. That cannot be fixed without material the article does not have. The three quotations are well placed and none is paraphrased before it appears.
+- "in the lamp house of his *langar*" (here "his" means Mama Ji's) and the closing echo of "guardian" are matters of taste. They were kept for length, which is fair.

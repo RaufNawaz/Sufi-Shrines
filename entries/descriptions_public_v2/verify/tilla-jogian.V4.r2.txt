@@ -1,0 +1,28 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [4 term used before it is explained] "immortalised in the eighteenth century by the Sufi poet *Waris Shah*" -> This is the first time "Sufi" appears, and it is not explained until fourteen paragraphs later ("as practised by the Sufis, the Muslim mystics"). A reader new to the subject meets the word cold. -> REORDER the gloss to the first use. Replace with: "immortalised in the eighteenth century by *Waris Shah*, a poet of the Sufis, the Muslim mystics". Then, in the commentator paragraph, change "as practised by the Sufis, the Muslim mystics, a doctrine" to "as practised by the Sufis, a doctrine".
+
+2. [4/3 gloss in the wrong place] "and clasps the feet of all the jogis. The guru is the Hindu holy man and teacher, the Hindu counterpart of the Muslim *murshid*, or spiritual guide." -> The definition of "guru" comes after the arrival scene, where it breaks the action. The word has already been used several times by then. -> REORDER: move the sentence so that it opens the paragraph: "The guru is the Hindu holy man and teacher, the Hindu counterpart of the Muslim *murshid*, or spiritual guide. Ranjha sets out for Tilla sure that Bal Nath knows the way of salvation, ... and clasps the feet of all the jogis."
+
+3. [7 clumsy, unclear] "The tale sets caste against the vocation, for Ranjha is a Jat, of the farming and herding people of the old Punjab, and in the tale a Jat whose heart is set only on ploughing cannot attain jog." -> "In the tale" comes twice in one sentence, and the final clause reads as a flat statement when it should read as the tale's verdict. -> Replace with: "The tale sets caste against the vocation: Ranjha is a Jat, of the farming and herding people of the old Punjab, and a Jat whose heart is set only on ploughing, it holds, cannot attain jog."
+
+4. [7 stumble] "He will have to give up the pleasures of birth, cease to rejoice when friends come" -> "The pleasures of birth" means nothing to a general reader, who stops on it. Cutting it fixes a clear fault and costs four words. -> Replace with: "He will have to cease to rejoice when friends come"
+
+5. [3 weak link] "At the hill, a prayer is answered aloud. Bal Nath prays, pours ashes over his body" -> "At the hill" is limp. The sentence also fails to tie the answered prayer to the belief that comes just before it, which is the whole point of putting them side by side. -> Replace with: "So it proves on the hill, where a prayer is answered aloud. Bal Nath prays, pours ashes over his body"
+
+6. [7 unclear pronoun] "until at the end the jogi's rings are taken out of his ears." -> "The jogi's ... his" makes the reader stop to work out who is meant. -> Replace with: "until at the end the rings are taken out of Ranjha's ears."
+
+7. [2/3 the section ends on a catalogue] "Bulleh Shah's verse draws on the yogis' own world, with its ochre dress, deerskin and skull cup, matted hair and ashes, and its horn, bowl and beads. Its yogis sit before a bonfire and rub its ashes on their bodies." -> As the section's last paragraph, this inventory flattens the close just before the ending. The strongest line in the section, "He keeps crying 'Hir, Hir.'", gets buried. -> REORDER: move this paragraph to sit straight after the first Bulleh Shah verse ("...and is initiated by the guru"), before "The lyric then ties the Sufi's own guide...". The section then ends on the "Hir, Hir" verse.
+
+8. [7 awkward clause order] "Though accounts of its later state differ, deprived of care the buildings fell into decay:" -> Two front-loaded clauses before the subject make the reader double back. -> Replace with: "Accounts of its later state differ, but deprived of care the buildings fell into decay:"
+
+9. [1 repetition] "Sikh tradition also sets Gorakhnath himself in conversation with Guru Nanak, though historically Gorakhnath lived and preached long before Nanak's time." -> The dating point was already made in the first paragraph of this section ("usually placed centuries later, in about the eleventh or twelfth century"). Here it reads as a second correction. -> Replace with: "Sikh tradition also sets Gorakhnath himself in conversation with Guru Nanak, though Gorakhnath lived centuries before him."
+
+NOTES:
+- The round 1 fixes have landed well. The Ranjha section now runs as one continuous scene: arrival, conditions, the verses, the confession, the rite, the backlash, the prayer and the departure. The quotations are the right number and well chosen. "Jog means to be dead while alive" and "Hir has captivated my heart" carry the spirit of the piece.
+- The initiation is still told twice, once in summary and then in full. At this length the repeat reads as deliberate.
+- "A doctrine with strong spiritual affiliations with the Nirvana of the Hindus and Buddhists" is stiff. "Close in spirit to" would read more easily, but it is the commentator's wording.
+- "Renunciants" in the opening and "put on displays" in the Aurangzeb paragraph are still a little stiff or vague. That is a matter of taste.
+- "A favourite Sufi device for conveying the value of erotic passion in spiritual life" is academic in register for a close, but it is the team's wording and is short.
+- The opening does its job. The ending is short and does not drag.

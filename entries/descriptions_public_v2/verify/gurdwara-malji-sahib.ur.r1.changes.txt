@@ -1,0 +1,56 @@
+Urdu round 1 changes: gurdwara-malji-sahib
+
+V2 #1 OLD: جان پہچان ہو گئی جس کی بدولت انہوں نے صوفیانہ فکر سے
+      NEW: جان پہچان ہو گئی، اور انہوں نے صوفیانہ فکر سے
+V2 #2 MODIFIED. OLD: مہتا کالو رائے بلار کے ماتحت بھٹی خاندان کے حساب نویس تھے۔
+      NEW: انہی جنم ساکھیوں کے مطابق مہتا کالو بھٹی خاندان کے حساب نویس تھے اور رائے بلار کے ماتحت کام کرتے تھے۔
+      The detail is now inside the janamsakhi frame, as V2 asked. The word order follows the Bal Lila Sahib v2 Urdu, which settles the ambiguity V3's note raised: accountant to the Bhatti family, working under Rai Bular, as the English says.
+V2 #3 OLD: کہا جاتا ہے کہ اسی واقعے نے
+      NEW: کہا جاتا ہے کہ اس واقعے نے
+V2 note (bani apposition): not applied; V2 marks it as acceptable.
+
+V3 #1 OLD: کہ درخت تلے سونے والے نانک 1469
+      NEW: کہ نانک 1469
+V3 #2 OLD: نانک کی پیدائش کن حالات میں ہوئی، اس بارے میں روایتیں مختلف ہیں۔
+      NEW: نانک کی پیدائش کے حالات بھی مختلف طرح بیان کیے جاتے ہیں۔  (still says that accounts differ on how his birth came about)
+V3 #3 MODIFIED. I varied the formula only where the variant still says that accounts differ on the same fact:
+      snake OLD: اس بارے میں روایتیں مختلف ہیں۔ NEW: اس کی تفصیل ہر روایت میں الگ ہے۔
+      journeys OLD: تعداد کے بارے میں روایتیں مختلف ہیں NEW: تعداد پر سب روایتیں متفق نہیں
+      death OLD: اگرچہ ان کی وفات کی تاریخ کے بارے میں روایتیں مختلف ہیں۔ NEW: اگرچہ تاریخِ وفات کے بارے میں روایات میں اختلاف ہے۔
+      I did not use V3's suggestion "بعض روایات میں تاریخِ وفات مختلف بتائی گئی ہے": "some accounts give another date" is narrower than "accounts of the date differ".
+      Marriage and Partition: the wording is unchanged.
+V3 #4 MODIFIED. OLD: اور کہا کہ لوگوں میں آدمی کو اس کا مقام "ہمارے اعمال اور صرف ہمارے اعمال" ہی دیتے ہیں۔
+      NEW: اور کہا کہ "ہمارے اعمال اور صرف ہمارے اعمال" ہی انسان کو انسانوں میں اس کا مقام دیتے ہیں۔
+      V3's suggestion "ہمیں ہمارا مقام" would change the English "a man his position among men". The English itself pairs the first-person quotation with a third-person frame. The quoted words are unchanged, and they now stand first, before the frame.
+V3 #5 MODIFIED. OLD: سلکھنی سے ہوئی، اگرچہ اس شادی کے بارے میں روایتیں مختلف ہیں، اور ان کے ہاں دو بیٹے پیدا ہوئے، سری چند اور لکھمی داس۔
+      NEW: سلکھنی سے ہوئی، اگرچہ اس شادی کے بارے میں روایتیں مختلف ہیں۔ ان کے ہاں سری چند اور لکھمی داس نام کے دو بیٹے پیدا ہوئے۔
+      The sentence is split instead, so that the hedge stays attached to the marriage alone. V3's version put the hedge after the sons.
+V3 #6 MODIFIED. OLD: *اُداسیاں* کہلانے والے اپنے سفروں پر نانک تلونڈی سے نکلے۔
+      NEW: نانک کے سفر *اُداسیاں* کہلاتے ہیں، اور ان سفروں پر وہ تلونڈی سے روانہ ہوئے۔
+      In V3's suggestion the relative clause جو ... کہلاتے ہیں would follow تلونڈی and could attach to it.
+V3 #7 MODIFIED. OLD: یہی نہیں، پنجاب کے فرمانروا ... اور ان کے ساتھ زمین کے وسیع قطعات منسلک کر دیے تاکہ
+      NEW: اس گوردوارے سے ہٹ کر وسیع تر پیمانے پر دیکھیں تو پنجاب کے فرمانروا ... اور زمین کے وسیع قطعات ان گوردواروں کے نام کر دیے تاکہ
+      This keeps the English "More widely". "ان گوردواروں" ties the land to the many gurdwaras across the Punjab, not to Mal Ji Sahib.
+V3 #8 REJECTED as habitual. The English is a simple past ("police stood ... no car was let in ... devotees walked"): one festival, following the 2011 sentence.
+      MODIFIED to a consistent single-occasion past instead. OLD: تہوار کے دنوں میں ... چلتے تھے۔
+      NEW: تہوار کے موقع پر شہر کے ہر داخلی راستے پر پولیس کھڑی تھی، کسی کار کو اندر آنے کی اجازت نہ تھی، اور عقیدت مند ننگے پاؤں چل رہے تھے۔
+V3 #9 OLD: نصیب میں نہ تھی، اور بسترِ مرگ پر  NEW: نصیب میں نہ تھی۔ بسترِ مرگ پر  (the hedge "it was said" now covers only Lakhmi Das, as in the English)
+V3 #10 MODIFIED (simple past, not perfect). OLD: نے اپنے گائے ہوئے شاعروں میں بابا فرید
+      NEW: نے جن شاعروں کا کلام گایا، ان میں بابا فرید
+V3 #11 OLD: پاٹھ ختم کرنے والی رسم *بھوگ*  NEW: پاٹھ کی اختتامی رسم *بھوگ*
+V3 #12 OLD: اپنی نگہداشت کے ایک گوردوارے میں  NEW: اپنے زیرِ نگرانی ایک گوردوارے میں
+V3 #13 MODIFIED. OLD: آنے جانے والوں یعنی مسافروں اور مہمانوں کی خدمت
+      NEW: آنے جانے والے مسافروں اور مہمانوں کی خدمت
+      The English says "those who came and went, the traveller and the guest", so I kept "came and went" without the یعنی.
+V3 #14 OLD: سخت ناپسند کرتے تھے، اس کے باوجود  NEW: سخت ناپسند کرتے تھے۔ اس کے باوجود
+V3 #15 OLD: جیسے دوسرے روحانی رہنماؤں  NEW: جیسے دیگر روحانی رہنماؤں
+V3 #16 OLD: جو اداسی کہلاتا ہے  NEW: جو اُداسی کہلاتا ہے
+
+V3 notes applied:
+  OLD: ہر نومبر  NEW: ہر سال نومبر میں
+  OLD: اور رائے بلار نے دیکھا  NEW: اور انہوں نے دیکھا  (the subject of the previous clause is رائے بلار)
+  OLD: معمول سے ماورا عجائب  NEW: غیر معمولی عجائب  (keeps "wonders")
+  OLD: ان کی نظموں میں سے ایک اسی مقدس دھاگے کے بارے میں ہے:  NEW: اسی مقدس دھاگے پر ان کی ایک نظم بھی ہے:  (I kept "nazm" for the English "poems", not "shabad")
+  OLD: مٹی بن گئے  NEW: مٹی ہو گئے
+  Mehta Kalu: see V2 #2.
+  The location given twice: kept, as the English gives it twice.

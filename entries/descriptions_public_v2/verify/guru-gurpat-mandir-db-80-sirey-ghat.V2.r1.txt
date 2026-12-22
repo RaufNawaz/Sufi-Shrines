@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. The Path of Nanak in Sindh, para 1: "was probably the dominant religious path" | "غالباً سندھی ہندوؤں کی سب سے نمایاں مذہبی راہ تھی". سب سے نمایاں ("most prominent") is a touch weaker than "dominant"; غالب مذہبی راہ would be closer. The meaning is still faithful, so this is not counted as an issue.
+2. The Path of Nanak in Sindh, para 2: "In the wake of the Singh Sabha" | "اس تحریک کے نتیجے میں". This reads slightly more causal than "in the wake of", although the English already implies consequence. Optional: "سنگھ سبھا تحریک کے بعد".
+3. The Sant, para 1: "the spiritual descendants of Guru Nanak through the Udasi line of Baba Sri Chand" | "... روحانی اولاد مانا جاتا ہے". مانا جاتا ہے adds a light hedge to what the English gives as an apposition. Because the paragraph is already framed as "the darbar's tradition holds", this does not change any certainty.
+4. These are deliberate and acceptable under the brief: the Urdu drops the glosses of familiar words (dastarbandi, sajjada nashin, langar, gaddi nashin, kardar, mandir), drops the gloss of "Sab ka malik ek hai", and removes italics on ordinary words. It keeps the glosses of ٹکانہ and آستانو and the italics on both. The headings correspond one to one (تعارف، سنت گرپت صاحب، سندھ میں نانک کا راستہ، سندھ کے دربار، تقسیم کے بعد، دربار آج). All numbers match: twelfth, 1830, 1877, about seventy, 1881, 1891, 1947, 1957, 1980, DB-80, 1931, 1988, 1739, three. The text contains no verse.

@@ -1,0 +1,11 @@
+OLD: Accounts differ over whom the shrine honours. Its full name, the shrine of Pir Mangho, Hazrat Haji Syed Sakhi Sultan, calls him
+NEW: Accounts differ over whom the shrine honours, but its full name, Pir Mangho, Hazrat Haji Syed Sakhi Sultan, calls him
+
+OLD: and in Sindh too they were set free
+NEW: and in Sindh they were set free
+
+OLD: The drumming has its context in the community's music and ritual. Sheedi drums, the *mugarmān*, are held sacred
+NEW: Sheedi drums, the *mugarmān*, are themselves held sacred
+
+OLD: how widely the story is told beyond the Kapris of Gujarat is uncertain
+NEW: how widely the Lalu Jasraj stories are told beyond the Kapris of Gujarat is uncertain

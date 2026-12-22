@@ -1,0 +1,32 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+a. Round 1 issues are resolved. V1 #1 now reads exactly as the team version: "His best-known disciple was Sayyid Jalal al-Din Bukhari, called Makhdum Jahaniyan Jahangasht." The name order is Sharib's own ("Sayyid Jalal al-Din Bukhari, called Makhdum Jahaniyan Jahangasht"). V1 #2 is cut, and the paragraph now opens "Rukn-ud-Din urged his disciples ...".
+b. Every change in r1.changes.txt was checked against the team version.
+   - Change 1: the name "Rukn-ud-Din" is the spelling used throughout the article. The team version says his grandfather named him Rukn al-Din, so this is the same name.
+   - Change 2: "the perfections, outward and inward" matches "the outward and inward perfections". "What he ate, he ate well" is a fair rendering of "he ate little, but ate well".
+   - Changes 3 to 5 and 17: the pronouns now resolve correctly. Rukn-ud-Din had the bad leg, Rukn-ud-Din came from Multan and led the funeral prayer, and the people asked the shaikh for prayers. All of this is as the team version has it.
+   - Change 8 ("as in the verse") and change 9 ("as another verse says") are safer than the round 1 wording. Neither one attributes the citing of the verse.
+   - Change 10: "judged by his attributes and not by his outward form" and "gathered in the form that answers to his attributes" stay within Sharib's teaching. "Outward" is a fair gloss of "form" set against "attribute". Dropping "its verification appears only in the hereafter" leaves nothing misleading.
+   - Change 12: cutting the boat episode is acceptable. The merged threshold and ghusl sentences are verbatim in substance. "Makhdum Jahaniyan" is named again at the start, so "he" in "Once he bathed" is clear.
+   - Change 13: "voluntary" is a plain gloss of "supererogatory".
+   - Change 14: "The tomb is a centre of continuous devotion" follows the site's present tense. "To seek the saint's intercession" is supported.
+   - Change 15: the conversation that "reached even to political matters" is from the team version. "His" refers to Ibn Battuta.
+   - Change 16: "a worshipper and an ascetic who feared God" is Lahori's notice ("a worshipper, an ascetic, ... a God-fearing woman").
+c. The moved paragraphs in "The Qibla of Needs" were checked for referents.
+   - "He did not scorn wealth" now follows a paragraph about the saint, so "He" is Rukn-ud-Din.
+   - "Rukn-ud-Din's generosity reached far, the story goes" names him, and the loaves legend stays framed.
+   - "Following the tradition set by his father and grandfather, the shaikh's khanqah ..." now follows the Mecca devotee paragraph, whose last "him" is the devotee. The "his" is cataphoric to "the shaikh's" and a reader will take it so. This is the team version's own construction. Optional: "Following the tradition set by his father and grandfather, Rukn-ud-Din's *khanqah* ...". This is not a fidelity fault.
+   - "Rukn-ud-Din urged his disciples" correctly re-anchors the subject after the Ibn Battuta sentence.
+d. "When the sultan asked who had been the first to receive him, the shaikh answered ..." The paragraph has two shaikhs, and the answer ("meaning Nizam al-Din") makes it clear that the speaker is Rukn-ud-Din. Optional, for V4: "Rukn-ud-Din answered".
+e. The sentence-by-sentence sweep found nothing unsupported.
+   - Dates and counts are all supported: 1251, 1335, the ages of four, seven and twenty five, two visits with two and five lakh, three visits under Qutb al-Din, a hundred villages, 1327 or 1328, 1333, and three months.
+   - Every one of the three quotations is verbatim from the team version: "The leaders of the community should possess three things." and the two verses. They are attributed as the team version attributes them. The three short phrases in quotation marks ("Pillar of the World", "the Qibla of needs", "City of Saints") are the team version's own.
+   - Legends are framed: "It is told", "the story goes", "A Sufi tradition holds", "is said to have been built", "is remembered as having saved".
+   - The v1 consensus choices are followed. The birth year carries its clause. His father is named as his master with "accounts of his master differ". The massacre follows Barani with "Accounts of what followed differ". The seat passes to his brother's family with no successor named. Nothing implies descendants.
+   - Nothing rests on an [OCR?] or uncertain reading. The money-seeking dervishes are unnamed, "khanqah" is the team version's own bracketed correction, and the team version itself reads the misprinted word in the loaves legend as loaves.
+   - There is no citation, source narration, signposting or archive language.
+f. The core identity and the spiritual heart are intact. The article covers who he was (the grandson and heir of Bahauddin Zakariya), where (Multan), the tradition (Suhrawardi), why people come (his blessing, intercession, the Fatiha, qawwali, langar and ʿurs), and the central teaching and practice: the Qibla of needs, giving everything away, purification through humility, prayer and divine grace, and insight into one's own faults.
+g. The checker (--english-only) exits ok at 0.58 of v1 with 3 quotations. No prose paragraph is near 1,000 characters.

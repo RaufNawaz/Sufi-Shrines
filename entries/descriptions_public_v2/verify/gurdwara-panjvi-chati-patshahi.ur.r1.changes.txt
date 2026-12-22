@@ -1,0 +1,50 @@
+Urdu round 1 changes, gurdwara-panjvi-chati-patshahi, 11 November 2026. Backup: /home/claude/bak/gurdwara-panjvi-chati-patshahi.ur.md.r1
+
+1. V3 1, applied in V3's wording.
+OLD: شاہی فوجیں جب تک پنجاب میں مقیم رہیں، غلہ مہنگا رہا تھا اور لگان بڑھا دیا گیا تھا، اور اب کسان اتنی رقم ادا نہیں کر پا رہے تھے۔
+NEW: شاہی فوجیں جب تک پنجاب میں مقیم رہیں، غلہ مہنگا رہا اور لگان بڑھا دیا گیا، اور اب کسان اتنی رقم ادا نہیں کر پا رہے تھے۔
+
+2. V3 2, applied with changed wording. V3's form sets گرو نانک between commas, cutting بابا نانک off from its postposition (a fault the brief names). Instead the Guru is named first and his succession given as its own short sentence, and the gloss moves back to the second mention of Baba Nanak, where the English has it, as a relative clause that keeps نے attached.
+OLD: بادشاہ دریائے بیاس پار کر کے اس جگہ آئے جہاں بابا نانک کے جانشین گرو ٹھہرے ہوئے تھے۔ بابا نانک بھی گرو نانک ہی کا نام ہے۔ یہ ملاقات بادشاہ کو پسند آئی۔ انہیں اس بات سے بھی مسرت ہوئی کہ بابا نانک نے معرفتِ الٰہی پر
+NEW: بادشاہ دریائے بیاس پار کر کے اس جگہ آئے جہاں گرو ٹھہرے ہوئے تھے۔ یہ گرو بابا نانک کے جانشین تھے۔ یہ ملاقات بادشاہ کو پسند آئی۔ انہیں اس بات سے بھی مسرت ہوئی کہ بابا نانک نے، جنہیں گرو نانک بھی کہا جاتا ہے، معرفتِ الٰہی پر
+
+3. V3 3, applied in V3's wording (sentence moved to end the paragraph; no fact changed).
+OLD: کی حمایت کی ہے۔ گرو ارجن نے ہرگوبند کو چھٹا گرو مقرر کیا۔ کہا جاتا ہے
+NEW: کی حمایت کی ہے۔ کہا جاتا ہے
+
+4. V3 3 (second half of the move).
+OLD: مگر زیادہ تر اسے خسرو کی بغاوت سے جوڑا جاتا ہے۔
+NEW: مگر زیادہ تر اسے خسرو کی بغاوت سے جوڑا جاتا ہے۔ گرو ارجن نے ہرگوبند کو چھٹا گرو مقرر کیا۔
+
+5. V2 note 2, applied: the English says only that the mark of blessing was counted treason, not that the Guru made it.
+OLD: اسی روایت کے مطابق گرو نے دعا کے طور پر جو نشان لگایا، بادشاہ نے اسے غداری شمار کیا۔
+NEW: اسی روایت کے مطابق بادشاہ نے دعا کے اس نشان کو غداری شمار کیا۔
+
+6. V3 4, applied in V3's wording.
+OLD: سکھ عقیدے کے مطابق یہ انجام ایک معجزے کی صورت میں ہوا: پانچویں دن گرو نے راوی کے پانی میں ڈبکی لگائی اور پھر باہر نہ نکلے، اور یوں دوسری دنیا کو سدھار گئے۔
+NEW: سکھ عقیدے کے مطابق ان کا انجام ایک معجزے کی صورت میں ہوا: پانچویں دن گرو نے راوی کے پانی میں ڈبکی لگائی اور پھر باہر نہ نکلے، اور یوں اس دنیا سے رخصت ہو گئے۔
+
+7. V3 5, applied in V3's wording (V2 note 3 on the same sentence is covered by it; V2's parentheses not used).
+OLD: اکال تخت کے معنی ہیں ابدی تخت، اور دربار میں اس کے سامنے ایک زعفرانی پرچم نصب تھا۔
+NEW: دربار میں اکال تخت کے سامنے، جس کے معنی ابدی تخت ہیں، ایک زعفرانی پرچم نصب تھا۔
+
+8. V3 6, applied in V3's wording.
+OLD: ناقدین ان کی عسکریت پسندی کو
+NEW: ناقدین ان کے عسکری رجحان کو
+
+9. V3 8, applied in V3's wording.
+OLD: صرف تہوار کے موقع پر کھولے جاتے تھے۔ ان سب کے دروازوں پر
+NEW: صرف تہوار کے موقع پر کھولے جاتے تھے، اور ان سب کے دروازوں پر
+
+10. V3 7, applied in V3's wording, with V2 note 4 in the Akhand Path gloss ("صحیفے کی بلا توقف تلاوت" for "the unbroken reading of the scripture", dropping the added شروع سے آخر تک). The past habitual matches the English, whose paragraph describes what used to happen at each festival.
+OLD: ہندوستان کے زائرین ریل گاڑی سے سرحد پار کر کے پہنچے اور تین دن ننکانہ میں ٹھہرے۔ تین دن تک *اکھنڈ پاٹھ* ہوا، یعنی صحیفے کو شروع سے آخر تک بلا توقف پڑھا گیا۔ آخری دن پاٹھ کی اختتامی رسم *بھوگ* ادا ہوئی، اور اس کے بعد بھجن گاتا ہوا جلوس نکلا جسے *نگر کیرتن* کہتے ہیں۔ یہ جلوس قصبے بھر میں گھوما۔
+NEW: ہندوستان کے زائرین ریل گاڑی سے سرحد پار کر کے پہنچتے اور تین دن ننکانہ میں ٹھہرتے تھے۔ تین دن تک *اکھنڈ پاٹھ* ہوتا، یعنی صحیفے کی بلا توقف تلاوت۔ آخری دن پاٹھ کی اختتامی رسم *بھوگ* ادا ہوتی، اور اس کے بعد بھجن گاتا ہوا جلوس نکلتا جسے *نگر کیرتن* کہتے ہیں۔ یہ جلوس قصبے بھر میں گھومتا تھا۔
+
+11. V3 9, applied in V3's wording.
+OLD: اور 1604 میں آدی گرنتھ کے حصے کے طور پر گرو نانک کا مقدس کلام مرتب کیا
+NEW: اور 1604 میں آدی گرنتھ میں گرو نانک کا مقدس کلام مرتب کیا
+
+Not applied:
+- V2 note 1 (heading "گرو ارجن: جامع اور شہید"): rejected. Bare جامع reads in Urdu as the adjective "comprehensive", so the closer form would mislead; "صحیفے کے جامع" stays, which V2 judged acceptable.
+- V2 note 5: no change asked.
+- V3 notes (سادہ وضع after the dome contrast, شہر and قصبہ, زائرین and یاتری, بتایا جاتا ہے and کہا جاتا ہے in a row, تحریریں, "جو زائرین ... وہ"): taste, none an ambiguity; not applied.

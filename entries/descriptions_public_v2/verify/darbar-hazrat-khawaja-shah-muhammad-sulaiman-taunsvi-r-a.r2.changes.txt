@@ -1,0 +1,47 @@
+Round 2 changes, darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a (V1 r2 PASS, V4 r2 FAIL). Backup of the text before: /home/claude/bak/darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a.r2.md
+
+V4 1 APPLIED
+OLD: Though accounts differ over whether his work is best called a revival, he is remembered as one of the principal architects of the Chishti revival in the nineteenth century Punjab.
+NEW: He is remembered as one of the principal architects of the Chishti revival in the nineteenth century Punjab, though accounts differ over whether revival is the best name for his work.
+(The v1 consensus hedge is kept whole.)
+
+V4 2 APPLIED (cut)
+OLD: In the words of the same historians, he "consolidated the order by stressing learning through establishment of institutions".
+NEW: (cut)
+Two quotations remain. The cut took the prose to 0.568 of v1; restored from the team version (legend detail, life and devotion): "A servant suggested that the boy might only be in a swoon." (and "at a servant's request" became "at the servant's request"), and "The mat fell from his hand, and the merchant came out and begged forgiveness." (for "and he came out and begged forgiveness", the subject named again after the split).
+
+V4 3 MODIFIED (with V1 note 2)
+OLD: In the Punjab the wider spread of this Nizami line came about through him, and a further branch, the Sulaymaniyya, is named after him. His *khalifas* were many, and through them the Nizami branch expanded into the upper Punjab. The lines that led to the shrines of Sial Sharif and Golra Sharif owe much to the *khanqah* at Taunsa.
+NEW: Through him this Nizami line spread more widely in the Punjab: his *khalifas* were many, and through them it reached the upper Punjab. A further branch, the Sulaymaniyya, is named after him, and the lines that led to Sial Sharif and Golra Sharif owe much to the *khanqah* at Taunsa.
+Why modified: V4's wording, except "the shrines of" dropped, per V1 r2 note 2 (the team version's exact wording, "the lines that led to Sial Sharif and Golra Sharif").
+
+V4 4 MODIFIED
+OLD: Today it is a large complex, richly built and kept by the saint's successors, and a busy centre of pilgrimage in southern Punjab, and the town of Taunsa Sharif takes its name and its identity from the darbar. His *mazar*, or tomb, is held to be a fountainhead of blessings. [paragraph] The shrine keeps up the daily prayers, *qawwali*, the devotional music of the Sufis, and *naat*, poetry in praise of the Prophet. Its annual *ʿurs*, the yearly commemoration of the saint's death, draws great crowds.
+NEW: Today it is a large complex, richly built and kept by the saint's successors, and a busy centre of pilgrimage in southern Punjab; the town of Taunsa Sharif takes its name and its identity from the darbar. His *mazar*, or tomb, is held to be a fountainhead of blessings. The shrine keeps up the daily prayers, *qawwali*, the devotional music of the Sufis, and *naat*, poetry in praise of the Prophet, and its annual *ʿurs*, the yearly commemoration of the saint's death, draws great crowds.
+(The two paragraphs joined into one, as V4 asks; the first sentence, "Taunsa lies on the west bank ... hard to reach.", unchanged.)
+Why modified: V4's "Yet today" not used: it sets the remoteness against the crowds, a contrast the team version does not draw. Otherwise V4's wording.
+
+V4 5 MODIFIED
+OLD: There he finished the Arabic textbooks in a short time and completed his study of the outward sciences.
+NEW: There he finished the Arabic textbooks in a short time and so completed his formal religious studies, the outward sciences.
+Why modified: V4's "formal religious studies" kept as the plain sense, with the team version's term "the outward sciences" after it, so the source's concept is not lost (it is the term set against the inward path he took next).
+
+V4 6 APPLIED
+OLD: While he was living at Kot Mithan, Khwaja Nur Muhammad Maharvi came to Uch,
+NEW: While he was living at Kot Mithan, the Chishti master Khwaja Nur Muhammad Maharvi came to Uch,
+(Supported: the team version calls him Khwaja Nur Muhammad ... Chishti, and the chain of Chishti masters runs through him.)
+
+V4 7 APPLIED
+OLD: came of a Pathan family, whence his title *Pir Pathan*.
+NEW: came of a Pathan family, which is why he is also called *Pir Pathan*, the Pathan guide.
+(The gloss "guide" for pir is the glossary's sense, used by v1 and in this article: "His *pir*, his spiritual guide".)
+
+V1 note 1 APPLIED
+OLD: He was also drawn into the politics of his day.
+NEW: He was also active in the politics of his day.
+
+V1 note 2 APPLIED (within V4 3): "the shrines of" dropped.
+V1 notes 3 to 14: no change asked.
+V4 NOTES: taste, not applied.
+
+Checker after: ok, v1 16606 -> v2 9537 prose chars without verse (0.57; 0.574), 2 quotations, exit 0.

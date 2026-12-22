@@ -1,0 +1,15 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble / order] "a daughter of Ali, the Prophet's son in law, and wife of Muslim ibn Aqeel." (Who the Bibis Were) -> A reader new to Islam will read "wife of Muslim ibn Aqeel" as "a Muslim's wife" or as a garbled phrase. The man is only identified two sections later ("was the cousin and emissary whom Imam Hussain had sent ahead"). The identification needs to come where the name first appears. -> REORDER/REPHRASE. In paragraph 2 of "Who the Bibis Were", rephrase to: "a daughter of Ali, the Prophet's son in law, and wife of Imam Hussain's cousin, Muslim ibn Aqeel." In "The Journey from Karbala", rephrase "Sayyida Ruqayya's husband, Muslim ibn Aqeel, was the cousin and emissary whom Imam Hussain had sent ahead to the city of Kufa" -> "Her husband, Muslim ibn Aqeel, was the emissary whom Imam Hussain had sent ahead to the city of Kufa".
+
+2. [stumble] "with *langar*, the free communal kitchen, *qawwali*, the devotional music of the Sufi shrines, *dhamal*, ecstatic devotional dancing to the beat of the drum, and prayer." -> When glosses and list items are both separated by commas, the reader cannot tell which phrase is a new item and which is an explanation. It reads as six things rather than four. -> Rephrase to: "with *langar* (the free communal kitchen), *qawwali* (the devotional music of the Sufi shrines), *dhamal* (ecstatic devotional dancing to the beat of the drum) and prayer."
+
+3. [stumble] "when Data Ganj Bakhsh, the eleventh century saint Ali ibn Usman Hujwiri and patron saint of Lahore, first came to the city" -> The reader is given two names for one man in a single breath and cannot tell whether they are one person or two. -> Rephrase to: "when Ali ibn Usman Hujwiri, the eleventh century saint known as Data Ganj Bakhsh and the patron saint of Lahore, first came to the city"
+
+NOTES:
+- The r1 reordering works. The women now arrive, convert the prince, teach and win disciples, and are then taken by the earth, which gives the life a real arc. The opening says plainly what the place is, whose it is and why people come.
+- The quotations are well judged for the material: the scholar twice, Reshma and the Persian verse. "Carries on its frontispiece" is a slightly bookish way into the verse, and "opens with" would read more easily.
+- "Because the popular tradition makes the shrine a memorial of the Prophet's martyred family" (The Shrine and Its Keepers) echoes "Because of this the shrine is a memorial to the family of the Prophet" in section 2. This is taste, but a lighter opening such as "As a memorial of the Prophet's martyred family, the shrine is a focus..." would reduce the echo.
+- The Hindu activist still sits a little apart at the end of the Sunni and Shia paragraph. The closing two paragraphs overlap slightly ("something rare: a great shrine whose sanctity is that of women" / "a place where female holiness stands at the very centre"). Both are short, and the ending does not drag.
+- "Sunni and Shia", "Sayyida" and "Nusrat Fateh Ali Khan" go unglossed. Most readers will manage, and a gloss would need the team version's support.

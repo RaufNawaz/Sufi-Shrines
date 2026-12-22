@@ -1,0 +1,20 @@
+shrine-of-imam-ali-ul-haq: round 1 fixes (V1.r1, V4.r1). Backup: /home/claude/backup/shrine-of-imam-ali-ul-haq.en.r1.md
+
+V1 issue 1: applied. "By tradition, their graves lie around his own" invented a layout; now "by tradition their graves lie within his shrine" (V1's wording), inside the merged Saint paragraph.
+V1 note (So devotees): applied. "So" dropped: "Devotees come to offer prayers, to tie votive threads and to ask for blessings."
+
+V4 issue 1: applied. "Hazrat" dropped from the opening.
+V4 issue 2: modified. Bari Imam paragraph cut to one sentence without his full name and without "belongs to the local history of his own city"; kept the team version's "with whom the similar honorific Imam sometimes causes confusion" (V4's "who shares the honorific" drops "similar").
+V4 issue 3: modified. Opening sentence rephrased as V4 asks ("The more common local account"), keeping "sometimes associates him with the reign of" (V1 v1 round 1 precision); the name list shortened, not cut, to "His name is also written Ali al-Haq, and as Ali al-Haq Sialkoti he is named for his city" (no repeated translation; length needed for the floor).
+V4 issue 4: modified. Paragraphs 2 and 3 merged into one and the repetition removed, but the required hedges kept: "Accounts of who he was and of his companions differ" (v1 consensus clause) and "Accounts of how he died differ, but most tell"; Arabia kept outside the local telling and "came from afar" kept in what all accounts share (v1 consensus; V4's version put both inside the local telling); graves phrase from V1 issue 1, not V4's "around his own".
+V4 issue 5: applied. Charisma sentence rephrased in V4's words.
+V4 issue 6: applied. Auqaf sentence moved to the end of the ʿurs paragraph, rephrased as V4 gives.
+V4 issue 7: applied. Dhillon's unnamed quotation dropped: "giving it a rich tradition of Sufism". One quotation remains (the chronicler's), as R3 allows.
+V4 issue 8: modified (material given back, as V4's own note advises, for the 0.55 floor). The scholars paragraph kept but tightened: 971 AH and its gloss dropped, "left Kashmir, came to Sialkot" made "came from Kashmir"; Abd al-Hakim, Abdullah ("the imam of his time") and Sirhindi kept.
+V4 issue 9: applied. Shah Daula and Hamza Ghaus paragraph cut.
+V4 issue 10: modified. "Yet" replaced by "Of all the city's holy men and scholars" as V4 gives; the commemorations clause kept ("local commemorations periodically recall his role in its history") to stay near 0.58.
+V4 issue 11: modified. "seminar" register softened ("kept more in devotion and story", "may be characteristic", "may indeed" dropped) but the team version's "earliest layer of Punjabi Muslim sacred history" kept (V4's "earliest Punjabi Muslim saints" changes the claim); the editor, Lahore and 1977 cut; 1071 AH kept, now glossed, as v1 consensus dates the account.
+V4 note (fold The City of Sialkot into the closing section): applied. Four sections before the Bibliography.
+V4 note (Imam unglossed): the team version gives only "the similar honorific Imam", now kept in the Overview; nothing added.
+
+Checker: ok    shrine-of-imam-ali-ul-haq  v1 9421 -> v2 5447 prose chars without verse (0.58), 1 quotations (exit 0)

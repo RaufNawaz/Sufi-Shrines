@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Diff confirms only the listed change was made: "its religious shrines" -> "the religious shrines there" in the udasis paragraph.
+- The sentence now reads cleanly: "Wherever he went, it is said, he would visit the religious shrines there, Muslim, Hindu and of any other denomination." "there" points unambiguously back to "Wherever he went", and "he" is clearly Nanak, the subject of the paragraph. It flows naturally from the list of journeys before it and into "People are said to have come in multitudes" after it.
+- Round 3 V4 issue 1 (dangling referent) is resolved.
+- Length changes by one word, which is negligible.

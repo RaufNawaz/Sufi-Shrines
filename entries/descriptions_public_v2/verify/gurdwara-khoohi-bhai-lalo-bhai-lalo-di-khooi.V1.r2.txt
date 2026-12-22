@@ -1,0 +1,41 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unsupported claim / embellishment] "Across Pakistan, Sikhs from abroad came for festivals such as Baisakhi and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims." -> "Across Pakistan" is new wording from this round's V4 11 edit, and it adds a claim about where the festivals were held. The team version (Devotion and Pilgrimage, Khalid, A White Trail) says only that expatriate Sikhs "came to Pakistan for festivals 'like Baisakhi and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims'". It says nothing of the festivals being held across the country. This is the same kind of slip as "near" for "in": the source's "to Pakistan" has become "across Pakistan". The v1 wording, which passed, already keeps the festivals apart from "here" in the sentence before. -> Replace "Across Pakistan, Sikhs from abroad came for festivals such as" with "Sikhs from abroad came to Pakistan for festivals such as" and leave the rest of the sentence unchanged.
+
+NOTES:
+- "The Guru was summoned to explain himself, and he is remembered to have taken Bhai Lalo's coarse bread ..." In the old participle form ("Summoned to explain himself, Guru Nanak is remembered to have taken ..."), the summons sat under "is remembered". Now the summons is its own main clause in the narrator's voice. It still reads as part of the legend, because the sentence before opens with "tradition holds" and the same sentence goes on with "he is remembered", so this is not an issue. If the writer wants the frame tighter without going back to the participle, an option is: "When the Guru was summoned to explain himself, he is remembered to have taken ...".
+- With the reorder in Malik Bhago's Feast (V4 8), "In the janamsakhis Malik Bhago, humbled, came to realise the Guru's spiritual depth." now follows the courts sentence instead of the milk and the blood. In the team version the humbling follows the squeezing of the breads (Khalid p. 112), and the courts statement (Khalid p. 144) is a separate remark in Khalid's own voice. The new frame "In the janamsakhis" keeps the two apart, and Bhago's court is where the questioning happened, so this is not misleading. It is only slightly further from the miracle that humbled him.
+- Each change in r1.changes.txt was checked against the team version:
+  - "the stream, the Bein": the team version gives "bathing in the Bein" and then "Vanishing for a week in the stream".
+  - "words that offended both Hindus and Muslims": Khalid.
+  - "his companions": "two" is dropped. That is a loss, not an addition.
+  - The deathbed sentence (Khalid's "On his deathbed ... most loyal student" and Bhandari's Lehna and Guru Angad) follows the recorded successor choice.
+  - "the Mughal Babur's third incursion": Khalid's "Mughal marauder Babur" and Dhillon's third incursion.
+  - "Nanak answered, it is told, that ...": V1 r1 issue 1.
+  - The prescience clause is cut.
+  - The miracles paragraph has moved to the head of Malik Bhago's Feast. It is unchanged and still supported (Khalid p. 16, Dhillon p. 190), and "another of them" holds, since the team version counts the milk and the blood among the miracle stories.
+  - "the well ... was preserved": consensus wording.
+  - The visitor paragraph has only been reordered. "Yet" is a light connective, and it sits under Khalid's "What he found surprised him".
+  - "Sikhs came here": the team version ties the pilgrimage-time visit to this gurdwara. Dropping "several" adds no count.
+  - "the hospitality this house remembers was prized by his followers too": the team version's "The hospitality the shrine remembers", in V1 r1 issue 2's wording without "lived on among".
+- Every quotation was checked as verbatim:
+  - "There is only one God. There is no Hindu, no Mussalman."
+  - "in God's eyes a man's worth is never measured in terms of his caste or social status or his wealth"
+  - "one of Bhagat Kabir's hymns"
+  - "there is no such thing as a miracle"
+  - The renderings *My Master is One / He is One, brother, the only One* and *O Lalo*, both rightly given as the Guru's.
+  - The originals ਸਾਹਿਬੁ ਮੇਰਾ ਏਕੋ ਹੈ ॥ / ਏਕੋ ਹੈ ਭਾਈ ਏਕੋ ਹੈ ॥ and ਵੇ ਲਾਲੋ, which come from the v1 file.
+- These v1 consensus choices are kept:
+  - Saidpur is "held to be" Eminabad.
+  - Lalo is of the Getaura caste, with accounts differing.
+  - The Guru's dates are most often given as 1469 to 1539.
+  - His journeys are most often counted as four, lasting more than twenty years.
+  - The milk and the blood are told in the site's telling and the site's sense.
+  - A refugee family lived in the building until 1989, with accounts of its care differing.
+  - The well was preserved and then covered.
+  - The invasion is given no year.
+- No uncertain or [OCR?] reading is used.
+- There is no citation, source narration, signposting or archive language.
+- The core identity is intact: who, where, the Sikh tradition, why pilgrims come, kirat karni, and the milk and the blood.
+- The checker reports v2 prose at 0.60 of v1, with 5 quotations.

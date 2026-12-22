@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- Round 3 issue 1 is resolved. "He spoke vehemently against religious institutions and rituals. His poem on the sacred thread, the *janeu*, runs:" now introduces the verse with its reason, and the caste, Hindu/Muslim and painter sentences now read together as one paragraph after it. The step from "Spin the thread of contentment" to "He associated with people of the lower castes" reads naturally.
+- Round 3 issue 2 is resolved. "He is remembered at the millstone" removes the stammer, and "He" plainly refers to Guru Nanak, named in the sentence before.
+- Round 3 issue 3 is reasonably answered. The sources do not identify the house with the gurdwara. Moving the 2017 plaque sentence into the paragraph about the present shrine keeps the gurdwara and the historian's house apart, and it no longer suggests that they are the same building. Some readers may still wonder how the two relate, but the sources fix that.
+- The paragraph on the present shrine now has six sentences, one over the usual three to five. It is well under 1,000 characters and moves from the 1990s to 2017 to the present in order, so it does not drag. This is taste.
+- After the reorder, "He composed verses in Hindi on the truth of God." follows the sentence about the Muslim painter instead of a verse. The paragraph break carries the change of subject, and it reads acceptably.
+- "These songs, tradition holds, ... and are the hymns preserved in Sikh scripture as the *Babar-vani*" reads cleanly. "These songs" refers clearly to the Guru's singing in the sentence before.

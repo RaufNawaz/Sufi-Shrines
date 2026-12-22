@@ -1,0 +1,20 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Each round 1 issue now reads correctly:
+  1. "ملتان کے شیخ بہاؤالدین زکریا کے دامن سے وابستہ تھے؛ وہ شیخ کے مرید بھی تھے اور ان کے خلفا میں سے بھی" is natural, and the empty "ایک مرشد" sentence is gone.
+  2. "سید جلال الدین کا قائم کیا ہوا خاندان" no longer leaves ان pointing at the sons.
+  3. "فیروز شاہ تغلق کے عہد کی دہلی" is idiomatic.
+  4. The death sentence is now one sentence with "طویل عمر گزار کر", with no پا/پائی echo.
+  5. "طویل تاریخ کی ایک کڑی" has the right postposition and no calque.
+  6. "اجازت نہیں تھی" fixes the tense. However, dropping یوں changes "it seemed" into "it was found out". That is a fidelity point, and V2 r2 reports it with the fix "اسی سفر میں ایسا لگا کہ عورتوں کو اندر جانے کی اجازت نہیں تھی؛ وہ احاطے کی حد سے دیکھ رہی تھیں۔", which also reads well.
+  7. "جس سیاح نے یہ سفر کیا تھا، اس کے بقول" is clear and idiomatic, and better than a bare "اس سیاح", which would follow a sentence about the wall.
+- The note edits read well: اسی دور میں; وہ opening the grandson's birth sentence; the reordered Bibi Jawindi sentences with ان.
+- I found no remaining calque, agreement, postposition, pronoun or tense error in the whole text.
+- Taste points, none of which fails the text:
+  - "جڑیں قائم کیں" is correct but slightly flat. "جڑیں جمائیں" would be the more idiomatic collocation.
+  - "قیام کر کے وعظ و ارشاد کرتے رہے" still echoes کر/کرتے. "وہیں مقیم رہے اور وفات تک وعظ و ارشاد میں مصروف رہے" would avoid it.
+  - In para 5, "اوچ میں وفات پائی ... وہ اوچ میں دفن ہوئے" repeats اوچ in adjacent sentences. "وہ وہیں دفن ہوئے" would be lighter.
+  - "جمادی الاول" is the common spoken form. "جمادی الاولیٰ" is the stricter spelling, if the dictionary prefers it.
+  - "سرخ پوش بخاری" still occurs three times in para 9. The writer rightly kept it, since a pronoun there could be read as the sajjada-nashins.
+- The text has Western digits, no Latin letters, no dashes and no asterisks.

@@ -1,0 +1,10 @@
+VERDICT: FAIL
+ISSUES:
+1. [repetition, introduced by r1 fix 2] "جن دنوں خواجہ محمد سلیمان کوٹ مٹھن میں مقیم تھے ... خواجہ محمد سلیمان ان کی خدمت میں حاضر ہونے کے لیے اوچ پہنچے۔ سولہ برس کی عمر میں خواجہ محمد سلیمان کو خواجہ نور محمد مہاروی کے ہاتھ پر بیعت کا شرف حاصل ہوا" -> fix 2 correctly removed the ambiguous "یہ نوجوان عالم", but the full name now stands in three consecutive sentences, which reads as translationese. In the third sentence the pronoun is unambiguous, since the other party is named in the same clause -> "سولہ برس کی عمر میں انہیں خواجہ نور محمد مہاروی کے ہاتھ پر بیعت کا شرف حاصل ہوا، اور یوں وہ سلسلۂ چشتیہ میں داخل ہوئے۔"
+2. [repetition] "خواجہ محمد سلیمان کے پیر و مرشد نے انہیں ... بائیس برس کی عمر میں خواجہ محمد سلیمان کو اپنے مرشد سے خرقۂ خلافت عطا ہوا۔ ... خواجہ محمد سلیمان آگے چل کر" -> same pattern in the next paragraph: the name three times in five sentences, where the middle one needs no name at all -> "بائیس برس کی عمر میں انہیں اپنے مرشد سے خرقۂ خلافت عطا ہوا۔"
+NOTES:
+- All r1 changes otherwise resolve their issues cleanly: the طرف داری کی گئی sentence (fix 1) is idiomatic and keeps the hedge; the historians (fix 3), the closing عرس clause (fix 4), فارسی کی کلاسیکی کتابیں, the split "دوسری بار نظر ڈالی تو", the split intro sentence and "چشتی شیخ حضرت فخر الدین" all read naturally. Rejected and not-applied points (زیادہ وسعت سے, ذیلی شاخ, sentence order of تونسہ میں سکونت, شیخ کے حجرے کے طاق سے) are not repeated.
+- "مغرب کے بعد ایک پہر پھر ذکرِ جہر میں گزارتے، پھر عشا کی نماز ..." : the first پھر (again) next to the second (then) briefly trips the reader; "دوبارہ" for the first would separate them.
+- "تاہم سکھوں کی مخالفت کے باوجود" doubles the concession; either word alone suffices, though the pairing is common in print.
+- "ابتدا میں انہوں نے ایک جھونپڑی میں قیام کیا اور رشد و ہدایت اور تعلیم و تدریس کا کام شروع کیا" has three اور in quick succession; acceptable.
+- Punctuation is clean: Urdu ، ۔ ؛ throughout, no dashes, no Latin letters, Western digits, no asterisks.

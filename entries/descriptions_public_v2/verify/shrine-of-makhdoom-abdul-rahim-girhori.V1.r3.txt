@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. I diffed verify/shrine-of-makhdoom-abdul-rahim-girhori.en.r2.bak against the current .md. Exactly four lines changed, and they match the four OLD/NEW pairs in en.r2.changes.txt. Nothing else moved.
+2. Change 1: "A man of the Mangrio tribe, he trained under Khwaja Muhammad Zaman of Luari Sharif, whom the Sindhi Naqshbandis celebrated as *Sultan al-Aulia*, the king of the saints, and he became one of his foremost *khalifas*". This is supported by the team version: "belonged to the Mangrio tribe" and "the celebrated *Sultan al-Aulia* of the Sindhi Naqshbandis, under whom he was trained". The master keeps the consensus form, and the gloss is unchanged. One small shift: "of the Sindhi Naqshbandis" becomes "whom the Sindhi Naqshbandis celebrated as". This is a fair reading of the source, not an embellishment.
+3. Change 2: "Abdul Rahim was a Naqshbandi of quite a different kind." This rests on the team version's "Another Naqshbandi mystic of Sind, and of quite a different formation". The order consensus clause ("Accounts of Abdul Rahim's order are not unanimous, but he is most often counted a Naqshbandi") is still stated two sentences earlier in the same section. The Overview already uses the team version's flat "Naqshbandi" (v1 notes, "His order"), so the hedge is not lost. The contrast with the Naqshbandis of Thatta, which follows straight after, is still the team version's.
+4. Change 3: "In his commentary God speaks, saying among other things:". This matches "thus he has God say, among other things". Dropping "takes up many earlier elements" is an allowed omission and does not mislead. The two quoted lines from Annemarie Schimmel's translation are unchanged.
+5. Change 4: "Even so, Girhori was not a typical exponent of Sindhi Sufism." This is the wording that V1 r2 note 2 proposed, and it still states Schimmel's "It would be wrong, however, to regard Girhori as a typical exponent of Sindhi Sufism" without naming her. It also fixes the reach-back contrast that r2 noted.
+6. No change adds a fact, source talk, a citation, or reliance on a damaged or [OCR?] reading. The v1 consensus choices on order, death, master and edition stand.

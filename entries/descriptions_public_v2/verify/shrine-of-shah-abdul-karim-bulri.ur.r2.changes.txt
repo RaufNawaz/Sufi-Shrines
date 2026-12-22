@@ -1,0 +1,5 @@
+# shrine-of-shah-abdul-karim-bulri: Urdu change after V2 r2 PASS and V3 r2 FAIL, applied by the coordinator
+
+1. [V3 r2 issue 1, in V3's wording]
+OLD: ایک روایت کا تعلق بلڑی سے بہت دور کے ایک واقعے سے ہے۔
+NEW: ایک روایت کا تعلق شاہ عبدالکریم کی زندگی کے ایک ایسے واقعے سے ہے جو بلڑی سے بہت دور پیش آیا۔

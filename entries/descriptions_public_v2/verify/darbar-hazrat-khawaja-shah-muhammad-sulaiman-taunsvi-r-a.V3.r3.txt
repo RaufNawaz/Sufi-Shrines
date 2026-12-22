@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Confirmed by diff that only the three sentences named in ur.r2.changes.txt changed; the rest of the text is byte-identical to the r2 backup.
+- "فخرِ جہاں کے لقب سے مشہور شیخ حضرت فخر الدین کا وصال ہوا تو خواجہ محمد سلیمان دہلی گئے ..." reads naturally; removing چشتی leaves no gap in the izafat chain or word order.
+- "سولہ برس کی عمر میں انہیں خواجہ نور محمد مہاروی کے ہاتھ پر بیعت کا شرف حاصل ہوا، اور یوں وہ سلسلۂ چشتیہ میں داخل ہوئے۔" The three-fold name repetition is gone; انہیں and وہ both point clearly to Khwaja Muhammad Sulaiman, and the ان of "ان کی خدمت" in the previous sentence (Maharvi) does not compete, because Maharvi is named in this clause.
+- "بائیس برس کی عمر میں انہیں اپنے مرشد سے خرقۂ خلافت عطا ہوا۔" Idiomatic; اپنے correctly binds to the dative experiencer انہیں. The paragraph now names Khwaja Muhammad Sulaiman at its start and end only, which reads well.
+- Minor, pre-existing and not introduced by r2: مرشد occurs in three successive sentences of that paragraph (پیر و مرشد، مرشد نے، اپنے مرشد); acceptable and not worth another round.
+- Punctuation in the changed sentences is clean (، ۔), no Latin letters, no dashes, digits unchanged.

@@ -1,0 +1,12 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: Confirming round, changed sentences only, one worker for V2 and V3. Taste only.
+Diff check: `diff /home/claude/bak/sakhi-sarwar.ur.r1.md entries/descriptions_public_v2/sakhi-sarwar.ur.md` shows 6 changed lines (13, 19, 21, 48, 50, 56) carrying 7 edits. Each one is an OLD -> NEW pair in sakhi-sarwar.ur.r1.changes.txt, and there are no other changes.
+All seven new sentences are natural, correct and educated Urdu. They introduce no new doubled phrase, gender slip or agreement slip:
+- کوئی مضائقہ نہیں، یہ انہی لوگوں کا حق ہے: this is idiomatic and in the right register, and انہی settles the reference.
+- جو گندم ... امانت تھی، اس میں خوب برکت ہوئی: گندم is feminine, so تھی is correct, and برکت ہونا is the right idiom.
+- جو برتن ... سربمہر کر دیے گئے تھے، وہ اللہ کے فضل سے بھر گئے: برتن is a masculine plural, and both دیے گئے تھے and بھر گئے agree with it. The following clause, اور جنت کا کھانا بھی موجود تھا, still joins smoothly.
+- ایک عمارت، جو ان کا مقبرہ نہیں تھی: the verb تھی agrees with the feminine عمارت, which is correct.
+- اسی عقیدت نے سخی سرور کو: the saint's name appears in the previous sentence (سخی سرور کے زائرین) and again here. This is a little close, but the brief prefers naming the person again, so it is acceptable.
+- مشترکہ روحانی فضا کا مظہر: this is natural. It does not echo the later ملی جلی عقیدت.
+- وہ ہستی جو غوث الاعظم کے لقب سے معروف ہے: the doubled بزرگ is gone. Taste: putting a full relative clause as the first item of a three-item list after a colon is slightly heavy. The participial form غوث الاعظم کے لقب سے معروف ہستی، شہاب الدین سہروردی اور شیخ مودود چشتی would be lighter, but this is optional.

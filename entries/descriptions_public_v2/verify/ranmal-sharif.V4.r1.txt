@@ -1,0 +1,37 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [catalogue / stumble] "His mother, Bibi Jiwani, was also a great worshipper and ascetic, and he had a brother, Shaikh Ismail. A story is told, too, of the marriage of his own daughter, at which the bride's side demanded a hundred rupees of *lagan*, customary wedding dues, after the custom of the Muslims of the Punjab." -> the brother is a name that goes nowhere, and the daughter's wedding dues arrive before he is even born, tell the reader nothing about him and are never picked up again. A reader stops and asks why it is there. -> "His mother, Bibi Jiwani, was also a great worshipper and ascetic." (CUT the brother clause and the whole wedding sentence)
+
+2. [unexplained term] "By the age of seventeen he had completed the outward sciences." -> "outward sciences" means nothing to a newcomer, and the turn to the inward life that follows depends on it. -> "By the age of seventeen he had finished his formal religious learning."
+
+3. [stumble / unexplained place] "in a reed bed of the Sandal Bar or the Gondal Bar, for accounts differ over which. His parents would not leave him there." -> "Bar" reads like a pub to a general reader, the hedge breaks the sentence, and the last sentence is ambiguous (would not leave him, or would not let him stay?). -> "in a reed bed out in the wild country of the Sandal Bar, or by other accounts the Gondal Bar. His parents would not let him stay there."
+
+4. [stumble] "within a few years he had reached completion on the path." -> vague jargon. -> "within a few years he had completed the path."
+
+5. [ambiguity / stumble] "Four of his disciples were *majzubs*, men absorbed in divine love, and each of them bore the name Naushahi." -> coming straight after Pak Rahman, "his" reads as Pak Rahman's. Worse, the four then introduced are not four majzubs: Hafiz Tahir is a convert, and "the fourth", Shah Abdullah, is shown asking to become one. The reader cannot follow the count. -> "Four of the saint's own disciples are remembered, and each of them bore the name Naushahi. Some were *majzubs*, men absorbed in divine love. Absorption so mastered one of them, Shaikh Mittha, ..."
+
+6. [catalogue] "Two of the deputies he raised were renowned, Abdul Rahman, called Pak Rahman, and Pir Muhammad Sachyar." -> Sachyar is a name the article never uses again. -> "The most renowned of the deputies he raised was Abdul Rahman, called Pak Rahman."
+
+7. [repetition / catalogue] "Another was Nanu, whose real name was Namak, though among the people he became known as Nanu." ... "He is buried in a village of the Gujrat district." -> says the name twice. The burial note is a gazetteer line that ends a dramatic story on a flat note. -> "Another was Nanu, whose real name was Namak." and CUT "He is buried in a village of the Gujrat district."
+
+8. [stumble / unexplained practice] "Then the saint called the stranger by name, telling Hafiz Tahir to come to him, for his share was with the saint. He ordered his servant to take off the man's shirt and break the sacred thread at his neck" -> "the stranger" and "Hafiz Tahir" in one clause makes it hard to see who is who. The sacred thread is not explained, so the reader misses that it marks his Hindu vows, which is the point of the scene. -> "Then the saint called him by name: Hafiz Tahir was to come to him, for his share was with the saint. He ordered his servant to take off the man's shirt and break the sacred thread he wore as a Hindu ascetic"
+
+9. [quotation badly placed] "He told his disciple that "to remain detached amid attachments is the work of men", and that becoming a *majzub* is easy." -> the saint's best line is the heart of the article, but it lands mid-sentence and the contrast trails after it. Lead with the easy path so the quotation becomes the punchline. -> "He told his disciple that becoming a *majzub* is easy, but that "to remain detached amid attachments is the work of men"."
+
+10. [ambiguity] "Accounts of the year of his death differ, as do accounts of where he lies." -> follows a paragraph about Shah Abdullah, so "his" reads as the disciple's death. -> "Accounts of the year of the saint's own death differ, as do accounts of where he lies."
+
+11. [quotation / stumble] The four lines of the Persian chronogram (حضرت حاجی محمد پیر نوشہ گنج بخش ... پیر فیاض است ہم اہل سخاوت سال او) -> a verse with no English rendering. The general reader cannot read it and it is illustrative only (a date device, not his spirit); the sentence before it already gives the only phrase that matters, 'the bountiful pir'. -> CUT the four lines, keeping the sentence that introduces the chronogram.
+
+12. [drag at the end] "In the nineteenth century, too, the Naushahi followers had their *qawwali* and their *hal*, the state of ecstasy." -> repeats the 1870s point and the qawwali of the paragraph before, and deflates the vivid image of the dancers hung by their feet. -> CUT
+
+13. [catalogue / drag at the end] "The saint was also a poet, and his Urdu and Punjabi verse was gathered as *Ganj-e Sharif* and published at Lahore in 1975." -> publication data in the closing section, which should be the shortest and warmest. -> "The saint was also a poet, and his Urdu and Punjabi verse was gathered as *Ganj-e Sharif*."
+
+14. [weak close / fact sheet] "The Naushahia remain active across the Punjab and among the Punjabi diaspora. His shrine at Ranmal Sharif stands at the head of that living and widespread spiritual family, and it remains a major centre of Qadiri devotion in the region." -> the last clause restates the opening in directory language, so the piece ends on a fact sheet. Stop on the image of the family. Also move the 1870s numbers so the section runs from the past to the present: put "In the 1870s the *faqirs* of his path in the Punjab numbered in the thousands." first in the section, then the poet and chronicle sentences, then this paragraph. -> "The Naushahia remain active across the Punjab and among the Punjabi diaspora, and his shrine at Ranmal Sharif stands at the head of that living and widespread spiritual family."
+
+NOTES:
+- Taste: the names are spelt three ways (Noushah, Naushahia, Naushahi). It is defensible, but a newcomer may think they are different things. The house could standardise if its sources allow.
+- "Sufi" and "Qadiri" are never glossed. The opening carries them well enough, but one plain phrase would help a true newcomer, if it can be done without adding a fact.
+- The cluster of "it is said" in the paragraph beginning "From that station" (twice in two sentences) could be thinned to one.
+- Quotations after the fixes: one saying of the saint's and one 1870s line about his order. That is few, but it matches what the text offers. The "detached amid attachments" line is the heart and should be given room, as fix 9 does.
+- The cuts above come to well under ten per cent of the prose. Most fixes are rephrasings or reorders.

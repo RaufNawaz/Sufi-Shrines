@@ -1,0 +1,5 @@
+OLD: In that telling Rai Bular took the boy's part:
+NEW: In that telling Rai Bular, under whom his father kept the Bhatti family's accounts, took the boy's part:
+
+OLD: the episode is read as the first flowering of the principle that would become central to Sikhism. That principle is *langar*,
+NEW: the episode is read as the first flowering of two principles that would become central to Sikhism: *langar*,

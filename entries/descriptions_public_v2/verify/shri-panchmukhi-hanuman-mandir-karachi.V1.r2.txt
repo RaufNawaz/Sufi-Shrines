@@ -1,0 +1,20 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue applied correctly: "Sufi poets in Sindh, the temple's own province, named Hanuman and his circle as well." This is supported because, between them, the two poets name Hanuman (Sachal) and his circle (Qutub Ali Shah: Laxman, Sita, Rama). The next sentences keep it clear that only Sachal names Hanuman himself.
+- Every changed sentence was checked against the team version and is supported:
+  - "four other forms" is a correct count of Narasimha, Garuda, Varaha and Hayagriva, and "divine" stays on the power, as the source has it.
+  - "in many places beyond Karachi" does not suggest the stories are told at this temple.
+  - The Ram Thamman pool is still framed as legend through "In two legends ... In the other".
+  - Cutting the parav statue, Ranjit Singh's samadh and Chandrat loses nothing central.
+  - "Hanuman has also been given a deeper meaning" now introduces both readings.
+  - "no longer Turk or Hindu" drops "Peshawari" from a paraphrase that is not in quotation marks, which is acceptable.
+  - "this temple and the one at Clifton both stood in the time of Guru Nanak" stays framed as a suggestion.
+  - The Hinglaj distance follows the accepted v1 judgement 15.
+  - The census sentence is now split from the violence sentence.
+- The three prose quotations and the Shackle rendering are verbatim and correctly attributed. The checker exits 0 at 0.60 of v1, with 3 quotations.
+- Optional precision point: "the Hindu Sindhis left especially after the Karachi riots of January 1948". The team version says they "started leaving Sindh especially after" those riots, and the v1 Urdu deliberately kept "started". The new wording does not contradict the source, but it is a shade looser. Optional fix: "and the Hindu Sindhis started leaving especially after the Karachi riots of January 1948".
+- "That devotion fills the temple at its festivals" is still a connective resting on "especially thronged". It is acceptable.
+- The spiritual heart and core identity are intact: the self manifested five faced image, why pilgrims come, the festivals, the origin tradition framed as tradition, protected status, renewal and the 2019 finds. There is no citation, source narration, signposting, archive language or dash in the prose.

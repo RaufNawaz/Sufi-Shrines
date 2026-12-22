@@ -1,0 +1,15 @@
+VERDICT: PASS
+ISSUES:
+(none)
+NOTES: All three round-2 fixes are in and read cleanly. The Living Shrine is now one connected paragraph, "Taunsvi also urged" no longer makes the reader stop to work out who is meant, and "disciples" is no longer doubled. The body is now about 525 words against a floor of about 524, so any further change has to keep the length the same.
+
+Taste points:
+- "The Nizami branch of the order", added in the last round, is a new name left unexplained. "Branch of the order" carries enough meaning that a general reader will not stumble on it.
+- The one-sentence death paragraph stands alone. It could join the end of the Meher Ali Shah paragraph with no change in length.
+- "where his shrine now stands" is followed at once by "His shrine at Sial Sharif is now a large complex". The echo is slight, and fixing it would mean cutting words.
+- In the Overview, "prominent in South Asia and usually counted among the most powerful Sufi orders of northern India and the Punjab" still says the same thing twice. It stays for the length floor.
+- The article ends on the town rather than on why the saint still matters. The reorder V4 suggested last round is still open: move the Meher Ali Shah paragraph to sit just before the line on the town. It is optional and changes no length.
+- The Taunsvi paragraph gives the master more room than the saint, but "This was the tradition Shamsuddin carried forward" ties it back into the story.
+- The *urs* promised in the Overview never comes back, and the material gives nothing to bring it back with.
+- The one quotation is about Taunsvi, not Shamsuddin. It is well introduced and not paraphrased first, and it is the limit of the material.
+- The spiritual heart (teaching, the *langar*, forming Meher Ali Shah) is thin, but it is honest to what the material holds.

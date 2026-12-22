@@ -1,0 +1,15 @@
+OLD: at Holi in Multan, at the breaking of the *matka*, an earthen pot, the boys shout
+NEW: at the festival of Holi in the city of Multan, when the *matka*, an earthen pot, is broken, the boys shout
+WHY: V4 r2 issue 3, V4's wording (definitional glosses)
+
+OLD: Hindu devotees offer the goddess a *chunri*, a cloth worn over the head, and at a shrine of Durga these are bought in and around the shrine itself.
+NEW: Devotees of Durga offer her a *chunri*, a cloth worn over the head, and at a shrine of Durga these are bought in and around the shrine itself.
+WHY: V4 r2 issue 2 in part: less repetition. V4's 'There they buy a chunri ... and offer it' REJECTED: it ties the chunri to the Navratri pilgrims, which V1 r1 issue 1 failed. 'some groups in matching shirts' REJECTED: 'some' is not in the team version; 'a shrine of Durga' kept, the team version names no shrine
+
+OLD: It is told of Lehna that, before he became a devotee of Guru Nanak, he had been a worshipper of the Goddess Durga, and that each year during Navratri he led pilgrims to Jwalamukhi, now in Himachal Pradesh.
+NEW: One story tells of a man named Lehna who, before he became a devotee of the teacher Guru Nanak, had worshipped the Goddess Durga and each year during Navratri led pilgrims to Jwalamukhi, now in Himachal Pradesh.
+WHY: V4 r2 issue 1 in part: 'One story shows how deep such devotion could run' REJECTED as colour; 'her shrine at' and 'now in India' REJECTED (not in the team version); 'the teacher' kept as a gloss of Guru
+
+OLD: The precise age of the temple is not securely documented. It is best described as ancient in the broad sense,
+NEW: The temple's precise age is not securely documented; it is ancient in the broad sense,
+WHY: V4 r2 issue 4, keeping the team version's 'not securely documented' rather than V4's 'No one knows'

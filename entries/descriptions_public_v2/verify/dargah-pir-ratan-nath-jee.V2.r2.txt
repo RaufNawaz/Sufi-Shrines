@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All eleven round 1 changes keep the English meaning (دراصل for "in practice"; the "one stronghold among many" sense; the qalandar gloss kept and the familiar Sufi gloss dropped; the dargah/mandir "word" sense kept without making the saint Muslim; hatha still glossed as the yoga of the body). Style only: "ایک اور بڑا ہندو تہوار" is a little looser than "the city's other great Hindu festival" (which pairs Diwali with Maha Shivratri as the two great festivals); "دوسرا بڑا" or "شہر کا دوسرا بڑا ہندو تہوار" would be closer, but nothing false is added. The rest of the text matches the English paragraph by paragraph.

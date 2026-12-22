@@ -1,0 +1,48 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unsupported statement, introduced in this round's compression] "Sabir once sent Hasan the *qawwal*, the singer of Sufi devotional music, to Baba Farid with a few *gular* figs; the saint shared them among those present, ..." -> The team version (Sharib) says only that "Sabir sent away Hasan the qawwal with a few gular figs, which he brought to Baba Sahib at Ajodhan". It never says Sabir sent Hasan, or the figs, to Baba Farid. The new wording turns Hasan's own journey into a gift Sabir meant for Farid. The r2 text had it right. -> Replace with: "Sabir once sent Hasan the *qawwal*, the singer of Sufi devotional music, away with a few *gular* figs, which Hasan brought to Baba Farid at Ajodhan; the saint shared them among those present, and whoever ate of them, it is said, was rid of his grossness and gained inner light."
+
+All six round 2 issues are fixed and supported by the team version:
+- (1) "Farid's own given name was Mas'ud."
+- (2) "Sultan Nasir al-Din's army"
+- (3) The head shaving, then the bed and the severe training, then the *mashshata* saying, in that order.
+- (4) The Bibi Fatima clause is gone, and no "another" remains.
+- (5) "Accounts of Baba Farid's family give him..."
+- (6) "the Persian songs of Baba Farid himself. A song called his most popular *qawwali* runs:"
+
+NOTES:
+- "In the 1930s a villager testified that at the *ʿurs* only the Diwan gave out the *pechas* ... in 2001 he mounted a large stage ...": "he" now carries over from the 1930s Diwan to the 2001 Diwan. The team version names the 2001 holder (Diwan Maudud Mas'ud Chishti), and the 1930s office holder was another man. It can be read as the office, so it is not misleading enough to fail. Restoring "in 2001 the Diwan mounted" would be cleaner.
+- "He was taught at home, and he had memorised the Quran by the age of twelve." This opens the paragraph right after one that ends with the thief ("he came back with his family and became a Muslim"), so "He" could at first be read as the thief. The same order stood in round 2. "Farid was taught at home" would remove the doubt.
+- "He married and had a large family, and it was at Ajodhan that his children were born. A hard story is told of this poverty." The clause about starvation was cut (V4 9), so "this poverty" now points back to the paragraph before. It is acceptable, but the link is weak.
+- The birth sign paragraph now sits directly after "His grandfather ... was later made *qazi* ... of Kothewal". It then calls Farid's father "the *qazi*", as Sharib's story does. This is supported (the editor also makes the father *qazi* after Shuaib), but a reader may notice the shift.
+- Every other changed, moved or restored sentence checks against the team version:
+  - Umar ibn al-Khattab, and "later made *qazi*" (Sharib: Lahore, then Kasur, then Kahtwal).
+  - The pomegranate split into two sentences ("he" is Tabrizi, who broke the fruit).
+  - "at last permitted it", the Ganjshakar rephrasing, and "Ajodhan was his home".
+  - The Jami mosque gloss, "who would become his disciple ... he himself ate *delah*", and the *langar* and gifts sentences.
+  - The family paragraphs moved.
+  - "the opposition did not succeed, and he went on guiding the people", "A sorcerer's son, too", and "the saint, summoned, sent an attendant".
+  - "he said of the *maliks* and *amirs*", and "Some stories turn on his power, and on his anger".
+  - "after the last, in 1265 ... *khilafat-nama*" (Rizvi), and Kugle's "embodiment of love in the capital city of Delhi".
+  - Kugle's inner spiritual heat (the team version places it with Farid's relics), the chaste *kaniz*, and "since meeting Baba Farid".
+  - "Through Nizamuddin and Sabir", and "one Sher Khan".
+  - The shops and *futuh* paragraph moved, the Chishti Sabiri *sama* and Wahid Bakhsh paragraph moved, and "across from the *karir* tree".
+  - The dream reproach reordered, and Guru Nanak's choice of Punjabi and his admiration of Farid (Khalid).
+  - "celebrating his death as his 'marriage' with God" (Ernst and Lawrence with Rozehnal).
+  - The Gate paragraphs reordered, with "Traditionally" and "which in the 1880s were estimated" (the 1884 gazetteer). The 1938 sentence now has a clear referent.
+  - "Gate of Paradise" used throughout, the 2001 eve sentence moved into the tragedy paragraph, and "a passageway usually reserved for the Diwan and his guests".
+- Quotations are verbatim and correctly attributed: the *maliks* and *amirs* warning, the "tree" parting words, "Praise be to God!" with the line after it, "These are the real universities...", "You are my books!", "the Second Adam", "we smaller people", the two Punjabi couplets, the Gurmukhi original carried by v1, and the *qawwali* rendering.
+- The v1 consensus choices hold:
+  - Birth c. 1173, with accounts differing.
+  - Kothewal.
+  - Qazi Shuaib as grandfather.
+  - The father and mother "most often".
+  - Death in Muharram 1266, with no rival year named; age at death ninety to ninety five.
+  - Seven *khalifas* "most often"; the tokens told with accounts differing.
+  - Sabir as tradition, "not settled".
+  - The fabricated collections "most often".
+  - No consensus on the authorship of the shlokas.
+  - The clans' conversion claim "doubted".
+  - The "nineteenth century" anchor for the two doors.
+- Legends stay framed. Nothing rests on an [OCR?] or uncertain reading (the zakat parable's content is clean, per v1 point 8). No source talk or process language. The spiritual heart and core identity are intact.

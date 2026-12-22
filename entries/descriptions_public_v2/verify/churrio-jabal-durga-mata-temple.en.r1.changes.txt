@@ -1,0 +1,64 @@
+churrio-jabal-durga-mata-temple: English round 1 changes (V1 r1 FAIL, V4 r1 FAIL)
+
+Each change as OLD / NEW (whole paragraphs, exact text), then the issues rejected or applied in part.
+
+CHANGE 1
+OLD:
+The Churrio Jabal Durga Mata Temple crowns a rocky hill in the Nagarparkar region of Tharparkar District, in the far south east of Sindh, amid the ancient granite of the Karoonjhar mountains. Dedicated to the goddess Durga, it is one of the most important Hindu pilgrimage sites in Pakistan, a place where the goddess is venerated as the protectress against evil and where the faithful come to immerse the ashes of their dead in waters held to be sacred. Set in a desert landscape of great beauty and antiquity, the temple is a living centre of devotion for the substantial Hindu population that still inhabits Tharparkar, one of the few districts of Pakistan where Hindus remain a large share of the people.
+## The Goddess
+Durga, the goddess of the hill, is worshipped far beyond Tharparkar and under many names. She is Durga Mata, Mata Durga and Sheranwali, the One with the Tiger, because she rides a tiger, and her Hindu pilgrims call her *Mata*, mother. Other goddesses are counted as her forms: Kali Mata is an incarnation of Durga, and the temple at Hinglaj honours an incarnation of Durga.
+*Navratri* is a festival dedicated to Durga, one "for which devotees stay up for nine consecutive nights praying to the goddess Durga". It is a celebration associated with the worship of nine different incarnations of the goddess. As one priest explains, "One of her incarnations is of an adolescent girl", and the *Kunwari pooja*, the worship of the maiden, is the worship of that incarnation.
+During Navratri Hindu pilgrims travel to a shrine of Durga, wearing uniform shirts, in the belief "that by travelling to the shrine of Durga Mata all their wishes would come true". They offer the goddess a *chunri*, a cloth worn over the head, bought in and around the shrine itself. It is told of Lehna that, before he became a devotee of Guru Nanak, he had been a worshipper of the Goddess Durga, and that each year during Navratri he led pilgrims to Jwalamukhi, now in Himachal Pradesh.
+Her name is also raised aloud in celebration. At Holi in Multan, at the breaking of the *matka*, an earthen pot, the boys shout 'Bolo bolo bolo Durga Mata ki' and the crowd answers 'Jai', victory; then 'Bolo Sheranwali ki', and again 'Jai'.
+NEW:
+The Churrio Jabal Durga Mata Temple crowns a rocky hill in the Nagarparkar region of Tharparkar District, in the far south east of Sindh, amid the ancient granite of the Karoonjhar mountains. Dedicated to the goddess Durga, it is one of the most important Hindu pilgrimage sites in Pakistan, a place where the goddess is venerated as the protectress against evil and where the faithful come to immerse the ashes of their dead in waters held to be sacred. Set in a desert landscape of great beauty and antiquity, the temple is a living centre of devotion for Tharparkar, one of the few districts of Pakistan where Hindus remain a large share of the people.
+
+CHANGE 2
+OLD:
+Churrio Jabal is above all a place of pilgrimage. Its greatest festival is *Maha Shivratri*, the great night of Shiva, kept in the spring, when the temple draws enormous crowds, by some estimates as many as two hundred thousand pilgrims. They come from across Sindh and from Balochistan, Punjab and Khyber Pakhtunkhwa for vigils that last the whole night, the singing of *bhajans*, or devotional songs, and the performance of rites at the shrine.
+NEW:
+Durga, the goddess of the hill, is worshipped far beyond Tharparkar and under many names. She is Sheranwali, the One with the Tiger, because she rides a tiger, and her pilgrims call her *Mata*, mother. Her names are raised aloud in celebration: at Holi in Multan, at the breaking of the *matka*, an earthen pot, the boys shout 'Bolo bolo bolo Durga Mata ki' and the crowd answers 'Jai', victory; then 'Bolo Sheranwali ki', and again 'Jai'.
+*Navratri* is a festival dedicated to Durga, during which devotees "stay up for nine consecutive nights praying to the goddess Durga". In this season Hindu pilgrims travel to a shrine of Durga, wearing uniform shirts, in the belief "that by travelling to the shrine of Durga Mata all their wishes would come true". Hindu devotees offer the goddess a *chunri*, a cloth worn over the head, and at a shrine of Durga these are bought in and around the shrine itself. It is told of Lehna that, before he became a devotee of Guru Nanak, he had been a worshipper of the Goddess Durga, and that each year during Navratri he led pilgrims to Jwalamukhi, now in Himachal Pradesh.
+Churrio Jabal itself is above all a place of pilgrimage. Its greatest festival is *Maha Shivratri*, the great night of the god Shiva, kept in the spring, when the temple draws enormous crowds, by some estimates as many as two hundred thousand pilgrims. They come from across Sindh and from Balochistan, Punjab and Khyber Pakhtunkhwa for vigils that last the whole night, the singing of *bhajans*, or devotional songs, and the performance of rites at the shrine.
+
+CHANGE 3
+OLD:
+## Churrio Hill
+NEW:
+## The Hill and Its Survival
+
+CHANGE 4
+OLD:
+The temple stands upon Churrio Hill, one of the outcrops of the Karoonjhar range that rises abruptly from the Thar desert near the town of Nagarparkar. The name is a Sindhi word: *churrio* derives from the term for a bangle, and the surrounding villages are said to have long been associated with the craft of making the glass and lac bangles worn by the women of the region. The Karoonjhar mountains are themselves objects of reverence and pride, celebrated in Sindhi poetry and regarded as a natural and cultural treasure of the province.
+NEW:
+The temple stands upon Churrio Hill, one of the outcrops of the Karoonjhar range that rises abruptly from the Thar desert near the town of Nagarparkar. The name is a Sindhi word: *churrio* derives from the term for a bangle, and the surrounding villages are said to have long been associated with the craft of making the glass bangles worn by the women of the region. The Karoonjhar mountains are themselves objects of reverence and pride, celebrated in Sindhi poetry and regarded as a natural and cultural treasure of the province.
+
+CHANGE 5
+OLD:
+The precise age of the temple is not securely documented. It is best described as ancient in the broad sense, its foundations lost in the long Hindu history of the Thar. What is certain is that, unlike so many temples elsewhere in Pakistan, Churrio Jabal survived the upheavals of Partition as a functioning place of worship, sustained by the large Hindu community of Tharparkar, where Hindus have continued to form a substantial portion of the population, by many accounts approaching half. Across Sindh and southern Punjab, where most of Pakistan's Hindu community is based, Hindus are a part of the social fabric of the area.
+NEW:
+The precise age of the temple is not securely documented. It is best described as ancient in the broad sense, its foundations lost in the long Hindu history of the Thar. What is certain is that, unlike so many temples elsewhere in Pakistan, Churrio Jabal survived the upheavals of Partition as a functioning place of worship, sustained by the Hindus of Tharparkar, by many accounts approaching half of the district's people.
+
+CHANGE 6
+OLD:
+The temple remains a powerful emblem of the enduring Hindu life of Sindh, a faith not merely remembered in ruins but still practised, in festival and in mourning, on a desert hilltop at the edge of the country. Together with the nearby Jain and Hindu monuments of Nagarparkar, it makes the Karoonjhar region one of the richest landscapes of religious heritage in Pakistan. Its continued vitality, and the recent moves to protect its mountains, offer a hopeful counterpoint to the losses suffered by sacred sites elsewhere.
+NEW:
+The temple is a powerful emblem of the enduring Hindu life of Sindh, a faith not merely remembered in ruins but still practised, in festival and in mourning, on a desert hilltop at the edge of the country. Together with the nearby Jain and Hindu monuments of Nagarparkar, it makes the Karoonjhar region one of the richest landscapes of religious heritage in Pakistan. Its continued vitality, and the recent moves to protect its mountains, offer a hopeful counterpoint to the losses suffered by sacred sites elsewhere.
+
+APPLIED
+- V1 issue 1: the chunri sentence, in V1's exact wording (CHANGE 2/3).
+- V1 note: "remains a powerful emblem" -> "is a powerful emblem".
+- V4 issue 2: the names paragraph in V4's wording (Durga Mata, Mata Durga and the Kali/Hinglaj sentence cut); it now opens The Pilgrimage.
+- V4 issue 1, in part: the heading "## The Goddess" cut and its material merged into "## The Pilgrimage", before Churrio Jabal's own pilgrimage, which now opens "Churrio Jabal itself is above all ..." to mark the turn to this temple. Cut: the nine incarnations sentence, the priest and the Kunwari pooja.
+- V4 issue 3, in part: the priest's quotation cut; the nine nights quotation reworded so that it no longer restates the sentence before it.
+- V4 issue 4: "the great night of the god Shiva" (definitional gloss).
+- V4 issue 5b: the Sindh and southern Punjab sentence cut.
+- V4 issue 5c: "sustained by the Hindus of Tharparkar, by many accounts approaching half of the district's people" (the hedge kept).
+- V4 issue 5d: retitled "## The Hill and Its Survival".
+- V4 issue 6: Overview, "a living centre of devotion for Tharparkar, one of the few districts ...".
+- V4 issue 7: "and lac" cut; the team version gives no gloss of lac, so V4's "a resin" is not used.
+
+REJECTED OR APPLIED IN PART
+- V4 issue 1 (cut paras 3 to 5 whole: Navratri, the pilgrims' belief, the chunri, Lehna, the Holi call): applied in full it takes R1 to 0.49, under the 0.55 floor (and under the coordinator's 0.57). Kept instead, framed as Durga devotion in general: the Holi call, folded into the names paragraph (it calls out her two names, so it belongs there); Navratri with the vigil quotation, the pilgrims' belief and the chunri (V1 issue 1 wording) and Lehna's yearly pilgrimage to Jwalamukhi, in one paragraph. The general material is placed by "far beyond Tharparkar", "a shrine of Durga", Multan and Himachal Pradesh, and the turn to this temple is marked by "Churrio Jabal itself".
+- V4 issue 3 (cut both quotations, leaving none): rejected for the nine nights line, reworded as "during which devotees \"stay up for nine consecutive nights praying to the goddess Durga\"" so it no longer restates a definition; it shows the devotion of the vigil and is needed for length. The wishes quotation (not named in issue 3, but cut by issue 1) is kept as the quotation that best shows the devotion (R3 needs at least one; the team version has many of six words or more).
+- V4 issue 5a (cut "It is best described as ancient in the broad sense ..."): rejected. The v1 consensus (Time anchors) gives the temple's age as the team version's own two sentences, "not securely documented" and "best described as ancient in the broad sense"; cutting the second also takes R1 under 0.57.

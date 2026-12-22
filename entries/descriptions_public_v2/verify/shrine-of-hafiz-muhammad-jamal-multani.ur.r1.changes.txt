@@ -1,0 +1,25 @@
+# shrine-of-hafiz-muhammad-jamal-multani: Urdu changes after V2 r1 PASS and V3 r1 FAIL, applied by the coordinator. V3's note on 'خود حافظ جمال کا زمانہ' not applied: the English 'His own age' is خود X کا by the brief's rule.
+
+1. [V3 r1 issue 1]
+OLD: دولت دروازہ کے باہر
+NEW: دولت دروازے کے باہر
+
+2. [V3 r1 issue 2]
+OLD: شمس تبریز کی زندہ کھال کھینچ لی تھی
+NEW: شمس تبریز کی کھال زندہ ہی کھینچ لی تھی
+
+3. [V3 r1 issue 3, reworded: V3's merge into one sentence would drop 'مانا جاتا ہے' ('it is held') from the flourishing; the repetition is removed instead]
+OLD: مانا جاتا ہے کہ ملتان میں چشتی سلسلہ انہی کی بدولت پھلا پھولا، جبکہ
+NEW: مانا جاتا ہے کہ یہ سلسلہ وہاں ان کے دم سے پھلا پھولا، جبکہ
+
+4. [V3 r1 issue 4, reworded: V3's 'آخرکار' adds 'in the end', which the English does not have]
+OLD: یہ حملے اس شہر پر ایک طویل کشمکش کا حصہ تھے، اور رنجیت سنگھ نے ملتان فتح کر لیا۔
+NEW: یہ حملے ملتان کے لیے ایک طویل کشمکش کا حصہ تھے۔ اسی شہر کو رنجیت سنگھ نے فتح کیا۔
+
+5. [V3 r1 issue 5]
+OLD: اس شہر کے مزارات کے آس پاس موسیقی بھی سنائی دیتی ہے، جہاں صوفیانہ موسیقی کے کچھ فنکار روزی کمانے کے لیے گاتے ہیں۔
+NEW: اس شہر کے مزارات کے آس پاس صوفیانہ موسیقی بھی سنائی دیتی ہے، جہاں کچھ فنکار روزی کمانے کے لیے گاتے ہیں۔
+
+6. [V3 r1 issue 6]
+OLD: ایک طویل داستان کی کڑی ہے۔
+NEW: ایک طویل روایت کی کڑی ہے۔

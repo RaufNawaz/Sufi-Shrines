@@ -1,0 +1,8 @@
+V2 VERDICT: PASS
+V3 VERDICT: PASS
+DIFF CHECK: diff of /home/claude/bak/shrine-of-shah-inayat-qadiri.ur.r3.md against the current entries/descriptions_public_v2/shrine-of-shah-inayat-qadiri.ur.md shows exactly three changed lines (19, 27, 31). Applying the three listed OLD -> NEW replacements to the backup (each OLD string occurs exactly once) reproduces the current file byte for byte, so nothing else moved.
+ISSUES: none
+NOTES:
+- Change 1 ("رقاصہ کا بھیس بنا کر"): matches "dressed as a dancing girl" exactly and fixes the r2 بھیس بدل کر collocation.
+- Change 2 ("بلھے شاہ کو تصوف کا کلمۂ تلقین شاہ عنایت ہی سے ملا۔"): keeps the *kalmā* term, says he received it, and removes the r2 ambiguity of اپنی صوفیانہ تلقین. The English "his" Sufi teaching is not spelled out, but تصوف کا کلمۂ تلقین received from the master carries the same meaning. ہی was already in the text that passed V2 in r2.
+- Change 3 ("مرشد کو جا بجا \"مالک\" کہہ کر پکارا گیا ہے"): the doubled اکثر and the wordy کی طرف ... اشارہ are gone. پکارا ("called, addressed") is a little more direct than the English "alluded to", but it is the wording r2 V3 proposed and the sense holds. "ان کافیوں" after the generic singular کافی is still there, as in r2 V3's own fix. It reads acceptably in Urdu. If a further pass ever happens, "اور کافیوں میں" would be a little cleaner.

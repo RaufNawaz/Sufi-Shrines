@@ -1,0 +1,8 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/darbar-abul-muali-qadri.ur.r3.changes.txt; diff against verify/darbar-abul-muali-qadri.ur.r3.backup.md checked.
+ISSUES: none
+NOTES:
+1. The diff shows only the three listed changes; nothing unlisted changed.
+2. Round 2 V3 issue 1 (MODIFIED), resolved: "ساری دنیا گھوم کر دیکھ لو، آبلہ پا ہو جاؤ، اگر کوئی ہم جیسا ملے تو بتانا۔" آبلہ پا ہونا is an established literary idiom that suits a verse paraphrase, and the imperatives دیکھ لو / ہو جاؤ / بتانا run on smoothly. The "چھالے ڈالنا" error is gone.
+3. Round 2 V3 issue 2 (applied), resolved: "ایک اور واقعے سے معلوم ہوتا ہے کہ ..." is idiomatic, and the oblique واقعے after سے is correct. Paragraph 46 opens with "ایک اور واقعہ", but that is far away in another section, so it is not a repetition a reader would notice.
+4. Round 2 V3 issue 3 (applied), resolved: "جن میں سب سے پہلے حضرت حیدر علی شاہ تھے، جو خود بھی اسی درگاہ میں مدفون ہیں۔" reads naturally, and the relative جو still refers clearly to حیدر علی شاہ.

@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- The NEW sentence "اور ملتان کے ممتاز ترین مذہبی گھرانوں میں شمار ہونے والے موسیٰ پاک گیلانی خاندان کے جدِ امجد بھی وہی ہیں۔" is correct and natural: the participial "شمار ہونے والے" now sits right before "خاندان" in the oblique, agrees with it, and the earlier ambiguity of "جو" is gone. The diff against the round 1 copy shows that this one sentence in the تعارف paragraph is the only change. Nothing else moved.
+- "القاب سے ملقب" puts لقب and ملقب side by side. "کے القاب سے یاد کیے جاتے ہیں" would be a calque, so this is acceptable. "انہیں 'پاک' اور 'شہید' کہا جاتا ہے" would be plainer. This is taste.
+- The round 1 notes still stand as taste: "فرزندِ دلبند" against "فرزندِ ارجمند", the repeated "پاکیزگی" and "روحانیت", "وہاں کے" after "اوچ شریف میں", and "وابستہ ہوئے اور انہی کے ہاتھ پر بیعت کی". None of them is an error.

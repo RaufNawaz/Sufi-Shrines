@@ -1,0 +1,63 @@
+shrine-of-sachal-sarmast: Urdu round 1 changes (V2 PASS r1, V3 FAIL r1). Backup of the pre-fix Urdu: /home/claude/bak/shrine-of-sachal-sarmast.ur.r1.md
+
+V3 1. MODIFIED. The suggested text keeps جیسی (the fault V3 named) and adds خود, which the English ("the great Shah Abdul Latif Bhittai") does not have. Hedge "told as a legend" kept.
+OLD: سچل کے بچپن کا سب سے مشہور قصہ شاہ عبداللطیف بھٹائی جیسی عظیم ہستی سے ان کی ملاقات کا ہے، اور اسے ایک روایت ہی کی حیثیت سے سنایا جاتا ہے۔
+NEW: سچل کے بچپن کا سب سے مشہور قصہ عظیم المرتبت شاہ عبداللطیف بھٹائی سے ان کی ملاقات کا ہے، اور یہ قصہ روایت ہی کی صورت میں بیان کیا جاتا ہے۔
+
+V3 2. APPLIED.
+OLD: اس ملاقات کو بڑی محبت سے اس بات کی علامت سمجھا جاتا ہے کہ ...
+NEW: اس ملاقات کو بڑی عقیدت سے اس بات کی علامت مانا جاتا ہے کہ ...
+
+V3 3. REJECTED. The English hedges the visit ("it is said") and the exclamation ("he is said to have exclaimed") separately; merging under one hedge would turn the exclamation into narrated fact. The two hedges are already varied (کہا جاتا ہے / بیان کیا جاتا ہے). Text unchanged.
+
+V3 4. MODIFIED. The suggestion drops "intoxicated" (مست), one of the English's two senses of Sarmast. The repetition with the Overview is in the English too. Reworded lightly, both senses kept.
+OLD: سچل کے معنی ہیں سچا، اور سرمست کا مطلب ہے مست یا وجد میں سرشار۔
+NEW: سچل کا مطلب ہے سچا، اور سرمست کا مست یا وجد میں سرشار۔
+
+V3 5. APPLIED ("these subjects" are the folk tales).
+OLD: ... لوک داستانوں کا سہارا لیا اور ان داستانوں کے نسوانی کرداروں کو اپنا لیا، البتہ ان موضوعات کو اتنا نہیں پھیلایا ...
+NEW: ... لوک داستانوں کا سہارا لیا اور ان کے نسوانی کرداروں کو اپنایا، البتہ ان داستانوں کو اتنا نہیں پھیلایا ...
+
+V3 6. MODIFIED. The suggestion repeats روایات twice in one clause; same fact, "two main", "very popular among the Hindus" kept.
+OLD: دڑازہ اور جھوک وہ دو اہم صوفی روایات تھیں جو ہندوؤں میں بہت مقبول تھیں، اور ...
+NEW: ہندوؤں میں بہت مقبول صوفی روایات میں دو سب سے اہم دڑازہ اور جھوک کی تھیں، اور ...
+
+V3 7. APPLIED (وہاں refers to دڑازہ at the head of the clause).
+OLD: دڑازہ سے یہ رشتہ دڑازہ کے مرشد کے دم سے قائم ہے، جو سندھ ہی میں رہتے ہیں۔
+NEW: دڑازہ سے یہ رشتہ وہاں کے مرشد کے دم سے قائم ہے، جو سندھ ہی میں رہتے ہیں۔
+
+V3 8. APPLIED (with 9).
+OLD: ایک ہارمونیم بجاتا ہے اور دوسرا طبلہ، اور سونی کٹاریا مرکزی گلوکارہ ہوتی ہیں جنہیں اشعار زبانی یاد ہیں۔
+NEW: عقیدت مندوں میں سے ایک ہارمونیم بجاتا ہے اور دوسرا طبلہ، اور سونی مرکزی گلوکارہ ہوتی ہیں جنہیں اشعار زبانی یاد ہیں۔
+
+V3 9. APPLIED (full name at first mention; no new fact, the English names Soni Kataria in the same paragraph).
+OLD: ... ان کی بیٹی سونی نے *ستسنگ* کی قیادت کی۔
+NEW: ... ان کی بیٹی سونی کٹاریا نے *ستسنگ* کی قیادت کی۔
+
+V3 10. MODIFIED. Neither the English nor the team version calls the Rohani Rah a darbar, so "نامی دربار" would add an identification. Reworded with the neutral جگہ.
+OLD: "روحانی راہ" میں عبادت کا محور سچل سرمست کی مورتی ہے، ...
+NEW: جس جگہ کا نام "روحانی راہ" ہے، وہاں عبادت کا محور سچل سرمست کی مورتی ہے، ...
+
+V3 11. MODIFIED. The English says only "higher still the darbar of Sachal Sarmast at Daraza", not "a picture"; تصویر would add a detail. دکھایا گیا ہے removes the reading that the shrine itself sits above the murti without naming the medium.
+OLD: ... اور ان سے بھی اوپر دڑازہ میں سچل سرمست کا دربار ہے۔
+NEW: ... اور ان سے بھی اوپر دڑازہ میں سچل سرمست کا دربار دکھایا گیا ہے۔
+
+V3 12. MODIFIED. "instead" in the team version and v1 is "instead of a representation of Sachal"; شبیہ (v1 Urdu's word) rather than مورتی, which would be narrower than the source.
+OLD: رادھا کرشن لال دربار میں پوجا کے استھان پر اس کے بجائے دڑازہ کے ایک مرشد ...
+NEW: رادھا کرشن لال دربار میں پوجا کے استھان پر سچل کی شبیہ کے بجائے دڑازہ کے ایک مرشد ...
+
+V3 NOTES:
+- انہوں نے after مکتب: APPLIED (genuine ambiguity; the English "they" is the Hindu Sindhis).
+  OLD: ممبئی اور الہاس نگر میں انہوں نے ...
+  NEW: ممبئی اور الہاس نگر میں ان ہندو سندھیوں نے ...
+- خیرہ کن جرأت, باضابطہ تصویر, متاخر شرکا, یاد دلا سکتی ہے, tense shifts: not applied; not errors (خیرہ کن = "dazzling", شرکا = "participants", یاد دلا سکتی ہے keeps the English hedge "could recall").
+- Sayyid / Farooqi: not changed; it is a fact and stays as the English has it.
+- 1956 visit with no place: not changed; the English names none.
+
+V2 NOTES:
+- 3: APPLIED, closer to "those killed by their overwhelming divine love".
+  OLD: عشقِ الٰہی کی طغیانی میں جان دینے والوں
+  NEW: عشقِ الٰہی کی طغیانی کے ہاتھوں مارے جانے والوں
+- 1, 2, 4: confirmations; no change.
+
+Checker: ok    shrine-of-sachal-sarmast  v1 19372 -> v2 11128 prose chars without verse (0.57), 3 quotations, Urdu 10255 chars (0.92); exit 0.

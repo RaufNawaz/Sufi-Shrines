@@ -1,0 +1,21 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "Today the shrine is a working *darbar*, or saint's shrine, and the ancestral seat of the Bukhari sayyids." -> the gloss makes the sentence say the shrine is a shrine; a reader stumbles on the circle -> "Today the shrine is a working *darbar*, as a saint's shrine is called here, and the ancestral seat of the Bukhari sayyids."
+
+2. [stumble] "On one visit the group of shrines of the thirteenth and fourteenth centuries, which stood on a mound, was reached through the market, and the saint's shrine stood on that mound too." -> a long passive sentence that names the wrong subject first and reaches the saint's shrine only as an afterthought ("too"), just as the visit scene should be drawing the reader in -> "On one visit the way to the saint's shrine led through the market to a mound, where it stood among a group of shrines of the thirteenth and fourteenth centuries."
+
+3. [stumble / ambiguous referent] "he took his *bay'a*, the pledge of initiation into a Sufi order, in the Suhrawardi order from a son of the saint." -> the paragraph is about the grandson, himself one of "the most revered Suhrawardi saints", so "the saint" no longer clearly means Surkh-Posh -> "he took his *bay'a*, the pledge of initiation into a Sufi order, in the Suhrawardi order from a son of Surkh-Posh."
+
+4. [stumble / unexplained name] "and a board of the Archaeology Department recorded that Baha-ul-Halim taught there." -> a bare name the reader has never met and never meets again; it reads as if he should be known -> "and according to a board of the Archaeology Department, a teacher named Baha-ul-Halim taught there."
+
+5. [stumble] "Nanak is said to have made the visit on his way to Sindh, after he had settled down." -> "settled down" where, and who is "he"? The reader cannot place it, and it blurs the sentence that leads to the doubt -> "Nanak is said to have made the visit on his way to Sindh." (CUT ", after he had settled down".)
+
+NOTES:
+- Net change is a few characters either way; issue 5 cuts about 25 characters. The article stays at about 0.58.
+- The arc now works: place and person, birth and lineage, the road from Bukhara, the master, the red robe, the death, the line he founded, the living shrine, one visitor's scene, the Sikh story, a short close. The round 1 reorders fixed the section on the shrine; it reads from what the shrine is, to what it keeps, to what one person saw.
+- The spiritual heart remains thin, but only because the material holds nothing of his teaching or his words; the red robe, the pilgrims "heading towards this shrine" and the donation scene carry what there is. Not fixable by cutting or reordering.
+- "the year the shrine keeps is 1192" is slightly odd; "the year given at the shrine" would be smoother if that is what the team version means. Taste.
+- "when the two met at Kandahar on the way back from the Hajj" leaves unclear whose Hajj it was. Taste, as the material may not say.
+- Imam Muhammad Taqi, Baba Farid, Lal Shahbaz Qalandar and the Gilani shrine go unexplained, as do "Mir" and "Jahangasht"; each is a passing name, and glossing them would add facts. The Nanak date and the descendants' list were ruled in round 1 and are not raised again.
+- The Legacy paragraph is short and ends cleanly; the nineteenth-century sentence on the sayyids' authority over questions of descent is the best human detail in it.

@@ -1,0 +1,10 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Step 1: the diff of verify/gurdwara-panja-sahib.r2.backup.md against the current English shows exactly three changed lines (paragraphs at lines 25, 53 and 57), and each matches the OLD/NEW pairs in verify/gurdwara-panja-sahib.r2.changes.txt and the "## Round 2 fixes" section of the notes. Nothing else changed. The Gurmukhi and the English verse renderings are untouched.
+2. "Nanak's *aarti*, the hymn sung as lamps are waved in worship, begins:" This is supported. The team version gives the *aarti* among "the Guru's verse" quoted by Khalid, and the Gurmukhi source is marked Raag Dhanasari, Mahala 1 (gn-aarti-a, Ang 663), so it is Guru Nanak's. The change fixes the possessive that pointed at Guru Arjan Dev, and the verse is now attributed correctly.
+3. "In 2011 Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, performed his *sewa* by keeping watch over the water and chasing boys out of the pool: "This is no place to play!"" This is supported (team version line 75: "Some keep watch over the water. Surjeet Singh, a thirty-five-year-old Pathan Sikh from Peshawar ... chases boys out of the pool — 'This is no place to play!' — as his way of performing *sewa*", A White Trail, pp. 161–162). The anchor "In 2011" follows the v1 Time anchors, since the A White Trail Baisakhi chapter is dated 13 April 2011. It sets the sentence apart from the undated "At one Baisakhi" pilgrim (Walking with Nanak), so the merged occasion from V1 r2 issue 1 is resolved. The quotation is verbatim and correctly given to Surjeet Singh, and the rephrasing adds nothing.
+4. "though until recently Muslims had been allowed to pay their respects at the shrine." This is a cut only. In the team version (line 67, A White Trail, p. 158), "the shrine of Baba Guru Nanak" is this gurdwara, in the passage on entry here, so "the shrine" keeps the same referent. "Until recently" stays relative to the 2011 festival, as v1 has it.
+5. No new embellishment, merged account or wrong referent was found in the changed sentences or the sentences beside them.

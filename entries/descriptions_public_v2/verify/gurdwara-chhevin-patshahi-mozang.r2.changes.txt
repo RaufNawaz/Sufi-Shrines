@@ -1,0 +1,19 @@
+[V4 r2 1 (reorder as proposed; 'there' made 'in the fort' so it does not point at the dream; 'the king' kept, per V1 r2 note 4)]
+OLD: Imprisoned rajas were held there too. The king had a dream in which a voice told him to release the Guru, and when Hargobind asked that these rajas be released as well, the king agreed.
+NEW: The king had a dream in which a voice told him to release the Guru. Imprisoned rajas were held in the fort too, and when Hargobind asked that they be released as well, the king agreed.
+
+[V4 r2 2]
+OLD: ordered his Sikhs always to ask God for victory, and that
+NEW: ordered his Sikhs always to ask God, the Wahguru, for victory, and that
+
+[V4 r2 3]
+OLD: Jahangir imprisoned Guru Hargobind in Gwalior, and accounts differ over why. A story is told of it.
+NEW: The emperor Jahangir imprisoned Guru Hargobind in Gwalior, and accounts differ over why. One story runs like this.
+
+[V4 r2 4]
+OLD: On the west stood four *samadhs*, memorial shrines. There was a *musafir-khana*, a travellers' lodge. A brick *chaubara*, an upper room with a stone floor and marble, was called the Darbar.
+NEW: On the west stood four *samadhs*, memorial shrines, and there were also a *musafir-khana*, a travellers' lodge, and a brick *chaubara*, an upper room with a stone floor and marble, which was called the Darbar.
+
+[V4 r2 5]
+OLD: Accounts differ over how long he stayed; the gurdwara remembers a visit.
+NEW: Accounts differ over how long he stayed, but the gurdwara remembers it as a visit.

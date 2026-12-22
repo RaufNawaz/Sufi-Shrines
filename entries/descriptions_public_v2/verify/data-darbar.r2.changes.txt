@@ -1,0 +1,70 @@
+data-darbar round 2 changes (V4 r2, V1 r2 notes). Pre-round copy: verify/data-darbar.r2.backup.md
+
+[V4 1 (moved; cut here)]
+OLD: He is counted the *qutb*, the axis of the saints, of his age. He was a man given to the remembrance of God and to reflection, to meditation and the reckoning of the self, to worship and to austerity. He was clean, it is said, of every worldly taint, and he was given titles that hail him as a sovereign of the Sufi path, a treasure of the Truth and a proof of the religious law.
+NEW: (cut)
+
+[V4 1 (moved; placed here)]
+OLD: He stirred the city with his learning
+NEW: He is counted the *qutb*, the axis of the saints, of his age. He was a man given to the remembrance of God and to reflection, to meditation and the reckoning of the self, to worship and to austerity. He was clean, it is said, of every worldly taint, and he was given titles that hail him as a sovereign of the Sufi path, a treasure of the Truth and a proof of the religious law.
+
+He stirred the city with his learning
+
+[V4 2]
+OLD: Accounts of the year of his death differ; the year the tablet on his tomb gives, and the one most accounts give, is 465 of the Islamic calendar, which corresponds to 1072 or 1073.
+NEW: Accounts of the year of his death differ, but the tablet on his tomb and most accounts give 465 of the Islamic calendar, which corresponds to 1072 or 1073.
+
+[V4 3 (paragraph split and moved; V1 r2 note on Jami applied)]
+OLD: Hujwiri urges the seeker to keep the company of a realised guide, and warns sharply against the fraud who counterfeits sanctity or chases miracles, fame and rank. By writing in Persian he ushered in a new period in mystical literature. Later readers counted it among the valid and famous books, and in Delhi it became fashionable to buy it. Of his many works only this one has survived. Reynold A. Nicholson's English translation first appeared in 1911, and the Sufi teacher Wahid Bakhsh Sial Rabbani translated it into Urdu with a commentary; his English version was published by disciples in 1997. Through this book, more even than through his tomb, the saint has gone on teaching for nine centuries.
+NEW: (cut)
+
+[V4 3]
+OLD: and the purification of the heart.
+NEW: and the purification of the heart. Hujwiri urges the seeker to keep the company of a realised guide, and warns sharply against the fraud who counterfeits sanctity or chases miracles, fame and rank.
+
+[V4 3 (moved to close the section)]
+OLD: the book with which one goes still deeper into Sufism.
+NEW: the book with which one goes still deeper into Sufism.
+
+By writing in Persian, Hujwiri ushered in a new period in mystical literature. Later his book was counted among the valid and famous books, and in Delhi it became fashionable to buy it. Of his many works only this one has survived. Reynold A. Nicholson's English translation first appeared in 1911, and the Sufi teacher Wahid Bakhsh Sial Rabbani translated it into Urdu with a commentary; his English version was published by disciples in 1997. Through this book, more even than through his tomb, the saint has gone on teaching for nine centuries.
+
+[V4 4]
+OLD: For a *wird*, a regular recitation, he prescribed two of the Most Beautiful Names of God, *Ya Habib* and *Ya Latif*, their meanings to be taken into one's very being.
+NEW: (cut)
+
+[V1 r2 note (taste, bridging word)]
+OLD: Some mystics, he wrote, see nothing without seeing God therein,
+NEW: On contemplation, he wrote that some mystics see nothing without seeing God therein,
+
+[V4 5]
+OLD: So far as he affirmed ecstasy, he was bound by the *hadith*,
+NEW: Where he did affirm ecstasy, he held to the *hadith*,
+
+[V4 6]
+OLD: He is said to have lodged with Sayyid Yaqub Zanjani at the beginning and the end of his retreat, and to have met the Zanjani elders at the tomb before he left for Ajmer, the abode of good.
+NEW: (cut)
+
+[V4 7]
+OLD: Notable musicians performed *hazri*, the singing of mystical texts, at the *ʿurs*. At the *ʿurs* the ritual qawwali always opens with a *qaul*, a saying of the Prophet Muhammad in Arabic, and its poetry is focused on Ali,
+NEW: At the *ʿurs* notable musicians performed *hazri*, the singing of mystical texts, and the ritual qawwali always opens with a *qaul*, a saying of the Prophet Muhammad in Arabic; its poetry is focused on Ali,
+
+[V4 8]
+OLD: she was sitting in front of Data Sahab,
+NEW: she was sitting in front of Data Sahib,
+
+[V4 8]
+OLD: When you visualise Data Sahab, they say, you see Data Sahab,
+NEW: When you visualise Data Sahib, they say, you see Data Sahib,
+
+[V1 r2 note (stillness)]
+OLD: He found calm and singleness of mind in two places, on the bank of the river and at the tomb of Data Ganj Bakhsh.
+NEW: He found stillness in two places, on the bank of the river and at the tomb of Data Ganj Bakhsh, where he found calm and singleness of mind.
+
+[Length restored from the team version (0.569 after V4 4 and 6)]
+OLD: His other wonders are said to be countless, lakhs of them, that is, hundreds of thousands.
+NEW: His other wonders are said to be countless, lakhs of them, that is, hundreds of thousands. The best loved tells of a poor milk seller whose meagre yield, at the saint's blessing, miraculously increased, a small wonder that, in the telling, drew the people of the city to his teaching.
+
+[Length restored from the team version (0.569 after V4 4 and 6)]
+OLD: Many elders came to keep their *chillas* at the tomb
+NEW: His tomb has always been greatly venerated by Sufis and Muslims alike. Many elders came to keep their *chillas* there
+

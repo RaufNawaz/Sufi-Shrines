@@ -1,0 +1,24 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7, 3] "In his verse he sings that the heart in which the Beloved dwells needs no other pilgrimage. Bahu's verse is at once fiercely devotional and gloriously musical, ..." -> The paragraph that closes "The Song of Hoo" has only two sentences, below the three sentence floor. Its first sentence floats on its own after a paragraph about his books. -> REORDER: move the last sentence of the books paragraph, "The world, silver and gold, he writes, are the slaves of the *faqir*, the Sufi mystic, who knows God.", so that it opens the closing paragraph. The closing paragraph then reads: "The world, silver and gold, he writes, are the slaves of the *faqir*, the Sufi mystic, who knows God. In his verse he sings that the heart in which the Beloved dwells needs no other pilgrimage. Bahu's verse is at once fiercely devotional and gloriously musical, and the singing of his *abyat*, with the long drawn *Hoo*, is one of the characteristic sounds of Punjabi Sufi devotion." The books paragraph keeps four sentences and now ends "as salt pervades what is eaten and drunk."
+
+2. [7] "Shah Habibullah then sent him on, telling him that the blessing he deserved was not with him." -> Three uses of "him" refer to two different men. A reader cannot tell whose the blessing was, or who did not have it. -> Replace with: "Shah Habibullah then sent him on: the blessing he deserved, he told him, was not his to give."
+
+3. [7] "He had four wives, and from the four eight sons were born, the youngest of whom died in childhood." -> "the four eight sons" puts two numbers side by side, and the reader trips over them. -> Replace with: "He had four wives, who bore him eight sons, the youngest of whom died in childhood."
+
+4. [7] "brought him through the stages of the path in a moment." followed in the next paragraph by "whoever he looked upon attained God in a moment." -> The same phrase appears twice in a row, which blunts the bazaar story, where "in a moment" is the point. -> In the Delhi paragraph, replace with: "brought him through the stages of the path at once."
+
+5. [4, 7] "The jugular vein is an allusion to the Quran." -> The sentence names an allusion without saying what it alludes to, so the reader is left with nothing. The explanation already stands without it, and "His sayings return to the same first letter" follows naturally from the sentence before. -> CUT.
+
+6. [1] "The father settled at Multan, and when he was ordered back to Kohistan he refused; from Multan he came to Shorkot, where he made his home, received a *jagir*, a grant of land, and died." -> This is the father's itinerary, coming right after a list of his offices. Multan appears twice and plays no other part in the story, so the paragraph reads as a record of postings. -> Replace with: "The father refused an order to return to Kohistan and came to Shorkot, where he made his home, received a *jagir*, a grant of land, and died."
+
+NOTES:
+- The life now reads as a story, and the round 1 moves work. The plough and gold legend sits naturally with his trust in God, the incorrupt body sits with the river, and the birds lead into the close. The ending no longer drags.
+- "Ali presented him at the court of the Prophet": with "Hazrat" gone, a reader who does not know who Ali is, or how a child of the 1630s came before the Prophet, will pause. Fixing either would mean adding a fact, so it is noted only. The "Tradition tells" framing carries it well enough.
+- Three successive quotations on learning against love (the alif saying, the Naveed Alam lines and the sung verse) press one point hard. Each has its own turn, dispossession in one and love in the other, and round 1 kept all six, so this is taste.
+- "shaykh", "murshid" and "pir" are three words for the master within a few paragraphs. Each is glossed, but a reader may wonder whether they mean different things.
+- The legend frames ("it is said", "it is told", "the story ends") are frequent, with two in the Delhi paragraph alone. They are acceptable as the way the legends are told, but none should be added.
+- The overview says the tomb was "twice moved", and the shrine section says it was moved "more than once". These do not contradict each other, but an attentive reader may notice the difference.
+- "that wild country" in the closing paragraph has no clear place it refers to. It is taste.
+- These fixes cut roughly 150 characters of prose, keeping the article well above the 0.55 floor. No paragraph goes over 1,000 characters.

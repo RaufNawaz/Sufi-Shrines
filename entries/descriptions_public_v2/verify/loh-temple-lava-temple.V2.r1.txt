@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Lava, Son of Rama, paragraph 1: the English puts Kusha's founding of the nearby town inside the same sentence as "In the tradition the temple keeps". The Urdu gives it a separate sentence, قریب کے ایک قصبے کی بنیاد ... کُشا سے منسوب کی جاتی ہے. The verb منسوب کی جاتی ہے keeps the attribution, so the claim is still not stated as fact. If the link to the temple's tradition should be explicit, it could read: اسی روایت میں قریب کے ایک قصبے کی بنیاد لاوا کے جڑواں بھائی کُشا سے منسوب کی جاتی ہے، جنہیں کُش بھی کہتے ہیں۔
+2. The Temple, paragraph 1: the English sets the description after the colon ("chambers open to the sky, housing a memorial shrine"). The Urdu attributes it to the Authority with اتھارٹی کے بیان کے مطابق. That is a fair reading of the English punctuation.
+3. Lava, Son of Rama, paragraph 3: رام کے اس بیٹے ... جنہیں اس کہانی میں لاوا کہا گیا ہے correctly keeps the English "called Lava" as something the story says.
+4. Hedges checked and correctly placed: "it is said" (کہا جاتا ہے), "the story goes" (کہانی یوں ہے کہ, covering both the banishment and the birth), "there is a belief" (مانا جاتا ہے), "accounts differ" (بیانات مختلف ہیں), "likely" (غالباً), "not settled" (طے شدہ نہیں), "from December 1992" (دسمبر 1992 سے). "By the reign of Aurangzeb" is correctly rendered as a perfect, منسوب کی جا چکی تھی.
+5. All four headings match the English. Numbers and dates match (1799 twice, 2018, 2024 to 2026, 27 January 2026, December 1992, nineteenth and twentieth centuries, three centuries, two historians). No Latin letters in the file.

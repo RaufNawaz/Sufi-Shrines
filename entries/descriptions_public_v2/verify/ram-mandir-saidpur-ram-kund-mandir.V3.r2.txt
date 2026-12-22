@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Every round 1 issue that was applied now reads correctly. "ان کے ساتھ شریک تھے" fixes the postposition. "...اور کھاری ندی شامل ہیں" fixes the agreement and closes the list before the relative clause. "رام سے ... قتل کا پاپ سرزد ہوا، جسے برہم ہتیا کہا جاتا ہے" is idiomatic, and جسے clearly refers to پاپ. "اور رام بارہ برس تک" removes the ambiguous وہ. "اسی قصے کے مطابق یہ شرط رکھی گئی" is correct. "رام کے بھگت ہنومان" is natural. "گاؤں میں ... نمایاں عمارتیں تھیں، اور ... ایک سکھ گوردوارہ بھی" is a correct elliptical construction. The split "...پانی آتا ہے۔ یہ چشمے مقدس تالاب مانے جاتے تھے۔" fixes the clash of tenses inside one sentence.
+2. The edits introduced no new agreement or postposition slips. "ان کی کافیوں میں" refers clearly to مادھو لال حسین, the subject of the preceding sentence. "مائی دھڈلی کا اردو گیت گایا گیا، جس کے بولوں کا مفہوم یہ ہے" is grammatical.
+3. Taste: "رام کے ساتھ رہے ... ان کے ساتھ شریک تھے" repeats ساتھ. "ان کے شریک کار تھے" or "حملے میں بھی شریک رہے" would read more lightly. In the Hinglaj paragraph, "قصے کے مطابق" is followed at once by "اسی قصے کے مطابق". One of them could become "اور یہ شرط ٹھہری کہ".
+4. Taste: in "شاعر سچل رام کے ایودھیا لوٹنے" the names سچل and رام stand side by side. "سچل سرمست" or a comma-free reordering would avoid a momentary misreading of "سچل رام" as one name. It is not an error.
+5. Rejections are sound. The Rahim sentence carries a statement from the English. The repeated "دسویں دن" mirrors the English. "مثالی عورت", "تقدس کی پامالی" and curly quotes are matters of taste only. Leaving out "ماضی میں" keeps the text faithful, and the split reads naturally without it.

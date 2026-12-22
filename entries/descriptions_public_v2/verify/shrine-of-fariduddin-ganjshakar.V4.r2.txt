@@ -1,0 +1,73 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [3, order] Para "Tradition tells of a sign at his birth..." comes after the paragraph about his father's death and his siblings -> the birth story is told after he is already a fatherless child -> REORDER: put the "Tradition tells of a sign at his birth" paragraph directly after the first paragraph of The Saint ("...and there he settled."), then the father/siblings paragraph, then the mother paragraph.
+
+2. [1/7] "He had an elder brother, Azz al-Din Mahmud, a younger brother, Najib al-Din, and a sister, Hajira. Najib al-Din became his brother's disciple and *khalifa*, his deputy, and carried the family's messages between Hansi and Ajodhan. His own given name was Mas'ud." -> roll-call of siblings, and his given name arrives last as an afterthought (the reader needs it later, at "what Mas'ud could do") -> "His own given name was Mas'ud. His younger brother, Najib al-Din, became his disciple and *khalifa*, his deputy, and carried the family's messages between Hansi and Ajodhan." (cuts the elder brother and sister)
+
+3. [4/1] "who traced their descent to the Commander of the Faithful, Hazrat Umar ibn al-Khattab, and counted themselves of the house of Farrukh Shah, king of Kabul" ... "who came to Lahore with three sons and his goods" -> two unexplained titles and genealogy detail that does not serve the story -> "who traced their descent to Umar ibn al-Khattab and counted themselves of the house of Farrukh Shah, king of Kabul" and "who came to Lahore and was made *qazi*, or judge, of Kothewal, and there he settled."
+
+4. [7] "Shaikh Jalal al-Din Tabrizi, it is said, met him at Kothewal, where the townsfolk spoke to their visitor of the young man as deranged" -> a new name dropped in with no signal of who he is -> "A visitor to Kothewal, Shaikh Jalal al-Din Tabrizi, it is said, met him there; the townsfolk spoke to him of the young man as deranged, and he broke open a pomegranate and offered it to him; Farid, who was fasting, refused it."
+
+5. [7] "It is from the sweetness that his long fasts are said to have miraculously produced that he earned the title *Ganjshakar*" -> the most important name in the article arrives in a back-to-front sentence -> "His long fasts are said to have produced a miraculous sweetness, and from it he earned the title *Ganjshakar*, "the Treasure of Sugar"."
+
+6. [7] "the Khwaja, knowing that such exercises gave a devotee unnecessary publicity, permitted it only at last" -> awkward -> "the Khwaja, knowing that such exercises gave a devotee unnecessary publicity, at last permitted it."
+
+7. [7] "and he hid himself among them under a *karir* tree. It was his home for the rest of his life." -> "It" reads as the tree -> "...under a *karir* tree. Ajodhan was his home for the rest of his life."
+
+8. [3, order] "A Jami mosque, the mosque of the Friday congregation, had already been established in the town, with a resident *qazi*." -> fact-sheet sentence closing a paragraph about his reasons for coming; the *qazi* only matters twelve paragraphs later -> CUT it here and open the hostility paragraph with it: "The town's Jami mosque, the mosque of the Friday congregation, had a resident *qazi*, and he was the saint's fierce opponent, hostile to the Sufi movement; the saint was harassed by the *qazi*'s officers and by the rudeness of the townspeople." (then "He lived near the Jami mosque" earlier still reads fine)
+
+9. [2, repetition] The family's hunger is said four times in four paragraphs: "though his own family often went hungry" / "his family is said to have faced starvation many times as a result" / "they often suffered the pangs of starvation and great hardship" / "Some of his children died of starvation". Also "He refused the land grants that were offered to him" duplicates the later farman story -> In the langar paragraph: "The saint kept an open *langar*, the free communal kitchen. He gave away all the money and other gifts brought to his lodge, and his family is said to have faced starvation many times as a result." In the next paragraph: "He married and had a large family, and it was at Ajodhan that his children were born."
+
+10. [7] "Nizamuddin Auliya remembered that the night he ate *delah*, the fruit of the *karir*, was like a festival to him" -> "he" could be either man, and Nizamuddin has not yet entered the story -> name whichever man the team version means: "...remembered that the night he, Nizamuddin, ate..." or "...the night the saint ate...".
+
+11. [3, order / 1] The children paragraphs ("Accounts of his family give him between two and four wives..." and "Of his three daughters...") sit between the Najib al-Din story and Nizamuddin, cut off from the family paragraph they belong to -> REORDER both to follow directly after the starving-son paragraph ("...whom they followed in many ways."). Trim the catalogue: CUT "The eldest, Nasir al-Din, lived as a cultivator, and" (begin "The third, Badr al-Din Sulaiman, would succeed...") and CUT "and another, Bibi Fatima, is remembered as the daughter through whose elder son the Faridi line of blood descent runs".
+
+12. [7] "A *qalandar*, a wandering dervish, made an attempt on his life, and later the saint became convinced that a Muslim magician was using witchcraft to kill him. A sorcerer's son is said to have worked magic against him" -> reads as the same magician twice -> "...was using witchcraft to kill him. Another, a sorcerer's son, is said to have worked magic against him, and the saint forgave him his offence."
+
+13. [5] "he gave a warning against the *maliks* and *amirs*, the nobles and commanders of the court: "Have nothing to do with maliks and amirs..."" -> paraphrased just before it is quoted -> "To a Sufi leaving Ajodhan for Delhi he said of the *maliks* and *amirs*, the nobles and commanders of the court: "Have nothing to do with..."
+
+14. [1] "One who came was a merchant on the road between Kirman and Lahore, who became his disciple, at last settled in Ajodhan and served him loyally for about eighteen years." -> anonymous, says nothing of the saint -> CUT.
+
+15. [7] "Some stories turn on his anger." -> the dates-to-gold story is not about anger -> "Some stories turn on his power, and on his anger."
+
+16. [5] "charged this young follower to become the embodiment of love, through whom the comforting shade of divine mercy would pour forth in the capital city of Delhi, reaching every corner of the Islamic empire in India. His parting words to him were remembered: "You will be a tree under whose shadow..."" -> the shade image is spent before the quotation can make it -> "Near the end of his life Baba Farid charged this young follower to become the embodiment of love in the capital city of Delhi, and his parting words to him were remembered: "You will be a tree under whose shadow the people will find rest.""
+
+17. [1] "Nizamuddin made three visits in all, the last in February 1265, and after the third he was appointed *khalifa* in Delhi, receiving in June 1265 his *khilafat-nama*" -> month-dates that serve nothing -> "Nizamuddin made three visits in all, and after the last, in 1265, he was appointed *khalifa* in Delhi and received his *khilafat-nama*, the written warrant of his authority."
+
+18. [7] "lived a *kaniz*, a maidservant, and a chaste woman" -> reads as two women; and "since meeting Baba Sahib" uses a title not explained until the shrine section -> "lived a chaste *kaniz*, a maidservant, whom Baba Farid honoured..." and "...since meeting Baba Farid he had wholly abandoned..."
+
+19. [3, order / 1] "Other disciples pass through his story. Shams al-Din Turk was told..." -> a stray-disciples paragraph after the order's division has already been told; the Shams al-Din sentence is hard to follow -> CUT "Other disciples pass through his story." and the Shams al-Din Turk sentence; MOVE "Sabir once sent Hasan the *qawwal*... gained inner light." to the end of the Sabir paragraph ("...all this is told as tradition."), before "Through these two disciples the order divided."
+
+20. [3] "Baba Farid himself is counted the third of the five human pillars on whom the Chishti order was built in India." -> loose fact closing a paragraph about the branches, and it repeats the Overview's "founding saints" -> CUT.
+
+21. [4/7] "As a result of Sher Khan's hostility towards him" -> a name the reader has never met -> "As a result of the hostility of one Sher Khan towards him".
+
+22. [1/4] "Sura Baqara, recited for three days at the dawn prayer, is said to fulfil a purpose, and Sura An'am, recited seventy times, to fulfil a need. Other prayers in his name free one from grief and worry, or remove straitness in livelihood." -> recipe catalogue with unexplained "Sura" -> CUT these two sentences and the paragraph's first sentence; join the rest to the amulets paragraph: "...ordered him to write amulets for the people. He is also the source of particular formulas of *zikr*, the remembrance of God, some of them in Indian languages."
+
+23. [7] "He gives Ranjha a kerchief, ... kisses the handkerchief of Shakarganj." -> two words for one object -> "He gives Ranjha a handkerchief".
+
+24. [3, order] Shrine section: "On one visit the *langar* hall stood behind the *qawwals* by the *karir* tree" refers back to the qawwali paragraph but comes two paragraphs after it, with the Sabiri *sama* paragraph between -> REORDER: the qawwali paragraph ("*Qawwali*, the devotional music...") then the langar paragraph, then "The Chishti Sabiri order, which bears Sabir's name, keeps its own *sama*...". Also MOVE the shops/chadar paragraph ("Today there is always a rush outside the shrine...") to follow the physical description ("...stands an ancient *karir* tree."), so the visitor arrives before the history of the rulers.
+
+25. [7] "He appeared to Nizamuddin in a dream and reproached him: Nizamuddin had himself remarked that even when there is nothing in the house one is expected to show perfect courtesy to whoever comes, so how had someone gone from his house with a heavy heart?" -> the reproach comes after its premise and is hard to follow -> "He appeared to Nizamuddin in a dream and reproached him: how had someone gone from Nizamuddin's house with a heavy heart, when Nizamuddin had himself remarked that even when there is nothing in the house one is expected to show perfect courtesy to whoever comes?"
+
+26. [4] "It is a festival of several days celebrating his "marriage" with God" -> the *ʿurs* was glossed as a death anniversary, so "marriage" arrives unexplained -> "It is a festival of several days celebrating his death as his "marriage" with God".
+
+27. [2/3, ending drags] The ʿUrs section runs nine paragraphs that jump 2001 -> 1938 -> 1830s -> 1930s/2001 -> 1911/2001, and it says three times that passing through the Gate saves you ("cleansed of sin" / "a direct encounter, bringing salvation" / "saved from the fires of perdition"). REORDER to: the Gate paragraph, the "falls on the fifth of Muharram" paragraph, "In the early 1830s pilgrims...", "In 1938 a witness...", "On the eve of the *ʿurs* in 2001...", the pechas paragraph, the tragedy paragraphs. In the 2001 paragraph, CUT "The Gate remains closed throughout the year until the evening of the anniversary, when it is opened by the Diwan." and "For devotees, to pass through it is a direct encounter, bringing salvation, with Baba Farid's living grace, and" (begin "To pass through it is a ritual reenactment of the saint's eternal union with God."). Then the 2001 crowd leads straight into the 2001 stampede.
+
+28. [7] "was followed by throngs of disciples, estimated by the 1880s at fifty to sixty thousand" -> a 2001 scene suddenly given an 1880s figure -> "...was followed by throngs of disciples, which in the 1880s were estimated at fifty to sixty thousand."
+
+29. [7] "Gate of Paradise" / "Gate of Heaven" / "Door of Paradise" -> three names for one door -> use "Gate of Paradise" throughout.
+
+30. [7] "only the Diwan gave out the *pechas*, the turbans; in 2001 the Diwan mounted a large stage ... to hand out strips of cloth soaked in saffron, known as *pechas*" -> glossed twice, differently -> "...at the *ʿurs* only the Diwan gave out the *pechas*, turbans; in 2001 he mounted a large stage in the centre of the courtyard to hand them out to the assembled masses as strips of cloth soaked in saffron."
+
+31. [2] "In both deaths, for them, loss had become martyrdom." -> repeats the sentence before it -> CUT.
+
+Net cuts above come to roughly 220–250 words of about 8,700, which keeps the prose near 0.56 of v1, above the 0.55 floor.
+
+NOTES:
+- The Master of Ajodhan section runs about 25 paragraphs and is the main drag now, more than the ending. The reorders above help. If there is room later, the next candidates for a cut are the paragraph on how the day is kept elsewhere ("His day is kept far from Pakpattan too...", the Faiz Bakhsh catalogue) and the 1930s half of the pechas paragraph.
+- The *Nafi* pun ("his benefit would come from this *Nafi*") misses for a reader who does not know the word. The earlier decline stands, but the scene will fall flat.
+- Two things a reader will stumble on that need the team version, not prose. First, "the door of the house was broken up and its bricks set in the grave" follows his ban on burnt bricks in a mud house. Second, it is not clear how the cowrie shells "imitate" the moment of ecstasy.
+- Three terms for the saint's house of disciples (*jama'at-khana*, *khanqah*, lodge) could confuse; settle on one gloss early. The spellings Shaikh/Sheikh/Shaykh and Mas‘ud/Mas'ud vary.
+- Eight quotations is the brief's ceiling and fits a poet saint. The three verses and "One group has been burnt to ashes" carry the heart best. The opening states plainly what the place is, whose it is and why people come, and the closing paragraph lands well.

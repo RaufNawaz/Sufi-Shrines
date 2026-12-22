@@ -1,0 +1,5 @@
+VERDICT: FAIL
+ISSUES:
+1. [agreement] "جنوبی پنجاب کے شیریں ترین لوک بولی سے یکجا کرتا ہے" -> the round 1 change of محاورے to بولی left the masculine کے; بولی is feminine -> "ان کا کلام وحدت الوجود کی بے باک ترین مابعدالطبیعیات کو جنوبی پنجاب کی شیریں ترین لوک بولی سے یکجا کرتا ہے، اور پورے سرائیکی علاقے میں لوگوں کو ان کی کافیوں کی ٹیپ کے بول زبانی یاد ہیں۔"
+2. [agreement] "225 صفحات میں سے ایک تہائی سے زیادہ صفحات سماع کی تشریح اور اس کے دفاع کے لیے وقف کیا" -> with نے the verb agrees with the plural object صفحات, so it needs کیے, not کیا -> "اپنے طویل مقدمے میں انہوں نے 225 صفحات میں سے ایک تہائی سے زیادہ صفحات سماع کی تشریح اور اس کے دفاع کے لیے وقف کیے۔"
+NOTES: All other round 1 changes read naturally: the split sentence about روہی, the ملفوظات sentence, the quotation now closed with ؟, the sentence on شریف, the crowds at the عرس, the Abida Parveen split, the Surayya Multanikar sentence and روح کے عشقِ الٰہی. "فارسی ملفوظات کی صورت میں ایک کتاب میں" puts two میں close together; this is acceptable, and "کی صورت میں کتابی شکل میں" would not improve it. The verse line and its asterisks are intact. The round 1 taste notes remain taste.

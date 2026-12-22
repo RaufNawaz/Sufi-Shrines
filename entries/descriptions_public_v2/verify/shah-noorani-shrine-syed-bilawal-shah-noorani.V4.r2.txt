@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES:
+(none)
+NOTES: The round 1 fixes have turned the piece into a short, coherent story: a holy valley older than the saint, the cave and its stone where faiths meet, the dance and its healing, the road that brought crowds, the bombing, and devotion that endured. Each paragraph now leads from the one before, and the route paragraph hands on cleanly to the attack ("Before the attack of November 2016" -> "The shrine's fame and its throngs also made it a target"). The two quotations (the scholar's line on the cave, the Hinglaj comparison) are introduced without paraphrase, which is right for material this thin. The saint himself remains a shadow, but the article says so honestly, and the "placeless place of the divine" and the shared cave carry the spiritual heart. What remains is taste, none of it worth another round:
+- "Sehwan Sharif" in the 2010 pilgrim's sentence, after "Sehwan" twice before, may make a newcomer wonder whether it is another place; "who had come from Sehwan" would keep one name throughout.
+- The short form "Lahut" first appears in the paragraph on Hindu worship without being named as the short form; the italic "la-hut la-makan" just above makes it guessable, so it does not trip the reader.
+- "The valley's holiness is thought to be older than the saint and wider than Islam" partly restates "revered across religious traditions" from the paragraph before; one of the two could be lighter.
+- "the annual fair of Sehwan, which lasts three days" carries a small detail that does not serve the story; "which lasts three days" could go if length allows.
+- In the Overview, "draws pilgrims ... for its *dhamal*, the ecstatic trance dance of its pilgrims" says "pilgrims" twice in one sentence; "the ecstatic trance dance" would do.
+- "Ali's camel" is still unexplained to a reader new to Islam; the notes rightly reject adding an identification, and the phrase does not block understanding.

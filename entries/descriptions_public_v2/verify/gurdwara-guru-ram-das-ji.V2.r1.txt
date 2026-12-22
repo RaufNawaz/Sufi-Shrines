@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Gurdwara and Its Worship, para 2: the Urdu puts the bel tree before the well, so "اس کے شمال مغربی کونے میں" comes straight after "بیل کا ایک درخت" and could for a moment be read as the tree's corner. Readers will take it as the courtyard, but restoring the English order removes the doubt: "آگے ایک بالائی صحن تھا جس میں ایک جھنڈا نصب کیا گیا تھا۔ صحن کے شمال مغربی کونے میں ایک کنواں تھا اور بیل کا ایک درخت بھی تھا، اور مشرق کی جانب منقش اینٹوں کا ایک سیڑھی دار جھروکہ تھا۔"
+2. Amritsar and the Hymns, para 1: "یہ وسیع قطعۂ زمین" points back to land the Urdu has not mentioned yet, so the English link (Ramdaspur was founded on that tract) is only implied. Clearer: "کہا جاتا ہے کہ جس وسیع قطعۂ زمین پر یہ بستی بسائی گئی، وہ مغل شہنشاہ اکبر نے ... عطا کیا تھا۔" "Is said" still covers only the grant, as in the English.
+3. Amritsar and the Hymns, para 1: "a founder" becomes "ایک شہر کے بانی". The paragraph is about Ramdaspur, so this is a fair reading.
+4. Amritsar and the Hymns, last para: "اس پر پرتھی چند برہم ہو گئے" is a new sentence after "اسی روایت کے مطابق". It reads as part of the same story, so the hedge still holds. If you want the attribution to carry over explicitly, join it to the sentence before with "جس پر پرتھی چند برہم ہو گئے".
+5. The dropped glosses (gurdwara, Hindu spring festival, langar, qawwali, kafi, deorhi, jharokha, pujari) and the removed italics on ordinary words (شاہی گزرگاہ، ڈیوڑھی، جھروکہ، پجاری، قوال، کافیاں) are deliberate under the brief, so they are not omissions.

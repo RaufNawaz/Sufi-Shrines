@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope: applying .ur.r2.diff.txt in reverse to the current file and re-diffing reproduces .ur.r2.diff.txt byte for byte: one hunk, paragraph line 7, containing only the one listed change. No other line moved. Asterisks still balanced (8), no Latin letters.
+2. The change, "ایک روایت کا تعلق شاہ عبدالکریم کی زندگی کے ایک ایسے واقعے سے ہے جو بلڑی سے بہت دور پیش آیا۔": English "One story takes him far from Bulri". Naming شاہ عبدالکریم now carries the English "him" exactly, as V2 r2 note 6 asked. "far from Bulri" is kept as بلڑی سے بہت دور (بہت was already there in r2 and passed; it is the natural Urdu for "far" here and adds no claim). The hedge is intact: the sentence speaks of a روایت, and the next sentence keeps کہا جاتا ہے for the English "is said to". واقعہ is governed by روایت کا تعلق, so it does not turn the story into fact. Nothing added, nothing lost.
+3. In context: انہیں in the next sentence now resolves to شاہ عبدالکریم, so the Ahmadabad teaching is attributed to the right man, as in the English. No other fact in the paragraph is affected.

@@ -1,0 +1,40 @@
+Round 1 changes, gurdwara-chhevin-patshahi-mozang (V1 r1 notes 1 and 2; V4 r1 as applied or adjusted). Fragments shown are the exact replaced spans.
+
+OLD: Gurdwara Chhevin Patshahi stands on Temple Road
+NEW: Gurdwara Chhevin Patshahi, a Sikh place of worship, stands on Temple Road
+
+OLD: He was born on the day Guru Arjan went to the village of Dawali, and he was Guru from 1606 to 1644.
+NEW: He was Guru from 1606 to 1644.
+
+OLD: He refused to take up the religious symbols of Guruhood, and his words declared what his Guruship would be: "My rosary
+NEW: He refused to take up the religious symbols of Guruhood: "My rosary
+
+OLD: to take revenge on Chandu Lal. Chandu Lal had been appointed Diwan of Lahore, a high office of state, by the Mughal authorities.
+NEW: to take revenge on Chandu Lal, whom the Mughal authorities had appointed Diwan of Lahore, a high office of state.
+
+OLD: The Guru then claimed his father's rosary, and claimed *qisas*, retaliation,
+NEW: The Guru then claimed his father's rosary, and *qisas*, retaliation,
+
+OLD: the Guru later came to a cordial relationship with the emperor. Accounts differ over where he settled, whether at Kartarpur or at Kiratpur on the Sutlej.
+NEW: the Guru later came to a cordial relationship with the emperor.
+
+OLD: His eldest son, Baba Gurditta, died in his lifetime, and he appointed Har Rai, the younger son of Baba Gurditta, who sat in the place of his grandfather.
+NEW: His eldest son, Baba Gurditta, died in his lifetime, so he appointed Gurditta's younger son, Har Rai, who sat in the place of his grandfather.
+
+OLD: before they went on to Amritsar. The gurdwara that stands there, built in honour of the memory of Guru Hargobind, is known as Gurdwara Bibi Kaulan.
+NEW: before they went on to Amritsar. A different gurdwara stands there, built in honour of the memory of Guru Hargobind and known as Gurdwara Bibi Kaulan.
+
+OLD: Tradition dates the Guru's coming to 1619. Accounts differ over how long he stayed; the gurdwara remembers a visit, one of several halts that Guru Hargobind made in and around Lahore.
+NEW: Tradition dates the Guru's coming to Mozang to 1619. Accounts differ over how long he stayed; the gurdwara remembers a visit.
+
+OLD: There was a brick well and a *musafir-khana*, a travellers' lodge, and a brick *chaubara*, an upper room, with a stone floor and marble, was called the Darbar.
+NEW: There was a *musafir-khana*, a travellers' lodge. A brick *chaubara*, an upper room with a stone floor and marble, was called the Darbar.
+
+OLD: , and beside it lay a small garden. There was also a plastered brick platform three feet high.
+NEW: , and beside it lay a small garden.
+
+OLD: Above the platform was an arched doorway with a railing,
+NEW: Above a plastered brick platform three feet high was an arched doorway with a railing,
+
+OLD: It remains distinguished among the city's several Chhevin Patshahi gurdwaras, each marking a separate halt in Guru Hargobind's travels.
+NEW: (cut)

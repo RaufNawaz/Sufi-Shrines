@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-10T21:26:58Z",
+  "expires_at": "2026-11-10T22:56:58Z",
+  "note": "v2 revision verify-ur [renewing own claim; previous holder sched-rev-2026-11-10k]",
+  "released_at": "2026-11-10T21:29:23Z",
+  "released_by": "sched-rev-2026-11-10k",
+  "session": "sched-rev-2026-11-10k",
+  "slug": "rev__ram-mandir-saidpur-ram-kund-mandir",
+  "status": "released"
+}

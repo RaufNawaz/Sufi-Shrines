@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 2 issue 1 is resolved. "In the final analysis, he taught, the last word lay with another verse:" no longer says what the verse says before it says it, and the verse now lands with its own force. "In the final analysis" and "the last word" overlap a little. If a smoother line is wanted, "Yet the last word, he taught, lay with another verse:" would do. This is taste.
+- Round 2 issue 2 was rejected for accuracy: the team version never calls the verses Quranic, and the article may not add that. The rejection is reasonable. A general reader may still wonder what kind of "verse" is meant. The archaic diction ("Lo!", "enjoineth") and "the grace of Allah" make a scriptural source plain enough, so this is not a fault.
+- Round 2 issue 3 is resolved. "He was a shaikh, a Sufi master, who moved among sultans" glosses the term at its first use, and the sentence still reads cleanly.
+- Round 2 issue 4 is resolved. The article now ends on "the sanctity of Multan, the 'City of Saints', finds its most visible expression". The nickname is anchored to Multan, and the close no longer leaves the reader with a puzzle.
+- Round 2 issue 5 is resolved. With no new name in the final scene, attention stays on the dying saint, and "Then he led the sunset prayer" follows without a jolt.
+- The V1-note changes help the reader too. "Rukn-ud-Din answered that it had been the best man of the city" settles the question of which of the two shaikhs is speaking (my round 2 taste note). "Rukn-ud-Din's khanqah" names the subject after the Mecca devotee paragraph. Taste only: "Following the tradition set by his father and grandfather" is still loosely attached to "khanqah" rather than to a person. A possible reword is "As in his father's and grandfather's time, Rukn-ud-Din's *khanqah* at Multan was ...". This is optional.
+- I read the whole article again. The changes introduce no new stumble, no broken transition, no paraphrase before a quotation, and no dangling referent. The taste points carried over from round 2 still stand and are for the record only: illness to funeral without a pause, the shift from Ibn Battuta to the teaching, "Accounts ... differ" four times, and Shihab al-Din Suhrawardi and Nasir al-Din Chiragh Dihlawi left unintroduced. The length is unchanged in effect, at 0.58 of v1.

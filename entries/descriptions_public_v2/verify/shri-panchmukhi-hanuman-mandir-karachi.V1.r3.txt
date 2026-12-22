@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Change 1, "Hanuman's stories are told in many places beyond Karachi, and in two legends he makes water flow.": supported, since the team version has two water legends, "neither set in Karachi". Through the "and", the sentence still places them beyond the city. The next sentences keep both framed as legend ("is said to have been created", "In the other"). The grammar is sound.
+- Change 2, "on a temple wall, he was painted": a supported cut (Khalid: "on the wall of a Valmiki temple"). The quotation is unchanged and verbatim, and "he" still clearly refers to Hanuman.
+- Change 3, "Hindus started leaving especially after the Karachi riots of January 1948": this follows Boivin's "started leaving Sindh especially after the Karachi riots in January 1948" closely. Coming straight after "246,000 Hindus had already left Sindh", the words "started leaving" read a little oddly. But they mirror the team version and are not an error. Using "Hindus" in place of "the Hindu Sindhis" is consistent with the rest of the paragraph and loses nothing.
+- Change 4, the cut of "Karachi has also known violence against Hindus.": leaving it out is allowed. "By the census of 1998 the Hindus were the largest minority in the country" now follows the demography sentence cleanly, and its referent is clear. Nothing central to the temple is lost.

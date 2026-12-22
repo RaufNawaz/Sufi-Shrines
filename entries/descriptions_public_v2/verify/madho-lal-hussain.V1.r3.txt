@@ -1,0 +1,34 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Round 2 issue 1 is fixed. The new text reads: "in a signature that has become famous in its own right, *Kahe Hussain, faqir Sain da*. In it he calls himself the Lord's faqir, and elsewhere *fakir nimana*, the lowly faqir: a faqir without *ma'an*, or pride, worthless, wretched, of the lowest order." This is supported:
+   - The team version glosses the signature as "Says Hussain, the humble faqir of the Lord". Alam says that in almost every concluding line Hussein calls himself "fakir nimana (the lowly fakir) or fakir Sain da (the Lord's fakir)".
+   - Alam glosses nimana as "a fakir without ma'an or pride, worthless, wretched, of the lowest order".
+   - "In it" resolves to the signature. "elsewhere" no longer claims "almost every" for *fakir nimana* alone, and it no longer clashes with the sentence before it.
+   - Spelling the English word "faqir" is a spelling choice only. The words are not set in quotation marks.
+2. Every other change since round 2 was checked against the team version, and each is supported:
+   - "He turns, too, on his own title:" is supported. The team version: "He refuses the title of master". The verse that follows is unchanged, with the correct credit (Naveed Alam).
+   - "where a century earlier the mystic poet Kabir had shown the blend of Sufi and *bhakti*, Hindu devotional, ideals that Shah Hussain would share" is supported. Kugle writes that Kabir "displays the same kind of Sufi-bhakti synthesis a century earlier". Kugle also says that Shah Hussayn "belongs to the tradition of Kabir and Guru Nanak ... this fusion of Sufi and bhakti ideals". The blend now has its referent.
+   - "it runs through his poetry as *lal*" is supported. Alam reads the red into the poetry as "the colour of passion: lal (red)".
+   - "he danced through the streets of sixteenth century Lahore" is a cut of Kugle's "singing and playing musical instruments while dancing in the streets". The cut is still true.
+   - "The Punjabi mystical verse of its saint is still sung by ordinary people four centuries on" is supported. The team version: "a body of Punjabi mystical verse that ordinary people still sing four centuries on".
+   - "stands the shrine of Madho Lal Hussain" drops "Hazrat". That is fine.
+   - "Hassu is Hussain and Hussain is Hassu" changes only the spelling of a name in reported speech. It is not set in quotation marks, and the meaning is unchanged.
+   - "died in 1646, at the age of seventy three" drops the hijri year. That is fine.
+3. These cuts lose nothing that matters and leave no sentence misleading or with a dangling referent:
+   - The *darvesh* notebook. The *faqr* paragraph now ends on the teaching, and "Among the holy men of the city he had many companions" still points to Hussain.
+   - Diwana's sources. The next sentence, "It is even said that Shah Hussain travelled to Amritsar", names its subject.
+   - The Deputy Commissioner's fair. "Today the fair has been drawn back ..." follows on cleanly from the Ranjit Singh sentence.
+   - The Firoz Shah Tughlaq clause. This v1 consensus fact is now left out, not contradicted. "His was a family of weavers that had once been Hindu" stands, and the next sentence on the weavers of the Punjab coming into Islam still reads true.
+4. Re-read in full. Every pronoun and referent resolves correctly, including:
+   - "He was a dervish" (Bahlol)
+   - "The chief, the story goes, arrested him" (the police chief)
+   - "Among those close to him" (Madho)
+   - "He wrote a Persian poem" (Shaykh Mahmud)
+   - "In it he calls himself" (the signature)
+5. Spot checks:
+   - The Khan-i Khanan sentence rests on Kugle's clean sentence, not on Chishti's uncertain reading.
+   - "laughing like a woman", twenty *kanals*, eight to ten thousand daily visitors and the 100,000 to 125,000 at the *ʿurs* are all as the team version gives them.
+6. All six quotations are unchanged since round 2, are verbatim and are rightly attributed. Every v1 consensus choice stands, with the Firoz Shah clause now left out, which is allowed. No uncertain or [OCR?] reading appears. There is no citation, source narration, signposting, archive or process language. The spiritual heart and core identity are intact: the path of blame, love over law, the lowly faqir, the *kafi* in a woman's voice, the joined names, why pilgrims come, and the Mela Chiraghan.

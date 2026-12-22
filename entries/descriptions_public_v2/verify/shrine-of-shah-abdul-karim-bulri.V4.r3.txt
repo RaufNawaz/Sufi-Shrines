@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- All six round 2 fixes are in and read well. The closing section is now short and ends on the three books and the living shrine. The motif paragraph no longer reads as a checklist. The "that line is followed by" wording makes the prose quotation clear enough. The opening says plainly what the place is, whose it is and why people come.
+- The pilgrims at the *ʿurs* still appear three times (Overview, the end of The Shrine and Its Devotion, the last sentence of Legacy). The middle one now reads cleanly, and the last works as a closing echo, so this is taste. If the coordinator wants one fewer, end that sentence at "...held on the day of his *ʿurs*." and let the Legacy close carry "still draws pilgrims".
+- "he was himself a *murid*": "himself" points to his being a master, which the reader has not yet been told; "he was a *murid*" reads more smoothly. This is taste.
+- "and Shah Abdul Latif's father, Shah Habib, came of Shah Abdul Karim's line" repeats what "his descendant in the fourth generation" has just said, and adds a name the story does not use again. It could be CUT (ending the sentence at "...in the fourth generation."), but length is tight, so it is optional.
+- "His verses allude to Sasui, and one that names Bhambhore sets love..." repeats the previous sentence's point about Sasui, and Bhambhore is never explained for a newcomer. A tighter version would be: "One of his verses sets love for the beloved against attachment to the world:". This is taste. The place name still appears in the verse itself.
+- "the one crooked word" and "the poet of Bhit" stay slightly opaque to a newcomer, and "laborious life" can read as "tedious". Nothing in the text can explain them without adding something, so they are taste.
+- The shrine section still says little about what a visitor sees or does, and the life says little about what he taught. The verses carry the spiritual heart (the beloved is near, look inward) well enough.
+- Quotation count (two verses, one prose line) suits the material. As noted in round 2, the verses still lack the original-script paragraph and translator credit that the brief's verse shape calls for. That is for the coordinator and V1, not a reading issue.

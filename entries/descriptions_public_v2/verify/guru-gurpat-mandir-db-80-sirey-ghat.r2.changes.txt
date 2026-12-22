@@ -1,0 +1,31 @@
+OLD: 
+
+One of the city's Sufi shrines drew Hindus too. The *dargah*, or shrine, of Qutub Ali Shah, a famous Sufi of Hyderabad, stands in Jahaniyya, a neighbourhood of the city. Its *sajjada nashin*, the hereditary custodian, came from Pakistan twice, in 1957 and in 1980, to perform the *dastarbandi*, the ceremony of tying the turban, for two Hindu Sufis.
+
+## After Partition
+NEW: 
+
+## After Partition
+
+OLD: After Partition the *darbars* of Sindh were for the most part preserved, with different arrangements for their management, often with Indian *gaddi nashins*, the holders of the seat, or followers paying the keepers. Despite the changing diplomatic relations between Pakistan and India, it was always possible to travel across the border. The *darbars* that the migrants founded in India are not centred on tombs, unlike those of Sindh. In the early twenty first century the government paid for a wave of restorations of temples across Sindh.
+NEW: After Partition the *darbars* of Sindh were for the most part preserved, with different arrangements for their management, often with Indian *gaddi nashins*, the holders of the seat, or followers paying the keepers. In the early twenty first century the government paid for a wave of restorations of temples across Sindh. The *darbars* that the migrants founded in India are not centred on tombs, unlike those of Sindh. Despite the changing diplomatic relations between Pakistan and India, it was always possible to travel across the border.
+
+One of Hyderabad's Sufi shrines had Hindu followers too. The *dargah*, or shrine, of Qutub Ali Shah, a famous Sufi of Hyderabad, stands in Jahaniyya, a neighbourhood of the city. Its *sajjada nashin*, the hereditary custodian, came from Pakistan twice, in 1957 and in 1980, to perform the *dastarbandi*, the ceremony of tying the turban, for two Hindu Sufis.
+
+OLD: The communities who refused the Khalsa, the order of initiated Sikhs,
+NEW: The communities who refused the Khalsa, the order of baptised Sikhs,
+
+OLD: Many Lohanas in Sindh follow the teachings of Nanak, which somewhat obscured their religious affiliation for the colonial officers.
+NEW: Many Lohanas in Sindh follow the teachings of Nanak, and this once somewhat obscured their religious affiliation in the eyes of colonial officers.
+
+OLD: portraits of Guru Nanak alongside Hindu deities.
+NEW: portraits of Guru Nanak alongside Hindu deities. It is common to cover one's head before walking into a *tikana*, in this sense the temple that holds the Guru Granth Sahib, the holy book.
+
+OLD: Today many middle and upper class Hindus in Sindh are followers of the Nanak *panth*. It is common to cover one's head before walking into a *tikana*, in this sense the temple that holds the Guru Granth Sahib, the holy book. In Sindh
+NEW: Today many middle and upper class Hindus in Sindh are followers of the Nanakpanth. In Sindh
+
+OLD: Dalpat Sufi seems to have stayed in a place in Hyderabad that can be called a *darbar*.
+NEW: The place in Hyderabad where Dalpat Sufi seems to have stayed can itself be called a *darbar*.
+
+OLD: the formula *Sab ka malik ek hai*
+NEW: the saying *Sab ka malik ek hai*

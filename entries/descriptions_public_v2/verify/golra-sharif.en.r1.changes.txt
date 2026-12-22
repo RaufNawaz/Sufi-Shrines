@@ -1,0 +1,45 @@
+golra-sharif English changes after V1 r1 FAIL and V4 r1 FAIL; every issue applied, in the verifier's wording unless noted; 10 November 2026, sched-rev-2026-11-10a.
+
+[V4 1]
+OLD: the shrine of Hazrat Pir Sayyid Meher Ali Shah, who died in 1937. He was one of the most influential Chishti saints
+NEW: the shrine of Pir Meher Ali Shah, who died in 1937. He was one of the most influential Sufi saints
+
+[V4 2]
+OLD: is among the most visited of the Pothohar region and of the area around Islamabad and Rawalpindi
+NEW: is among the most visited around Islamabad and Rawalpindi
+
+[V4 3]
+OLD: of Sial Sharif, who died in 1882.
+NEW: of Sial Sharif.
+
+[V4 4]
+OLD: He united the roles of scholar, poet and *shaykh*, or spiritual master, and he wrote in defence
+NEW: He wrote in defence
+
+[V4 5, with V1 r1's note ('among others')]
+OLD: from the Persian verses of Jami, Hafiz and Rumi to the Punjabi poetry of Meher Ali Shah and Ghulam Farid, and the classical Hindi of Amir Khusrau.
+NEW: from the Persian verses of Rumi, among others, to the Punjabi poetry of Meher Ali Shah.
+
+[V4 6 and 7]
+OLD: most famously in his work *Saif-e-Chishtiyai*, and he was said to be one of those most influential in marginalising and stigmatising Ghulam Ahmad. At the same time he was attracted to the Khilafat movement, which gathered around the largely symbolic figure of the Ottoman caliph, and he permitted his disciples to support it.
+NEW: most famously in his work *Saif-e-Chishtiyai*.
+
+[V1 1 and V4 8]
+OLD: Among his disciples was Khwaja Hasan Nizami, and the story of his discipleship shows how a seeker came to a Sufi master.
+NEW: Among his disciples was Hasan Nizami.
+
+[V4 9]
+OLD: Meher Ali Shah died at Golra in 1937 and was buried there. / ## The Shrine Today / His shrine at Golra is a large and busy complex.
+NEW: ## The Shrine Today / Meher Ali Shah died at Golra in 1937 and was buried there. His shrine is a large and busy complex.
+
+[V4 10]
+OLD: As a centre of both pilgrimage and learning, Golra Sharif carries the saint's legacy of devotion joined to scholarship.
+NEW: (cut)
+
+[V4 11 (rephrased: 'one Rawalpindi home' for 'one family's', since the team version names a person, not a family)]
+OLD: In Rawalpindi, the living room wall of Mama Ji carries "popular prints of the saints" Abdul Qadir Jilani of Baghdad, Pir Meher Ali Shah of Golra and Baba Lal Shah.
+NEW: In one Rawalpindi home, a living room wall carries "popular prints of the saints", Pir Meher Ali Shah of Golra among them.
+
+[V4 12]
+OLD: Pir Meher Ali Shah stands among the towering figures of modern Sunni Sufism in South Asia.
+NEW: (cut)

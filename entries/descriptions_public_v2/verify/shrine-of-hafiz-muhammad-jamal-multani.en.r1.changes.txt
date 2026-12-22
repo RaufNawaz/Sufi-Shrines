@@ -1,0 +1,43 @@
+shrine-of-hafiz-muhammad-jamal-multani: English round 1 changes (V4 r1 issues 1 to 11, V1 r1 note 2). Old -> new, exact.
+
+[V4 3] OLD: He became a disciple of Khwaja Noor Muhammad Maharvi, a leading Chishti master of the region. He was the third of the master's four chief *khalifas*, the deputies a Sufi master appoints to carry on his line, who were called *sahib-e qurb*, those of nearness.
+NEW: He became a disciple of Khwaja Noor Muhammad Maharvi, a leading Chishti master of the region, and one of the master's four chief *khalifas*, the deputies a Sufi master appoints to carry on his line, who were called *sahib-e qurb*, "those of nearness".
+
+[V4 1] OLD: Their generation belongs to a longer story: the Nizami Chishtis came to prominence in the eighteenth century, principally in Delhi, the Deccan and the Punjab, through masters who were related to, but in tension with, local political leaders.
+NEW: Their generation belongs to a longer story: in the eighteenth century their branch of the Chishtis came to prominence, principally in Delhi, the Deccan and the Punjab.
+(moved to the end of The Saint's first paragraph, with the sayings sentence; the old second paragraph no longer exists)
+
+[V4 2] OLD: Hafiz Jamal became a renowned teacher and a poet in his own right.
+NEW: CUT
+
+[V4 2, softened] OLD: His sayings, his *malfuzat*, the collected sayings of a Sufi master, were gathered in three collections: the *Gulzar-e Jamaliya* by Allama Abd al-Aziz Parharvi, the *Anwar-e Jamaliya* by Ghulam Hasan, and the *Asrar al-Kamaliya* by Zahid Shah.
+NEW: His sayings, or *malfuzat*, were gathered in three collections, the *Gulzar-e Jamaliya* by Allama Abd al-Aziz Parharvi, the *Anwar-e Jamaliya* by Ghulam Hasan and the *Asrar al-Kamaliya* by Zahid Shah.
+
+[V4 4] OLD: In Multan, it is held, the Chishti *silsila*, the spiritual lineage handed down from master to disciple, flourished thanks to him. The wider spread of its Nizamiya Fakhriya line through the Punjab is credited to Sulaiman Taunsvi.
+NEW: In Multan, it is held, the Chishti *silsila*, the spiritual lineage handed down from master to disciple, flourished thanks to him, while its wider spread through the Punjab is credited to Sulaiman Taunsvi.
+
+[V4 5] OLD: The order had touched Multan long before: when the Chishti master Qutb ad-Din visited the city, Farid ad-Din pledged allegiance to him there. It was also in Multan that Qutbuddin Bakhtiyar Kaki, coming from Baghdad, met Shaikh Bahauddin Zakariya.
+NEW: The order had touched Multan long before: it was there that Farid ad-Din pledged allegiance to the visiting Chishti master Qutb ad-Din.
+
+[V4 6, adapted] OLD: Hafiz Jamal is said to have taken part in the resistance to Sikh attacks on Multan. Sulaiman Taunsvi, for his part, urged his own followers to take part in the resistance against Sikh aggression in the Punjab. Those attacks belonged to a longer conflict over the city, which Ranjit Singh conquered in the Sikh period. Hafiz Jamal died in 1811, and his shrine is in his native city.
+NEW: Hafiz Jamal is said to have taken part in the resistance to Sikh attacks on Multan, part of a longer conflict over the city, which Ranjit Singh conquered. Sulaiman Taunsvi, for his part, urged his own followers to take part in the resistance against Sikh aggression in the Punjab.
+(now the last two sentences of The Saint's second paragraph; the death moves to the shrine section, V4 9)
+
+[V4 7] REORDER: sections now Overview, The Saint, Poetry in the City of Saints, The Shrine and Its Devotion; the closing paragraph ("Hafiz Muhammad Jamal Multani is remembered as the master ...") unchanged, now the last paragraph of The Shrine and Its Devotion.
+
+[V1 note 2] OLD: A poem of Sachal speaks of Shams-i Tabriz, the spiritual beloved of Maulana Rumi, who, Indian tradition holds, was flayed alive by the mullahs in Multan, where his shrine is still venerated.
+NEW: A poem of Sachal speaks of Shams-i Tabriz, Maulana Rumi's spiritual beloved, who, Indian tradition holds, was flayed alive by the mullahs in Multan, where his shrine is still venerated.
+
+[V4 8] OLD: Poetry is still sung at the city's tombs.
+NEW: CUT (V1 note 1 moot)
+
+[V4 9] OLD: The tomb is a fine piece of late Mughal funerary architecture: a square chamber rising to a drum of twelve sides and a hemispherical dome. It is especially valued because it preserves original wall paintings of the Mughal era. That is a rarity, since the murals of most such monuments have been lost to whitewash and renovation.
+NEW: Hafiz Jamal died in 1811 and lies in his native city. His tomb, a fine piece of late Mughal funerary architecture, is a square chamber rising to a drum of twelve sides and a hemispherical dome. It is especially valued because it preserves original wall paintings of the Mughal era, a rarity, since the murals of most such monuments have been lost to whitewash and renovation.
+
+[V4 10, adapted] OLD: By the middle of the eleventh century, Sufism had reached the lands around Multan.
+NEW: CUT
+(the Guru Nanak sentence kept unchanged: "In the days of Guru Nanak, Multan was one of the biggest cities of the Punjab, known for the shrines of Muslim saints and for its Jain and Hindu temples, a sacred space for people of all religious denominations.")
+
+[V4 11] OLD: Music, too, is heard around the shrines of the city. Some performers of Sufi music sing around shrines in Multan, as in Sahiwal, to earn a living. In an earlier age a *qawwal*, a singer of *qawwali*, the devotional music of the Sufis, named Abu Bakr came from Multan to visit the teacher of Nizam ad-Din.
+NEW: Music, too, is heard around the shrines of the city, where some performers of Sufi music sing, as they do in Sahiwal, to earn a living.
+(now the last sentence of the devotion paragraph; the separate music paragraph no longer exists)

@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff: diff of verify/garh-maharaja-shorkot.ur.r2.backup.md against the current .ur.md gives a single hunk (9c9), and every other line is byte identical. Inside line 9, the only words that changed are "بیان کیا جاتا ہے کہ" -> "روایت ہے کہ", exactly as listed in verify/garh-maharaja-shorkot.ur.r3.changes.txt (V3 r2 issue 1).
+2. Changed sentence against the English "Tradition ties his very name to her, though accounts of how he came by it differ": "روایت ہے کہ" renders "Tradition" more closely than the old "بیان کیا جاتا ہے", so the tradition framing is kept and is in fact tighter. The hedge "اگرچہ اس بارے میں بیانات مختلف ہیں" is unchanged and still attaches to how he got the name. Nothing has been made more specific.
+3. "نام بی بی راستی ہی نے رکھا تھا" (she gave him the name) is a little more concrete than "ties his very name to her". But this wording was already in r2 and passed, the next sentence's quotation ("she named me 'Bahu'") supports it, and it sits inside the tradition framing and the hedge. This is taste, not a fault.
+4. The meaning of the name is still its own sentence after the hedge, so it does not read as one of the differing accounts.

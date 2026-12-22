@@ -1,0 +1,28 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [wording] "These are the words of a legend, not a description of any person." The legend before it is now told in paraphrase, not quoted (the colonial wording was left out on purpose; v1 For Rauf 1), so "the words" points at words the reader is not shown. The meaning is the team version's own caveat and nothing in it is false. If you want it closer to what the reader sees: "This is the legend as it was told, not a description of any person."
+2. [continuity, carried from r1 n3] "In the legend as colonial writers told it, this miracle continued in a changed form after the saint's death." The paragraph before describes women praying at the *darbar*, which a reader may take as after his death, so "continued ... after the saint's death" fits it a little loosely. The team version's colonial legend has the miracle in his lifetime first. The sentence does not mislead on any fact, so it is not an issue.
+3. [scope] "Most of those who come to the *dargah*, the shrine complex, are women, in contrast to the mosques, which are frequented by men." The team version gives Malik's "the dargâh is a female domain, at least in quantitative terms". It is filed under this shrine's reputation, so applying it to this shrine is supported. The present tense rests on a 1998 observation, the same as v1 had it.
+4. [placement] "It has a particular reputation for fertility, justice and punishment." This is the team version's own sentence about the shrine (Fertility, Justice and Punishment), moved up into the Overview. It is supported, but standing there without the vow of a child or the story's holy hand, "justice and punishment" gets no explanation until later. This is a matter for V4, not for fidelity.
+5. [inference] "It was once the custom for parents who had sought a child through his intercession to leave the child ...". The team version's quotation does not itself say which child was left, but its placement under "the vow of a child" and the "vow ... to present the child when born" that follows support the reading. Acceptable.
+6. Checked and supported, including every change made since r1:
+   - The reputation sentence in the Overview.
+   - "In time he is said to have settled in Gujrat". This does not tie the move to the deathbed or to a reason for leaving Sialkot, as v1 judgement call 3 requires.
+   - The Qadiri initiation and the Chishti grace, given as separate claims ("from a third order, the Chishtis", a gloss of the team version's "Chishti family").
+   - The 1870s virtues sentence. *jazb*, *ishq*, *zuhd* and *riyazat* are kept distinct, and the ranking and the virtues are both Lahori's.
+   - The Jammu clause cut. The infanticide claim is still framed "it is said".
+   - The Nala Dek clause cut. The Chenab bridge and "a bridge on the Lahore highway over the river Deg" are supported (Bhandari, and the team's Legacy has "the Lahore highway"). "then a small town" is supported by *qasba* and by "had never been much of a place".
+   - "just as his bridges earned him *Daryai*", which follows v1 judgement call 9.
+   - The Aurangzeb and 1870s anchors, which are firm.
+   - "Yet the takeover, it has been observed, did not wholly change ...", which is verbatim in substance from Malik.
+   - The merged microcephaly sentence.
+   - The 'Bain' paragraph. "does not refer directly" is kept, the dream orders are told as the *mujawir*'s claim, and the verdict is framed as one scholar's reading.
+7. Quotations. Both are verbatim from the team version and correctly given as a modern sketch's words (Malik, unnamed, as rule 2 allows): "Muslims as well as Hindus, became famous for his miracles and received large gifts" / "but refused to accept land grants"; "would make a vow either to present the child when born or make an offering to the shrine". The team version has no verse or saying of the saint's own, so two quotations is the honest count.
+8. Rules checked:
+   - Consensus choices: 1675 with "accounts of the year differ"; around 1581; Shah Saidan Sarmast with "so do the names given to his master"; no settled order; no chain given link by link; 1898; "since the middle of the twentieth century"; January 1839 with "Accounts differ". All are kept.
+   - Uncertain readings: none appear (Sayyidnam, Shahr Allah, 1087 AH, the seventeenth regnal year, the Raich).
+   - Language: no source narration, archive or process language, and no em or en dash in the prose.
+   - Core identity is intact: who (a Sufi of the Mughal period), where (Gujrat), which tradition (Suhrawardi master, no settled order), why people come (devotion, a child sought through his intercession, the *ʿurs* and *langar*) and the central practice (service through public works and charity).

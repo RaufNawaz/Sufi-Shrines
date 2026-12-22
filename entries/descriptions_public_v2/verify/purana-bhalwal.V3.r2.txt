@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Change 1 (Chaj Doab) reads well: "خصوصاً عرس کے موقع پر" closes the sentence naturally, and the next sentence explains چاج دوآب straight after its first mention. The doab is named before it is explained, but the gap is one sentence, so this is acceptable.
+- Change 2 (no اہم): "شاہ سلیمان ایک موڑ کی حیثیت رکھتے ہیں" is grammatical but a little bare, because a person being called "a turning point" sounds more abstract in Urdu without a qualifier. If more weight were wanted, "تاریخ میں ایک سنگِ میل" is an option, but this is taste. The sentence is correct as it stands.
+- Change 6: "انہوں نے" correctly points to شاہ معروف چشتی, the subject of the relative clause just before it ("جنہیں ... اجازت حاصل تھی"). It is clear.
+- Changes 4 and 5: the word منقبتوں now comes in three sentences in a row, with "ان منقبتوں" twice back to back. This is mild repetition. Using a pronoun instead would bring back the ambiguity that round 1 fixed, so it is better left as it is.
+- Change 3 reads naturally, and its agreement is correct (ضربیں ... نمایاں ہوتی ہیں).
+- The taste notes left from round 1 still apply, all minor: the two سے in "پیار سے ... کے لقب سے", "ان کے والد" opening two sentences in a row, "اب بھی" next to "آج بھی", and "قوال قوالی".
+- The whole article reads smoothly. It uses Western digits (1604, 1870) and has no Latin letters.

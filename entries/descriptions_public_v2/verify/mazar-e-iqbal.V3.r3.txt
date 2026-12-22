@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope: only line 41 differs from the r2 backup, and only in the one sentence listed in the changes file; the rest of the file is unchanged.
+2. New sentence: "\"خضرِ راہ\" جیسی نظموں میں اقبال نے اپنے عہد کی غربت اور غلامی پر بھی اسی طرح کھوجتی ہوئی نگاہ ڈالی، اور اس بات پر زور دیا کہ ایمان کا پیغام انسانوں کی اس دنیا میں انصاف کا مطالبہ بھی ہے۔" This is the r2 V3 proposal applied verbatim. "نگاہ ڈالنا" with "اقبال نے" is grammatical and idiomatic, and it conveys the deliberate look that "کھوجتی ہوئی" needs; the contradiction of "کھوجتی ہوئی نظر ... پڑی" is gone. The shared subject now carries cleanly into "اور اس بات پر زور دیا" without needing "انہوں نے".
+3. Fit: "اسی طرح" points back naturally to the Shikwa / Jawab-e-Shikwa sentences just before it, so it does not dangle. Using "نگاہ" here also avoids repeating "نظر" from the paragraph's first sentence. "بھی ... اسی طرح" is slightly doubled but normal in Urdu prose; not a fault.
+4. No new spelling, punctuation or agreement error introduced.

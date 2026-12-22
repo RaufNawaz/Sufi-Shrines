@@ -1,0 +1,16 @@
+VERDICT: FAIL
+ISSUES:
+1. [ambiguous pronoun] "صحن میں بیل کا ایک درخت بھی تھا، اس کے شمال مغربی کونے میں ایک کنواں تھا، اور مشرق کی جانب منقش اینٹوں کا ایک سیڑھی دار جھروکہ تھا۔" -> "اس کے" can be read as the bel tree as easily as the courtyard, and a tree has no corner. Name the courtyard again. -> "صحن میں بیل کا ایک درخت بھی تھا۔ صحن کے شمال مغربی کونے میں ایک کنواں تھا اور مشرق کی جانب منقش اینٹوں کا ایک سیڑھی دار جھروکہ تھا۔"
+2. [tangled sentence / wrong connective] "البتہ ان کے دو بیٹے پرتھی چند اور ان سے چھوٹے ارجن ایک بہت بڑی جائیداد پر آپس میں الجھ پڑے، جو عملاً رام داس پور کا پورا شہر تھی۔" -> the relative clause "جو ... تھی" comes after the verb, cut off from "جائیداد", so it can be misread as referring to the brothers. "البتہ" also reads as a contrast with nothing to contrast. The names need commas around them as an apposition. -> "بہرحال ان کے دو بیٹے، پرتھی چند اور ان سے چھوٹے ارجن، ایک ایسی وسیع جائیداد پر آپس میں الجھ پڑے جو عملاً رام داس پور کا پورا شہر تھی۔"
+3. [repetition] "ہر آٹھویں دن اس سے بڑا اجتماع ہوتا تھا، جس میں مردوں اور عورتوں کا بڑا مجمع لگتا۔" -> "بڑا اجتماع ... بڑا مجمع" in one sentence, right after "بڑے مجمعوں" in the previous paragraph and just before "بڑا جلسہ". "اس سے بڑا" also needs "بھی". -> "ہر آٹھویں دن اس سے بھی بڑا اجتماع ہوتا تھا جس میں مرد اور عورتیں کثیر تعداد میں شریک ہوتے۔"
+4. [unidiomatic collocation] "سکھوں کی مقدس کتاب گرو گرنتھ صاحب میں بھی رام داس کے کلام کو نہایت عزیز مقام حاصل ہے۔" -> "عزیز مقام" is not an Urdu collocation. A thing is held dear (عزیز رکھا جاتا ہے), or it holds a high place (بلند مقام). -> "سکھوں کی مقدس کتاب گرو گرنتھ صاحب میں بھی رام داس کا کلام نہایت عزیز رکھا جاتا ہے۔"
+5. [repetition] "روایات مختلف ہیں" appears three times, about his boyhood, the number of his sons and the building of the gurdwara. Vary the third. -> "گوردوارہ کب اور کس کی خواہش پر تعمیر ہوا، اس پر روایتیں متفق نہیں۔"
+6. [punctuation] "اور گانے والے صرف سکھ نہیں تھے: قوال توحید کے رنگ میں رنگی ہوئی کافیاں سنا کر لوگوں کو محظوظ کرتے تھے۔" -> a colon used as English clause punctuation. Use Urdu "؛" or "،". -> "یہاں گائیکی بھی ہوتی تھی اور گانے والے صرف سکھ نہیں تھے؛ قوال توحید کے رنگ میں رنگی ہوئی کافیاں سنا کر لوگوں کو محظوظ کرتے تھے۔"
+NOTES:
+- "حالیہ برسوں میں ... گرو کے یومِ پیدائش پر سکھ زائرین ان کی جائے پیدائش پر حاضر ہو کر": "پیدائش" twice and "پر ... پر" sound heavy. "اس مقام پر حاضر ہو کر" would be lighter. "جائے پیدائش" also recurs often across the article.
+- "پرورش گاہ" is understandable but rare. "جائے پیدائش اور پرورش کی جگہ" reads more naturally.
+- "جدّہ" is correct but formal. "دادی" or "نانی" would be more natural if the source says which grandmother. Do not choose one without checking.
+- "اگرچہ امر داس کے ہاں اولاد موجود تھی، پھر بھی ..." partly repeats the sentence before it about choosing a successor. It is acceptable as emphasis.
+- "کیونکہ یوں یہ ان دو شہروں کو جوڑ دیتا ہے": "یہ" is meant to be the gurdwara but follows "پیدا ہونا". "کیونکہ یوں یہ گوردوارہ ..." is clearer.
+- "ایک بازار کی جنوبی گلی میں" is slightly unclear, but it cannot be sharpened without the source.
+- The last paragraph repeats "یہ گوردوارہ" in consecutive sentences. That is a minor point.

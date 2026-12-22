@@ -1,0 +1,65 @@
+mithankot-kot-mithan, English, round 1 fixes
+
+OLD: A Chishti saint of the Kot Mithan line, he poured the mysticism of the unity of being into verses sung in the sweet Seraiki ...
+NEW: A Chishti saint of the Kot Mithan line, he poured the mysticism of the unity of being, the teaching that God is everything, the only reality, into verses sung in the sweet Seraiki ...
+(V4 1, gloss adjusted to the team version's wording)
+
+OLD: Sayyids are descendants of the Prophet Muhammad, and the Chishti order of Sufis, or Muslim mystics, founded by Moinuddin Chishti, is prominent in South Asia.
+NEW: Sayyids are descendants of the Prophet Muhammad, and the Chishti order of Sufis, or Muslim mystics, is prominent in South Asia.
+(V4 2, partly; Koreja kept)
+
+OLD: He also took disciples. Among them was Khwaja Hasan Nizami, whose brother made him a *murid*, a pledged disciple, of Ghulam Farid at the age of sixteen.
+NEW: Among his disciples was Khwaja Hasan Nizami, who became his *murid*, a pledged disciple, at the age of sixteen.
+(V4 3)
+
+OLD: Christopher Shackle later rendered them into English as *The Teachings of Khwaja Farid*. In 1979 Captain Wahid Bakhsh Siyal, a shaykh of the twentieth century, translated them into Urdu, and in his long introduction he gave more than a third of 225 pages to explaining and defending *samaʿ*, spiritual listening, the Sufi session of music.
+NEW: In 1979 Captain Wahid Bakhsh Siyal, a shaykh of the twentieth century, translated them into Urdu, and he gave more than a third of his long introduction to explaining and defending *samaʿ*, spiritual listening, the Sufi session of music.
+(V4 4, adjusted)
+
+OLD: A further theme of his work is the combination of spiritual exercise and interior pilgrimage, and pilgrimage, with its sacred geography, is itself a subject of his poetry.
+NEW: (cut)
+(V4 5)
+
+OLD: At the centre of his *kafis* stands a woman who waits: "The female narrator in the kāfīs mourns her separation from her beloved, who has gone to a distant land." Her voice is borrowed from the romance of the Punjab. Ghulam Farid also takes up the voice of Hir ...
+NEW: The woman's longing voice in his *kafis* is borrowed from the romance of the Punjab. Ghulam Farid takes up the voice of Hir ...
+(V4 6, adjusted; V1 note on "waits")
+
+OLD: In Sindh as in the Punjab, and rarely elsewhere in the Muslim world, the longing soul is represented in the form of a woman, and the tragic heroines of the folk tales stand for the human soul in search of the beloved.
+NEW: In Sindh as in the Punjab, and rarely elsewhere in the Muslim world, the longing soul is pictured as a woman, and the heroines of the folk tales stand for the human soul in search of the beloved.
+(V4 6)
+
+OLD: One of his lyrics takes up the lovers Layla and Majnun, and the singer Abida Parvin sang it at her Open University concert, attributing the poetry to Ghulam Farid. In the song, people asked Majnun about his black Layla, and he answered them with an example from the Quran: "If the pages ... a woman of color." It is the poet himself who asks the question on Majnun's behalf, and in one of the lyric's lines he names himself.
+NEW: One of his lyrics, which the singer Abida Parvin sang in concert, takes up the lovers Layla and Majnun. In the song, people ask Majnun about his black Layla, and he answers them with an example from the Quran. Put in prose, the gist of the song runs: "If the pages ... a woman of color." In one of the lyric's lines the poet names himself.
+(V1 1; V4 7, adjusted so the quotation is the song's gist in prose, not Majnun's words)
+
+OLD: A book of his verse has been advertised as the work of Khwaja Ghulam Farid of Kot Mithan Sharif, adding to the town's name *Sharif*, noble, the honorific given to holy places. [paragraph break] The annual *ʿurs*, ...
+NEW: A book of his verse has been advertised as the work of Khwaja Ghulam Farid of Kot Mithan Sharif, with *Sharif*, noble, the honorific given to holy places, added to the town's name. The annual *ʿurs*, ...
+(V4 8 rejected in substance, reordered only; V4 13, the ʿurs paragraph merged into the shrine paragraph)
+
+OLD: Her improvised performance at Islamabad drew on Shah Abdul Latif's poetry and on Ghulam Farid's texts, and two items on the programme of that concert were his, both in Seraiki. He is also among the poets of the qawwals' repertoire.
+NEW: (cut)
+(V4 9)
+
+OLD: ... and that because of his prayer there is much *sur*, melody, in her voice.
+NEW: ... and that because of the pir's prayer there is much *sur*, melody, in her voice.
+(V4 10, adjusted; V1 note)
+
+OLD: His verse has crossed into the devotions of another community too. Among the Sindhi Hindu Sufis, poetry by Sufis who were not Sindhis sometimes played a liturgical role in their performances, and Ghulam Farid is quoted there, as are Bulleh Shah and Shah Bahu; Seraiki is a language in which many Sindhis also composed poetry.
+NEW: His verse has crossed into the devotions of another community too: in the performances of the Sindhi Hindu Sufis, verse by poets who were not Sindhis sometimes plays a part in worship, and he is quoted there, as are Bulleh Shah and Shah Bahu.
+(V4 11, adjusted; V1 note on "poets who were not Sindhis")
+
+OLD: His memory is inseparable from the cultural identity of the Seraiki people, and his shrine at Kot Mithan endures as the spiritual and cultural heart of the Seraiki belt.
+NEW: His memory is inseparable from the cultural identity of the Seraiki people.
+(V4 12, partly)
+
+REJECTED OR ADJUSTED
+- V4 1: "God alone is all" replaced by the team version's "God is everything, the only reality" (a).
+- V4 2: "Koreja" kept; "a Sayyid Koreja family" is a v1 consensus choice (c).
+- V4 4: chapter "The Taste of Samaʿ" belongs, in the team version, to Wahid Bakhsh's work, not the discourses themselves; translator and introduction kept so the chapter is not misattributed (a).
+- V4 6: "waiting" replaced by "longing" (V1 note; the team version has longing).
+- V4 7: quotation set as the gist of the song in prose (V1 1 wins on attribution) (d).
+- V4 8: "The town is also styled Kot Mithan Sharif" rejected: more general than the team version's single advertisement (a), and the advertised wording is a v1 consensus choice (c).
+- V4 10: "of his above all" rejected as stronger than "in particular" (a); ambiguity fixed with "the pir's prayer".
+- V4 11: "quote him in their sessions" drops "sometimes" and "performances" (a); reworded to the team version.
+- V4 12: "Shah Abdul Latif" for "Bhittai" rejected: the team version does not identify them (a).
+- V4 13: no new heading; the ʿurs paragraph merged instead, leaving four paragraphs in the last section.

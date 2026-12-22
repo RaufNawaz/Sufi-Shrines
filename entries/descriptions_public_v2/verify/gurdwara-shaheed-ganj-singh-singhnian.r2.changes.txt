@@ -1,0 +1,4 @@
+Round 2 coordinator fixes (V1 PASS r2, V4 FAIL r2).
+V4 1 modified: "Under Maharaja Ranjit Singh, sovereign of the Punjab, he goes on, ..." (the team version calls him "the sovereign of Punjab"; V4's "the Sikh sovereign" not used, as "Sikh" is not the team version's word for him).
+V1 note 4 (optional framing of the closing sentence) not applied: taste, and the claim stands as supported.
+Checker: ok, 0.60 of v1, 4 quotations.

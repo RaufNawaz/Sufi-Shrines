@@ -1,0 +1,101 @@
+gurdwara-tambo-sahib, round 1 changes (backup of the r1 English: /home/claude/bak/gurdwara-tambo-sahib.md.r1)
+
+V1 1: applied (V1's first fix, v1's passed wording).
+OLD: In his childhood, it is said, signs of spiritual unveiling, of miracles and of wonders beyond the ordinary became manifest in him.
+NEW: In his childhood, it is said, signs of spiritual unveiling, of miracles and of wonders beyond the ordinary became manifest in him. Yet he is held to have disavowed the miraculous and to have abhorred the association of miracles with religious figures.
+
+V1 note (his guests): applied.
+OLD: while his guests were served *langar* of vegetables and lentils.
+NEW: while the guests were served *langar* of vegetables and lentils.
+
+V1 note (houses / migrants): applied (split).
+OLD: ... to about two hundred, most of them recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population.
+NEW: ... to about two hundred. Most of the town's Sikhs were recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population.
+
+V1 note (that increase): applied.
+OLD: made possible by that increase in the Sikh population
+NEW: made possible by the increase in the Sikh population
+
+V1 note (sadhus unglossed): applied with v1's gloss.
+OLD: talking with the yogis, *sadhus* and dervishes who passed through.
+NEW: talking with the yogis, *sadhus*, or Hindu ascetics, and dervishes who passed through.
+
+V1 note ("sang"): not applied; light, not a failure, and "He sang" passed V1 on the Choa Sahib v2 page.
+
+V4 1: applied with change. "in Pakistan" added (the team version: the authorities "in Pakistan"; Rizvi "now part of Pakistan"). The Overview's cloth sentence replaced by the bargain, so the custom is told once, in Devotion and Festivals.
+OLD: stands in Nankana Sahib, a short distance east ... ; ... the episodes of the Guru's boyhood, and pilgrims tie pieces of cloth to the tree's branches as a supplication.
+NEW: stands in Nankana Sahib in Pakistan, a short distance east ... ; ... the episodes of the Guru's boyhood, and it keeps the memory of one of the best loved of them, the story of the "true bargain".
+
+V4 2: rejected. "the minstrel who would sing his verses" links Bhai Mardana of the story to Bhandari's minstrel Mardana, which v1 ruled must not be done (Kiara Sahib V1 ruling; the team version does not link them). "A minstrel named Mardana" kept.
+
+V4 3: applied with change. Road and tree moved before "Fearing his father's anger"; "spread out like a tent" cut (repeats the tent image); "The tree stood outside the town" folded in.
+OLD: Fearing his father's anger, ... like a tent. There, the story goes, ... home. The road back from Chuharkana ... between the two. The tree stood outside the town. It is an ancient tree, spread out like a tent, and it still stands, held sacred by Sikh devotees.
+NEW: The road back from Chuharkana ... between the two, and outside the town stood an ancient tree. Fearing his father's anger, ... like a tent. There, the story goes, ... home. The tree still stands, held sacred by Sikh devotees.
+
+V4 4: applied (moved to close The True Bargain, V4's wording).
+OLD: Among his poems, fitting for a gurdwara that remembers a bargain, is one that opens "O my merchant friend".
+NEW: Among the Guru's own poems is one that opens "O my merchant friend".
+
+V4 5: applied with change. Not the imperative "go back to his beginnings"; a plain link instead.
+OLD: The gurdwara exists for the sake of Guru Nanak, the founder of the Sikh religion.
+NEW: The boy beneath the tree became the founder of the Sikh religion.
+
+V4 6: applied (cut).
+OLD: His father was Kalyan Chand Das Bedi, or Mehta Kalu as he was affectionately called, who in the janamsakhi telling kept the accounts of the Bhatti family under Rai Bular.
+NEW: (cut)
+
+V4 7: applied with change. Distance cut; death moved to close the teaching paragraph, but in v1's consensus wording ("though accounts of the date differ"), not "He died in 1539".
+OLD: At Sultanpur, around 60 kilometres from Talwandi, he became keeper of Nawab Daulat Khan's stores. Guru Nanak died on 22 September 1539, though accounts of the date differ.
+NEW: At Sultanpur he became keeper of Nawab Daulat Khan's stores. [... teaching paragraph ...] Guru Nanak died on 22 September 1539, though accounts of the date differ.
+
+V4 8: rejected. Moving the thread poem under the refusal with "His own verse says what thread he would wear instead" ties the poem to the boy's refusal, a link the team version makes only through Khalid's fictionalised reconstruction; v1 kept them apart. The poem stays among the verses.
+
+V4 9: applied with change. "often at odds" softens the team version's "mutually hostile"; the Choa Sahib v2 wording used instead.
+OLD: religions hostile to each other.
+NEW: two mutually hostile religions.
+
+V4 10: applied with change. "generations later" states a span the team version does not give; the Sacha Sauda v2 wording (passed V1) used, sentence moved to open the next paragraph.
+OLD: and in Aurangzeb's reign his followers counted ...
+NEW: Later, in the reign of the emperor Aurangzeb, his followers counted ...
+
+V4 11: applied with change. "the Sufi" not taken (the team version does not call him so here); "poet" rests on his verse being sung (Abida Parvin); "it is said" hedge kept.
+OLD: Guru Nanak is held to have been a spiritual follower of Baba Farid, whose texts are revered among the Sikhs because, it is said, he influenced the founder of their religion.
+NEW: Guru Nanak is held to have been a spiritual follower of the poet Baba Farid, and it is said that this is why Farid's texts are revered among the Sikhs.
+
+V4 12: applied with change. The Adi Granth is not identified with the Guru Granth Sahib (the team version does not say so); the Sacha Sauda v2 wording (passed V1) used. The aarti introduction not given V4's "the whole sky becomes an act of worship" (colour, and a paraphrase just before the quotation); "And" dropped.
+OLD: was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604. / And his hymn of praise, the *aarti*, begins:
+NEW: was gathered into the first compilation of the Sikh scripture by Guru Arjan Dev, the fifth Guru, in 1604. / His hymn of praise, the *aarti*, begins:
+
+V4 13: applied with change. Furlong cut; the site's plan kept, shortened (consensus: plan and Khalid's description together), "decorated in the idiom of Sikh sacred building" cut.
+OLD: A shrine was established beside the tree during the period of Sikh rule in the Punjab, about a furlong east of Janam Asthan. Its architecture echoes that of the other gurdwaras of Nankana Sahib: a domed sanctum set within a square hall, decorated in the idiom of Sikh sacred building, though plainer in some of its detailing than its neighbours.
+NEW: A shrine was established beside the tree during the period of Sikh rule in the Punjab. Its architecture echoes that of the other gurdwaras of the town, a domed sanctum set within a square hall, though plainer in some of its detailing than its neighbours.
+
+V4 14: applied with change. Kar Seva cut. Not "among the largest" (the team version: the second largest) and not "five-storey" (hyphen); the hostels used at the festival and the hostel blocks built from donations kept apart (consensus: no count, neither figure set against the other).
+OLD: The grounds are large, the second largest in the town, making the gurdwara the town's second most popular destination ... Hostel blocks were built here with donations from pilgrims coming from Britain, Canada and America, and a large amount was given by Kar Seva, an organisation based in England. Beside a Langar Hall of a single storey, which houses the *langar*, stood Shaheed Hall, a building of five storeys, also built from Kar Seva's donations.
+NEW: The grounds are the second largest in the town, making the gurdwara its second most popular destination ... Hostel blocks were built here with donations from pilgrims coming from Britain, Canada and America. Beside the Langar Hall, which houses the *langar*, stood Shaheed Hall, a building of five storeys.
+
+V4 15: applied with change. The keepers paragraph broken up: the heritage authorities sentence moved to close the first Gurdwara paragraph (consensus: both keepers kept); Ranjit Singh's allotment and Jatha Singh moved into Devotion and Festivals after the return of the Sikhs, "On one visit" replaced by "once", "his guests" by "the guests" (V1 note).
+OLD: Like the other shrines ... Pakistan. The gurdwara's vast property was allotted to it in the nineteenth century by Maharaja Ranjit Singh, the Sikh ruler of the Punjab. That property was in the charge of Jatha Singh, who had appointed himself the gurdwara's caretaker and led the Sikh community of Nankana Sahib for several years. On one visit he was found arbitrating between two feuding Muslim families, while his guests were served *langar* of vegetables and lentils.
+NEW: (in The Gurdwara) Like the other shrines of the town, the site is maintained by the authorities responsible for Sikh heritage in Pakistan. (in Devotion and Festivals) The gurdwara's vast property, allotted to it in the nineteenth century by Maharaja Ranjit Singh, the Sikh ruler of the Punjab, was in the charge of Jatha Singh, who had appointed himself the gurdwara's caretaker. He led the Sikh community of Nankana Sahib for several years. He was once found arbitrating between two feuding Muslim families while the guests were served *langar* of vegetables and lentils.
+
+V4 16: applied (cut). The 1921 paragraph ("One historical event began within the gurdwara's grounds. ... heads of religious establishments.") removed whole.
+
+V4 17: applied with change. New order: Partition and the return of the Sikhs; Jatha Singh (V4 15); the new festivals and Lohri's gloss with the Pathan remark; then the tree, the 2011 Lohri and its prayer; the birthday and close. Kartar introduced at first mention ("Kartar Singh Kartar, one of the town's Sikhs"). "Kartar explained" kept (attribution of the claim, not dropped).
+OLD: (Lohri 2011 / prayer / Partition / new festivals / birthday / close)
+NEW: (Partition / Jatha Singh / new festivals / tree and Lohri 2011 / prayer / birthday and close)
+
+V4 18: applied with change. "One Sikh" not taken (the team version does not say so): "One man, Giani Pratap". "Pashtun men from the north-west" not taken (hyphen, and "from the north west" adds a place): a definitional gloss instead.
+OLD: Giani Pratap, seeing ... / a group of Pathan men living in the Punjab.
+NEW: One man, Giani Pratap, seeing ... / a group of Pathan, that is Pashtun, men living in the Punjab.
+
+V4 19: applied with change. "tray" not taken (the team version does not say what the *arti* is beyond carrying lit incense). "with the other three doors closed" kept: "the doors closed" alters the fact.
+OLD: around the *arti*, which carries lit incense,
+NEW: around the *arti* of lit incense,
+
+V4 20: applied with change. The lodging of pilgrims from developed countries and Shaheed Hall's use cut; the food kept in the past tense with its year (v1 consensus: festival observations in the past), joined to the closing paragraph.
+OLD: At the birthday of Guru Nanak, known as Guru Nanak Jayanti or *Gurpurab*, the gurdwara fills. Tambu Sahib housed most of the pilgrims from the developed countries, and Shaheed Hall was their first choice, though as their numbers fell it came to house many Indian pilgrims. Food was served around the clock.
+NEW: At the birthday of Guru Nanak, known as Guru Nanak Jayanti or *Gurpurab*, the gurdwara fills, and in the festival of 2011 food was served around the clock. Since Partition ...
+
+V4 notes: section reorder (life before the bargain) not taken: the bargain is the gurdwara's story and opens the article, the new first sentence of The Guru and His Message links back. "Snare of devotion" kept (the team version's image). Closing sentence kept.
+
+Checker: ok    gurdwara-tambo-sahib  v1 17003 -> v2 10108 prose chars without verse (0.59), 4 quotations

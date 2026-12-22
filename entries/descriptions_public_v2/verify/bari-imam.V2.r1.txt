@@ -1,0 +1,10 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [changed certainty] English | "He is said to have once insulted Bari Imam, not recognising his saintliness, and on realising his mistake to have "made a vow to journey every year by foot to the saint's dargah", his shrine." Urdu | "کہا جاتا ہے کہ ایک بار وہ باری امام کی ولایت کو نہ پہچان سکے اور ان کی شان میں گستاخی کر بیٹھے۔ غلطی کا احساس ہونے پر چن آغا نے "عہد کیا کہ ہر سال پیدل سفر کر کے ولی کی درگاہ پر حاضری دیں گے"۔" -> In the English, "is said to have" governs both the insult and the vow; splitting the sentence leaves the vow as a plain past-tense fact outside the hedge (the brief: hedges must govern the whole claim). -> corrected Urdu: "کہا جاتا ہے کہ ایک بار وہ باری امام کی ولایت کو نہ پہچان سکے اور ان کی شان میں گستاخی کر بیٹھے، اور غلطی کا احساس ہونے پر انہوں نے "عہد کیا کہ ہر سال پیدل سفر کر کے ولی کی درگاہ پر حاضری دیں گے"۔" (or keep two sentences and open the second with "روایت کے مطابق غلطی کا احساس ہونے پر چن آغا نے ...").
+
+NOTES:
+- Every other fact, name, title, date (1617, 1705, 1875, 2005), number (fourteen to sixteen, ten or twelve, five days, five lamps, a week), place and qualifier is present with the same meaning; headings correspond in order (تعارف، صاحبِ مزار، مزار اور عرس، مزار سے باہر عقیدت); no verse; dropped glosses of familiar words (Sufi, qawwali, langar, dhamal, malang, murid, murshid, dargah) and removed italics are per the brief.
+- "The Saint" para 4: English "met him" / "met the saint too" is rendered "باری امام سے ملے"; this matches the English's own identification in the preceding paragraph and is acceptable, though "ان بزرگ سے" would track the English wording more closely.
+- Last paragraph: "جو مارگلہ کی پہاڑیوں سے دارالحکومت کی نگہبانی کرتا ہے" would read more respectfully as "کرتے ہیں" to agree with the honorific plural used for Bari Imam elsewhere.
+- "Accounts ... established tradition" as "عام طور پر مانی جانے والی روایت" is fine; "مستند روایت" would be marginally closer to "established".

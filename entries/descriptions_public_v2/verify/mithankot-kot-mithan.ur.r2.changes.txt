@@ -1,0 +1,7 @@
+Round 2 coordinator edits (late round, V3 r2 issues 1 and 2 in the verifier's wording; also V2 r2 style notes)
+
+OLD: جنوبی پنجاب کے شیریں ترین لوک بولی
+NEW: جنوبی پنجاب کی شیریں ترین لوک بولی
+
+OLD: کے دفاع کے لیے وقف کیا۔
+NEW: کے دفاع کے لیے وقف کیے۔

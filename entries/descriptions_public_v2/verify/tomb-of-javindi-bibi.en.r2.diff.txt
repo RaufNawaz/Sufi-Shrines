@@ -1,0 +1,12 @@
+13c13
+< Bibi Jawindi is remembered as a pious woman of this Bukhari line, venerated for her holiness. Accounts of her place in the family differ, but by tradition she was a great-granddaughter of Makhdoom Jahaniyan Jahangasht. It was in her honour, tradition holds, that her tomb was built around 1493 by an Iranian prince named Dilshad.
+---
+> Bibi Jawindi is remembered as a pious woman of this Bukhari line. Accounts of her place in the family differ, but by tradition she was a great-granddaughter of Makhdoom Jahaniyan Jahangasht. Tradition holds that her tomb was built around 1493 by an Iranian prince named Dilshad.
+17c17
+< Over the centuries the changing course of the river undermined the building, and tradition holds that a great part of it collapsed in a flood. There is no settled view of when that flood came; it is placed as early as the sixteenth century and as late as the nineteenth. What remains is the ravishing half of a tomb that visitors see today, a fragment whose surviving beauty only sharpens the sense of what has been lost.
+---
+> Over the centuries the changing course of the river undermined the building, and tradition holds that a great part of it collapsed in a flood. There is no settled view of when that flood came; it is placed as early as the sixteenth century and as late as the nineteenth. What visitors see today is the ravishing half of a tomb, a fragment whose surviving beauty only sharpens the sense of what has been lost.
+23c23
+< In the early twenty first century the tomb stood on a mound used as a graveyard, reached through the market, and hers was arguably the most important of the three buildings on it. Half the structures had been razed, and iron rods protected what remained. Several graves on the mound were covered, haphazardly, with blue and white tiles recovered from these historic shrines. The river Sutlej once flowed past these buildings; it is called the lost river of Pakistan, for it was lost for ever after the Indus Water Treaty was signed between India and Pakistan in 1960.
+---
+> In the early twenty first century the tomb stood with two others on a mound used as a graveyard, reached through the market. Half the structures had been razed, and iron rods protected them. Several graves on the mound were covered, haphazardly, with blue and white tiles recovered from these historic shrines. The river Sutlej, which once flowed past these buildings, is now called the lost river of Pakistan: it was lost for ever after India and Pakistan signed the Indus Water Treaty in 1960.

@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff of tilla-jogian.ur.md.bak_coord against tilla-jogian.ur.md shows exactly the nine listed changes, on lines 9, 11 (two changes), 17, 19 (two changes), 37, 49 and 59. There are no unlisted edits.
+2. Change 4 moves the guru gloss from the start of the "Ranjha" paragraph (English para 19) to the end of para 17, just before the first mention of رانجھے کا گرو. The facts are the same and nothing is lost. Para 19 now opens cleanly with رانجھا اس یقین کے ساتھ...
+3. Change 3: English "great crowds of people and bands of jogis gathered there and put on displays" leaves open who put on the displays. The new Urdu gives the displays to the jogi bands alone. That is the natural reading, and round 1 V3 asked for it. It is not a loss.
+4. Change 6: پاؤں چھوتا is a little softer than "clasps the feet". It is the right idiom for a gesture of reverence (پاؤں پکڑنا would suggest pleading), so it is acceptable.
+5. Change 7: پھر adds an explicit sequence that the English only implies after "rebukes them". This is harmless. وہ and ان clearly point to Bal Nath and the chelas. The collocation کڑا سحر is acceptable. ایسا گہرا سحر پھونکتے ہیں would be a slightly more common pairing, but that is a matter of taste.
+6. Change 1 renders "school" as سلسلہ, the same word later used for the Kanphata "order". This is fine in context. یہ ... ایک سلسلہ تھا agrees correctly.
+7. Change 9: انہی اشعار (plural) refers back to the singular کلام in the previous sentence. This is idiomatic and it removes the threefold repetition of کلام.

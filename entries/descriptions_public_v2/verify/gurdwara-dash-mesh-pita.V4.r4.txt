@@ -1,0 +1,9 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unclear referent, introduced by r3 issue 5 fix] "Bhai Mani Singh, a Sikh scholar and martyr of the eighteenth century, had been his childhood companion and was in attendance on him. One set of the janamsakhis, the tales of Guru Nanak's life, is supposedly attributed to him." -> Now that the clause stands as its own sentence, "him" comes straight after "in attendance on him", which means the Guru. The nearest reading is that a set of janamsakhis is attributed to Guru Gobind Singh, and that is the wrong man. -> REPHRASE the second sentence: "One set of the janamsakhis, the tales of Guru Nanak's life, is supposedly attributed to Mani Singh."
+
+NOTES:
+- Round 3 issues 1 to 6 are resolved. Issue 1: "and here too accounts differ" removes the echo and keeps the consensus clause. Issue 2: keeping "One reading" singular was a reasonable answer, and the reordered phrase reads more cleanly. Issue 3: the article now ends on Sukkur. Issue 4: the Nankana Sahib quotation now closes its paragraph without the flat restatement. Issue 6: the image paragraph is shorter and ends on Manora.
+- With the Shahid Ganj sentence gone, the last section moves from "Pictures of him hang on the wall of a gurdwara at Manora" to "By the time of the tenth Guru, the Sikh movement had taken an institutional form". The jump is a little abrupt, but it works as the turn into a closing paragraph, so I would not change it.
+- "One reading, religious and historical, casts him and his father together as victims of Aurangzeb" still comes straight after the horse trader with no link. The answer is acceptable, since the fact is fixed.

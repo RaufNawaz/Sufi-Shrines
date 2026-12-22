@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Headings correspond one to one (6/6, same order); both verse pairs (lines 19-20, 96-97) are byte-identical to the English; every figure in the English (1177, 1272, 1274, 1947, 1959, 1960, 1962, 1969, 1975, 1981, 1990s, 1993, 2005, 2011, 2013, 2017, 2018, 16, 18-20, 50) appears in the Urdu and no other; no Latin letters. All hedges carry over (most often / زیادہ تر; accounts differ / اختلاف ہے، روایتیں مختلف ہیں; it is said / کہا جاتا ہے; legend has it / روایت ہے; probably / غالباً; seems / معلوم ہوتا ہے; who is said to be his son / بتایا جاتا ہے).
+2. Overview, para 2: "a mystic ... who breaks the rules" | "جو رسم و رواج کی ہر بندش توڑ دیتے ہیں" -> "ہر" slightly intensifies; "جو رسم و رواج کی بندشیں توڑ دیتے ہیں" would be closer.
+3. The Saint, para 2: "travelled widely through the Muslim world, through Iraq, the Hejaz and Central Asia" | "عراق، حجاز اور وسطی ایشیا سمیت عالمِ اسلام کے دور دراز علاقوں کا سفر کیا" -> acceptable; "دور دراز" is a light rendering of "widely".
+4. The Saint, para on three genealogies: "he stands in the place of Ali, if he is not an avatar of Ali himself" | "وہ خود حضرت علی کا اوتار نہ سہی، ان کے قائم مقام ضرور ہیں" -> keeps the open hedge; fine.
+5. The Shrine, ghusl para: "and another carried a big basket" | "اور ایک دوسرا فقیر ... اٹھائے ہوئے تھا" -> the English most naturally reads "another [faqir]", so acceptable; "اور ایک اور شخص" would avoid any added identification if the writer prefers.
+6. Beyond Sehwan, para 1, last sentence: "روچل داس کے دربار میں ادا ہونے والی لعل شہباز کی مہندی رسم کے ذریعے ... رشتہ قائم رکھتی ہے" -> the meaning is intact, but the subject (مہندی) and "رسم کے ذریعے" run together; a V3 point, for example "... لعل شہباز کی مہندی، اپنی رسم کے ذریعے، ..." or recasting the sentence.

@@ -1,0 +1,19 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 garden-path sentence, last line of the Mardana section] "Whoever arrived at midnight speaking Baba Nanak's name his followers treated as a brother and a friend and served, even a stranger, a thief, a highwayman or an evildoer." -> with the object placed first and no comma, the reader reads "Baba Nanak's name his followers" as one phrase and has to go back; the paragraph's strongest line, the one about serving even the thief, is lost in the stumble. The round 1 move and the subject "his followers" are kept; only the word order changes. -> "His followers treated whoever arrived at midnight speaking Baba Nanak's name as a brother and a friend and served them, even a stranger, a thief, a highwayman or an evildoer."
+
+NOTES:
+- Net cut from the fix: none (a reorder, about +5 characters). The article stays at 0.61.
+- All eight round 2 fixes landed and read well: the Overview split at "It remembers two figures", "in every area he visited he would go to its religious shrines", Kartarpur gone, the *Babur Bani* paragraph now singular in purpose and plural throughout, the fire and neglect split, "the sum of that worship", and the yearly pilgrims and guards cut so the close runs straight from the *jathas* to the shrine of pebbles and the friendship. Opening "Mardana and Nanak" after the *aarti* rightly avoids a "He" that would point to the Guru.
+- Mardana's death now comes after the *rubab*, Baghdad and the paintings, and leads into his descendants and the *kirtan* tradition; the section has an arc. The step from the *aarti* verse straight to "spent a lifetime on the road" is a little sudden, but it reads; taste.
+- Opening passes: place, faith, the two figures and why pilgrims come are clear by the end of the Overview.
+- Quotations: four, the right number, well introduced, and they carry the heart (one God, no Hindu no Muslim; "My Master is One"; "Mardana, Bani aaye hai"; the *aarti*). "His saying that there was no Hindu or Muslim offended..." restates the quotation just given, but the wording was set for fidelity in round 1; taste.
+- "His advice to his two companions": the reader knows Mardana but meets Bala, the second, only later; "two" was kept for fidelity in round 1, so not asked again.
+- "the Mughal Babur" is unexplained beyond "Mughal"; the gloss was rejected for fidelity in round 1, and the context (invasion, sack, asking a blessing to conquer India) carries the reader.
+- "Visitors took off their shoes at the portal" still sits in an unexplained past tense; the past was kept for fidelity in round 1; taste.
+- "To Rori Sahib itself attaches the memory..." is an inverted, slightly stately opening for the last section; taste.
+- The last section has five paragraphs, but none drags: the meaning of the pebbles, a short look at the building, the gateway, Partition and neglect, return and close. Within the brief.
+- The *langar* sentence still sits between service to the traveller and the midnight stranger; taste.
+- "Gurdwara Khuhi Bhai Lalo" and "Bhagat Kabir" leave *Khuhi* and *Bhagat* unglossed; both read as names or titles from context; taste.
+- Mardana's hunger, sores and sobbing into his pillow, and the milk and blood of the two loaves, remain the most human and memorable lines; keep them.

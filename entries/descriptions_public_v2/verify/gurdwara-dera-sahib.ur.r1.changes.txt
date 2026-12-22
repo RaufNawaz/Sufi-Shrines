@@ -1,0 +1,77 @@
+Urdu round 1 changes for gurdwara-dera-sahib (V3 r1 FAILED, 17 issues; V2 r1 PASSED)
+
+Issue 1: APPLIED (the gloss now attaches to the phrase it explains)
+  OLD: جس کا پورا نام گوردوارہ ڈیرہ صاحب *پاتشاہی پنجویں* ہے، یعنی "پانچویں گرو کی گدی کا"۔
+  NEW: جس کا پورا نام گوردوارہ ڈیرہ صاحب *پاتشاہی پنجویں* ہے؛ *پاتشاہی پنجویں* سے مراد ہے "پانچویں گرو کی گدی"۔
+
+Issue 2: APPLIED
+  OLD: یہ گوردوارہ اس مقام کی یادگار ہے جو 1606 میں ہونے والی گرو ارجن دیو کی شہادت سے وابستہ ہے۔
+  NEW: یہ گوردوارہ اس مقام کی یادگار ہے جس سے 1606 میں گرو ارجن دیو کی شہادت کا واقعہ وابستہ ہے۔
+
+Issue 3: MODIFIED (V3's تقدس turns 'solemnity' into 'holiness'; the solemn sense is kept by having Sikhs come with gravity and reverence)
+  OLD: سکھوں کے لیے یہ نہایت سنجیدگی اور احترام کا مقام ہے، کیونکہ یہ اس واقعے کی یاد دلاتا ہے
+  NEW: سکھ یہاں نہایت ادب اور سنجیدگی سے حاضری دیتے ہیں، کیونکہ یہ مقام اس واقعے کی یاد دلاتا ہے
+
+Issue 4+17: MODIFIED (قائم مقام replaced, but with اپنی جگہ rather than V3's جانشین, to keep 'to stand in his own place'; the second روایت varied to بیان کیا جاتا ہے with the same scope (the stanza and the seating))
+  OLD: یہ بھی روایت ہے کہ ارجن نے فوراً وہ پوڑی کہہ دی اور رام داس نے انہیں اپنا قائم مقام بنا کر گدی پر بٹھا دیا۔
+  NEW: یہ بھی بیان کیا جاتا ہے کہ ارجن نے فوراً وہ پوڑی کہہ دی اور رام داس نے انہیں اپنی جگہ گدی پر بٹھا دیا۔
+
+Issue 5: APPLIED ('then being compiled' kept as تدوین کے دنوں میں; 'it is said' still governs both the journey and the kafi)
+  OLD: کہا جاتا ہے کہ صوفی شاعر شاہ حسین اپنا کلام اس وقت زیرِ تدوین گرنتھ صاحب میں شامل کروانے امرتسر گئے، اور شمولیت کے لیے انہوں نے ایک کافی پیش کی۔
+  NEW: کہا جاتا ہے کہ صوفی شاعر شاہ حسین گرنتھ صاحب کی تدوین کے دنوں میں اپنا کلام اس میں شامل کروانے امرتسر گئے اور اس غرض سے ایک کافی پیش کی۔
+
+Issue 6: APPLIED
+  OLD: پر اپنی ناگواری درج کرتے ہیں۔
+  NEW: پر ناگواری کا اظہار کرتے ہیں۔
+
+Issue 7: APPLIED (both disputes kept)
+  OLD: آگے جو کچھ ہوا، اس کی بنیادی ذمہ داری کس پر تھی، اس پر اختلاف ہے، اور لاہور کے ساہوکار چندو شاہ کے نام اور منصب پر بھی۔
+  NEW: آگے جو کچھ ہوا اس کی بنیادی ذمہ داری کس پر تھی، اس بارے میں اختلاف ہے؛ لاہور کے ساہوکار چندو شاہ کے نام اور منصب کے بارے میں بھی روایتیں متفق نہیں۔
+
+Issue 8: APPLIED
+  OLD: گرو ارجن دیو کے دوست صوفی بزرگ میاں میر کو بھی داستان کے اس حصے میں اپنی جگہ ملی ہے، اور دونوں کی دوستی
+  NEW: داستان کے اس حصے میں گرو ارجن دیو کے دوست صوفی بزرگ میاں میر کا ذکر بھی آتا ہے، اور دونوں کی دوستی
+
+Issue 9: APPLIED (روایت ہے still governs both the river and the lost body)
+  OLD: اور روایت ہے کہ گرو کا انجام اسی دریا میں ہوا اور ان کا جسد کبھی نہ مل سکا۔
+  NEW: اور روایت ہے کہ گرو اسی دریا میں رخصت ہوئے اور ان کا جسد کبھی نہ مل سکا۔
+
+Issue 11: APPLIED
+  OLD: مگر احاطے کا بڑا کنواں اس جانب نہیں بلکہ لاہور میں
+  NEW: مگر احاطے کا بڑا کنواں ڈیرہ صاحب کے بجائے لاہور میں
+
+Issue 12: APPLIED
+  OLD: احاطے کے اندر بھارت اور پاکستان کے دوسرے حصوں سے
+  NEW: احاطے کے اندر بھارت سے اور پاکستان کے دوسرے حصوں سے
+
+Issue 13: MODIFIED (V3's یاتریوں کے سوا adds a group the English does not name (the English says only 'closed to others'; the next sentence names the card holders); the vague دوسروں is replaced by 'not open to everyone')
+  OLD: اس استھان کی تمام شہرت کے باوجود دوسروں کے لیے وہاں تک پہنچنے کا راستہ بند تھا۔
+  NEW: اتنی شہرت کے باوجود اس استھان تک پہنچنے کا راستہ ہر کسی کے لیے کھلا نہیں تھا۔
+
+Issue 14: APPLIED (the barbed wire and the police kept)
+  OLD: وہاں جانے والی واحد سڑک پر پولیس نے خاردار تاروں سے مضبوط کی گئی رکاوٹ کھڑی کر کے اسے گھیر رکھا تھا،
+  NEW: وہاں جانے والی واحد سڑک پولیس نے خاردار تاروں والی رکاوٹ کھڑی کر کے بند کر رکھی تھی،
+
+Issue 15: MODIFIED (V3's اہم drops 'solemn'; زیارت گاہ taken, پُروقار kept for 'solemn')
+  OLD: یہ استھان آج بھی ایک پُر وقار منزل ہے
+  NEW: یہ استھان آج بھی ایک پُروقار زیارت گاہ ہے
+
+Issue 16a: MODIFIED (V3 suggested مختصر for the bulge and تنگ (narrow, a new sense) for the door; instead the room becomes مختصر سا and the bulge ذرا سا, leaving چھوٹا twice)
+  OLD: استھان کا دل ایک چھوٹا سا کمرہ تھا
+  NEW: استھان کا دل ایک مختصر سا کمرہ تھا
+
+Issue 16b: MODIFIED (see 16a)
+  OLD: مخمل کے غلاف سے ڈھکا ایک چھوٹا سا ابھار تھا
+  NEW: مخمل کے غلاف سے ڈھکا ذرا سا ابھار تھا
+
+Issue 17a: APPLIED (same scope (the penalty))
+  OLD: اس تعزیر کے بارے میں بھی روایات مختلف ہیں۔
+  NEW: اس تعزیر کی تفصیل بھی روایتوں میں یکساں نہیں۔
+
+Issue 17b: MODIFIED (V3's متفق نہیں is now used in issue 7; varied to بیانات ایک جیسے نہیں, same scope (the first memorial))
+  OLD: اس پہلی یادگار کے بارے میں روایات مختلف ہیں۔
+  NEW: اس پہلی یادگار کے بارے میں بیانات ایک جیسے نہیں۔
+
+Issue 10: REJECTED (the English deliberately keeps *samadh* for the 1880s building and Ranjit Singh's *samadh* in that passage, the nineteenth century source's word, apart from *samadhi* elsewhere; the v2 English notes record this as a V4 round 1 decision, so the Urdu keeps سمادھ there and سمادھی elsewhere)
+
+V3 notes and V2 notes: not applied (optional; 'prayed to the Khanda' is the English's wording; the Mian Mir quotation keeps the English's indirect pronoun 'his').

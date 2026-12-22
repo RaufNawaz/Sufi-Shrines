@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-11T17:19:20Z",
+  "expires_at": "2026-11-11T18:49:20Z",
+  "note": "v2 revision [renewing own claim; previous holder sched-rev-2026-11-11-1700]",
+  "released_at": "2026-11-11T17:31:23Z",
+  "released_by": "sched-rev-2026-11-11-1700",
+  "session": "sched-rev-2026-11-11-1700",
+  "slug": "rev__katas-raj-temples",
+  "status": "released"
+}

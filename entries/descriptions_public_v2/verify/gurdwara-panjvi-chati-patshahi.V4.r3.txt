@@ -1,0 +1,23 @@
+VERDICT: PASS
+
+ISSUES: none.
+
+All six round 2 issues are resolved, each in the exact wording I asked for:
+1. The hymns and Sikh identity sentence now closes paragraph 11, which is 852 characters. Paragraph 13 opens cleanly on the emperor.
+2. "Baba Nanak, as Guru Nanak is also called" now explains the name where it first appears.
+3. The Guru is put to death only once, at the climax: "ordered that he be put to death, in 1606."
+4. The martyrdom paragraph now ends on the miracle, and the hedge moves to the front of the sentence with its wording unchanged.
+5. "The gurdwara holds two shrines" replaces the doubled "within … within".
+6. The population sentence now ends paragraph 37 and leads into "Since 1947 … pilgrim *jathas*". The closing paragraph is now the single summing-up sentence.
+
+The changes introduced no new break between paragraphs, no unexplained term and no dangling referent. Every paragraph is under 1,000 characters (the longest is 852), and none has a list-like run of commas.
+
+NOTES: Taste only.
+- In paragraph 15, "the emperor's eldest son; he appointed Hargobind as the sixth Guru" puts "he" right after Khusrau. The context makes clear it means the Guru, but "the Guru appointed Hargobind…" would remove any doubt.
+- Points from round 2 that still stand, all optional:
+  - the honorific "Dev Ji" in the first sentence
+  - "Since 1947" given with no mention of Partition
+  - the jump from Har Rai to "the sword passed to … Tegh Bahadur"
+  - the two swords mentioned twice, in paragraphs 23 and 25
+  - the list-like *Sant Sipahi* and *Masands* sentence
+  - the *Guru Granth Sahib* glossed only when it appears in the last section

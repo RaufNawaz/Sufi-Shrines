@@ -1,0 +1,24 @@
+katas-raj-temples, round 1 changes (V1 r1 FAIL, 1 issue; V4 r1 FAIL, 17 issues)
+Checker after changes: ok  v1 18841 -> v2 10935 prose chars without verse (0.58), 4 quotations, exit 0.
+
+V1 1: applied in V1's wording ("He placed it next to the fort built by Hari Singh Nalwa, and the building stands at a little distance from the complex."); Qaiser's placing and the distance found on the visit kept apart, as in v1.
+V1 note (police official): applied in V1's wording ("A professor and students from the National College of Arts were turned back, a police official telling them ..."); the team version does not make him one of the five at the gate.
+V4 1: applied with change: *Qila Katas*, the 2,000 feet and the Potohar Plateau cut; "near the town of Choa Saidanshah and a few kilometres from Kallar Kahar on the Motorway" kept, because Choa Saidanshah beside Kallar Kahar is a v1 consensus choice (basis a).
+V4 2: applied (the repeated cleansing of sin and the Ganesh story cut); the sea "truth" joined to this paragraph, see V4 4.
+V4 3: applied with change: "round", "clearly" and "numerous myths have developed around it" cut, and "emerald" cut from the opening; the paragraph NOT moved, because placed before "The pond is thus held ..." it would cut "thus" off from the legend it refers to. With the fossils cut (V4 4) it now follows the guide's warning about the depth, so the backward look V4 objected to is gone.
+V4 4: applied with change: V4's own fallback taken (the sea sentence kept, the leaf and cave fossils cut), to hold the length.
+V4 5: applied (Dvaitavana and the Kauravas cut); the v1 consensus (the Satghara as the Pandavas' home during an exile of twelve years) unchanged.
+V4 6: applied (Shakeel's dating and the 1500 BCE board cut); it was a v1 placement, not a consensus fact that must stay.
+V4 7: applied ("It is a small room that can hold only about ten people." now follows the door and the floor).
+V4 8: applied ("Odi Shahi" and *kanjur* cut; "built of local stone").
+V4 9: applied with change: "The site has a Buddhist past as well." in place of V4's "The site was holy to Buddhists too": the team version gives Buddhist occupation, a stupa and Buddhist remains, but never says the site was holy to Buddhists.
+V4 10: applied with change: the Gulab Singh patronage now opens the paragraph; "The Sikh period also left the tallest building" in place of V4's "belongs to this period", so the haveli is not tied to Gulab Singh's repairs (v1 consensus: Gulab Singh and Hari Singh Nalwa kept apart); "a general in Ranjit Singh's army" for the team version's "a general in the army of".
+V4 11: applied (Tilla Balnath cut from the Janamsakhi sentence).
+V4 12: rejected: Tripta and her husband dipping in the holy pond is an act of devotion at the pond, the heart of the article, and cutting it would take the prose under 0.58; "her husband" is the team version's own wording (it does not name him). Tilla Jogian is now the only Tilla named, so V4 11's stumble is gone.
+V4 13: applied with change: the banner and the picture are now two sentences, as V4 asks, but "as his devotees know him" is not used (colour the team version does not give); "and this is how it showed him:" instead.
+V4 14: applied with change: the electricity, the unpaid bill and the quotation moved out of Loss and Return into The Night of Shiva, but placed after the arrival of the buses and the hall, not after the banner, so Haroon Sarab Diyal is introduced (leading the Peshawar buses) before he speaks and the order of the evening holds; "That night there was no electricity" keeps it in the 2011 Shivratri. "The care did not hold everywhere" cut. Loss and Return now ends on the restored pond.
+V4 15: applied with change: "Shivratri, the festival of Lord Shiva, has a fuller name, *Maha Shivratri*, the great night of Shiva." (the section opens on the festival, so "Its" would have had no referent).
+V4 16: applied with change: the 2010 city list cut; the Peshawar buses kept with Haroon Sarab Diyal (needed for V4 14) and the other cities given as "more came from other cities" rather than V4's "as far as Bahawalpur" (a distance the team version does not give); the closing line kept as V4 gives it: "even in years when no one answered their letters" is supported by the team version (in 2010 the Hindu organisations wrote and "did not receive any response", yet two thousand came) and passed V1 in v1's Legacy.
+V4 17: applied with change: the ablution already closes the morning paragraph; V4's "Still the pilgrims kept the rite" not used (it adds a defiance the team version does not state).
+
+Also changed, for length after the cuts (team version and v1 wording): Shakeel's warning that "poisonous lizards and snakes live in it"; "the path to it had been neglected" at the gurdwara ruin. "the heroes of the epic", briefly drafted into V4 5's sentence, was removed again as unsupported.

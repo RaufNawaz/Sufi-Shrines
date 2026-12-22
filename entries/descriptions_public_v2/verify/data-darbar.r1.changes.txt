@@ -1,0 +1,246 @@
+data-darbar round 1 changes (V1 r1, V4 r1). Pre-round copy: verify/data-darbar.r1.backup.md
+
+[V4 1]
+OLD: His tomb, the greatest and most beloved shrine in Pakistan, is a vast devotional complex. There prayer, learning and music come together with, above all, the free kitchen, or *langar*, in the daily life of hundreds of thousands of people.
+NEW: His tomb, the greatest and most beloved shrine in Pakistan, is a vast devotional complex. There prayer, learning, music and, above all, the free kitchen, or *langar*, come together in the daily life of hundreds of thousands of people.
+
+[V4 1]
+OLD: It is Lahore's most important shrine, revered by people of different religions, and Muslim devotees come to it from far for *ziyarat*, the visit to a holy tomb.
+NEW: Revered by people of different religions, it draws Muslim devotees from far for *ziyarat*, the visit to a holy tomb.
+
+[V4 2 (adapted)]
+OLD: His full name was Abu'l-Hasan Ali bin Usman bin Ali al-Ghaznawi al-Jullabi al-Hujwiri. He was born about 1009 in Ghazni, in what is now Afghanistan, into a learned and pious family whose forefathers had lived in Ghazni. His father was Usman and his grandfather Ali. The names al-Jullabi and al-Hujwiri recall the quarters of Ghazni from which he came, for Hujwir is not the name of a city but of a quarter of Ghazni, and that is why he is called Ali Hujwiri. He is counted a Hasani sayyid, a descendant of the Prophet Muhammad of the line of Imam Hasan, son of Ali, though accounts of the links in between differ and the genealogy has been questioned.
+NEW: Ali Hujwiri was born about 1009 in Ghazni, in what is now Afghanistan, into a learned and pious family; his father was Usman. Hujwir, from which he takes his name, is not a city but a quarter of Ghazni. He is counted a sayyid, a descendant of the Prophet Muhammad of the line of Imam Hasan, son of Ali, though the genealogy has been questioned.
+
+[V4 3 (adapted)]
+OLD: In Khurasan, Transoxiana, Marw, Azerbaijan and other lands he met many dervishes and drew on the spiritual graces of the masters of the day.
+
+Among them were Shaikh Abu al-Qasim Gurgani, Shaikh Abu Sa'id Abu al-Khair and Shaikh Abu al-Qasim Qushairi. He attended Qushairi's meetings, was counted among his colleagues, and visited almost every leading Sufi of his time. Among the masters he names as his teachers are Khwaja Muzaffar and Abu'l-Abbas Ahmad bin Muhammad al-Ashqani, besides Gurgani. He was a contemporary, too, of Abdullah Ansari, whose work, like his own, was written in part in Persian.
+NEW: On his travels he met many dervishes and drew on the spiritual graces of the masters of the day. He attended the meetings of Shaikh Abu al-Qasim Qushairi, was counted among his colleagues, and visited almost every leading Sufi of his time.
+
+[V4 4]
+OLD: One teacher of his, Shaikh Abu al-Qasim, taught that a *murshid*, a spiritual guide, is one who is a diver. A seeker, he held, should take the pledge of discipleship only if he finds the strength in himself, for otherwise both will be ruined.
+NEW: (cut)
+
+[V4 5]
+OLD: Khuttali had taken it from Shaikh Husri, and Husri from Shaikh Abu Bakr Shibli.
+NEW: (cut)
+
+[V4 5]
+OLD: gave him leave to guide the people of Hind.
+NEW: gave him leave to guide the people of India.
+
+[V4 6]
+OLD: he arrived around 1039 (431 AH), in the age
+NEW: he arrived around 1039, in the age
+
+[V4 6]
+OLD: is 465 AH, which corresponds to 1072 or 1073.
+NEW: is 465 of the Islamic calendar, which corresponds to 1072 or 1073.
+
+[V4 6]
+OLD: Even after settling in Lahore he kept in contact with Sufis in Transoxiana, Khurasan and Syria.
+NEW: Even after settling in Lahore he kept in touch with the Sufis of the lands he had travelled.
+
+[V4 7 (adapted: cut)]
+OLD: When some Sufis of Lahore held that gnosis came from inspiration, he called the view Brahmanical.
+NEW: (cut)
+
+[V4 8 (adapted)]
+OLD: Hujwiri urges the seeker to keep the company of a realised guide, and warns sharply against the fraud who counterfeits sanctity or chases miracles, fame and rank. Through this book, more even than through his tomb, the saint has gone on teaching for nine centuries. By writing it in Persian he ushered in a new period in mystical literature. Jami counted it among the valid and famous books, and in the Delhi of Nizamuddin it became fashionable to buy it.
+
+Of his many works only this one has survived. The others it names are all lost, among them a work on Sufi practices with a full biography of Husain bin Mansur al-Hallaj, a work on the patched garments worn by Sufis, and a book on annihilation and subsistence that he says he wrote in the vanity and rashness of youth. Reynold A. Nicholson's English translation first appeared in 1911. The Sufi teacher Wahid Bakhsh Sial Rabbani translated it into Urdu with a commentary, and his English version was published by his disciples in 1997.
+NEW: Hujwiri urges the seeker to keep the company of a realised guide, and warns sharply against the fraud who counterfeits sanctity or chases miracles, fame and rank. By writing in Persian he ushered in a new period in mystical literature. Later readers counted it among the valid and famous books, and in Delhi it became fashionable to buy it. Of his many works only this one has survived. Reynold A. Nicholson's English translation first appeared in 1911, and the Sufi teacher Wahid Bakhsh Sial Rabbani translated it into Urdu with a commentary; his English version was published by disciples in 1997. Through this book, more even than through his tomb, the saint has gone on teaching for nine centuries.
+
+[V4 9]
+OLD: to rid themselves of conceit on the path of spiritual growth. He summed it up like this:
+NEW: to free themselves of conceit:
+
+[V4 10]
+OLD: Yet he held that the principle and foundation of Sufism and of the knowledge of God rest on sainthood.
+NEW: (cut)
+
+[V4 10 (moved)]
+OLD: Some mystics, he wrote, see nothing without seeing God therein, which points to an advanced stage of contemplation, while others, fully enraptured, see nothing except God.
+NEW: (cut)
+
+[V4 10 (moved)]
+OLD: loses its reality, and whoever regards his own saintship loses its reality.
+NEW: loses its reality, and whoever regards his own saintship loses its reality. Some mystics, he wrote, see nothing without seeing God therein, which points to an advanced stage of contemplation, while others, fully enraptured, see nothing except God.
+
+[V4 11]
+OLD: He held up the four Righteous Caliphs as models for the Sufis: Abu Bakr as a paragon of voluntary poverty, who taught them to renounce all their material goods for Islam; Umar, whose patched gown was a symbol of his denial of himself; Usman, whose life was the best of all possible examples of resignation in a crisis; and Ali, their Shaikh, their leader or teacher, in both the theory and the practice of Sufism.
+NEW: He held up the first four caliphs, the Prophet's successors, as models for the Sufis: Abu Bakr for voluntary poverty, Umar, whose patched gown was a symbol of his denial of himself, Usman for resignation in a crisis, and Ali as their master in both the theory and the practice of Sufism.
+
+[V4 12]
+OLD: and he read it as an allegory: its collar the annihilation of intercourse with men, its sleeves observance and continence, its belt persistence in contemplation, and its fringe settlement in the abode of union.
+NEW: and he read each part of it, from collar to fringe, as an allegory of a virtue of the path.
+
+[V4 13 (adapted)]
+OLD: He severely criticised sensual gratification through empathetic ecstasy. When a traditionist of his day told him that he had written a book on its permissibility, he replied that it was a great calamity to religion that the Imam should have made lawful an amusement which is the root of all immorality. Yet he admitted that he practised it himself, and he was the disciple of a shaykh disinclined to samaʿ.
+NEW: He was severe on those who sought sensual pleasure in its ecstasy. When a scholar of his day told him that he had written a book declaring it lawful, he replied that it was a great calamity to religion that an amusement which is the root of all immorality should have been made lawful. Yet he admitted that he practised it himself, though he was the disciple of a shaykh disinclined to samaʿ.
+
+[V4 13]
+OLD: He defined it as comprising first and foremost that which is heard, the divine message which stirs the heart to seek God.
+NEW: For him samaʿ was first and foremost the hearing of the divine message, which stirs the heart to seek God.
+
+[V4 14 (adapted)]
+OLD: Among living Sufis his book is still read in a set order: a senior disciple of the Chishti Sabiri order placed it third in the order's course of reading, the book with which one goes still deeper, into all the deeper levels of Sufism.
+NEW: Among living Sufis his book is still read in a set order: in the Chishti Sabiri order, a branch of the Chishti line, a senior disciple placed it third in the course of reading, the book with which one goes still deeper into Sufism.
+
+[V4 15]
+OLD: From that day, it is said, he became famous as Data Ganj Bakhsh. From this verse,
+NEW: From this verse,
+
+[V4 15]
+OLD: Another saint, Haji Muhammad Naushah Ganj Bakhsh, bears the same epithet and is not to be confused with him.
+NEW: (cut)
+
+[V4 16]
+OLD: Nawab Mir Momin Khan, who had perfect devotion to the saint, held his resting place greater than the highest paradise.
+NEW: (cut)
+
+[V4 16]
+OLD: known as the station of Mu'in ad-Din.
+NEW: known as the station of Moinuddin.
+
+[V4 17]
+OLD: Shah Husain, the saint of the shrine of Madho Lal Hussain at Baghbanpura, kept several *chillas* at the tomb and, it is told, reached completion. It is told that Bahlul directed him there, saying that whoever comes to the radiant tomb finds the way, and that he should remain at the tomb, Hujwiri being his patron and guide. Shah Husain kept his prayers at the *khanqah* for twelve years. As a mendicant student he wandered in the empty lands outside the city walls by day and returned at night to stay in the shrine.
+NEW: Shah Husain, the saint of the shrine of Madho Lal Hussain at Baghbanpura, was sent there, it is told, by a man named Bahlul, who said that whoever comes to the radiant tomb finds the way, and that he should remain there, Hujwiri being his patron and guide. As a mendicant student he wandered in the empty lands outside the city walls by day and returned at night to stay in the shrine. He kept his prayers at the *khanqah* for twelve years and several *chillas* at the tomb, and, it is told, reached completion.
+
+[V4 18]
+OLD: Mian Wadda, on the advice of Sayyid Mahmud, kept one *chilla* there in retreat and, it is said, attained complete purity, and Fakhr-ud-Din spent most of his time at the *khanqah*.
+NEW: (cut)
+
+[V4 19 (adapted)]
+OLD: There was formerly no dome over the grave; by the 1870s Haji Nur Muhammad Sadhu had built one, and Mian Muhammad Jan, a man of rank of Amritsar, had paid for its repair and whitewashing. In the nineteenth century the dome was gilded, with mirrors fitted below and above the lattice.
+NEW: There was formerly no dome over the grave; one had been built by the 1870s, and in the nineteenth century it was gilded.
+
+[V4 19 (adapted)]
+OLD: In the nineteenth century the enclosure was entered by a door facing south, and beyond a gate lay a square courtyard with houses and open halls on all four sides. In its middle a marble platform carried the tomb. The grave itself was made of a single piece of marble, with a wooden lattice on all eight sides. A pigeon house held many pigeons, and the thirty parts of the Qur'an were kept in a chest for whoever came to read them.
+
+The shrine was a house of Qur'ans.
+NEW: In the nineteenth century a marble platform in the middle of a square courtyard carried the tomb, the grave itself a single piece of marble with a wooden lattice on all eight sides. The thirty parts of the Qur'an were kept in a chest for whoever came to read them, and the shrine was a house of Qur'ans.
+
+[V1 2 and V4 19]
+OLD: Large Qur'ans came as gifts from rulers, officials, a merchant and a calligrapher, and Jind Kaur ordered a library built at the shrine and gave it all the Qur'ans she had.
+NEW: Large Qur'ans came as gifts from rulers, an official, a merchant and a calligrapher.
+
+[V1 1 (V4 20 wording rejected)]
+OLD: There was not enough money to fulfil his wish to be buried in the compound of the shrine, but as the burial was about to begin, it is told, a stranger suddenly arrived.
+NEW: There was not enough money to fulfil his wish to be buried in the compound of the shrine, and another place was hastily arranged; but as the burial was about to begin, it is told, a stranger suddenly arrived.
+
+[V4 20]
+OLD: Faruq Ahmad died in Lahore on 13 February 1945.
+NEW: Faruq Ahmad died in Lahore in 1945.
+
+[V4 21 (adapted: cut)]
+OLD: Zindapir made the shrine his proof that saints outrank kings. At the tomb of the emperor Jahangir, he said, you will find no people, but at Data Ganj Bakhsh there are thousands of people all the time. The radiant tomb is held to be a fountainhead of graces and blessings, where wishes are fulfilled. Its devotional culture is continuous with the Barelvi strand of the Punjab's piety, in which the veneration of the saints and the seeking of their intercession stand at the centre of religious life.
+NEW: (cut)
+
+[V4 21 / V4 24]
+OLD: in the belief that the saint is a mediator of God's grace.
+NEW: in the belief that the saint is a mediator of God's grace. The radiant tomb is held to be a fountainhead of graces and blessings, where wishes are fulfilled. Since the Partition of India in 1947 devotees have come from Lahore and every part of Pakistan, and from Afghanistan, and pilgrims from other countries too.
+
+[V4 22 (adapted)]
+OLD: A woman named Rabi'a, whose daughter was under the treatment of the Kharian *pir*, came to Data Sahib and told her dream to a *faqir* there, who read its meaning for her. Another seeker, known as Baba, arrived at Data Darbar once a fair was over, and there, by Baba's own account, first found mentorship under a *faqir*, staying about a year.
+NEW: A woman named Rabi'a, whose daughter was in the care of a *pir* at Kharian, came to Data Sahib and told her dream to a *faqir* there, who read its meaning for her. Another seeker, known as Baba, came to Data Darbar by bus once a fair was over, and there, by Baba's own account, first found mentorship under a *faqir*, staying about a year.
+
+[V4 24 (adapted)]
+OLD: and it is said, too, that whoever attends the tomb for forty days or forty Thursdays will obtain from God whatever he wishes. Since the Partition of India in 1947 devotees have come from Lahore and every part of Pakistan, and from Afghanistan, and pilgrims from other countries too.
+NEW: .
+
+[V4 25 (adapted)]
+OLD: Notable musicians, among them Ustad Bare Ghulam Ali and Ustad Chote Ghulam Ali, performed *hazri*, the singing of mystical texts, at the *ʿurs* of Data Ganj Bakhsh. At the *ʿurs* the ritual qawwali always opens with a *qaul*, a saying of the Prophet Muhammad, in Arabic, *Mun kunto Maulā fā Alī-un Maulā*. Its poetry is focused on Ali, on the saint buried at the shrine and on his spiritual lineage.
+NEW: Notable musicians performed *hazri*, the singing of mystical texts, at the *ʿurs*. At the *ʿurs* the ritual qawwali always opens with a *qaul*, a saying of the Prophet Muhammad in Arabic, and its poetry is focused on Ali, on the saint buried at the shrine and on his spiritual lineage.
+
+[V4 23]
+OLD: At the *ʿurs* the shrine's management segregates the women's sections, and in the nineteenth century a second fair was held on the last Wednesday of Safar.
+NEW: At the *ʿurs* the shrine's management segregates the women's sections.
+
+[V4 26 (adapted)]
+OLD: Their shaykh Wahid Bakhsh explained why in a letter:
+NEW: Their shaykh Wahid Bakhsh explained in a letter why their *silsila*, their spiritual lineage, comes to him:
+
+[V4 26]
+OLD: because they are in his *silsila*, his spiritual lineage.
+NEW: because they are in his *silsila*.
+
+[V4 27 (adapted)]
+OLD: at the women's graves.
+NEW: at the graves of the women buried there.
+
+[V4 27]
+OLD: Pir Makki is said by some to have been his disciple.
+NEW: (cut)
+
+[V4 20 MOVED after paragraph "Some come seeking help"]
+OLD: The saint's book drew seekers from far away. Two English brothers named Lennard converted to Islam in 1936 after reading the *Kashf al-Mahjub*, took the Muslim names Faruq Ahmad and Shahid Allah, and travelled to the Middle East and India in search of a Sufi master. Faruq Ahmad died in Lahore in 1945. There was not enough money to fulfil his wish to be buried in the compound of the shrine, and another place was hastily arranged; but as the burial was about to begin, it is told, a stranger suddenly arrived. To this day Faruq Ahmad lies buried in a small underground room within the tomb complex of his patron saint. Throughout the funeral, it is said, a light rain fell from a cloud of mercy only above that spot in Lahore, and workers who later came to move the grave are said to have found his body still fresh, so that his tomb was left undisturbed.
+NEW: The saint's book drew seekers from far away. Two English brothers named Lennard converted to Islam in 1936 after reading the *Kashf al-Mahjub*, took the Muslim names Faruq Ahmad and Shahid Allah, and travelled to the Middle East and India in search of a Sufi master. Faruq Ahmad died in Lahore in 1945. There was not enough money to fulfil his wish to be buried in the compound of the shrine, and another place was hastily arranged; but as the burial was about to begin, it is told, a stranger suddenly arrived. To this day Faruq Ahmad lies buried in a small underground room within the tomb complex of his patron saint. Throughout the funeral, it is said, a light rain fell from a cloud of mercy only above that spot in Lahore, and workers who later came to move the grave are said to have found his body still fresh, so that his tomb was left undisturbed.
+
+[V4 23 MOVED after paragraph "The saint's book drew seekers"]
+OLD: The crowning event of the shrine's year is the *ʿurs* of Data Ganj Bakhsh, the yearly commemoration of the saint's death. It is held according to the Islamic lunar calendar in the month of Safar, over three days that fall by tradition around the 18th to the 20th. *ʿUrs* means wedding, and in the language of the Sufis it celebrates not the saint's death but his union with the Divine, so it is kept in reverence and joy rather than mourning.
+NEW: The crowning event of the shrine's year is the *ʿurs* of Data Ganj Bakhsh, the yearly commemoration of the saint's death. It is held according to the Islamic lunar calendar in the month of Safar, over three days that fall by tradition around the 18th to the 20th. *ʿUrs* means wedding, and in the language of the Sufis it celebrates not the saint's death but his union with the Divine, so it is kept in reverence and joy rather than mourning.
+
+[V4 23 MOVED after paragraph "The crowning event"]
+OLD: During those days the darbar is transformed. The tomb and its courts are illuminated, special prayers and *chadar* ceremonies are held, and continuous *qawwali* fills the nights. The *langar* is expanded to feed tens of thousands, and the streets around the shrine take on the character of a great fair, or *mela*, with stalls of sweets, books and devotional wares. Pilgrims pour in from across the Punjab and Pakistan, and the gathering can swell, over the three days, to between one and one and a half million souls. At the *ʿurs* the shrine's management segregates the women's sections. Other seasons, too, raise the tide of devotion, among them the last ten nights of Ramadan and the Prophet's birthday, but none approaches the scale of the *ʿurs*.
+NEW: During those days the darbar is transformed. The tomb and its courts are illuminated, special prayers and *chadar* ceremonies are held, and continuous *qawwali* fills the nights. The *langar* is expanded to feed tens of thousands, and the streets around the shrine take on the character of a great fair, or *mela*, with stalls of sweets, books and devotional wares. Pilgrims pour in from across the Punjab and Pakistan, and the gathering can swell, over the three days, to between one and one and a half million souls. At the *ʿurs* the shrine's management segregates the women's sections. Other seasons, too, raise the tide of devotion, among them the last ten nights of Ramadan and the Prophet's birthday, but none approaches the scale of the *ʿurs*.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: a Sunni of the Hanafi school.
+NEW: a Sunni of the Hanafi school, the school of Abu Hanifa of Kufa, whom he praised.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: By his own account he composed many verses and poems, and a *diwan*, a collection of poems, as well.
+NEW: By his own account he composed many verses and poems, and a *diwan*, a collection of poems, as well, and a Persian ghazal of seven couplets is attributed to him.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: counts Data Ganj Bakhsh among the poets whose texts his party uses.
+NEW: counts Data Ganj Bakhsh among the poets whose texts his party uses, with Khwaja Moinuddin Chishti, Baba Ganj Shakar and Amir Khusrau, though most of all they sing Bulleh Shah.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: though he was the disciple of a shaykh disinclined to samaʿ.
+NEW: though he was the disciple of a shaykh disinclined to samaʿ. So far as he affirmed ecstasy, he was bound by the *hadith*, a saying of the Prophet, that bids the reciter of the Qur'an weep, "and if you cannot weep, then you should try to weep".
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: He is said to appear at his own tomb.
+NEW: He spoke of the power of the saints himself. God, he wrote, has made the saints the governors of the universe: through the blessing of their coming the rain falls from heaven, and through the purity of their lives the plants spring from the earth. Among them are four thousand who are concealed and do not know one another. Of this, he declared, God be praised, he had the evidence of his own eyes.
+
+He is said to appear at his own tomb.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: On every Friday, by day, there was a *milad*, a gathering to celebrate the birth of the Prophet.
+NEW: On every Friday, by day, there was a *milad*, a gathering to celebrate the birth of the Prophet, and in the nineteenth century there was a special gathering every month as well.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: At the *ʿurs* the shrine's management segregates the women's sections.
+NEW: At the *ʿurs* the shrine's management segregates the women's sections, and women may be hidden from men's view by a curtain.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: For them contemplation at the tomb is
+NEW: The saint is one of five figures on whom the disciples meditate daily, for fifteen to thirty minutes, in contemplation of the master. For them contemplation at the tomb is
+
+[Length restored from the team version (ratio 0.55 after cuts); quotation marks dropped to keep the count at four]
+OLD: that bids the reciter of the Qur'an weep, "and if you cannot weep, then you should try to weep".
+NEW: that bids the reciter of the Qur'an weep, and, if he cannot weep, try to weep.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: and through the purity of their lives the plants spring from the earth.
+NEW: through the purity of their lives the plants spring from the earth, and through their spiritual influence the Muslims gain victories over the unbelievers.
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: Yet he left not one of its outer buildings standing, so that
+NEW: Yet he left not one of its outer buildings standing, having their stones and doors taken out of the ground, so that
+
+[Length restored from the team version (ratio 0.55 after cuts)]
+OLD: Thousands of the misguided were rightly guided, thousands of the imperfect became perfect,
+NEW: Thousands of the misguided were rightly guided and thousands of madmen became sane. Thousands of the imperfect became perfect,
+
+[V4 26, wording smoothed]
+OLD: explained in a letter why their *silsila*, their spiritual lineage, comes to him:
+NEW: explained in a letter why the disciples of their *silsila*, their spiritual lineage, come to him:
+
+[V4 24, stray comma fixed]
+OLD: will obtain from God whatever he asks,.
+NEW: will obtain from God whatever he asks.
+

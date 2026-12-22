@@ -1,0 +1,42 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Round 2's one issue is fixed exactly as asked: "In the nineteenth century a *granth*, a sacred book, of the tenth Padshah lay on a *takhtposh*, a wooden platform, at the Shahid Ganj *darbar*, or shrine." The "honoured" and "His book" are gone, and the time anchor stays at the century (Chishti's date is unconfirmed).
+2. Round 2's notes 1 to 3 are applied and supported. "what is certain rests on the register alone: its name, its place in Sukkur and that it is in use" matches the team version's "what can be confirmed rests on the Evacuee Trust Property Board's official register alone", and it no longer clashes with the 300 square yards. "and Hargobind's sword passed to him; he can be seen as Hargobind's true descendant" no longer makes the sword the only ground. "salvation was held to come only through the institution embodied by the Guru, by following that code" is Boivin's "only the official institution embodied by the guru was able to provide salvation through one's following the code", framed with "was held".
+3. The V4-driven changes are checked against the team version and are supported:
+   - the split sentence about Tegh Bahadur's heir ("Before heading to Delhi");
+   - Bhai Mani Singh moved, with unchanged wording;
+   - "the Guru Granth Sahib, the Sikh scripture" (a definitional gloss);
+   - "Anandpur, in East Punjab, India" (the team version uses both Anandpur and Anandpur Sahib for the city);
+   - "When he established the Khalsa, the Guru also abolished the system of the *masands* ... because of the corruption that had seeped into it" (p. 182 and p. 315), with "Devout Sikhs believe that he thereby purged Sikhism of corruption";
+   - the Nihang order and the Damdami Taksal moved into the Khalsa section;
+   - "Under him the Sikhs became a militant body" (the annotator);
+   - "and he then arranged the first *Akhand Path*" (the team version has "after compiling the final version");
+   - the merged sentence on when the line was closed, which keeps the v1 consensus clause ("placed between the founding of the Khalsa in 1699 and 1708");
+   - the reordered birthday paragraph ("celebrated only a few days before" Lohri);
+   - "His image recurs in other places" and "a gurdwara at Manora" (dropping Rajesh's name loses nothing);
+   - "By the time of the tenth Guru, the Sikh movement had taken an institutional form, given shape by the Khalsa", for *A White Trail*'s "the movement took up an institutionalized form … codified by the formation of the Khalsa". "Sikh" names the movement, and the context of the team version supports it.
+4. All five quotations are verbatim from the team version and attributed to the right person:
+   - "father of the Tenth [House]";
+   - Surjeet's two lines, each verbatim and on either side of the team version's ellipsis;
+   - "dedicated to the bravery of Guru Gobind Singh, with an emphasis on the valour of the Singh";
+   - "the Granth Sahib became the living Guru for eternity";
+   - "Guru Gobind is seen as someone who completed Nanak's mission".
+5. The v1 consensus choices hold, and nothing rests on a reading the team version marks uncertain:
+   - tenth and last Guru;
+   - Gobind Singh, with Gobind Rai left out;
+   - Patna, 1666;
+   - Anandpur, with no rival seat;
+   - 1708 with "Accounts of his death differ", and the Pathan horse trader framed as "it is said";
+   - four sons, 1705, "accounts of their deaths differ";
+   - the declaration placed between 1699 and 1708;
+   - January 2011 with no day;
+   - the *baaz*, Gujri, the Samvat dates, Amadpur, Makhowal and the bhang passage all absent.
+6. Taste and framing, not failures:
+   - "What this house holds is the name, and with it the story, of the Guru it honours" is a figurative bridge into the Guru's story. It adds no fact and signals that what follows is about the Guru, not the site.
+   - "Of the gurdwara's own past little is known" is, if anything, softer than the team version's "No published account explains ... nothing more specific can currently be stated".
+   - "His years as Guru began under threat" and "The struggle reached into his own family" are connectives, supported by "The gravest threat came from his uncle Ram Rai" after his father's death and by the sons' deaths at Mughal hands.
+7. "Tegh Bahadur was killed by the emperor Aurangzeb" is stated plainly (Chishti p. 846; Khalid's "assassination of his father" and "Emperor Aurangzeb"). Later, "In one religious and historical reading, he and his father are cast together as victims of Aurangzeb" frames the shared casting as a reading. The two do not conflict, because the reading concerns how the pair are presented. A reader might sense a slight tension, but nothing is misleading.
+8. The core identity and spiritual heart are kept: a functioning gurdwara in Sukkur on the Evacuee Trust Property Board's register, named for Guru Gobind Singh (Dashmesh Pita). The Guru's central acts are kept: the Khalsa and the Panj Pyare, the five Ks, Singh and Kaur against caste, and the Granth as the eternal Guru. So are how he is remembered (birthday war games, the recitations on bravery and the Khalsa) and why the name matters. There is no citation, source narration, signposting or archive language. The register appears as an institution, as v1 accepted.

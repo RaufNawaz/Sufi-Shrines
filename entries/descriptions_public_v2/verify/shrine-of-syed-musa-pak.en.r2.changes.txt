@@ -1,0 +1,11 @@
+OLD: The order had reached the Punjab by way of Uch, where the first of the Qadiri line to arrive settled.
+NEW: The order had reached the Punjab with the first of the Qadiri line to arrive, who settled at Uch.
+
+OLD: The board may bear on this saint; the link rests on the name and on what the board says.
+NEW: It is only the name, and what the board says, that may tie that grave at Uch to this saint.
+
+OLD: he was given the title Jamal al-Din Abu al-Hasan
+NEW: he was given the honorific name Jamal al-Din Abu al-Hasan
+
+OLD: he was a shaykh of the Qadiri order
+NEW: he was a shaikh of the Qadiri order

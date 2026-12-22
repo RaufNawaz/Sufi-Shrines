@@ -1,0 +1,55 @@
+Round 1 changes to entries/descriptions_public_v2/sadh-belo-sadh-belo-island-temple.md (after V1 r1 FAIL and V4 r1 FAIL). Change 4 + 7 together move the islets paragraph from 'Baba Bankhandi and the Island' to open 'Pilgrims and Festivals'.
+
+1. OLD: One of the most important living centres of Hindu worship in the province, it belongs to the *Udasi* tradition,
+   NEW: Its founding is attributed to the saint Baba Bankhandi Maharaj. One of the most important living centres of Hindu worship in the province, it belongs to the *Udasi* tradition,
+
+2. OLD: Much of the architecture seen today, the principal temple among it, was raised somewhat later. The main shrine is generally dated to the closing years of the nineteenth century, when it was built under the eighth successor in the line, Sant Harnam Das, and it was further embellished in the decades that followed.
+   NEW: Much of what stands today was raised later: the principal temple is generally dated to the closing years of the nineteenth century, when it was built under the eighth successor, Sant Harnam Das.
+
+3. OLD: Yet, as one historian of Sindh's shrines put it, "it did not prevent them from being generous patrons for all of the religious buildings". The famous *Udasi* temple at Sadh Belo was created thanks to a gift of land.
+   NEW: Yet, as one scholar of Sindh's shrines put it, "it did not prevent them from being generous patrons for all of the religious buildings", and the famous *Udasi* temple at Sadh Belo was created thanks to a gift of land.
+
+4. OLD: Today the complex spreads across two connected islets. The principal island, Sadh Belo itself, holds the temples, verandahs and a kitchen in the manner of a *langar*, the free communal kitchen, which fed pilgrims and residents. The adjoining island, sometimes called Deen Belo, holds *samadhis*, the memorial tombs of holy men, with a park and the Rishi Nol *mandir*, or temple. Amid palms and greenery, its white temples and shaded courtyards stand out against the surrounding waters. Reached by boat across the Indus, the complex offered pilgrims a sacred world complete in itself in the midst of the river.
+   NEW: CUT
+
+5. OLD: In Sindh many Nanakpanthis, followers of the Nanakpanth or "the path of Nanak", belonged to a subgroup known as the *Udasis*, and in the nineteenth century the Nanakpanth was probably the dominant religious path among Hindu Sindhis. Among the Lohanas, a trading community, and related mercantile groups, two main cults were followed, the Nanakpanth and the Daryapanth, the path of the river. The second half of that century saw a renaissance of Nanakpanthi *darbars*, or shrines, throughout Sindh, a word used by Sikhs, Muslims and Hindus alike.
+   NEW: In the nineteenth century the Nanakpanth, "the path of Nanak", was probably the dominant religious path among Hindu Sindhis, and many of its followers in Sindh belonged to a subgroup known as the *Udasis*.
+
+6. OLD: In the wake of the Singh Sabha, a movement of Sikh reform, the Sindhi Nanakpanthis were not included in the Sikh community, and they came to identify themselves as a Hindu religious sect. The *Udasis* of Sindh have also been described as a heterodox Sikh tradition.
+   NEW: CUT
+
+7. OLD: The island remains the focus of an annual festival that gathers Hindus from across Sindh and beyond. Boats ferry the pilgrims across for days of worship, music and communal meals, and the kitchen has long fed pilgrims and residents alike.
+   NEW: Today the complex spreads across two connected islets. The principal island, Sadh Belo itself, holds the temples, verandahs and a kitchen in the manner of a *langar*, the free communal kitchen, which has long fed pilgrims and residents. The adjoining island, sometimes called Deen Belo, holds *samadhis*, the memorial tombs of holy men, with a park and the Rishi Nol *mandir*, or temple. Amid palms and greenery, its white temples and shaded courtyards stand out against the surrounding waters. Reached by boat across the Indus, the complex is a sacred world complete in itself in the midst of the river.
+
+At the annual festival, boats ferry the pilgrims across for days of worship, music and communal meals.
+
+8. OLD: The river crossing was the pilgrims' way in the colonial period too. At the time of the riots at Sukkur, the local Hindus opposed the rehabilitation of a site in the harbour on the Indus, the harbour "from which the pilgrims reached the sacred site of Sadh Belo".
+   NEW: CUT
+
+9. OLD: The temple's hospitality reached even a pilgrim bound for the goddess Hinglaj. On his way, the pilgrim, Shastri, went to Sadh Belo, which he was told was a *tirtha*, a Hindu place of pilgrimage. The story of his journey keeps the welcome he found. Of the *mahant*, the superior of the monastery, its abbot, it says that he "grows very fond of Shastri and provides him with supplies and advice for his pilgrimage".
+   NEW: The temple's hospitality also reached a pilgrim bound for the goddess Hinglaj, whose temple stands in Pakistan. On his way, the pilgrim, Shastri, who left his own account of the journey, went to Sadh Belo, which he was told was a *tirtha*, a Hindu place of pilgrimage. There the *mahant*, the superior of the monastery, its abbot, grew very fond of Shastri and gave him supplies and advice for his pilgrimage.
+
+10. OLD: Yet Sadh Belo endured as one of the most significant functioning Hindu sites in Pakistan. It has continued to be maintained by its custodians and to draw devotees, and its survival has made it a cherished anchor for the Hindu community of the region. Accounts differ over what Partition meant for Sadh Belo, but on its island it is counted a rare instance of continuity across that rupture.
+   NEW: Accounts differ over what it meant for Sadh Belo, but on its island the temple endured as one of the most significant functioning Hindu sites in Pakistan, a rare instance of continuity across that rupture. It has continued to be maintained by its custodians and to draw devotees, and its survival has made it a cherished anchor for the Hindu community of the region.
+
+11. OLD: Across Sindh, the *darbars* left behind were most of the time preserved under different arrangements for their management, often with *gaddi nashins* or followers in India paying keepers. Despite the fluctuating diplomatic relations between Pakistan and India, it was always possible to travel across the border.
+   NEW: CUT
+
+12. OLD: Among the Sindhi *darbars* of India is a Sadh Belo in Mumbai, which was transferred from Sukkur, though in the Mumbai Sadh Belo it is difficult to see any architectural continuity with the Sadh Belo on its island in the Indus.
+   NEW: A Sadh Belo in Mumbai was transferred from Sukkur, though it is difficult to see any architectural continuity between it and the island temple.
+
+Second pass (the cuts left R1 at 0.53; restored, tightened, to stay over 0.58). Each OLD below is the text as it stood after changes 1 to 12.
+
+13. OLD: when it was built under the eighth successor, Sant Harnam Das.
+   NEW: when it was built under the eighth successor, Sant Harnam Das, and it was further embellished in the decades that followed.
+
+14. OLD: belonged to a subgroup known as the *Udasis*.
+   NEW: belonged to a subgroup known as the *Udasis*. The second half of that century saw a renaissance of their *darbars*, or shrines, throughout Sindh. In the wake of the Singh Sabha, a movement of Sikh reform, the Sindhi Nanakpanthis were not included in the Sikh community, and they identified themselves as a Hindu religious sect.
+
+15. OLD: for days of worship, music and communal meals.
+   NEW: for days of worship, music and communal meals.
+
+The river crossing was already the pilgrims' way in the colonial period. At the time of the riots at Sukkur, when a site in the harbour there was to be rehabilitated, the local Hindus opposed it, since it lay in the harbour on the Indus "from which the pilgrims reached the sacred site of Sadh Belo".
+
+16. OLD: saw a renaissance of their *darbars*, or shrines,
+   NEW: saw a renaissance of Nanakpanthi *darbars*, or shrines,

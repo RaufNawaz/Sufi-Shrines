@@ -1,0 +1,43 @@
+--- /tmp/shrine-at-odero-lal-udero-lal-teerath-asthan.r1.bak.md	2026-11-10 19:14:07.827996328 +0000
++++ entries/descriptions_public_v2/shrine-at-odero-lal-udero-lal-teerath-asthan.md	2026-11-10 19:15:09.943281525 +0000
+@@ -10,9 +10,7 @@
+ 
+ The saviour so promised is Jhulelal, whose birth the Sindhi Hindus still celebrate at *Cheti Chand*, the festival that marks the Sindhi new year and is kept as his birthday. In the devotion of Sindh he is the protector of his people and the spirit of the river itself, and Udero Lal is honoured as the centre of his cult. Tradition also gives the story an ending at the shrine: Jhulelal is said to have disappeared into a well within the darbar of Udero Lal.
+ 
+-The Hindus worship Jhulelal as an *avatar*, an incarnation, of the Vedic god Varuna, the god of the Indus. He is probably a modern form of that ancient god, and history mentions him only briefly. The Indus itself was worshipped under the name Udero Lal, and the figure is also known as Amar Lal, Darya Shah and Darya Nath. The darbar is the chief centre of the Daryapanth, the cult of the river, followed among the Lohanas and related mercantile groups. It was managed by a priestly caste, the Thakurs, the priests of Jhulelal, and most of its rituals followed the changes in the level of the Indus through the year.
+-
+-That reverence for the river reached across the two faiths, as one writer on Sindh put it: "The Daryapanthis of Sind are believers in the sanctity of the River God or the God of Waters, and the belief affects Hindu and Muslim alike".
++Jhulelal is probably a modern form of Varuna, and history mentions him only briefly. The darbar is the chief centre of the Daryapanth, the cult of the river. The Daryapanth was managed by a priestly caste, the Thakurs, the priests of Jhulelal, and most of its rituals followed the changes in the level of the Indus through the year. One writer put it this way: "The Daryapanthis of Sind are believers in the sanctity of the River God or the God of Waters, and the belief affects Hindu and Muslim alike".
+ 
+ ## Sheikh Tahir, the Living Saint
+ 
+@@ -20,23 +18,23 @@
+ 
+ More visibly in Sindh than in the Punjab, Hindus shared in the Muslim Sufi orders, and some saints were claimed by both communities. A historian of Islamic mysticism singled him out among such saints: "The most famous case is that of Shaikh Tahir, called by the Hindus Lal Udero, who is venerated by members of both communities, and about whose ecstatic 'states' strange legends are told".
+ 
+-He was one of the most ardent defenders of the unity of being, *wahdat al-wujud*, the metaphysical doctrine of Ibn Arabi. There is no settled date for his life: he is placed in the sixteenth or the seventeenth century. One story is told of him: it is said that he saw God even in a camel, and started running after it.
++There is no settled date for his life: he is placed in the sixteenth or the seventeenth century. He was one of the most ardent defenders of *wahdat al-wujud*, the unity of being. It is said that he saw God even in a camel, and started running after it.
+ 
+ ## The Shrine and Its Devotion
+ 
+ A legend accounts for the shrine's double character. When Hindus and Muslims disputed over the saint, it is said, a voice came from the heavens commanding that the shrine be made acceptable to both, one part a temple and the other a *dargah*, a Sufi shrine, for the saint belonged to all.
+ 
+-The sanctuary, about 50 kilometres north of Hyderabad, has many domes. It is a single sanctuary, but each community worships the saint under its own name and in its own chapel: the Hindus venerate Udero Lal in one chapel, and the Muslims worship Sheikh Tahir in another. Hindus perform *puja*, worship with offerings, and *aarti*, the waving of lamps before the deity, while Muslims offer their prayers at the tomb. A perpetually burning lamp and the veneration of the nearby Indus are shared by both.
++The sanctuary, about 50 kilometres north of Hyderabad, has many domes. Each community worships the saint there under its own name and in its own chapel: the Hindus venerate Udero Lal in one chapel, and the Muslims worship Sheikh Tahir in another. Hindus perform *puja*, worship with offerings, and *aarti*, the waving of lamps before the deity, while Muslims offer their prayers at the tomb. A perpetually burning lamp and the veneration of the nearby Indus are shared by both.
+ 
+-The care of the shrine is divided between the two communities, with a *gaddi nashin*, the holder of the seat, for the Hindus and a *sajjada nashin*, the custodian who sits on the saint's prayer carpet, for the Muslims. The annual fair is held separately. The two groups interact very little, and disputes arise regularly. The crossing runs one way: Hindus visit Sheikh Tahir's tomb, but Muslims do not go to the space devoted to Jhulelal.
++The care of the shrine is divided between the two communities, with a *gaddi nashin*, the holder of the seat, for the Hindus and a *sajjada nashin*, the custodian who sits on the saint's prayer carpet, for the Muslims. Each community holds the annual fair separately. The two groups interact very little, and disputes arise regularly. The crossing runs one way: Hindus visit Sheikh Tahir's tomb, but Muslims do not go to the space devoted to Jhulelal.
+ 
+-At the annual fair of April 2016 a huge poster in the darbar showed the poet Shah Abd al-Latif and Jhulelal together, with the epigram *Sab ka malik ek hai*, meaning that all have one master. The formula had for some years been very popular among the Hindus of Sindh. Devotion to Jhulelal has its own words and songs. An inscription reads *Jhulelal bera par*, "May Jhulelal safely guide our nave", and the devotional songs to him are called *panjro*.
++Devotion to Jhulelal has its own words and songs. An inscription reads *Jhulelal bera par*, "May Jhulelal safely guide our nave", and the devotional songs to him are called *panjro*. At the annual fair of April 2016 a huge poster in the darbar showed Shah Abd al-Latif and Jhulelal together, with the epigram *Sab ka malik ek hai*, meaning that all have one master, a formula that had for some years been very popular among the Hindus of Sindh.
+ 
+ ## Legacy
+ 
+-After Partition the cult of Jhulelal travelled with the Sindhi Hindus to India, where the Thakurs, his priests, had migrated from 1947 onwards. There Jhulelal became the *isht devta*, the community god, of the Hindu Sindhis, and the embodiment of Sindhi culture in India.
++After Partition the cult of Jhulelal travelled with the Sindhi Hindus to India, where the Thakurs, his priests, migrated from 1947 onwards. There Jhulelal became the *isht devta*, the community god, of the Hindu Sindhis, and the embodiment of Sindhi culture in India.
+ 
+-At home the shrine at Odero Lal has endured as a symbol of tolerance and common humanity, a place of shared reverence for a single saint and a single sacred river. It continues to draw pilgrims of both faiths, Sindhi Hindus above all, for whom it is a spiritual homeland, and Muslims who honour the *Zinda Pir*. Its festivals, and especially the celebration of Cheti Chand, keep alive a devotion that has bound the peoples of Sindh together for centuries.
++At home the shrine at Odero Lal has endured as a symbol of tolerance and common humanity, a place of shared reverence for a single saint and a single sacred river. It continues to draw pilgrims of both faiths, Sindhi Hindus above all, for whom it is a spiritual homeland, and Muslims who honour the *Zinda Pir*.
+ 
+ ## Bibliography
+ 

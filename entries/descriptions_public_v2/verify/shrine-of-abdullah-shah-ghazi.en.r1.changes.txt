@@ -1,0 +1,23 @@
+V4 r1 issue 5
+OLD: On a low hill in Clifton, overlooking the Arabian Sea, stands the shrine of Abdullah Shah Ghazi, the patron saint of Karachi.
+NEW: On a low hill in Clifton, Karachi, overlooking the Arabian Sea, stands the shrine of Abdullah Shah Ghazi, the patron saint of the city.
+
+V4 r1 issue 2
+OLD: , by the usual account through the line of Imam Hasan.
+NEW: .
+
+V4 r1 issue 3
+OLD: the age when Islam was first spreading in the region through the conquest of Muhammad bin Qasim and after.
+NEW: the age of Muhammad bin Qasim's conquest, when Islam was first spreading in the region.
+
+V4 r1 issue 1 in part (lighter introduction, V1 r1 note); the quotation is kept: it is the team version's one usable quotation and R3 requires one
+OLD: Its place in the life of Karachi was caught in a few words by one writer on the folk religion of Pakistan, who called it
+NEW: One writer on the folk religion of Pakistan called it
+
+V1 r1 issue 1 as worded
+OLD: Behind that fame lies a belief woven into the city's identity.
+NEW: Abdullah Shah Ghazi is woven into the very identity of Karachi.
+
+V4 r1 issue 4
+OLD: to tie vows
+NEW: to make vows

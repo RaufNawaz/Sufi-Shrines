@@ -1,0 +1,26 @@
+gurdwara-dera-sahib: round 2 changes (V1 r2 PASS with notes; V4 r2 FAIL, 5 issues)
+Backup of the r2 English: entries/descriptions_public_v2/verify/gurdwara-dera-sahib.md.r2.backup
+
+V1 note 1: APPLIED in V1's wording.
+  OLD: When Arjan produced two of them, found hidden in Prithi Chand's robe,
+  NEW: When Arjan produced two letters that had been withheld, hidden in Prithi Chand's robe,
+V1 notes 2 to 7: confirmations, no change.
+
+V4 1: APPLIED.
+  OLD: and when he was later summoned, at Prithi Chand's prompting,
+  NEW: and when the Guru was later summoned, at Prithi Chand's prompting,
+V4 2: MODIFIED. The sentence was moved as asked, but without V4's "too,": with it the sentence had eight commas and failed the checker's R5. "It is said" keeps the legend framing. The scripture paragraph is now 944 characters, inside R4. In the next paragraph, "in it" still refers to the Granth Sahib.
+  OLD (paragraph after the scripture paragraph): It is said that the poet Shah Hussein, a Sufi, or Muslim mystic, travelled to Amritsar to have his poetry included in the Granth Sahib then being compiled, and offered a *kafi*, a Sufi lyric, for inclusion. Guru Arjan himself has the greatest number of hymns in it.
+  NEW: Guru Arjan himself has the greatest number of hymns in it.
+  OLD (scripture paragraph): ... that Guru Arjan later included in the Granth Sahib. He installed the volume ...
+  NEW: ... that Guru Arjan later included in the Granth Sahib. It is said that the poet Shah Hussein, a Sufi, or Muslim mystic, travelled to Amritsar to have his poetry included in the Granth Sahib then being compiled, and offered a *kafi*, a Sufi lyric, for inclusion. He installed the volume ...
+V4 3: APPLIED. All its words are already in the article and in the team version.
+  OLD: The shrine remains a solemn and much visited station for the Sikh pilgrims who come to Lahore, above all on the anniversary of the Guru's martyrdom. His *shaheedi*, or martyrdom, is traditionally commemorated in the month of Jeth, in late May or early June.
+  NEW: The shrine remains a solemn and much visited station for the Sikh pilgrims who come to Lahore, above all for the Guru's *shaheedi*, or martyrdom, traditionally commemorated in the month of Jeth, in late May or early June.
+V4 4: APPLIED, using V4's simpler two sentence version as the coordinator asked. "accounts of the penalty differ" is kept.
+  OLD: On these grounds the Guru was summoned to Lahore, where he came with five of his Sikhs, and a heavy fine was imposed on him, with punishment if he failed to pay; accounts of the penalty differ.
+  NEW: On these grounds the Guru was summoned to Lahore. He came with five of his Sikhs, and a heavy fine was imposed on him, with punishment if he failed to pay; accounts of the penalty differ.
+V4 5: APPLIED.
+  OLD: and so began the troubled relation between the Mughals and the Sikhs.
+  NEW: and so began the troubled relations between the Mughals and the Sikhs.
+V4 notes: none applied. The glosses V4 suggests would each need a fact the team version does not give.

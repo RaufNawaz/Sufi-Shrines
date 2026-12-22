@@ -1,0 +1,16 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble / does not lead] "Like him, Shah Kamal was remembered as devout and ascetic, and the marvels of both brothers were widely known. He is remembered for resisting the emperor Akbar's own blended creed..." -> The round 2 reorder put the brother paragraph directly before the Akbar paragraph, so the bare "He" now follows a sentence about Shah Kamal and "both brothers". A new reader can take it that Shah Kamal resisted Akbar, and the paragraph does not show that the story has come back to Shah Jamal. -> "Shah Jamal is remembered for resisting the emperor Akbar's own blended creed, the Din-i-Ilahi, and for working instead to draw people back towards orthodox Islamic practice." (Only the first word changes. Length is almost the same.)
+2. [stumble / repetition] "One of them, Shaikh Amir Bakhsh, served as its *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet, and the platform served as the graveyard of his family." -> "Served" appears twice in one sentence, once for a man and once for a platform, and the second use makes the reader read the sentence again. -> "One of them, Shaikh Amir Bakhsh, served as its *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet, and the platform was the graveyard of his family."
+
+NOTES: The round 2 changes worked. The Akbar paragraph now passes straight to his order and master. The legend quotation lands without being explained first. The *langar* and the homeless now sit together. The inscription sentence reads cleanly. The close, which ties the sinking *Damdama* to Thursday's *dhamal*, is still the strongest part.
+
+These points are taste:
+- The order paragraph uses "most often" twice and puts two unexplained names (Khokar Baig, Bahauddin Zakariya) next to each other. The clause "and his Suhrawardi line is most often traced back to Bahauddin Zakariya of Multan" is the easiest place to lighten the text. I have not proposed cutting it because the piece is already short against the length floor.
+- "The manner of his death is remembered as one with his devotions" is a little opaque. "His death, too, is remembered as part of his devotions" would be plainer at the same length.
+- In the closing, "answered an emperor's sister with *dhamal*, danced on the topmost floor" reads at first as if the dhamal itself "danced".
+- Two paragraphs in a row begin or end on "Today" (the keepers' paragraph, then the Thursday Nights opening).
+- In the ʿurs paragraph, the nineteenth-century Hindus-and-Muslims sentence still sits between the crowd figures and "The crowds also have their shadows". Because of "also", it reads as an acceptable contrast.
+- These tensions from round 2 remain, and the text cannot settle them without adding material: Shah Jamal is called "Qadiri" in the inscription but is counted a Suhrawardi; the reformer of orthodox practice is also the dancer of *dhamal*; and a Shaikh family kept the shrine in the nineteenth century, while today a descendant of the saint does.
+- The three quotations are thin on the saint's own spirit, but nothing better can be used without adding material.

@@ -1,0 +1,34 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [catalogue / digression] "Other legends, too, tell of Nanak and Muslim Sufis: of Hamza Ghous, who threatened to destroy Sialkot and whose people Nanak saved, and of Mian Mitha of Pasrur, a Sufi who became Nanak's devotee." -> Two new names and two half told stories, dropped into the middle of the Panja Sahib legend; the reader cannot follow either and the paragraph loses its thread between the tale's message and the image of the hand. -> CUT.
+
+2. [term unexplained / jarring jump] "In Aurangzeb's time the worship of his followers centred on reading their master's verses, which they recited with song and melody." -> Aurangzeb is never introduced, and a general reader has no idea when or who he was, so the paragraph opens on a stumble. -> "His followers' worship centred on reading their master's verses, which they recited with song and melody."
+
+3. [term unexplained] "Nanak's *bani*, his devotional verses of supplication, entreaty, humility and reverence, was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604." -> The reader has just been told the scripture is the Guru Granth Sahib; "Adi Granth" now looks like a second, different book, and "the fifth Guru" implies a line of Gurus never mentioned. -> "Nanak's *bani*, his devotional verses of supplication, entreaty, humility and reverence, was gathered into the Sikh scripture, then called the Adi Granth, by Guru Arjan Dev, the fifth of the Sikh Gurus, in 1604."
+
+4. [quotation paraphrased before being quoted] "The Guru composed verses on the truth of God and on divine unity, and on the oneness of God he sang:" -> The introduction says "oneness of God" twice and then the verse says "My Master is One"; the line is announced three times before the reader reaches it. -> "Above all, he sang of the one God he served:"
+
+5. [term unexplained / badly introduced quotation] "In one story he tells Karori, who calls his cure a miracle, that "there is no such thing as a miracle"." -> Karori is an unexplained name, and "his cure" is ambiguous (whose cure?). This is the best line in the article for Nanak's spirit and it should land cleanly. -> "In one story, when a man named Karori calls a cure of the Guru's a miracle, Nanak tells him that "there is no such thing as a miracle"."
+
+6. [term unexplained] "On 30 October 1922, at the height of the Gurdwara Reform Movement, a train carrying Sikh prisoners was to pass through Hasan Abdal railway station." -> The movement is named but never explained, so it reads as a label the reader is expected to know; the *morcha* gloss in the next sentence already gives enough context. -> "On 30 October 1922 a train carrying Sikh prisoners was to pass through Hasan Abdal railway station."
+
+7. [too many quotations / ending drags] "Among the pilgrims, Maninder Singh, a photographer from Amritsar, said, "I actually belong to Pakistan", for his parents came from a village in Gujrat and from Shah Alamgir, and on his visit for Guru Nanak's festival the year before he had taken a brick from his mother's ancestral house." -> The article already has eight quotations, four of them pilgrims' remarks in the last section; this one, with its two place names and an aside about a previous visit, is about the speaker's family, not about Nanak or the shrine, and it slows the close. -> CUT.
+
+8. [paragraph does not lead on / fact sheet tail] Last paragraph after fix 7: "Some kept watch over the water. Surjeet Singh, ... as his way of performing *sewa*." would be left as a two sentence fragment. -> Fold it into the end of the darshan paragraph ("... women placed money on top of it."), rephrased as one sentence: "Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, kept watch over the water, chasing boys out of the pool, "This is no place to play!", as his way of performing *sewa*."
+
+9. [ending drags / fact sheet] "Since 1947 Panja Sahib has lain within Pakistan, cared for by the Evacuee Trust Property Board and the Pakistan Sikh Gurdwara Prabandhak Committee. It remains one of the principal destinations of the Sikh *jathas*, ..." -> The closing paragraph opens with administrative bodies, so the last thing the reader meets is a fact sheet. That sentence leads naturally from the Saka section's last line about Partition. -> REORDER: move "Since 1947 Panja Sahib has lain within Pakistan, cared for by the Evacuee Trust Property Board and the Pakistan Sikh Gurdwara Prabandhak Committee." to follow "Until the Partition of 1947 an annual fair was held at the shrine in the martyrs' honour." (that paragraph becomes four sentences, about 760 characters), and begin the closing paragraph "Panja Sahib remains one of the principal destinations of the Sikh *jathas*, ..." so it ends on the pilgrims climbing to Wali Kandhari's shrine and the closing sentence, three sentences in all.
+
+Total cut about 580 characters of some 12,000 (under 5 per cent); every changed paragraph stays at three to five sentences and under 1,000 characters.
+
+NOTES:
+- The opening says plainly what the place is, whose it is and why people come; the legend is well told and the final turn to Nanak's own scepticism about miracles, set just before the section on the venerated rock, is the article's best idea.
+- The legend paragraph stacks hedges ("Tradition tells", "it is said", "is said to have", "the story continues", "is remembered as"); once the story is framed as tradition, one or two would read more easily.
+- "accounts ... differ" appears four times (journeys, date of the visit, builder, age of the pool); worth letting one or two go.
+- "A few pilgrims come all year round to pay their respects at the shrine associated with the founder of the Sikh religion" repeats what the first paragraph has already said; "A few pilgrims come all year round, and at the festival of Baisakhi in April they come in their thousands" would be tighter.
+- "Accounts of how many journeys he made differ, but they are most often counted as four." is encyclopedic and could go if room allows; "Muslim, Hindu and of any other denomination" reads better as "whether Muslim, Hindu or of any other faith".
+- The Manora poster sentence retells the legend just told; "there was a poster of the scene" would do.
+- The title "Bhai" is used throughout without a word on what it means; a reader will cope, but it is the one recurring honorific left bare.
+- The Baisakhi visitor numbers and dates (13th, 14th and 15th; seven thousand; two thousand) are on the edge of catalogue; acceptable because they show the scale of the festival.
+- The security paragraph is sobering but earns its place; Avtar Kaur's "That is sad." carries it.
+- The closing sentence ("holds an honoured and enduring place") is generic; a close that returns to what Nanak stood for would be stronger, but the material to do so without adding is thin.

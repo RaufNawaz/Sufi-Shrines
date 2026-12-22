@@ -1,0 +1,10 @@
+VERDICT: FAIL
+ISSUES:
+1. [4, title left unexplained / 7] "Under Maharaja Ranjit Singh, he goes on, the Sikhs \"placed the Guru Granth Sahib inside it, converting it into a gurdwara. The Muslims could not do anything then\"." -> Since round 1 cut the paragraph that introduced him, Ranjit Singh now appears here with no introduction at all. A reader who has never heard of him cannot tell who he was or why "the Muslims could not do anything then", and the whole dispute depends on that point: the Sikhs then ruled Lahore. -> "Under Maharaja Ranjit Singh, the Sikh sovereign of the Punjab, he goes on, the Sikhs \"placed the Guru Granth Sahib inside it, converting it into a gurdwara. The Muslims could not do anything then\"." (The gloss is the round 1 text's own wording, "the sovereign of the Punjab", which is a definitional gloss and not a new fact.)
+NOTES:
+- Everything else from round 1 has landed well. The Gurdwara section now runs in order (origins, nineteenth century, today, what is done there), "It" no longer refers to the wrong thing, and the ending moves cleanly from the court battle to the rebuilding, the skeletons and a short close. Nothing drags.
+- The opening says plainly what the place is, whose it is and why people come. The Martyrs section carries the spiritual heart, and the ardas line is well introduced and earns its place.
+- Four quotations is right for this material. The three from Qaiser serve the dispute rather than the martyrs' spirit, but that is what the material offers here.
+- "in earlier days the place had been a source of open bounty to all" is slightly opaque ("open bounty"), but a reader will get the sense. It is taste.
+- Kar Sewa, Jinnah and Iqbal were deliberately left as they are and do not make the article fail.
+- If fix 1 is applied, this reads as PASS.

@@ -1,0 +1,10 @@
+Confirming round (round 3), V3 Urdu fluency. Diff against verify/shrine-of-bahauddin-zakariya.ur.r2.backup.md (python difflib): one line moved (line 77), and within it only the last sentence (the 1970s singers), exactly as listed in ur.r2.changes.txt. Nothing else changed. There are no Latin letters, no en or em dashes, 8 balanced asterisks and 87 lines. Verse is untouched.
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Round 2 issue 1 is resolved. "1970 کی دہائی میں بھی فخر الدین عراقی کا عشقیہ کلام ان کے مرشد حضرت بہاؤالدین کے مزار کے دروازے پر پاکستانی گلوکار گا رہے تھے۔"
+  - پاکستانی گلوکار no longer stands in apposition before the name, so Iraqi can no longer be misread as "the Pakistani singer".
+  - Object-first order (کلام ... گلوکار گا رہے تھے) is natural Urdu, and the subject sits right next to its verb. Agreement is correct: plural گلوکار with گا رہے تھے.
+  - ان کے binds to عراقی, the nearest person, and the name حضرت بہاؤالدین removes any doubt.
+- Neighbours: the sentence follows "یہاں روزانہ نماز، قوالی اور لنگر کا معمول ... اپنے عروج پر ہوتا ہے". The past continuous after the present habitual is a natural shift, and بھی links it to the living tradition just described. No fault of repetition, pronoun or agreement is introduced.
+- Taste: "مزار کے دروازے پر پاکستانی گلوکار" could, on a pedantic reading, be taken as "the Pakistani singers at the tomb's door". The sense is the same either way, so this is not an error. "پاکستانی گلوکار ... گاتے رہے" or "گائے جا رہے تھے" are alternatives, but neither is needed.

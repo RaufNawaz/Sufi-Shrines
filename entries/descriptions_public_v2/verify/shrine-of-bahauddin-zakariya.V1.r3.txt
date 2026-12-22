@@ -1,0 +1,33 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Changed sentences, checked against the team version. A sentence-level diff against verify/shrine-of-bahauddin-zakariya.r2.backup.md shows that only the 18 listed changes moved. Each one is supported:
+- (1) Covenant: "the primordial covenant, the moment God said *Am I not your Lord?*" is Sharib's "from the moment God said Am I not your Lord?", and it still sits under "it is said".
+- (2) Reorder: Nishapur, then "The way he carried to India..." (the site's "marked by strict adherence to the Sharia, sober devotion, learning").
+- (3) "supported him against Sultan Qabacha": Lahori citing Nizami. This is unopposed, and v1 kept it.
+- (4) "children of important officials": Khalid.
+- (5) "Hamid ad-Din's first letter": correct. The first letter is Hamid ad-Din's (Ernst and Lawrence).
+- (6) "because Shaikh Jalal had spent seven years in the service of his own *pir*": Sharib's "Shaikh Jalal had stayed in the service of his own pir and murshid" and Rizvi's "had served his pir for seven years". "His own" now refers only to Shaikh Jalal, and the uncertain "and at home" stays out.
+- (7) "Abu Bakr, a singer from Multan": "a qawwal, Abu Bakr by name, came from Multan".
+- (8) "khanqah" for the qawwal's "hospice": the same place, and the term is glossed earlier.
+- (9) The Qutb al-Din Bakhtiyar Kaki cut loses nothing of the core.
+- (10) Makhdum Jahaniyan "wore Bahauddin Zakariya's *khirqa*, received from his own father Sayyid Ahmad Kabir" (Sharib). "His own *khirqa*" refers back to Bahauddin, the subject of the paragraph. Naming "Bahauddin" in the next sentence removes any pull towards Makhdum Jahaniyan or Sayyid Ahmad Kabir.
+- (11) "Another of his *khalifas*": Jalal al-Din is first in Sharib's list of the five. This resolves r2 issue 2.
+- (12) The day of death now stands in its own sentence, joined to no year, as the v1 consensus requires. The "accounts differ" clause governs 1267.
+- (13) "drawn to the place; he settled next to the temple, and his shrine came to stand there": Khalid's "came and settled next to the temple" and "came to be situated next to the temple".
+- (14 and 17) "An emperor once came to the tomb ... there sought the help of the saint's spiritual power and the outpouring of his lights": Bhandari. The unsupported "rulers" (r2 issue 1) is gone, and with the Jamali cut no "travelling saints" claim remains.
+- (15 and 18) Waris Shah: the Five Pirs come to Ranjha, "Zakaria, saint of Multan" is among them, and Usborne gives him "a thick blanket". The v1 consensus uses Waris Shah only for Zakaria and the blanket, and this sentence does exactly that: no other members are named. "Five great saints who are believed collectively to possess special powers" is Shackle's definition of the Five Pirs. It is used here as a definitional gloss of the term, which is allowed. "The saint of Multan" fixes the referent that "he" left ambiguous (Ranjha).
+- (16) "Bulleh Shah's lyrics invoke the Five Pirs too": "The same lyrics invoke him among the Five Pirs".
+2. Precision, not a failure: "Hamid ad-Din was at the same assembly, and there Bahauddin defended his wealth". The team version says the two met at Delhi during the *mahzar*. It then gives Bahauddin's defence, but it does not state where he spoke it. "There" is a close reading of how the team version places the passages side by side, not a stated fact. The sentence passed earlier rounds, and the meaning is unchanged. If the coordinator wants exact support, the fallback is: "Hamid ad-Din was at the same assembly, and Bahauddin defended his wealth in words that show how he held it:". This is recorded, not required.
+3. Referent, taste: "Bulleh Shah often refers with reverence to Multan as a holy city and to Bahauddin Zakariya. In a lyric that may be a later addition to his verse". The grammatical subject makes "his" Bulleh Shah's, but the nearest name is Bahauddin Zakariya, who also wrote verse in this article. "a later addition to Bulleh Shah's verse" would close that gap. It is not required.
+4. Pithoro, unchanged since r2: "In most tellings of a legend told there". The team version has "always identical, except that sometimes" another master is named. "Most tellings" is a fair reading and keeps the established master (Bahauddin, consensus basis b) without listing the variant.
+5. Overall sweep:
+- Every quotation is verbatim and correctly attributed: the Persian line مدد یا شاہ جیلانی بریں افتادہ حیرانی, the serpent saying (Bahauddin, via Rizvi), Iraqi's "If thou shouldst ask of the world ..." with no credit, as in the team version, and Shackle's "Come, Ranjha ..." with his credit only.
+- Legends stay framed as legends.
+- No [OCR?] reading is used.
+- There is no citation, source narration or process language, and no em or en dash before the Bibliography.
+- The consensus choices hold: birth, death, the day of death, Shaikh al-Islam, Nishapur, the table, music, Hamid ad-Din, Iraqi, Lal Shahbaz, the estate, Pithoro and the Five Pirs.
+- The core identity and the spiritual heart are intact.
+- check_description_revision.py --english-only: ok, 0.57 of v1, 1 quotation counted.

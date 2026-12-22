@@ -1,0 +1,10 @@
+Coordinator edits after V4 r2 (and V1 r2 optional precision notes), applied once each:
+
+OLD: He took a full share of the exoteric sciences of the scholars from Maulana Ismail Lahori
+NEW: He took a full share of the outward sciences, the religious learning of the scholars, from Maulana Ismail Lahori
+
+OLD: He came from Delhi to Shergarh to enter his master's service
+NEW: Abul Muali came from Delhi to Shergarh to enter his master's service
+
+OLD: and through his disciples, Shah Abul Muali and Shah Abu Ishaq, his name runs on
+NEW: and through his disciples, among them Shah Abul Muali, his name runs on

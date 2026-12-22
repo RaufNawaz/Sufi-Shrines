@@ -1,0 +1,32 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [paraphrase before quotation] "For the mystical poets who wrote in the vernacular languages, the holy cities lie within. As one scholar of mystical poetry put it, "Mecca and Medina (and for the Sindhi and Panjabi, also Multan) are inside the heart"." -> The first sentence gives away the quotation that follows it, so the quotation lands as a repeat. -> "As one scholar of mystical poetry put it, for the mystical poets who wrote in the vernacular languages "Mecca and Medina (and for the Sindhi and Panjabi, also Multan) are inside the heart"."
+
+2. [stumble: one man, two names] "it was there that Farid ad-Din pledged allegiance to the visiting Chishti master Qutb ad-Din." ... "may have emerged as early as the days of Fariduddin Shakarganj." -> The same saint appears under two spellings in two sections; a general reader takes them for two people, and the second is a new unexplained name. -> "Popular mystical poetry in the Punjab may be older still, and may have emerged as early as the days of Farid ad-Din."
+
+3. [unexplained name / tense jump] "In the days of Guru Nanak, Multan was one of the biggest cities of the Punjab, ..." -> Guru Nanak is never explained and the reader is suddenly thrown back several centuries with no signpost; the point (Multan as a sacred city of all faiths) does not need him. -> "Long before Hafiz Jamal's day, Multan was one of the biggest cities of the Punjab, known for the shrines of Muslim saints and for its Jain and Hindu temples, a sacred space for people of all religious denominations."
+
+4. [drags / off the story] "Sulaiman Taunsvi, for his part, urged his own followers to take part in the resistance against Sikh aggression in the Punjab." -> The life of Hafiz Jamal ends on a sentence about someone else; Taunsvi is already named twice, and this adds nothing the reader needs about Jamal. -> CUT.
+
+5. [unexplained name] "part of a longer conflict over the city, which Ranjit Singh conquered." -> Ranjit Singh is a bare name to a general reader, and with sentence 4 cut it becomes the last words of the life. -> "Hafiz Jamal is said to have taken part in the resistance to Sikh attacks on Multan, part of a longer conflict over the city, which the Sikhs conquered."
+
+6. [opening does not say why people come] "It remains an active centre of devotion, with an annual *ʿurs*, the yearly commemoration of the saint's death." -> The Overview tells us what the place is and whose, but not why anyone goes; "in search of blessing" appears only in the body and the close. -> "It remains an active centre of devotion, where visitors come in search of blessing and keep an annual *ʿurs*, the yearly commemoration of the saint's death."
+
+7. [unexplained name] "A poem of Sachal speaks of Shams-i Tabriz" -> Sachal arrives with no word on who he is (r1 note, not yet applied). -> "A poem by the poet Sachal speaks of Shams-i Tabriz"
+
+8. [unexplained name] "The Persian poet Fakhruddin 'Iraqi attached himself in Multan to Bahauddin Zakariya," -> Bahauddin Zakariya is named here for the first time with no hint of who he was; the quotation's "the master's tomb" only makes sense once he is called a master. -> "The Persian poet Fakhruddin 'Iraqi attached himself in Multan to the master Bahauddin Zakariya,"
+
+9. [stumble] "where some performers of Sufi music sing, as they do in Sahiwal, to earn a living." -> Sahiwal is an unexplained town that has nothing to do with this shrine and trips the last sentence of the section. -> "Music, too, is heard around the shrines of the city, where some performers of Sufi music sing to earn a living."
+
+10. [awkward phrasing] "when the province was invaded one time after another by the Mahrattas" -> "one time after another" reads as a slip. -> "when the province was invaded again and again by the Mahrattas"
+
+Length check: fixes 1 to 10 together take the prose above the Bibliography from 4,748 to about 4,620 characters, about 0.56 of v1's 8,220, above the 0.55 floor. Nothing else needs to be cut; further cuts should wait for this to be measured.
+
+NOTES:
+- The spiritual heart is still the article's real weakness, and it is outside a cut-and-rephrase fix: we learn that he made the Chishti order flourish in Multan (said three times: Overview, The Saint, the close) but never what he taught, how he lived or a line of the Siharfi he is "remembered above all for". Neither quotation is about him. If the team version holds any verse or saying of his, or a disciple's line about him, that is the one change that would turn this into a story. Flagged again, not prescribed.
+- "Hafiz" and "Khwaja" are titles left unexplained; a reader will take "Hafiz" as part of his name. Glossing them would add a fact, so it is for the writer to decide.
+- The three collections with their compilers ("Allama Abd al-Aziz Parharvi", "Ghulam Hasan", "Zahid Shah") still read as a bibliography in prose; dropping the compilers would save about 60 characters if the floor ever allows it. "Allama" is another unexplained title.
+- The Mahrattas are unexplained, but the sentence carries them lightly as invaders; tolerable.
+- The Shams-i Tabriz flaying legend belongs to another shrine; vivid, but the first candidate if room is ever needed.
+- The closing paragraph repeats the Overview almost exactly. It ends cleanly; taste.

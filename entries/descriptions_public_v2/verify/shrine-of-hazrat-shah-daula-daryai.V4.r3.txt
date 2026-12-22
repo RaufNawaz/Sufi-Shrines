@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+- All three round 2 fixes read well. The Auqaf sentence now runs cleanly. The 1870s paragraph closes The Saint as a summing up after his death and hands on naturally to "What is most consistently remembered of Shah Daula is not doctrine". The women at the *dargah* now open the child offering paragraph, so the reader sees why that sentence is there.
+- The opening says plainly what the place is, whose it is and why people come. The life has a turning point at the master's deathbed. The shrine section moves from the building to the living devotion, and the Chuhas section is handled with care and in a sensible order: legend, speculation, consensus, reform. The ending is two short paragraphs and does not drag.
+- Taste: "When he settled in Gujrat, then a small town" and the next paragraph's "Gujrat, it is said, had never been much of a place until Shah Daula settled there" say nearly the same thing in successive paragraphs. The writer could drop ", then a small town" from the first.
+- Taste: "There is no settled view of his order." The paragraph it opens is the driest in The Saint. It is short and does no harm, but it could follow the deathbed paragraph less abruptly, for example by moving it so that it follows the paragraph on his master.
+- Taste: "Accounts differ over when the tradition took shape" ends the second Chuhas paragraph on a loose thread. It would sit better straight after "first described by an observer in January 1839."
+- Taste, carried over from round 2: *faqir* is glossed as a Suhrawardi mystic but later means a begging holy man; "justice and punishment" in the Overview is answered only obliquely; the closing "medical fact and compassion" repeats the Chuhas verdict. None of these stops a reader.
+- Quotations: two, as the team version allows, both well introduced and not paraphrased first. *Khuda Dost*, Friend of God, carries the spirit.
+- House rule: no hyphens or dashes found; spelling is British throughout. No fix proposed, so the ratio is unaffected.

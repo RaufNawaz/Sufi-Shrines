@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: taste.
+1. A diff against /tmp/loh.ur.bak2 shows that only the Lohana sentence (line 11, paragraph 3 of "رام کے بیٹے لاوا") changed. It matches the NEW line in ur.r2.changes.txt exactly, and nothing else in the file moved.
+2. The new sentence follows the English closely. "Some Sindhis" is بعض سندھی. "tell a story of the origins of a caste" is لوہانہ برادری کی ابتدا کی ایک کہانی سناتے ہیں. "in which Rama's son, called Lava" is جس میں رام کے بیٹے کو لاوا کہا گیا ہے. "gave his name to the Lohana community" is انہی کے نام پر اس برادری کا نام پڑا.
+3. The claim is still framed as a story, and the word کہانی is back in the main clause, which resolves V2 r2 note 2. The naming clause is joined by اور inside the relative clause that جس میں opens, so it reads as part of the story and not as the narrator's own claim.
+4. Nothing has been added. The English mentions the caste first and names Lohana at the end, while the Urdu names لوہانہ at the start and later refers back to it with اس برادری. This is a change of word order only, and the facts are the same. "Caste" is still rendered as برادری, as accepted in r2.
+5. انہی is the respectful plural, which matches how Lava is treated elsewhere in the article (ہیں، جن، جنہیں).

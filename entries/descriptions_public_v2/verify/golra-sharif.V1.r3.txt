@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- The reordered section is supported. "One who came to him was Hasan Nizami, who was 24 when, "of his own will and believing he had a spiritual sign from Baba Farid", he became a *murid*... of Meher Ali Shah" keeps the quotation verbatim and correctly attributed (team version line 21). It makes no claim about why he came. The *khalifa* sense of "successor" is still kept apart from the shrine succession (Babuji), as the consensus notes require.
+- "Meher Ali Shah is also remembered for his part in the religious controversies": the team version says "especially remembered". "Also" weakens the emphasis slightly, but it adds no fact and the controversy stays fully stated (Qadian, debate and writing, *Saif-e-Chishtiyai*). Using "especially" would match the source more closely if V4's ordering allows it. This is taste, not a fault.
+- "His love of the Prophet also fills his own verse": this is supported by the team version ("composer of devotional verse — his Punjabi and Persian *naat* in praise of the Prophet"). The spiritual heart is kept.
+- "draws great crowds from across the region and beyond": this is a looser form of the team version's "Pothohar and beyond". It is accurate, and the team version itself calls the Pothohar a "region" in its Overview. Nothing is added.
+- "It was at Golra, in the early twentieth century, that he rose to prominence": this is a fair paraphrase of "established his prominence in the early twentieth century" (Ernst and Lawrence, quoted in the team version). "Rose to" stresses his becoming prominent rather than securing his standing, but the claim is not changed.
+- "the living line of his successors, his influence endures": the comma fix is punctuation only.
+- I checked the rest of the text against the round 2 report: the Overview, The Saint, The Shrine Today, the closing paragraph and the Bibliography are unchanged in substance. The round 2 consensus choices (1859 with the hedge, death in 1937, Sialvi as his direct *pir*) are still followed.

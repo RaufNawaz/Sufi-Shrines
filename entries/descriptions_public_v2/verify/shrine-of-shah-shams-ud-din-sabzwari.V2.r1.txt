@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: 1. Paragraph "The Shams of Multan" 2: the English "flayed alive by the religious scholars" is rendered as ملاؤں نے. ملا has a more pejorative ring than the neutral English wording, so علماء نے would match the English tone better. The fact itself is unchanged, so this is not counted as an issue. 2. These are deliberate under the brief, not omissions: the glosses of *pir*, *Fatiha*, *ʿurs*, *qawwali*, *langar* and *darbar* are dropped, and the italics on familiar words are removed. 3. Every heading matches its English one, and all the qualifiers are kept (it is said, tradition, the story goes, popularly explained, not settled).

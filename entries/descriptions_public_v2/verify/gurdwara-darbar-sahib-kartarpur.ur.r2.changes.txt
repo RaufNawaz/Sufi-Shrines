@@ -1,0 +1,3 @@
+Round 2 fix applied by the coordinator (late rounds), in V3.r2's own wording (issue 1).
+OLD: اس استھان کے لیے ان کا نذرانہ تھا؛ اس کی لکڑی رینجرز
+NEW: اس استھان کے لیے ان کا نذرانہ تھا؛ اسے پکانے کی لکڑی رینجرز

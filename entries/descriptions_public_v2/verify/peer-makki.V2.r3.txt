@@ -1,0 +1,5 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: taste only.
+1. The diff of /home/claude/scratch_peer-makki_ur_r2.md against peer-makki.ur.md shows one changed line (line 29), and the only changed span is the OLD/NEW pair in peer-makki.ur.r2.changes.txt ("سرزمین کا روحانی پیش رو" -> "سرزمین میں ایک روحانی پیش رو"). Nothing else moved.
+2. English: "honour him as a spiritual forerunner in the same sacred place". The new "پیر مکی کو دونوں درگاہوں کی اس مشترک مقدس سرزمین میں ایک روحانی پیش رو مان کر ان کی تعظیم کرتے ہیں" now matches it exactly: "in" -> "میں", "a" -> "ایک", and he is a forerunner in the place, not of it. This settles V2.r2 note 2. No fact, hedge or identification is added or dropped. He is still not called the forerunner of Data Darbar, which the English does not say. Rendering "the same" as "دونوں درگاہوں کی ... مشترک" was accepted in round 2 and is unchanged.

@@ -1,0 +1,14 @@
+--- /tmp/shrine-at-odero-lal-udero-lal-teerath-asthan.r3.bak.md	2026-11-10 19:22:25.826265146 +0000
++++ shrine-at-odero-lal-udero-lal-teerath-asthan.md	2026-11-10 19:22:25.846732041 +0000
+@@ -14,9 +14,9 @@
+ 
+ ## Sheikh Tahir, the Living Saint
+ 
+-The saint of the shrine carries many names, and accounts of who he was differ. There is no settled date for his life: he is placed in the sixteenth or the seventeenth century. Muslim tradition at the shrine holds that the saint buried here was born a Hindu named Udero Lal and embraced Islam, becoming known as Sheikh Tahir. Some identify him with *Khwaja Khizr*, the deathless guide associated in Islamic lore with the waters, and in Sindh it is Udero Lal who is most often merged with Khizr. Muslims venerate him as a Sufi, a Muslim mystic, who may have belonged to the Suhrawardi order, founded by Shihab al-Din Suhrawardi. A Sufi lineage built for him at an unknown date makes him a disciple of Bahauddin Zakariyya.
++The saint of the shrine carries many names, and accounts of who he was differ. Muslim tradition at the shrine holds that the saint buried here was born a Hindu named Udero Lal and embraced Islam, becoming known as Sheikh Tahir. Some identify him with *Khwaja Khizr*, the deathless guide associated in Islamic lore with the waters, and in Sindh it is Udero Lal who is most often merged with Khizr. Muslims venerate him as a Sufi, a Muslim mystic, who may have belonged to the Suhrawardi order, founded by Shihab al-Din Suhrawardi. A Sufi lineage built for him at an unknown date makes him a disciple of Bahauddin Zakariyya.
+ 
+-More visibly in Sindh than in the Punjab, Hindus shared in the Muslim Sufi orders, and some saints were claimed by both communities. A historian of Islamic mysticism singled him out among such saints: "The most famous case is that of Shaikh Tahir, called by the Hindus Lal Udero, who is venerated by members of both communities, and about whose ecstatic 'states' strange legends are told".
++There is no settled date for his life: he is placed in the sixteenth or the seventeenth century. More visibly in Sindh than in the Punjab, Hindus shared in the Muslim Sufi orders, and some saints were claimed by both communities. A historian of Islamic mysticism singled him out among such saints: "The most famous case is that of Shaikh Tahir, called by the Hindus Lal Udero, who is venerated by members of both communities, and about whose ecstatic 'states' strange legends are told".
+ 
+ He was one of the most ardent defenders of *wahdat al-wujud*, the unity of being. It is said that he saw God even in a camel, and started running after it.
+ 

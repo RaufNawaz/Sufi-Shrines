@@ -1,0 +1,20 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unsupported generalisation] "He was admired, too, by younger poets." -> The team version supports admiration from only one younger poet: Girhori's verse "expresses also his admiration for Shah Abdul Latif". For Sachal Sarmast it says only that he "met him when still a boy", plus the anecdote in which the mystic recognises the boy. The plural "younger poets" therefore claims more than the source does, and the next paragraph states Girhori's admiration again anyway. -> Exact fix: delete the sentence "He was admired, too, by younger poets." so the paragraph ends at "...which is like rose water." If a bridge is wanted, use instead: "Younger poets came to him as well."
+
+NOTES:
+- Shrine and Its Music, last paragraph: "...the innumerable visitors who flock to Bhit Shah in those days". v1 had "in the days of the *ʿurs*". After "By the 1970s", the words "in those days" can read as "at that time" rather than "during the ʿurs". Suggested wording: "...who flock to Bhit Shah in the days of the *ʿurs*, and a cultural centre was being developed."
+- The Poet Saint, paragraph 4: "Sindh already had an established culture of Sufi poetry in its own language, and he grew up within it." The clause "and he grew up within it" is new in v2. It is a fair inference from "the boy grew up steeped in devotion and verse" and from Shah Karim's Sindhi verses being "constantly in his hands", but the team version does not say it. Ending at "in its own language." (as v1 did) is safest.
+- Overview: "...has at its centre only one story, told again and again through the heroines of the folk tales of Sindh: the return of the loving soul to her Lord." Schimmel's "only one story" sentence does not mention the heroines. Linking it to them does have support: the site text says their longing is "an allegory of the soul's yearning for God", and Abbas says the "entire Risālo is based on these narratives". Acceptable, but "told again and again" is the writer's phrasing.
+- "His picture of the Sufi, in words quoted as his own, sets the struggle with the self above every label" is an interpretive lead-in, and "in words quoted as his own" correctly hedges that these are Panjwani's words for the poet as Boivin reports them. The quotation is verbatim. Fine.
+- Alan Faqir's 'Shah Latif, he is my mentor, he is my *murshid*' has the source's dashes turned into commas, as v1 did under the no-dash rule. The words are verbatim.
+- Checked and found sound:
+  - All six verse quotations, the Sindhi line, its bracketed rendering and the Panjwani prose quotation are verbatim, with the correct credits (Sorley, Sorley, Schimmel, Shackle, Schimmel).
+  - The two Arabic sayings are verbatim.
+  - The v1 consensus choices are carried correctly: dates, Hala as birthplace, the generations, Shah Habib, the tomb dated between 1754 and 1765, travel as far as Hinglaj, "between the two", Tamar and Hashim, the weekly gathering's day, thirty Surs with at least ten for the heroines, *wahdat*/*hekro*, and the unnamed Kalhoro prince. Dropping the Hijri death year is a permitted omission.
+  - Legends (alif, heir, lake, Sachal, Hinglaj, Ghulam Shah's birth, the death scene) stay framed as legends.
+  - Nothing rests on Sorley's damaged years.
+  - There is no citation, source narration or process language.
+  - The spiritual heart and core identity are intact.
+  - The bibliography has all 12 items in order.

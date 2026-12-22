@@ -1,0 +1,20 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Round 1 fixes check out. The miracle sentence is now followed by v1's passed wording, "Yet he is held to have disavowed the miraculous and to have abhorred the association of miracles with religious figures". "the guests" has replaced "his guests". The houses and migrants sentence is split, so "Most of the town's Sikhs" now matches the team version's "Most of the town's present Sikhs". "the increase in the Sikh population" has replaced "that increase". *sadhus* is glossed as in v1.
+2. The rejections in r1.changes are sound on their merits:
+   - Keeping "he sang" is light colour. The team version gives the verses as recited in song, so this is not a failure.
+   - V4 2: rejecting "the minstrel who would sing his verses" is correct. It would merge Bhai Mardana with the Mardana of the chronicle, which v1 ruled must not be done.
+   - V4 8: rejecting the thread poem's tie to the boy's refusal is correct. The team version makes that link only through the fictionalised reconstruction.
+   - V4 12: declining to identify the Adi Granth with the Guru Granth Sahib is correct. "the first compilation of the Sikh scripture" is an acceptable definitional gloss.
+3. Quotations: Kartar's line and the three English renderings are verbatim from the team version. "O my merchant friend" is the team version's opening. The three Gurmukhi originals are byte for byte the ones the v1 file carries; I checked them against v1.
+4. "Nanak set out with Bhai Mardana." now stands as its own sentence, without the frame it had inside v1's "Legend tells ... and that Nanak set out with Bhai Mardana". The paragraph opens with "Legend tells" and the next sentence has "it is told", so the legend is still clearly framed. If wanted: "Nanak, the story continues, set out with Bhai Mardana."
+5. "At Sultanpur he became keeper of Nawab Daulat Khan's stores." v1 had "it is told" here, and the sentence now follows Khalid's "it is believed" sentence about the mound. The paragraph still opens "In the janamsakhi telling", so this is acceptable. If wanted: "At Sultanpur, the telling goes on, he became keeper ...".
+6. "the poet Baba Farid": the team version never calls him a poet. It speaks of his "texts", and Abida Parvin sings him. This is a near-definitional label, so it is acceptable. The safest form is "Baba Farid".
+7. "it is said that this is why Farid's texts are revered among the Sikhs": "this" refers to Khalid's "spiritual follower" claim. The cause Abbas gives is that Farid "influenced the founder". The two come close and the hedge is kept, so this is acceptable. Strictly closer would be "and it is said that Farid's texts are revered among the Sikhs because he influenced the founder of their religion."
+8. "the *arti* of lit incense": the team version says "the arti that carries lit incense". This is slightly compressed but not misleading.
+9. "Kartar Singh Kartar, one of the town's Sikhs" is supported by context. He leads the town's Sikhs' Lohri, and the team version describes resident Sikhs keeping Lohri there.
+10. Core identity is intact: who and where, the Sikh tradition, the true bargain and the tree, the cloth offerings, the festival, and the Guru's teaching of equality, service and the langar. Leaving out the 1921 gathering, the Nankana Sahib section, the police and the book stall is an intended omission. There is no [OCR?] reading, citation or archive language.
+11. Checker (--english-only): exit 0, v1 17003 -> v2 10108 prose characters without verse (0.59), 4 quotations.

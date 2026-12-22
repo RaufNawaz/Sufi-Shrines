@@ -1,0 +1,30 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [legend stated as fact] "It is remembered that the Guru's millstone turned of its own accord while he poured in the grain and sang. His songs, tradition holds, praised the One God and lamented the horrors visited upon the land; they are preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur"." -> In the team version, the claim that the songs sung at the millstone are the hymns preserved as the *Babar-vani* belongs to the tradition ("According to Sikh tradition ... it is remembered that the Guru's millstone turned of its own accord while he, pouring in the grain, sang the praises of the One God, the hymns lamenting the horrors ... that are preserved in Sikh scripture as the *Babar-vani*"). In r2 this was all governed by the frame ("These, tradition holds, were the hymns ..., preserved in Sikh scripture as the *Babar-vani*"). The r3 rewording ends the frame at the semicolon. The clause after it, "they are preserved in Sikh scripture as the *Babar-vani*", is an independent clause in the narrator's voice. It now states as fact that the songs of the millstone story are the scripture's *Babar-vani*. -> Exact fix: "His songs, tradition holds, praised the One God and lamented the horrors visited upon the land, and they were the hymns preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur"." (Or any wording that keeps "tradition holds" governing the identification. For example: "These songs, tradition holds, praised the One God and lamented the horrors visited upon the land, and are the hymns preserved in Sikh scripture as the *Babar-vani*, the "utterances concerning Babur".")
+
+NOTES:
+1. Every other r2 change is supported and introduces no fault:
+   - "the first Guru of the Sikhs" (Dhillon, p. 9).
+   - "a householder in every sense of the word" (Dhillon, p. 12).
+   - "He composed verses in Hindi on the truth of God" (Bhandari, p. 520).
+   - "In one janamsakhi telling he came to Saidpur twice: ..." matches Dhillon's retelling, the third incursion included.
+   - "Saidpur was sacked by Babur's armies, and its people were carried off" (team Overview). The sentence no longer ties the sack to the third invasion.
+   - "sought his blessing and, at the Guru's urging" now matches the team version.
+   - "written by the Guru's devotees after his death".
+   - "Beside the stories of the miracle stands the Guru's own lament" is a connective with no claim.
+   - "Pakistan's Sikh shrines drew thousands of Indian pilgrims, and Sikhs living abroad, for festivals such as Visakhi and the birthday of Guru Nanak" (A White Trail, p. 214). It stays at the level of the province's shrines, and Visakhi for Baisakhi follows the v1 choice.
+   - "Mardana" and "Bala" without "Bhai".
+   - "a Sikh flag" for the Khalsa flag.
+   - "the small house shown as his prison still stood, locked, under its flag".
+   - "In 2017 the gurdwara was identified only by a small plaque ..." This keeps the 2017 plaque on the gurdwara and does not identify it with the historian's house (v1 Judgement call 3).
+2. The Aurangzeb sentence moved to open Devotion and Pilgrimage: "In the reign of the Mughal emperor Aurangzeb, the Guru's descendants were still living at his abode on the Ravi." It is supported (Bhandari, composed in regnal year 40 of Aurangzeb, places Baba Nanak's abode on the Ravi "where his descendants still lived"), and the time anchor is firm. "the sum of worship then" is a fair reading of Bhandari's present tense, written under that reign.
+3. The langar sentence ("is believed to have begun with Guru Nanak") keeps its framing in its new place.
+4. Unchanged from r2 and still sound:
+   - The quotations are verbatim and correctly attributed ("There is only one God. There is no Hindu, no Mussalman."; "utterances concerning Babur"; "there is no such thing as a miracle"; the historian's words; the plaque).
+   - The three Gurmukhi originals are byte for byte as in the v1 file, with the team version's English renderings.
+   - The v1 consensus choices are kept (around 1520 or 1521; 1469 to 1539 "by the dates most often given"; four journeys, "more than twenty years"; "Accounts of their meeting differ"; "Not every telling of the captivity includes the miracle"; Babar-vani; Visakhi; "In the late 1990s").
+   - Nothing rests on an uncertain reading.
+   - There is no source narration, archive or process language.
+   - The spiritual heart and core identity are intact.
+5. The bibliography's verse source line still lists Ang 4, 723 and 729, which v2 no longer quotes (V1 r2 note 6). This is the coordinator's choice, not a fidelity fault.

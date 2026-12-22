@@ -1,0 +1,55 @@
+sakhi-sarwar: round 1 English changes (V4 r1 FAIL, V1 r1 notes 1 and 2), for the confirming round.
+
+Overview
+OLD: For centuries his cult was one of the most widespread in the western Punjab, drawing not only Muslims but Hindus and Sikhs, ...
+NEW: For centuries devotion to him was among the most widespread in the western Punjab, drawing not only Muslims but Hindus and Sikhs, ...
+
+The Saint
+OLD: A Sayyid is a descendant of the Prophet Muhammad, and a genealogy traces his family back through Imam Husain to Ali.
+NEW: A Sayyid is a descendant of the Prophet Muhammad, and a genealogy traces his family back to Ali.
+OLD: He is counted among the ancient *mashaikh*, the Sufi masters, and the great *awliya*, the friends of God, of the Multan region.
+NEW: He is counted among the ancient *mashaikh*, the masters of Sufism, the mystical path of Islam, and the great *awliya*, the friends of God, of the Multan region.
+OLD: He is said to have gone to Baghdad and there to have received inward grace in the service of the Ghaus al-Azam, a title meaning the greatest helper; of Shihab al-Din Suhrawardi, called the Shaikh al-Shuyukh, the master of masters; and of Shaikh Maudud Chishti.
+NEW: He is said to have gone to Baghdad and there to have received inward grace in the service of three masters: the one known by the title Ghaus al-Azam, the greatest helper; Shihab al-Din Suhrawardi; and Shaikh Maudud Chishti.
+OLD: ... and his family is counted as belonging to both the Chishti and the Suhrawardi Sufi orders.
+NEW: ... and his family is counted in two Sufi orders, or brotherhoods, the Chishti and the Suhrawardi.
+OLD: He married, though accounts of his marriage differ, and his wife is most often named Bibi Bai. He had a young son, but accounts differ over the boy's name, Siraj al-Din or Sayyid Raj.
+NEW: He married, though accounts of his marriage differ; his wife is most often named Bibi Bai, and they had a young son, called Siraj al-Din in some accounts and Sayyid Raj in others.
+
+Legends of the Saint
+OLD: In the village, when the land was divided, he answered that it did not matter, ...
+NEW: In the village, when the land was divided, he said that it did not matter, ...
+OLD: He killed a lion, and gave the heap away in the way of God to the *lagis*, the village servants who received a customary share of the harvest.
+NEW: He killed a lion.
+OLD: The saint's brothers were jailed, and he was dismissed with a splendid robe of honour.
+NEW: The saint's brothers were jailed, and he himself was dismissed with a splendid robe of honour.
+(Multan paragraph order unchanged.)
+
+The Martyrdom
+OLD: A rider on the plumed mare killed a number of the enemy ...
+NEW: A rider on a plumed mare killed a number of the enemy ...
+OLD: ... the *mukabbir*, who repeats aloud at prayer the call of God's greatness, ...
+NEW: ... the *mukabbir*, the man who repeats aloud at prayer the call of God's greatness, ...
+(Chronogram and its two framing sentences unchanged.)
+
+The Shrine and Its Pilgrims (reordered)
+MOVED: "His devotees, the *Sultanias* or *Sarwarias*, carried his banners in seasonal pilgrimages." moved from the end of the Aurangzeb paragraph to open the "until modern times" paragraph, merged as:
+NEW: His devotees, the *Sultanias* or *Sarwarias*, carried his banners in seasonal pilgrimages, and until modern times his following crossed the boundaries of religion, with Hindus and Sikhs of the Punjab honouring him alongside Muslims.
+(replacing OLD: Until modern times his following crossed the boundaries of religion, with Hindus and Sikhs of the Punjab honouring him alongside Muslims.)
+MOVED: the two nineteenth century sentences ("In the nineteenth century, when his pilgrims set out ... though not his tomb.") now stand as their own paragraph directly after the Aurangzeb paragraph, before the devotees/banners paragraph.
+MOVED: the twenty first century sentences (Baisakhi; 3 April 2011; "Yet the devotion has continued.") now stand as the section's last paragraph.
+Paragraph order now: complex and keepers / Aurangzeb crowds / nineteenth century Lahore / banners, crossing faiths, ʿurs / twenty first century.
+OLD: ... they halted for a night at the sarai west of Jahangir's tomb in Lahore, ...
+NEW: ... they halted for a night at the sarai, a travellers' inn, west of Jahangir's tomb in Lahore, ...
+OLD: This shared devotion made him one of the great examples of the composite religious culture of the old Punjab.
+NEW: This devotion made him one of the great examples of the shared religious culture of the old Punjab.
+OLD: ... are great occasions of music, offering and celebration in the regional manner.
+NEW: ... are great occasions of music, offering and celebration.
+
+Legacy
+OLD: He is the open-handed *Lakhdata*, whose cult, crossing the lines of Muslim, Hindu and Sikh, ...
+NEW: He is the open-handed *Lakhdata*, whose following, crossing the lines of Muslim, Hindu and Sikh, ...
+OLD: ... as a monument to that older, composite devotion.
+NEW: ... as a monument to that older, shared devotion.
+
+Rejected: V4 3 (chronogram kept with no English; none exists in the team version). Adjusted: V4 1, 2, 5, 6, 7, 12 (see notes, "## Round 1 fixes").

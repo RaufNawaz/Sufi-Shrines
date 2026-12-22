@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- "اور جھولے لال کے پجاری ٹھاکر 1947 سے بھارت ہجرت کرنے لگے" fixes the round 1 "وہیں" error. The opening sentence of the section now has "بھارت" twice and "جھولے لال" twice, and the next sentence repeats both again ("بھارت میں"). Something like "اور ان کے پجاری ٹھاکر بھی 1947 سے سرحد پار جانے لگے" would lighten it, if the meaning allows.
+- "اوڈیرو لال کا مقام" in the closing paragraph is still the only use of this spelling after the introduction. It mirrors the article's opening words, so it can be read as deliberate. Even so, "اڈیرو لال" would match the rest of the text.
+- "ٹھاکر کہلانے والی پجاریوں کی ایک ذات ... اور یہی ٹھاکر جھولے لال کے پجاری تھے" still says "پجاری" twice. It reads acceptably, but "اور یہی ٹھاکر جھولے لال کی پوجا کرواتے تھے" would avoid the echo.
+- "ہمیشہ جلتا رہنے والا چراغ اور قریبی دریائے سندھ کی تعظیم دونوں برادریوں میں مشترک ہیں" is grammatical as written, with the lamp and the veneration of the river as two shared things. "قریب بہتے دریائے سندھ" would sound a little more natural than "قریبی دریائے سندھ".
+- Round 1 taste points that are still open and can stay as they are: the emphatic "اسی حکمران نے"; "آسمان سے ایک آواز آئی۔ آواز نے حکم دیا"; the gloss on خواجہ خضر; "اس کی تاریخ سترہویں صدی تک جاتی ہے".
+- "یہ جملہ کچھ برسوں سے سندھ کے ہندوؤں میں بہت مقبول تھا" is correct as written. "کچھ برسوں سے ... مقبول چلا آ رہا تھا" would make the "had been popular for some years" sense explicit.

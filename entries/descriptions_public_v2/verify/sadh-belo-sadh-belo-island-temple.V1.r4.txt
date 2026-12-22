@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 3 issue 1 is resolved. The closing sentence now reads "the devotion of Baba Bankhandi, who is credited with having the *Guru Granth Sahib* and the *Bhagavad Gita* venerated side by side, and of his successors". This is the round 3 fix word for word, as the r4 changes file records. It brings back the team version's credit framing ("Baba Bankhandi is credited with establishing ... while also making provision for the veneration of the *Guru Granth Sahib* and the *Bhagavad Gita* side by side"). It also matches section two ("He is also credited with providing for ...").
+- The changed sentence introduces no new fault. "having ... venerated" is still a little more direct than "making provision for", but it now sits under "is credited with", so it is attributed and not stated as fact. The other parts are supported by the team version: "monument to the ... devotion of Baba Bankhandi and his successors" and "its shrines rising from the river much as they have for two centuries" are both in its closing paragraph.
+- No other text changed. The rest of the article stands as checked in round 3.

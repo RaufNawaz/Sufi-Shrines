@@ -1,0 +1,14 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- All eight V3 fixes from round 1 are in, and none introduces a new fault.
+  - "انہیں اپنے چہرے پر پھیرتے" now points to the hands.
+  - The Jattha Singh sentence reads naturally and no longer says who "found" him.
+  - "کی شاخوں پر ... کپڑے کی دھجیاں" is clear.
+  - The household-count sentence agrees correctly ("تعداد ... ہو گئی").
+  - The Shaheed Hall phrase and the God/oneness sentence are both fine.
+- Two of my fixes were changed, and I accept both reasons. "عقیدت کا اسیر بنا لیتے تھے" is natural Urdu with no sense of a trap. Splitting the Kartar sentence without "اتنے میں" is grammatical; it is a little abrupt, but that is taste.
+- The three V2 changes read well: "شہنشاہ اورنگزیب", "اس کے قریب", and the reworded intro sentence "انہی واقعات میں سے ایک نہایت پیارا قصہ سچے سودے کا ہے".
+- Mechanical checks pass: no Latin letters, Western digits only, asterisks balanced (34), verse lines untouched.
+- Taste points from round 1 still stand: "باقی تینوں دروازے" has no referent (accepted because the English is the same), the present tense "چلتا ہے" sits beside the past "کھڑی تھی", and the hedges and repeated names are dense.
+- Line 19, "اسلام اور ہندو مت ایک دوسرے کے مخالف مذاہب تھے", is a blunt claim, but it is a matter of meaning carried over from the English, not an Urdu error.

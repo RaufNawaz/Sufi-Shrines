@@ -1,0 +1,17 @@
+Round 2 coordinator edits to shri-panchmukhi-hanuman-mandir-karachi.md (late round, applied in the verifier wording or adjusted to the team version)
+
+V4 r2 issue 1, as written.
+OLD: Hanuman's stories are told in many places beyond Karachi. In two legends set beyond the city, he makes water flow. In one,
+NEW: Hanuman's stories are told in many places beyond Karachi, and in two legends he makes water flow. In one,
+
+V4 r2 issue 2, as written (Valmiki dropped; a cut).
+OLD: on the wall of a Valmiki temple, he was painted
+NEW: on a temple wall, he was painted
+
+V4 r2 issue 3, adjusted: V4's 'the departures came above all after' is stronger than the team version; used its 'started leaving especially after' (also V1 r2 note) with 'Hindus' for consistency.
+OLD: and the Hindu Sindhis left especially after the Karachi riots of January 1948;
+NEW: and Hindus started leaving especially after the Karachi riots of January 1948;
+
+V4 r2 issue 4, as written (a cut).
+OLD:  Karachi has also known violence against Hindus. By the census
+NEW:  By the census

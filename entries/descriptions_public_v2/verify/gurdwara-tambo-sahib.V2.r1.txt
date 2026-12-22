@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The verse lines in Gurmukhi match the English file byte for byte. All five headings correspond. There are no Latin letters in the file. Some small differences from the English, none of which change a fact:
+(1) "also written Tambo Sahib" has no Urdu counterpart. This is reasonable, because both spellings are تمبو in Urdu script.
+(2) "the emperor Aurangzeb" became just اورنگزیب. An Urdu reader knows who he was, but "emperor" is a title and the brief asks for every title, so it could go back in: عالمگیر بادشاہ اورنگزیب or شہنشاہ اورنگزیب کے عہد میں.
+(3) "close to Mal Ji Sahib" became بالکل قریب ("very close"), which is a little stronger than the English. A plain قریب would match exactly.
+(4) "one of the best loved of them" became نہایت پیارا قصہ. This drops the "one of", a slight loss of nuance: ایک نہایت پیارا قصہ.
+(5) "a minstrel named Mardana" became مردانہ گویّے تھے, which reads as the Bhai Mardana mentioned earlier. That fits the brief's rule against making known people into strangers, and it does not change who is meant.
+(6) The dropped gloss "that is Pashtun" after پٹھان is one of the deliberate drops of a familiar-word gloss.

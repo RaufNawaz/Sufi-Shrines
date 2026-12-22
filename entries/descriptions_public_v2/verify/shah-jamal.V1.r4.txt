@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 3 coordinator edits (shah-jamal.en.r3.diff.txt) checked against the team version, both supported and introducing no fault: "Shah Jamal is remembered for resisting the emperor Akbar's own blended creed, the Din-i-Ilahi" (only the subject named; the claim is the team version's "whose syncretic Din-i-Ilahi he is remembered for having resisted"), and "the platform was the graveyard of his family" (team version: "The *tharha* served as the graveyard of Shaikh Amir Bakhsh Havaldar", holding the graves of Amir Bakhsh's mother and others; the uncertain title Havaldar is not used). Nothing else in the text moved.
+- Whole text re-read: every statement, count and number is supported; quotations remain three, each verbatim and rightly attributed ("many came to him to gain benefit", the nineteenth century account; "the saint buried an entire city under his foot in wrath", told at the shrine; the enclosure inscription). Legends stay framed; consensus choices (1671 with accounts differing, a Thursday; birth 1587 as tradition; most often Suhrawardi, also Qadiri; Khokar Baig and the line traced to Bahauddin Zakariya, no merged chain; two storeys remaining; ʿurs 3rd to 5th Rabi-ul-Sani; Sheikhupura) are followed. No citation, source narration, archive language or dash. Spiritual heart and core identity intact.
+- "Even in the nineteenth century the *ʿurs* drew Hindus and Muslims alike" and "offerings came in every week in cash and in kind": the team version marks "several of these words" in the ʿurs passage, and some words of the offerings passage, as uncertain without saying which. v1's consensus kept Hindus and Muslims and the offerings and dropped only "halwa" and "hundreds"; acceptable as already ruled.
+- Earlier optional notes still stand and are not issues: "nearby" in "overlooked her palace nearby", and "since" in "The shrine has since been rebuilt."

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: comparing dargah-roza-sufi-shah-inayat-shaheed.md.bak_coord with dargah-roza-sufi-shah-inayat-shaheed.md shows one changed line (line 31), and within it only the single sentence listed in r3.changes.txt. Nothing else moved.
+2. The new sentence is word for word the fix I asked for in V1 r3 issue 1. "One disciple" now comes before "his own Sufi path", so "his" points to that disciple and no longer leans back on Rakhiyyal Shah in the sentence before. The team version's "a disciple, as the published kalam of his own path relates" is followed, and the article adds no identification.
+3. Neighbours: the sentence before ("Rohal Faqir was a disciple of Shah Inayat, and at about the age of forty Rakhiyyal Shah ...") is unchanged and still supported (Boivin, p. 59 and p. 107). In the changed sentence itself, "him" (twice) points to the disciple, "al-Jilani told him" names the speaker, and "the Sufi master there" refers to Jhok Sharif. The next paragraph opens on "The bond between Jhok and its Hindu followers", so no pronoun reaches back into the change.
+4. The facts are unchanged and supported: visions "from his early childhood" of Abd al-Qadir al-Jilani; "the founder of the Qadiri order" (the team version has "the founder of the Qadiriyya"); the time "to reach Jhok Sharif" and "take nam" (Boivin, p. 120). The legend is still framed by "is said to have", in line with v1 consensus choice 21. The other v1 consensus choices are intact.
+5. Carried over and recorded only, as in r3: "his shrine there" in the first sentence of The Shrine and Its Devotion still has no antecedent inside that section. That text is unchanged and this round did not touch it.

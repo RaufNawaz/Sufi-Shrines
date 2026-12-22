@@ -1,0 +1,42 @@
+# shrine-of-hafiz-muhammad-jamal-multani: English changes after V1 r2 PASS and V4 r2 FAIL, applied by the coordinator in the verifiers' wording (or as noted)
+
+1. [V4 r2 issue 6]
+OLD: It remains an active centre of devotion, with an annual *ʿurs*, the yearly commemoration of the saint's death.
+NEW: It remains an active centre of devotion, where visitors come in search of blessing and keep an annual *ʿurs*, the yearly commemoration of the saint's death.
+
+2. [V1 r2 note 2]
+OLD: one of the master's four chief *khalifas*, the deputies a Sufi master appoints to carry on his line, who were called *sahib-e qurb*, "those of nearness".
+NEW: one of the master's four chief *khalifas*, the deputies a Sufi master appoints to carry on his line; the four were called *sahib-e qurb*, "those of nearness".
+
+3. [V1 r2 note 1]
+OLD: while its wider spread through the Punjab is credited to Sulaiman Taunsvi.
+NEW: while the wider spread of their branch of the order through the Punjab is credited to Sulaiman Taunsvi.
+
+4. [V4 r2 issue 4 softened: cut refused for the length floor (0.56 with the cut); tightened instead]
+OLD: Sulaiman Taunsvi, for his part, urged his own followers
+NEW: Sulaiman Taunsvi, too, urged his own followers
+
+5. [V4 r2 issue 10]
+OLD: invaded one time after another by the Mahrattas
+NEW: invaded again and again by the Mahrattas
+
+6. [V4 r2 issue 1]
+OLD: For the mystical poets who wrote in the vernacular languages, the holy cities lie within. As one scholar of mystical poetry put it, "Mecca
+NEW: As one scholar of mystical poetry put it, for the mystical poets who wrote in the vernacular languages "Mecca
+
+7. [V4 r2 issue 7]
+OLD: A poem of Sachal speaks
+NEW: A poem by the poet Sachal speaks
+
+8. [V4 r2 issue 8]
+OLD: attached himself in Multan to Bahauddin Zakariya,
+NEW: attached himself in Multan to the master Bahauddin Zakariya,
+
+9. [V4 r2 issue 9]
+OLD: where some performers of Sufi music sing, as they do in Sahiwal, to earn a living.
+NEW: where some performers of Sufi music sing to earn a living.
+
+Rejected from V4 r2:
+- Issue 2 ("Farid ad-Din" for "Fariduddin Shakarganj"): the team version gives the two names in different passages and never states they are one man; making them one would be an identification it does not make (RULE 2). Both kept as written.
+- Issue 3 ("Long before Hafiz Jamal's day"): replaces the source's time anchor (the days of Guru Nanak) with one it does not give; rejected in round 1 for the same reason.
+- Issue 5 ("which the Sikhs conquered"): the team version names Ranjit Singh as the conqueror; "the Sikhs" generalises it.

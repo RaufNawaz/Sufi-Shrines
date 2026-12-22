@@ -1,0 +1,31 @@
+V1 English fidelity, CONFIRMING ROUND (round 4), bhit-bhit-shah.
+
+DIFF CHECK: The current entries/descriptions_public_v2/bhit-bhit-shah.md was diffed (python difflib) against verify/bhit-bhit-shah.r3.backup.md. Exactly five places changed, and they are exactly the five entries in bhit-bhit-shah.r3.changes.txt:
+- the Rumi line ("his own poetry" -> "Shah Abdul Latif's poetry")
+- the Sachal sentence, reworded as listed
+- "who went to India at Partition took him with them. Before then"
+- "In the poet's hands"
+- the two Sur Kedaro sentences, cut from the end of the prayer paragraph and set as their own paragraph between the Sur Kalyan verse and "In one tale music itself works the wonder."
+The moved text is byte for byte identical to the cut text. Nothing else changed. Mechanical English checks (check_description_revision.py) raise no English rule failure; only the pending verdicts and the missing Urdu are reported.
+
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- "In the poet's hands the story becomes an allegory of the absolute power of the mystical guide..." The referent is now right. The team version has Schimmel: the story "becomes for Shah Latif an allegory of the absolute power of the" mystical guide. The r3 issue is resolved. "his life included" (the initiate) and "throughout his poetry" (the poet) still resolve correctly from context.
+- "There is a story that when the young Sachal came to his lodge, the mystic recognised at once that the boy would one day 'open the lid from those things' that he had kept secret; Sachal's pen name in his Persian poetry was *Ashikar*, 'Open'." This is supported. The team version has Schimmel telling "of his meeting with the young Sachal Sarmast" and the story of a boy coming "to his convent". The quoted phrase is verbatim, and the pen name *Ashikar*, 'Open', is as given.
+  - The legend stays framed by "There is a story".
+  - Naming Sachal inside the story frame matches the team version's own identification of the boy.
+  - "his lodge" can only be the poet's, since the previous clause has Sachal meeting "him".
+  - Schimmel's caveat that the anecdote may derive from the pen name is not carried. That is a permitted omission: placing the pen name right after the story leaves the reader free to draw the link, and nothing is made misleading.
+- "the Sindhi Hindus who went to India at Partition took him with them. Before then they had shared..." This is supported. The team version sets the move against "before Partition" (Boivin). It says Panjwani's 1945 book came out "thus before migrating to India", and Boivin's book is subtitled "Partition, Shrine Culture and the Sindhis in India". "At Partition" dates the move by the event the team version itself uses as the dividing line, so it is not new colour. "Before then" now refers to Partition and keeps Boivin's "before Partition" exactly.
+- "Rumi runs all through the *Risalo*, so much that Shah Abdul Latif's poetry is sometimes called the *Masnavi* of Sindh." This is supported by Boivin ("his poetry is sometimes called the Masnawi of Sindh"). This was my r3 optional note, applied as worded, and the referent is now unambiguous.
+- The moved Sur Kedaro paragraph, read in its new place: "The *Risalo* holds grief as well: *Sur Kedaro*, the Sur he is said to have composed instead of making the pilgrimage to Karbala, mourns Husain, and Shah Abdul Latif is the first Sindhi poet to write a *marsiyyo*, an elegy, in Sindhi. The Sur's four parts run from the coming of Muharram ... to the martyrs' union with God after death."
+  - "he" is the poet, carried over from "In *Sur Kalyan* he gives it two lines". "The Sur's" is Kedaro.
+  - The content is supported by the team version: Sorley's "said to have composed the Sur Kedaro" instead of going to Kerbela, Boivin's chapter "devoted to the martyrdom ... of Husayn", "the first Sindhi poet to write a marsiyyo in Sindhi", and the four parts from "the coming of Moharram" to "their union with God after death".
+  - The hedge "is said to have" is kept.
+  - "as well" makes no factual claim about the Sur Kalyan verse. It only adds grief beside separation, so the new position creates no wrong link.
+  - The paragraph then hands on to "In one tale music itself works the wonder." with no referent depending on it.
+- The prayer paragraph now ends "...is praised because he will protect his community at Doomsday." It loses no fact, only its last two sentences, which moved.
+- The changes introduce no new quotation. Every quotation in the changed passages ('open the lid from those things') is verbatim. There is no citation, process language or damaged reading, and the spiritual heart and core identity are intact.

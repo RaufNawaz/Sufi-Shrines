@@ -1,0 +1,17 @@
+VERDICT: PASS
+This is the round 2 confirming round (V2 Urdu fidelity). It checks only the sentences changed after round 1, comparing verify/gurdwara-darbar-sahib-kartarpur.ur.md.r1.backup with gurdwara-darbar-sahib-kartarpur.ur.md against the English gurdwara-darbar-sahib-kartarpur.md.
+ISSUES: none
+NOTES:
+1. Step 1, the diff. The file has 28 paragraphs both before and after. Ten paragraphs changed (blank-line indices 3, 4, 7, 8, 9, 17, 22, 24, 25 and 26, counting from 0). A word-level diff of the whole file shows exactly the edits listed in verify/gurdwara-darbar-sahib-kartarpur.ur.r1.changes.txt: items 1, 2, 3, 4, 5, 6, 8, 9 (both sentences), 10 and 11, plus the two acted-on notes (the opening of خالق کا مسکن joined into one sentence, and لنگر reduced to one mention in the لنگر کا دار و مدار paragraph). Nothing else moved. Item 7 was rejected and its sentence is unchanged. The verse paragraphs, headings and every other sentence are byte-identical.
+2. Item 1 (thief story). The new Urdu keeps all of the English: the guest stole the jewellery, it was the wife of Moola Keer ("one of the earliest settlers" = اولین آبادکاروں میں شامل), Moola Keer covered for him, and the thief confessed after the kirtan. Giving the events in time order changes no fact. اس چور ties the thief to the guest, which is the English meaning.
+3. Item 2. "the line" becomes تقسیم کی لکیر. The line in question is the one drawn by the Partition of 1947, named in the same English sentence, so no fact is added. "only a few centimetres" in an unreal conditional becomes چند سینٹی میٹر کی بھی, which says the same.
+4. Item 3. "by no means a religious or monastic order" = ہرگز کوئی مذہبی سلسلہ یا راہبوں کی جماعت. "by no means" and both nouns are kept, and سلسلہ is the right word for an order.
+5. Item 4. The English says the granthi said it and that the granthi at that time was Inderjit. Naming him first and then quoting him (انہوں نے بتایا) attributes the same words to the same man.
+6. Item 5. گرو کا کلام matches "the singer of his verses", where "his" is the Guru.
+7. Item 6. The gloss "the settlement" was dropped after the familiar word ڈیرا. That is allowed, and اس ڈیرے points back to the بستی of the same sentence. "made their homes in it" = آ کر بس گئے.
+8. Item 8. "compiled it as part of the Adi Granth" = آدی گرنتھ میں شامل کر کے مرتب کی. The date, the fifth Guru and the name are unchanged.
+9. Item 9. Both انہوں نے refer to Guru Nanak, the subject of the sentence before each one, so who did what is unchanged. The rest of each sentence is untouched.
+10. Item 10. "Among local Muslims there was a belief" = آس پاس کے مسلمانوں میں یہ عقیدہ پایا جاتا تھا. "local" becomes "the surrounding", which is the same scope. The sentence before (مقامی لوگ, "Local people") correctly stays the wider group.
+11. Item 11. *کیرتن* یعنی بھجن گانا = "the singing of hymns".
+12. Opening note. "born in 1469 at Nankana Sahib, earlier called Talwandi, and he spent much of his life in what is today Pakistan" is fully kept, and ان refers to Guru Nanak.
+13. Langar note. اسے پکانے کے لیے = "to cook it" (the langar). اس کی لکڑی is meant as "the wood for its cooking", and with that reading the fact is correct. Whether a reader takes اس to mean the shrine is a fluency question, raised as an issue in V3 r2.

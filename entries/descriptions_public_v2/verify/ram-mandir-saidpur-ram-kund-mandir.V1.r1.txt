@@ -1,0 +1,22 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. "The Sufi poet Bulleh Shah calls on Ram when he speaks of the seeker's oneness with God:" The team version gives no reading of this lyric; "oneness with God" follows from the line itself ("you and I are one") together with the team version's gloss of Ram as a "Hindu name of God", so it is acceptable as an introduction. "the seeker's" is the writer's word, though. If you want to stay closer to the text: "The Sufi poet Bulleh Shah calls on Ram as one with himself:" or v1's "The Sufi poet Bulleh Shah appeals to him:".
+2. "In the epic, Sita, the wife of Rama and the daughter of Raja Janak, is held to be the perfect woman." The team version takes "daughter of Raja Janak" from Chishti and "the perfect woman" from Khalid, and neither is said to be what the epic itself states. V1 passed the same framing in v1, so it is not an issue here. A stricter wording would be "Sita, the wife of Rama and the daughter of Raja Janak, is held to be the perfect woman."
+3. "Other Sufis took up Rama's story too. ... and the *jogis*, the ascetics, are said to be fascinated by Rama." Because the topic sentence says "Other Sufis", the jogis read as Sufis. The team version does not call them Sufis; it reports only Murad's statement that the jogis are fascinated by Rama. Similarly, the "two poles of mystical knowledge" reading comes from the Bulleh Shah selection, not from Sachal or Qutub Ali Shah. Neither point is a factual error. A lighter topic sentence would avoid the implication: "Rama's story runs through other Sufi writing too."
+4. "where the memory of the saint is said to span" does not name the saint. The team version doesn't name him either, and the Qalandar appears in the next verse line, so this is acceptable.
+5. Checked and supported:
+   - the Overview, including the hedges "traditionally dated" and "attributed by some";
+   - the springs legend (framed as tradition) and the Ram Kund fair as local memory, with no date;
+   - the interfaith village, the girls' school, the restoration in the 2000s, the 2006 clearing, the restaurants since then, the bar on worship and the 2020 position;
+   - Rama as the seventh incarnation of Vishnu and the divine hero who killed Ravana (v1 consensus choice);
+   - Ravana and Lanka (v1 consensus choice, including "for Lanka" in the cheonkul sentence);
+   - the twin sons Luv and Kush (v1 consensus choice);
+   - Dussehra, Navratri, the cheonkul tree (introduced with "It is said"), Ram Navami, and Eid Milad-Un-Nabi (introduced with "It has been argued");
+   - the Hinglaj legend, framed as legend throughout ("Its legend tells", "In the legend", "it is said", "According to legend");
+   - Madho Lal Hussein's names for God; Rahim; Guru Nanak's usage; Zauqi Shah's lectures.
+6. All five verse renderings and the inline lines ("The whole world begs your favours, O Ram", "Muhammad, Ali, or Ram", "Ram and Rahim were the same Being") match the team version word for word. Each is credited to the right translator or attributed correctly.
+7. Nothing relies on any reading the team version marks uncertain. The text contains no citations, no narration of sources and no process language.
+8. Leaving out Chishti's royal line, the Bhandari material, the images of Rama elsewhere, the Waris Shah lines and The Setting loses nothing of the site's core identity or its spiritual heart.

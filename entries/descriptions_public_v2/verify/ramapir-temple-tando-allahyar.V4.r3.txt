@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- The round 2 changes work. "Principal shrine" at Ramdevra and "also been called his main temple" now sit in different sections, and the second is framed as a contrast ("At Tando Allahyar, though, he has a temple of his own"), so they no longer read as a contradiction. The lamp legend is now told once, with one frame ("it is said"), and moves cleanly from Ramdevra to the founding. "the temples of the gods worshipped across India" reads smoothly.
+- "in his master's honour" is clear enough in context: the devotee carries the lamp from the master's own shrine. I accept the reason for keeping the team version's wording.
+- "Sufi" is still never explained for a reader new to Sufism. The glosses on pir and dargah, and the line "the Muslim side is always tied to Sufism", let a careful reader work out that a Sufi is a Muslim mystic or saint. This is taste, as the round 2 notes recorded.
+- The life section still describes a figure and his cult rather than telling a story with a turning point. The team version gives no more than this, and the section leads well into Pithoro Pir and the model of holiness. The spiritual heart (defending the humble, dissolving caste, shared sanctity across faiths) comes through clearly.
+- The "renouncement" quotation is still awkward English, but it is verbatim and the only line about the saint's ideal. Keep it.
+- Taste: "spread widely ... widely worshipped" in consecutive sentences; "both faiths can share ... shared sanctity" in the close; "the offerings and the devotional song" repeating the rites just listed. The ending is four short paragraphs and does not drag.

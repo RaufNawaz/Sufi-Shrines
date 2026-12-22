@@ -1,0 +1,9 @@
+VERDICT: FAIL
+ISSUES:
+1. [repetition] "بتایا جاتا ہے کہ ان کی قبر اسی جگہ ہے، جو اسی ضلع کے علاقۂ لالیاں میں گاؤں چنگراں والا کے قریب ایک قبرستان میں واقع ہے۔" -> the new "اسی جگہ" makes "اسی" appear twice in one sentence. The sentence before also has "اسی سادہ سے کچے مکان", and the paragraph opens with "اسی گوشے". The result is four "اسی" in three sentences. -> بتایا جاتا ہے کہ ان کی قبر اسی جگہ ہے، جو ضلع چنیوٹ کے علاقۂ لالیاں میں گاؤں چنگراں والا کے قریب ایک قبرستان میں واقع ہے۔
+NOTES:
+1. Diff check: only the nine listed pairs changed, and nothing else in the file was touched.
+2. Line 31: "اس پورے زمرے کی نمائندگی کرتا ہے جن میں وہ ... آسودۂ خاک ہیں". "جن" refers to the plural "مزارات", not to the nearer "زمرے". Native readers will follow this easily, and it is correct as is. "دیہی مزارات کے اس پورے زمرے کی نمائندگی کرتا ہے، یعنی ان مزارات کی جن میں ..." would make the link explicit, but this is optional.
+3. Line 21: "انہیں علم حاصل کرنے کے ساتھ ساتھ گھر کا کھانا پکانے کی ذمہ داری بھی سونپی گئی۔" This is natural and idiomatic. It fixes the r1 collocation fault.
+4. Line 3: "اسی نام میں لفظ مخدوم بھی شامل ہے، جو صوفی شیخ کے لیے ایک تعظیمی لقب ہے۔" This is good. It no longer repeats مخدوم.
+5. Lines 11, 25, 27 and 29: "اپنی پنجابی تصنیف"، "جو انہی کے نام پر مسجد برہان الدین کہلاتی ہے"، "شادی" کا پُرمسرت جشن، "کی طرف اشارہ کرتا ہے". All are correct and natural, with correct agreement and postpositions and no new fault. Line 21 "روایت ہے کہ ..." removes the r1 repetition with "کہا گیا", and "روایت" does not appear again in that sentence.

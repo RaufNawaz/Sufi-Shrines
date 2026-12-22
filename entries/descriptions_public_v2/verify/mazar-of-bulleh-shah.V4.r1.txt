@@ -1,0 +1,54 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "He assigned him ten rupees a day and ordered him to seek a *murshid*, a perfect spiritual guide." -> In a dream about inner illumination, a daily cash allowance comes out of nowhere. The reader stops to ask what it means, and the text never says. -> "He ordered him to seek a *murshid*, a perfect spiritual guide."
+
+2. [encyclopedic] "Accounts of his own order differ; he is most often counted a Qadiri, a follower of the order of his master." -> This is a reference-book aside. It breaks the move from the oath of discipleship to the family scandal in the next paragraph. -> CUT
+
+3. [stumble] "By the 1870s he was remembered at Kasur as a man whose practice day and night was *sama* and *wajd*, or ecstasy" -> He died in the 1750s, so "by the 1870s" reads as a source date and leaves the reader puzzling over the century-long gap. -> "At Kasur he was remembered as a man whose practice day and night was *sama* and *wajd*, or ecstasy, and from whom marvels often came unbidden."
+
+4. [stumble] "When plunder became routine in the Punjab, he had no choice of factions. Yet these upheavals are only occasionally reflected in his poetry, whose main focus is his spiritual guide, and amid them he found peace in the inner world of love and surrender, singing his mystical songs to console himself and his friends, though it is said that he died a disenchanted man." -> "He had no choice of factions" is unclear. The long last sentence says he found peace and then, in a trailing clause, that he died disenchanted, so the two ideas cancel each other out. -> "Yet these upheavals are only occasionally reflected in his poetry, whose main focus is his spiritual guide. Amid them he found peace in the inner world of love and surrender, singing his mystical songs to console himself and his friends. Even so, it is said that he died a disenchanted man."
+
+5. [quotation] "*Enough of learning, my friend / Only one letter 'A' is all you need* (translated by Naveed Alam)" -> The original above it is one line (عِلموں بس کریں او یار), but the English gives two. The second line's letter 'A' is never explained, so a general reader cannot follow it. -> "*Enough of learning, my friend* (translated by Naveed Alam)"
+
+6. [stumble] "The owner reported the boy dead; ... Jiwan Khan then made over the whole field to the boy's father as an offering." -> A new name appears with no introduction, and the reader cannot tell that Jiwan Khan is the field's owner. -> "The owner then made over the whole field to the boy's father as an offering."
+
+7. [stumble] "he fled the village, heading towards Kasur, ... and in the end, after long discussions, he was allowed to go on to Kasur." -> Two paragraphs earlier the family had already settled at Kasur when he was six. Fleeing "towards Kasur" after his father's death contradicts that. -> "he fled the village and took refuge in a *gurdwara*, a Sikh place of worship, in the village of Daftu, declaring that he was in the house of God. The Sikhs refused to put him out, and in the end, after long discussions, he was allowed to go."
+
+8. [stumble / drags] "It is said that when he came to the master, Shah Inayat set a price on his initiation, a condition of four items of five hundred rupees each. Another story tells of a young man in despair ... and Shah Inayat smiled on seeing him." -> The reader never learns who the "young man" is or how the price, the horseman and the smile connect. It reads as a puzzle with the key missing, and it delays the best story in the article. -> Keep only "Other stories gather around his bond with Shah Inayat." CUT the rest of that paragraph and the whole following paragraph ("The horseman handed over four things ... smiled on seeing him."). The next paragraph then begins "The most popular tale of all..."
+
+9. [repetition] "The image of Bulleh Shah dancing is a popular one in modern pictures of him." and "In their songs it is the disciple who becomes the dancing girl." -> The first is a loose aside. The second repeats the story just told, and the shrine section tells it a third time. -> CUT both sentences. The paragraph becomes: "The *qawwals* of his shrine sing this story, and they keep several legends of how he defied the ways of his family and community to remain Shah Inayat's disciple, though he was a Sayyid himself."
+
+10. [repetition / stumble] "Tradition holds that the orthodox once shunned his grave; today his *mazar*, the tomb of a saint, is a revered shrine in the heart of the town. The way to it ran through extremely narrow streets, where large carriages drawn by horses, the *tangas*, passed." -> The refused burial has already been told and is told again in the next paragraph. The tanga sentence is a dated, self-contradicting detail ("extremely narrow streets" with "large carriages"). -> "Today his *mazar*, the tomb of a saint, is a revered shrine in the heart of the town." CUT the tanga sentence.
+
+11. [order] "In an age that has rediscovered him, it has become a place of pilgrimage not only for the pious but for musicians, students and admirers of Punjabi letters." -> The section then jumps back to the 1980s, so the timeline zigzags (1870s, today, 1980s, 2000s, today). -> CUT it here and make it the first sentence of the opening paragraph of "Beyond Kasur", rephrased: "In an age that has rediscovered him, his shrine has become a place of pilgrimage not only for the pious but for musicians, students and admirers of Punjabi letters."
+
+12. [drags / order] "By the early 2000s, like most shrines, the tomb stood at the centre of a brick courtyard covered with a concrete canopy. ... Today the shrine has a radically modernised appearance." -> This is a third snapshot of the decor in a row. Its final sentence then cancels everything described, and the reader is left unsure what a visitor will actually see. -> Keep two pieces and CUT the rest: move "Today the shrine has a radically modernised appearance." to the end of the 1980s paragraph (after "...cats slept leaning against his grave on the cool floor."). Carry the *fatiha* gloss into issue 15's sentence.
+
+13. [catalogue] "The shops also sold incense sticks, prayer beads and bangles plated with silver and inscribed with verses of the Quran, which devotees take to the shrine or home as souvenirs. They sold sweets too, which devotees buy as *tabarruk*, *nazar* or *niaz*, food for distribution in the shrine." -> This is an inventory, ending in three unexplained terms crammed together. -> "They sold sweets too, which devotees buy to distribute in the shrine." CUT the incense and bangles sentence.
+
+14. [catalogue / name-dropping] "It is said to be a shrine of the *jamali*, or aesthetic, mystics, ... some of them musicians themselves. Ghulam Ali's *dandiya* group, dancers who perform with sticks, has played there, as at Data Darbar and the shrine of Baba Farid Shakar Ganj, all famous Muslim shrines." -> This is classification plus a list of venues the reader does not know. Neither sentence serves the story of the place. -> CUT both sentences.
+
+15. [term] "the recitation of the *fatiha*, *qawwali*, and the offering of vows" -> Once issue 12 is applied, *fatiha* is unexplained here. -> "the recitation of the *fatiha*, the opening chapter of the Quran recited as a prayer, *qawwali*, and the offering of vows"
+
+16. [catalogue] "They have included Muhammad Bakhsh and his paternal uncle Karam Bakhsh, with a young man said to be a nephew and two other musicians, playing a harmonium, a *dholak*, a drum shaped like a barrel and played on both sides, and a pair of tambourines. They sing twice a day, in the morning from eight to ten and then throughout the evening." -> This is a staff roster with a timetable. -> "Led by Muhammad Bakhsh, they play a harmonium, a *dholak*, a drum shaped like a barrel and played on both sides, and a pair of tambourines, and they sing every morning and throughout the evening." (Muhammad Bakhsh needs to stay because he is quoted below.)
+
+17. [stumble] "came with Bulleh Shah's family from Uch Sharif" -> The Saint section calls the birthplace "Uch Gilanian". A reader will take these for two different places. -> "came with Bulleh Shah's family from Uch"
+
+18. [drags / stumble] "The women of their family have never sung at the shrine; perhaps a century ago they would go to Sayyid households ... singing only among women. The *qawwals* themselves sing his verse in the Punjabi *ang*, or style, in which they create the female myths of his lyrics." -> The first is a speculative tangent. "Create the female myths" is opaque, and the woman's-voice idea it gestures at is only explained two paragraphs later. -> CUT the women sentence. Rephrase the last: "The *qawwals* sing his verse in the Punjabi *ang*, or style."
+
+19. [catalogue] "All together, including the musicians, there were fifty women and men in the shrine." -> This is a headcount that stops the scene. -> CUT
+
+20. [drags at end] "Outside the *ʿurs*, a performance of *qawwali* need not follow a strict ritual pattern, and the routines may differ from shrine to shrine." -> It ends the most vivid scene in the piece with a textbook generalisation. -> CUT
+
+21. [drags at end] "His verse also reaches listeners through well known Sikh and Muslim singers and through popular selections issued by Indian and Pakistani publishers." -> This is a flat distribution note in the closing stretch, just before the final paragraph. -> CUT
+
+NOTES:
+- **What works:**
+  - The opening does its job.
+  - The Sayyid and Arain conflict and the dancing-girl reconciliation carry the spiritual heart well.
+  - The 1980s scene of barefoot votaries running to the shade of rich men's graves is the best writing in the piece. Keep it intact.
+- **Quotations (taste):** seven quotations is within range for a poet saint, and after issue 5 they are well chosen.
+- **Embellishment (taste):** "the question at the heart of all mysticism" and "defiantly proclaimed" lean towards evaluation. Leave them only if the team version carries them.
+- **The name explanation (taste):** "Bullha is the familiar form of Abdullah, and Bulleh Shah the honorific form proper to a Sayyid" is a little dry. It earns its place because the reader later meets "Bullha" in the verse.
+- **Optional reorder (taste):** "The Shrine and Its Singers" is still long after these cuts. If it needs to be shorter, merge the two paragraphs about the qawwals (issues 16 and 18) into one.

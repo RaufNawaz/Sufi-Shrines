@@ -1,0 +1,13 @@
+VERDICT: FAIL
+ISSUES:
+1. [tangled construction] "پرانے تنازعات اسی فرق سے جڑے چلے آ رہے ہیں کہ بی بیاں کون تھیں اور مزار پر حق کس کا ہے۔" -> the inserted participle phrase "اسی فرق سے جڑے" gives the awkward "جڑے چلے آ رہے ہیں" and cuts تنازعات off from its کہ clause. Moving the phrase in front of the noun gives the same meaning in natural order. The writer was right to reject V3 r1's "کی وجہ سے" -> اسی فرق سے جڑے پرانے تنازعات چلے آ رہے ہیں کہ بی بیاں کون تھیں اور مزار پر حق کس کا ہے۔
+NOTES:
+1. Round 1 issues 1 to 15 are resolved, as applied or as modified. The modifications to 1 (لکھی ہوئی instead of the "کی اپنی" calque), 4 (بھی ... بھی keeps one shared outcome), 8 (the hedge carried into the second sentence, and جن پر keeps the referent) and 15 (no سارا) read naturally, and their recorded reasons are sound. For issue 12, the reason is sound, but the new wording causes ISSUE 1 above.
+2. Rejection of round 1 issue 16 is sound: "فتوحات، مناصب یا علم کی بنا پر نہیں ہوتی" with محض is correct, idiomatic Urdu for "not ... alone, but".
+3. Round 1 notes not applied (the prince's semicolon, خاموش حیرت, the honorific shift, the frequency of عقیدت and سمو) were all marked taste or defensible in round 1. The writer's reasons are sound.
+4. Para 27: "یہ روایت ... اور اس روایت پر لکھی گئی" now repeats روایت within one sentence. It is clear and acceptable, and "اور اسی پر لکھی گئی" would avoid the repetition.
+5. Para 25: three hedges follow one another (روایت ہے کہ / یہ بھی بیان کیا جاتا ہے کہ / کہا جاتا ہے کہ). This is slightly heavy but acceptable, because it keeps each claim within the legend.
+6. Para 17: "گریہ" usefully avoids repeating نوحہ, and the split sentence reads well.
+7. Para 37: "ایک گنبد دار مقبرہ ... کی آرام گاہ کہلاتا تھا" has correct agreement with مقبرہ.
+8. Para 41: "انہی صحنوں میں" is acceptable, and "ایک ہی صحن میں" would be equally natural.
+9. Quotation punctuation is now consistent (۔ after the closing mark in paras 21, 47 and 51).

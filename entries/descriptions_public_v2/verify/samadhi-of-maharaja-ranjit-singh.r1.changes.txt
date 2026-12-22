@@ -1,0 +1,69 @@
+Round 1 changes, samadhi-of-maharaja-ranjit-singh (V1 r1 PASS with notes, V4 r1 FAIL). Backup: verify/samadhi-of-maharaja-ranjit-singh.r1.backup.md
+
+## V4 1
+OLD: Ranjit Singh's family is traced back to one Kalu, and it kept shops in salt and tobacco. One of the family became the *chela*, or disciple, of a Sikh and stopped shaving, and Budh Singh took the *pahul*, the Sikh rite of initiation, at Amritsar; he rode a piebald mare and died in 1716. Charat Singh, an ancestor of the Maharaja, built a fort in the village of Gujranwala, became *sardar*, or chief, and fought towards Jammu. When Khwaja Abid, the Mughal *subadar*, or governor, of Lahore, attacked his fort, victory fell to the Sikhs.
+NEW: Ranjit Singh came of a family that kept shops in salt and tobacco, and one of the family became the *chela*, or disciple, of a Sikh. Charat Singh, an ancestor of the Maharaja, built a fort in the village of Gujranwala and became *sardar*, or chief. When Khwaja Abid, the Mughal *subadar*, or governor, of Lahore, attacked that fort, victory fell to the Sikhs.
+NOTE: MODIFIED: V4's 'Of this family, Budh Singh' rejected (the team version gives Budh Singh only in the genealogy, never says he was of the family), so Budh Singh is cut; the chela kept without 'stopped shaving' so the turn to the Sikh faith survives.
+
+## V4 2a
+OLD: Ranjit Singh was born in 1780, and as a boy he had smallpox, an illness that cost him one eye.
+NEW: Ranjit Singh was born in 1780, and a childhood bout of smallpox cost him one eye.
+
+## V4 2b
+OLD: He later pressed for them more than once and was refused, and under stronger pressure she moved them to the fort of Chunda. At last, when he had seized all her property, she gave them to his son Sher Singh, her grandson, who kept them by him until the day he was murdered. From him the collection passed through Hira Singh and Jawahar Singh to Lahore Fort under the English.
+NEW: He pressed for them more than once and was refused, and at last, when he had seized all her property, she gave them to his son Sher Singh, her grandson, who kept them by him until the day he was murdered.
+NOTE: MODIFIED: V4's 'She refused to return them, and only when ...' not used: the team version says he 'was refused' (not by whom) and gives no 'only when'; kept the team version's passive and 'at last'. Chunda and the chain to Lahore Fort cut as V4 asks.
+
+## V4 3
+OLD: who were not Punjabis. He conquered Multan in 1818, and besides the Punjab, Kashmir and the Derajat were in his possession. His empire reached from the tribal areas to Kashmir, to Multan in the south and to the River Sutlej. In 1802 he employed Akali Phula Singh, a Nihang, a member of an armed Sikh order, to capture the city of Amritsar, and Phula Singh brought two to three thousand Nihangs into the army of the state.
+NEW: who were not Punjabis. In 1802 he employed Akali Phula Singh, a Nihang, a member of an armed Sikh order, to capture the city of Amritsar, and Phula Singh brought two to three thousand Nihangs into the army of the state. Ranjit Singh conquered Multan in 1818, and besides the Punjab, Kashmir and the Derajat were in his possession. His empire reached from the tribal areas to Kashmir, to Multan in the south and to the River Sutlej.
+NOTE: MOVED as V4 asks; 'His empire' now follows 'Ranjit Singh conquered', so it points to him.
+
+## V4 4
+OLD: Hira Singh was his favourite, and while the Maharaja lived five rupees were put under Hira Singh's head every night.
+NEW: Hira Singh was his favourite.
+
+## V4 5
+OLD: He gave generously to the holy places of his own faith. As one writer put it,
+NEW: As one writer put it,
+
+## V4 6
+OLD: The Maharaja and his successors down to Duleep Singh came every Saturday and gave *nazr*, offerings, and the *sajjada nishin*, the head of the shrine, received four or five thousand rupees each Saturday. Data Darbar received a yearly sum and some sweets. At the site of Mani Singh a *sadabart*, a standing distribution of food to the poor, ran under him, he visited Bhai Sahib Singh time and again, and he remained a heartfelt devotee of Syed Ali Shah all his life.
+NEW: The Maharaja and his successors down to Duleep Singh came every Saturday and gave *nazr*, offerings, and the *sajjada nishin*, the head of the shrine, received four or five thousand rupees each Saturday. Under the Maharaja a *sadabart*, a standing distribution of food to the poor, ran at the site of Mani Singh; he visited Bhai Sahib Singh time and again, and he remained a heartfelt devotee of Syed Ali Shah all his life.
+NOTE: MODIFIED: 'came to Subah Shah' and 'the head of his shrine' rejected: the team version says only that they came every Saturday 'to a munhara', in the passage on Subah Shah, and does not name the place as his; v1's wording kept for that sentence. Data Darbar cut and the comma splice fixed as V4 asks.
+
+## V4 7 + V1 2
+OLD: When he first offered her five hundred rupees as *nazr*, she struck him with bricks more than once, yet the appointment of a Hindu pandit to a *diwani* post, in the civil administration of his court, was credited to her word.
+NEW: He first offered her five hundred rupees as *nazr*, and she struck him with bricks more than once. Yet it was to her word that the appointment of a Hindu pandit to a *diwani* post, in the civil administration of his court, was credited.
+NOTE: COMBINED: V1 note 2's two plain facts (no 'When') with V4's split and reordered second sentence.
+
+## V4 8
+OLD: His son Maharaja Kharak Singh sat after him
+NEW: Ranjit Singh's son Maharaja Kharak Singh sat after him
+
+## V4 10
+OLD: The Executive Engineer of the Buildings Division at Lahore, Kanhaiya Lal, was ordered to secure it; he added eight brick columns to the eight, making sixteen, and bound the cracked ones with very strong iron rings.
+NEW: Kanhaiya Lal, Executive Engineer at Lahore, was ordered to secure it; he added eight brick columns to the eight and bound the cracked ones with strong iron rings.
+
+## V4 11
+OLD:  Two loudspeakers had been placed on top of it, facing the ground, opposite the mosque and the city.
+NEW: (cut)
+
+## V4 12 + V1 1
+OLD: held in honour of Maharaja Ranjit Singh, also known as Sher-e-Punjab, the Lion of Punjab. About a hundred and fifty people, all men, were in the hall for its conclusion, The earlier pilgrims
+NEW: held in honour of the Maharaja, Sher-e-Punjab, the Lion of Punjab. About a hundred and fifty people, all men, were in the hall for its conclusion. The earlier pilgrims
+
+## V4 13
+OLD:  Jaswant Singh, 54, and a friend had come for the first time from the city of Qadian in East Punjab.
+NEW: (cut)
+
+## V4 9
+OLD: (Samadhi section order) Construction of the samadhi be / At the heart of the monument,  / Hindu worship had its place he / As it stood in the nineteenth  / The baradari first stood on ei / In 2011 the samadhi was a whit
+NEW: MOVED to: Construction of the samadhi / As it stood in the nineteenth century / The baradari first stood / At the heart of the monument / Hindu worship had its place / In 2011 the samadhi
+NOTE: Each moved paragraph names its subject; 'Around it' in the heart paragraph still points to the urn in the same paragraph; 'The baradari first stood' now follows the paragraph that introduces the baradari.
+
+## Pronoun check after V4 3 and 4
+OLD: Among his generals were the Muslims Mohammad Sultan, Elahi Baksh and Ghaus Mohammad Khan. Hira Singh was his favourite.
+NEW: Among Ranjit Singh's generals were the Muslims Mohammad Sultan, Elahi Baksh and Ghaus Mohammad Khan, and Hira Singh was the Maharaja's favourite.
+NOTE: 'his' followed a sentence about Faqir Aziz al-Din's family and could point to him; named the Maharaja.
+

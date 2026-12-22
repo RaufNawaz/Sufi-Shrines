@@ -1,0 +1,8 @@
+VERDICT: PASS
+This is the round 3 confirming round (V2, Urdu fidelity), run on the round 2 changes only.
+ISSUES: none
+NOTES:
+1. Step 1, the diff. verify/mausoleum-of-waris-shah.ur.md.r2.backup and mausoleum-of-waris-shah.ur.md both have 60 lines. Exactly one line differs (line 7), and within it exactly one sentence: the Bulleh Shah sentence listed in verify/mausoleum-of-waris-shah.ur.r2.changes.txt. The OLD and NEW texts match the change list word for word. Nothing else moved; headings, verse lines and the asterisks are unchanged.
+2. The changed sentence, "بلھے شاہ نے بھی، جو ان کے ہم عصر اور عمر میں ان سے بڑے تھے، ہیر رانجھا کی داستان کو پنجابی میں نظم کیا۔", corresponds to "The poet Bulleh Shah, his older contemporary, also took up the tale of Heer and Ranjha in Punjabi". Every element is kept: Bulleh Shah as the subject (now explicit with نے), "also" (بھی), "contemporary" (ہم عصر), "older" (عمر میں ان سے بڑے), "the tale of Heer and Ranjha" and "in Punjabi". "Poet" is carried by نظم کیا, as recorded in V2 r2 note 2. No fact, name, number, qualifier or hedge is added, lost or rescoped.
+3. Pronouns: ان کے and ان سے inside the relative clause point to Waris Shah, as "his" does in the English; جو points to Bulleh Shah. The r2 ambiguity over who "also" versified the tale is gone, since the agent is now named with نے بھی. The following sentence (دونوں ہم سبق تھے ... انہوں نے) is unchanged and still means both men.
+4. The V2 r2 optional notes (issue 5 aspect, 3a, 10b) were recorded and not applied; they were optional and do not affect this verdict.

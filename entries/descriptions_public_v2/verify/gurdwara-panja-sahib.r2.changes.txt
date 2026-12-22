@@ -1,0 +1,10 @@
+gurdwara-panja-sahib round 2 changes (V1 r2 issue 1 combined with V4 r2 issue 2 per the coordinator; V4 r2 issues 1 and 3). Backup of the r2 English: /tmp/claude-0/-home-claude/8f8b81b5-cb49-5128-a246-0a110b6c5e35/scratchpad/gurdwara-panja-sahib.r2.bak.md
+
+OLD: in 1604. His *aarti*, the hymn sung as lamps are waved in worship, begins:
+NEW: in 1604. Nanak's *aarti*, the hymn sung as lamps are waved in worship, begins:
+
+OLD: Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, kept watch over the water, chasing boys out of the pool, "This is no place to play!", as his way of performing *sewa*.
+NEW: In 2011 Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, performed his *sewa* by keeping watch over the water and chasing boys out of the pool: "This is no place to play!"
+
+OLD: had been allowed to pay their respects at the shrine of Baba Guru Nanak.
+NEW: had been allowed to pay their respects at the shrine.

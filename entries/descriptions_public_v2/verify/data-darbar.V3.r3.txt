@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The diff shows only the two r2 V3 fixes, applied in V3's own wording. No other line changed.
+- Para 13: "...کے اس تصوف سے جوڑا جس کی بنیاد صحو پر ہے" parses on first reading. The izafat-chain ambiguity is gone, and the sentence flows into "یہ وہ روایت ہے جو...". Two consecutive relative clauses (جنہوں نے ... جس کی) are standard Urdu prose and not a fault.
+- Para 25: "محراب کا رخ ... کچھ جنوب کی طرف تھا" fixes the "جھکی ہوئی" collocation. "کہ وہ قبلے کی طرف نہیں" is a natural ellipsis with ہے dropped. Taste only: "کہ وہ قبلہ رو نہیں" would be slightly crisper.
+- The mechanical checks on the changed lines are clean: no Latin letters, dashes, Eastern digits or Latin punctuation. The r2 taste notes still stand as taste.

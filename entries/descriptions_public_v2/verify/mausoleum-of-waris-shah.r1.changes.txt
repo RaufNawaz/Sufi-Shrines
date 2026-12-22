@@ -1,0 +1,87 @@
+Round 1 changes: mausoleum-of-waris-shah (backup: verify/mausoleum-of-waris-shah.md.r1.backup)
+
+V1 r1: PASS, no issues. Notes 1 and 2 applied (precision); notes 3 to 7 need no change.
+V4 r1: FAIL, 12 issues.
+
+Dispositions:
+- V1 note 1: APPLIED in V1's wording, with "its aid" written "his aid" (the aid is Shakarganj's, a person); the sentence moved with the Invocation paragraph (V4 4).
+- V1 note 2: APPLIED ("in the village of the old Punjab", v1's wording).
+- V4 1: APPLIED. The life dates leave the Overview but stay in the body (born around 1722 with "accounts of his dates differ", died around 1798, completed in 1766), so the v1 consensus on the dates is intact.
+- V4 2: MODIFIED. "help bring about a meeting with Ranjha" taken; "the woman he loved" written "the woman with whom he fell in love", the team version's wording.
+- V4 3: MODIFIED. "ruled from Kandahar" and "led invasion after invasion" rejected: the team version says "whose capital was Kandahar" and that he "began a series of invasions of India through the Punjab" in 1748; "the armies of" rejected (the team version says the line is probably a reference to his invasion). Rephrased to cut one "invasion" and split the sentence.
+- V4 4: MODIFIED. The three Invocation sentences moved into Heer after the verse rendering, as asked. "After God, the poem invokes the saints: first ..." rejected (the team version gives no such order); kept "The poem's devotional frame is an invocation of Baba Farid of Pakpattan", with "the saint Shakarganj" written "known as Shakarganj" so that it reads as one man. The two remaining sentences (master, death) closed the Poet Saint section by joining the Kasur sentence, split off from the times paragraph, so no two sentence paragraph is left.
+- V4 5: MODIFIED. "Islamic calendar" taken as a gloss ("of the Hijri, or Islamic, calendar"); "the date is disputed" rejected in favour of the consensus clause "though accounts of the date differ".
+- V4 6: APPLIED in V4's wording (one sentence "had already ... sung them"); both cuts made.
+- V4 7: APPLIED.
+- V4 8: APPLIED in V4's wording (checked: "his own interpretation" = the team version's "the mystical interpretation given by Warith Shah"; "commonly read in that sense" = "commonly interpreted in a mystical sense").
+- V4 9: APPLIED ("or yogi", a plain dictionary sense of the same word).
+- V4 10: MODIFIED. "always a woman" written "always depicted as a woman" (the team version's wording); the rest taken.
+- V4 11: MODIFIED. Reordered and merged as asked, both cuts made. "In the 1970s" and "a decade later" rejected: the time anchors stay v1's "By the 1970s" and "by the early 1980s" (Schimmel 1975/1976 and 1982); "time and again" kept.
+- V4 12: MODIFIED. Split into two paragraphs as asked. "Yet it is the poem people reach for in grief" rejected (the team version says "invoked in joy and in grief alike"); "the Partition of the Punjab" and "its suffering" rejected: Amrita Pritam's cry stays as the team version gives it ("at the Partition cried out to Waris Shah himself to rise and witness the suffering of the Punjab").
+- V4 notes: not applied ("dignified complex befitting the poet's stature" is the site's own text under v1's basis (a); credit on the opening couplet: the team version names no translator).
+
+Changed sentences, OLD -> NEW:
+
+[V4 1 APPLIED]
+OLD: stands the mausoleum of Waris Shah, who lived from about 1722 to about 1798: the Sufi poet who gave the Punjab its national epic. His *Heer*, the great verse romance of Heer and Ranjha, completed in 1766, is at once
+NEW: stands the mausoleum of Waris Shah, the Sufi poet who gave the Punjab its national epic. His *Heer*, the great verse romance of Heer and Ranjha, is at once
+
+[V4 2 MODIFIED]
+OLD: One line of the poem calls on a woman named Bhag Bhari to help the speaker meet Ranjha, and it has been read as addressed to the woman with whom the poet fell in love,
+NEW: One line of the poem calls on a woman named Bhag Bhari to help bring about a meeting with Ranjha, and it has been read as the poet's own address to the woman with whom he fell in love,
+
+[V4 3 MODIFIED]
+OLD: The line is probably a reference to the invasion of Ahmad Shah Abdali, whose capital was Kandahar and who, in 1748, began a series of invasions of India through the Punjab. In the poem's Epilogue
+NEW: The line probably points to Ahmad Shah Abdali's invasion: his capital was Kandahar, and in 1748 he began a series of invasions of India through the Punjab.\n\nIn the poem's Epilogue
+
+[V4 4 + V1 note 1 MODIFIED]
+OLD: and for his own faith and conscience.\n\nThe poem's devotional frame is an invocation of Baba Farid of Pakpattan, the saint Shakarganj, and in it the poet says that when Shakarganj made his abode at Pakpattan the Punjab was delivered of all its troubles. In his own voice he claims the help of Shakarganj, with whose aid, he says, he has conferred this benefit on the world. In the Invocation he also speaks of Mohiuddin Abdul Qadir Gilani, founder of the Qadiri order of Sufis, as one who can score out even the writing of the Pen of Destiny, and in the Punjab countryside it was a popular belief that holy men could, by the force of their piety, make the Moving Finger of Destiny cancel what it has written. When the poem was done,
+NEW: and for his own faith and conscience. When the poem was done,
+
+[V4 4 (moved) + V1 note 1]
+OLD: *First, let us utter the praise of God, who made love the very origin of the world.*\n\n
+NEW: *First, let us utter the praise of God, who made love the very origin of the world.*\n\nThe poem's devotional frame is an invocation of Baba Farid of Pakpattan, known as Shakarganj, and in it the poet says that when Shakarganj made his abode at Pakpattan the Punjab was delivered of all its troubles. Near the poem's close he claims the help of Shakarganj in his own voice: with his aid, he says, he has conferred this benefit on the world. In the Invocation he also speaks of Mohiuddin Abdul Qadir Gilani, founder of the Qadiri order of Sufis, as one who can score out even the writing of the Pen of Destiny, and in the Punjab countryside it was a popular belief that holy men could, by the force of their piety, make the Moving Finger of Destiny cancel what it has written.\n\n
+
+[V4 5 MODIFIED]
+OLD: a year he gives in the poem as 1180 of the Hijri calendar; accounts of the date differ.
+NEW: a year he gives in the poem as 1180 of the Hijri, or Islamic, calendar, though accounts of the date differ.
+
+[V4 6 APPLIED]
+OLD: The story was old when Waris Shah took it up. The legend existed for a long time before him and was probably sung in the folk traditions for several centuries.
+NEW: The story was old when Waris Shah took it up, probably sung in the folk traditions for several centuries; in Aurangzeb's reign the people of the Punjab had already composed wonderful verses on the love of Heer and Ranjha and sung them. When he rewrote it in the eighteenth century the legend became his, and today it is also called Waris Shah's Heer.
+
+[V4 6 cut 1]
+OLD:  When he rewrote it in the eighteenth century the legend became his, and today it is also called Waris Shah's Heer. He wrote in the *bait*
+NEW:  He wrote in the *bait*
+
+[V4 6 cut 2]
+OLD:  The tale had been sung in the Punjab before him: in Aurangzeb's reign the people of the Punjab composed wonderful verses on the love of Heer and Ranjha and sang them. Generations
+NEW: \n\nGenerations
+
+[V4 7 APPLIED]
+OLD: for His favours, and Punjabi mothers promised to light lamps in mosques when they prayed for their children.
+NEW: for His favours.
+
+[V1 note 2 APPLIED]
+OLD: and in that village the community as a whole
+NEW: and in the village of the old Punjab the community as a whole
+
+[V4 8 APPLIED]
+OLD: He used the story as a vehicle for mystical thought and interspersed it with mystical explanations. Since the tale was known to everybody, he has his heroes recite short verses, which are commonly interpreted in a mystical sense. An allegorical key to the romance, twenty two lines long, carries the mystical interpretation given by Waris Shah. In it, "Our soul is the tragic heroine" Heer, and the key goes on:
+NEW: He used the story as a vehicle for mystical thought. Since the tale was known to everybody, he has his heroes recite short verses that are commonly read in that sense, and an allegorical key to the romance carries his own interpretation. In it Heer is the soul, "Our soul is the tragic heroine", and the key goes on:
+
+[V4 9 APPLIED]
+OLD: becomes a *jogi*, a wandering ascetic,
+NEW: becomes a *jogi*, or yogi, a wandering ascetic,
+
+[V4 10 MODIFIED]
+OLD: One of the characteristics of Sindhi and Punjabi poetry is that the longing soul is always depicted as a woman. The tragic heroines of the folk tales of both provinces, Heer,
+NEW: In the poetry of Sindh and the Punjab the longing soul is always depicted as a woman. The tragic heroines of their folk tales, Heer,
+
+[V4 11 MODIFIED]
+OLD: Generations of Punjabis have known long passages of *Heer* by heart, and its verses are sung by professional singers of *Heer* in a distinctive traditional style.\n\nFor centuries the tale has been sung and dramatised. By the 1970s a visitor who stayed in a Punjabi village would certainly find somebody to sing the old romance of Heer and Ranjha in the classical form given it by Waris Shah, and a Punjabi would be deeply touched when the story was sung. By the early 1980s his verse was sung, time and again, wherever Punjabis met. By the early 2000s many renowned folk artists of the Punjab had sung it, among them Reshma, Zahida Parvin, Tufail Niazi and Iqbal Bahu. Heer's lament as she is carried off in her palanquin is traditionally sung at almost every Punjabi wedding at the time of the bride's departure to her husband's home.
+NEW: Generations of Punjabis have known long passages of *Heer* by heart, and Heer's lament as she is carried off in her palanquin is traditionally sung at almost every Punjabi wedding at the time of the bride's departure to her husband's home. Its verses are sung by professional singers of *Heer* in a distinctive traditional style. By the 1970s a visitor who stayed in a Punjabi village would certainly find somebody to sing the old romance in the classical form given it by Waris Shah; by the early 1980s his verse was sung, time and again, wherever Punjabis met; and by the early 2000s renowned folk artists such as Reshma, Zahida Parvin, Tufail Niazi and Iqbal Bahu had sung it.
+
+[V4 12 MODIFIED]
+OLD: the suffering of the Punjab. Few poets
+NEW: the suffering of the Punjab.\n\nFew poets

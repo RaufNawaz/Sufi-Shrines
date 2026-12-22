@@ -1,0 +1,17 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All seven of the round 3 fixes read cleanly. "The prince devoted a whole book" and "Dara Shikoh raised many buildings" no longer leave the reader unsure who is meant. The modified issue 4 line, "extended and renovated so that it also serves as a mosque with Friday congregational prayer", now matches "the shrine's mosque" in the devotion section without suggesting a separate building. The Shah Muhammad Ghaus dream now follows "prayers answered there", and the ʿurs leads straight into the close.
+- The arc holds. The opening says what the place is, whose it is and why people come, and the forbidden dome it mentions is paid off by the couplet and "his wish overruled by the devotion of a prince". The order is the seeker, the way of poverty, emperors and Gurus, the disciple's trial, the fall of Dara Shikoh, then death and the tomb, and the living shrine. "The Way of Poverty" is still the heart of the piece.
+- Quotations: the staff saying, "I am not a beggar; I am rich", "Bismillah" and the Persian couplet, with the prince's praise and the Mullah Shah lines given in reported speech. That is the right number for a saint who left no verse, and each one is introduced and then left to stand.
+- The tomb section is the longest stretch late in the piece (six paragraphs and the verse). It keeps moving because each paragraph turns on the dome he refused. If it needs tightening, the marble sentence ("The marble work of its interior dates from Dara Shikoh's time, and in the nineteenth century the marble marker over the saint's grave was always covered with costly cloths.") is the one builder's note that could be cut.
+- Last paragraph of the tomb section: the order "declared a protected site in 1985 ... Late in the twentieth century the building had fallen to pieces; it was then restored" lets an alert reader wonder whether it fell apart after it was protected. This is minor, and the sources set the order.
+- In the second paragraph of "The Seeker from Sehwan", the names of his two Lahore teachers (Mawlana Saad Allah Lahori, Akhund Nemat Allah) do no work for the story. They are short and can stay.
+- "eighty eight" and "twenty five" want hyphens in house style. 1550 to 1635 gives eighty-five years, not eighty-eight, but both dates are hedged.
+- The ʿurs on 7 February set against a death on 7 Rabi al-Awwal still raises a question for an attentive reader (noted in earlier rounds).
+- The Guru Arjan Dev and Guru Hargobind paragraph is still thin on context (tortured by whom, released from what), but "the Gurus' ordeals" carries the reader through.
+- "dervish", "Hindustan" and "betel leaf" go unexplained; most readers will manage.
+- The closing paragraph is good; stop there.

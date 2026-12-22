@@ -1,0 +1,63 @@
+Urdu round 1 changes: shrine-of-hazrat-shah-daula-daryai (V2 r1 PASS with 3 notes, V3 r1 FAIL with 7 issues)
+
+V3 1: applied as given
+OLD: پنجابی میں مدت سے مائیکروسیفلی میں مبتلا ان بچوں کو "چوہے" کہا جاتا رہا ہے جنہیں دربار سے وابستہ سمجھا جاتا تھا۔
+NEW: مائیکروسیفلی میں مبتلا جن بچوں کو دربار سے وابستہ سمجھا جاتا تھا، انہیں پنجابی میں مدت سے "چوہے" کہا جاتا رہا ہے۔
+
+V3 2: applied as given
+OLD: ایک لوک عقیدے کی وجہ سے مزار سے جڑ گئے، جسے
+NEW: ایک ایسے لوک عقیدے کی وجہ سے مزار سے جڑ گئے جسے
+
+V3 3: applied as given (legend framing قصے کے مطابق kept)
+OLD: قصے کے مطابق ایسا پہلا بچہ مزار کی نذر کرنا لازم تھا، اور وہ مخصوص چھوٹا سر لے کر پیدا ہوتا۔
+NEW: قصے کے مطابق ایسے پہلے بچے کو مزار کی نذر کرنا لازم تھا، اور وہ مخصوص چھوٹا سر لے کر پیدا ہوتا تھا۔
+
+V3 4: applied as given
+OLD: آج کی متفقہ رائے یہ ہے
+NEW: اب متفقہ رائے یہ ہے
+
+V3 5: applied as given (keeps that the mujawir rules by a dream he says the saint gave)
+OLD: مجاور ایک خواب کے سہارے حکم چلاتا ہے اور کہتا ہے کہ بزرگ نے خواب میں اسے یہی حکم دیا ہے۔
+NEW: مجاور یہ کہہ کر حکم چلاتا ہے کہ بزرگ نے خواب میں اسے ایسا ہی کرنے کو کہا ہے۔
+
+V3 6: applied as given (hedge کہا جاتا ہے kept; the ability sense is carried by the plain past, meaning holds)
+OLD: وہ نومولود بچیوں کے قتل کی روک تھام بھی کر سکے۔
+NEW: انہوں نے نومولود بچیوں کے قتل کی روک تھام بھی کی۔
+
+V3 7: applied as given
+OLD: یہ وہ قصہ ہے جو سنایا جاتا تھا، اس سے
+NEW: یہ وہ قصہ ہے جو سنایا جاتا تھا؛ اس سے
+
+V3 note: traditionally: applied
+OLD: اور روایتی طور پر اس لقب کی وجہ
+NEW: اور روایت کے مطابق اس لقب کی وجہ
+
+V3 note: promised offering: applied
+OLD: اگر وعدہ کیا ہوا نذرانہ روک لیا جاتا
+NEW: اگر منت کا نذرانہ روک لیا جاتا
+
+V3 note: redundant اس وقت: applied (جب ... تو carries 'then')
+OLD: تو یہ شہر اس وقت ایک چھوٹا سا قصبہ تھا۔
+NEW: تو یہ شہر ایک چھوٹا سا قصبہ تھا۔
+
+V3 note: Garhi Shah Daula: changed (English 'formerly known as': the place's old name, made unambiguous)
+OLD: وہاں انہوں نے اس جگہ اپنی خانقاہ قائم کی جو پہلے گڑھی شاہ دولہ کہلاتی تھی۔
+NEW: وہاں انہوں نے اپنی خانقاہ اس جگہ قائم کی جس کا پرانا نام گڑھی شاہ دولہ تھا۔
+
+V3 note: ناداروں کو خیرات: applied (correct postposition)
+OLD: ناداروں پر خیرات
+NEW: ناداروں کو خیرات
+
+V2 note 1: 1870s: changed (زیارت گاہ بن چکا تھا for the 1870s, 'regular' dropped; the Aurangzeb clause reworded so the noun is not repeated, meaning unchanged)
+OLD: مغل بادشاہ اورنگزیب کے عہد ہی میں یہ مقبرہ ہر طبقے کے لوگوں کی زیارت گاہ بن چکا تھا، اور 1870 کی دہائی تک یہاں باقاعدہ زائرین آنے لگے تھے۔
+NEW: مغل بادشاہ اورنگزیب کے عہد ہی میں ہر طبقے کے لوگ اس مقبرے پر حاضری دیتے تھے، اور 1870 کی دہائی تک یہ ایک زیارت گاہ بن چکا تھا۔
+
+V2 note 3: ethnographic: applied
+OLD: یورپی طبیبوں اور نسلیات کے ماہرین
+NEW: یورپی طبیبوں اور بشریات کے ماہرین
+
+Not taken:
+V3 note: تصوف کی ہر رمق: taste, current wording passes; rejected.
+V3 note: زندہ انسانوں to لوگوں: would drop the English's 'served the living'; rejected.
+V3 note: مادۂ تاریخ gloss, دیکھا گیا ہے کہ, کے حوالے سے: V3 says these can stay; no change.
+V2 note 2 (quotation boundary around 'in kind'): not requested; meaning unchanged; no change.

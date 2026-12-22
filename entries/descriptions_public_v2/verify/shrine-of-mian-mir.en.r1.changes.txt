@@ -1,0 +1,102 @@
+# shrine-of-mian-mir English, round 1 changes (V1 r1 note 1, V4 r1 issues). Backup: verify/shrine-of-mian-mir.en.r1.backup.md
+
+1. [V4 1]
+OLD: *Mian* is used in the local language as a mark of respect, in the sense of *sahib*.
+NEW: *Mian* is a mark of respect in the local language.
+
+2. [V4 2]
+OLD: His father, Qazi Sain Ditta, was a man of religious standing respected throughout Sindh, and his mother was Bibi Fatima, daughter of Qazi Qadan. He had four brothers and two sisters, and one of the sisters, Bibi Jamal Khatun, was herself counted among the saints.
+NEW: His father, Qazi Sain Ditta, was a man of religious standing respected throughout Sindh, and his mother was Bibi Fatima. One of his two sisters, Bibi Jamal Khatun, was herself counted among the saints.
+
+3. [V4 3]
+OLD: His mother is remembered among the saintly mothers who, like those of Shaikh Abdul Haqq Muhaddis Dehlavi and Khwaja Baqi Billah, played a part in making their sons great Sufis.
+NEW: His mother is remembered among the saintly mothers who played a part in making their sons great Sufis.
+
+4. [V4 4 (modified)]
+OLD: Accounts of his initiation differ, but his master is remembered at the shrine as Shaikh Siyustani and is most often named Shaikh Khizr Sistani.
+NEW: Accounts of his initiation differ, but his master is most often named Shaikh Khizr Sistani.
+
+5. [V4 5 (modified)]
+OLD: In Lahore he studied the sciences of his day with Mawlana Saad Allah Lahori, who also taught Shah Husain, and with Akhund Nemat Allah.
+NEW: In Lahore he studied the sciences of his day with two teachers, Mawlana Saad Allah Lahori and Akhund Nemat Allah.
+
+6. [V4 6]
+OLD: She received her bond with the Qadiri order, her *nisbat*, from her full brother and from their mother, and in her renunciation she was called the Rabia of her time.
+NEW: She received her bond with the Qadiri order, her *nisbat*, from her full brother and from their mother, and she was famed for her renunciation.
+
+7. [V1 note 1]
+OLD: which he would carry through the night from the *Isha* prayer, the prayer of nightfall, until the light of dawn.
+NEW: which he would carry through the night from the *Isha* prayer, the prayer of nightfall, until the light of dawn; it was a discipline he passed on to his own successor.
+
+8. [V1 note 1]
+OLD:  to have gone a month without eating. It was a discipline he passed on to his own successor.
+NEW:  to have gone a month without eating.
+
+9. [V4 7]
+OLD: The whole labour of the spiritual traveller is to bring these into balance: to submit to the *Sharia*, the religious law, to walk the path of *tariqat*, the Sufi way, in search of *marifat*, the inner knowledge of God, and so to reach *haqiqat*, the Truth.
+NEW: The whole labour of the spiritual traveller is to bring these into balance: to submit to the religious law, to walk the Sufi way in search of the inner knowledge of God, and so to reach *haqiqat*, the Truth.
+
+10. [V4 8 (modified)]
+OLD: The emperor Jahangir sought the saint out, and the two held a long interview, for which Mian Mir, notwithstanding his great age and weakness, took the trouble to come to the emperor.
+NEW: The emperor Jahangir sought the saint out, and Mian Mir, notwithstanding his great age and weakness, took the trouble to come to him for a long interview.
+
+11. [V4 10]
+OLD:  Mian Mir himself received Sikhs, Hindus and Christians with the same courtesy and reverence he showed his fellow Muslims, and treated them all as children of the one God.
+NEW: 
+
+12. [V4 9]
+OLD: [the paragraphs 'The most famous tradition attached to Mian Mir ...' and 'The Sikh memory of the Gurus' ordeals ...' after the Dara Shikoh tragedy paragraph]
+NEW: [the same two paragraphs moved to follow the Jahangir and Shah Jahan paragraph]
+
+13. [V4 11]
+OLD: It is told that Mullah Shah came from Kashmir to Lahore, where his search did not succeed; on the road to Agra he learned Mian Mir's name from a stranger and regretted that he had not met him in Lahore, and he returned from Agra and presented himself before the saint.
+NEW: It is told that Mullah Shah came from Kashmir to Lahore, where his search did not succeed; only on the road to Agra did he learn Mian Mir's name from a stranger, and he turned back and presented himself before the saint.
+
+14. [V4 12]
+OLD:  Mian Mir called his disciple by a title of his own, Muhammad Shah.
+NEW: 
+
+15. [V4 13]
+OLD: The saint's disciples were thousands of people,
+NEW: The saint's disciples numbered in the thousands,
+
+16. [V4 14]
+OLD: Dara Shikoh gave his life to the search for the unity underlying Islam and the mystical traditions of India. His sister,
+NEW: His sister,
+
+17. [V4 15 (modified)]
+OLD: The plan was cut short when Alamgir Aurangzeb overcame his father and imprisoned him, and had his brother Dara Shikoh killed.
+NEW: The plan was cut short when Aurangzeb overcame his father and imprisoned him.
+
+18. [V4 15]
+OLD: only on a petition to Alamgir was it taken up again
+NEW: only on a petition to Aurangzeb was it taken up again
+
+19. [V4 16]
+OLD: He died in the reign of Shah Jahan, in 1635 (1045 AH), the year most accounts give and the Auqaf Department holds, though a few place his death in 1645.
+NEW: He died in the reign of Shah Jahan, in 1635 by most accounts, though a few place his death in 1645.
+
+20. [V4 17 (modified)]
+OLD: In the nineteenth century the tomb stood on a grand square platform, or *chabutra*, with a marble stair on the south, and the marble work of its interior was built in Dara Shikoh's time. The grave stood on a marble platform a foot high, its *ta'wiz*, the raised marker over the grave, of marble and always covered with costly cloths.
+NEW: The marble work of its interior was built in Dara Shikoh's time, and in the nineteenth century the saint's grave, its marker of marble, was always covered with costly cloths.
+
+21. [V4 18 (modified)]
+OLD: and accomplished disciples of Mian Mir lie by the tomb, among them Haji Sulaiman and Shaikh Abu al-Khair. The locality around it bears the saint's name.
+NEW: and accomplished disciples of his lie by the tomb.
+
+22. [V4 19 (modified)]
+OLD: Much of its valuable stone was carried off by the builders of Maharaja Ranjit Singh, who prized the material, yet through every change of rule the shrine endured as a place of devotion. Under British rule it came under the care of the department of ancient monuments, and in 1985 it was formally declared a protected site by the Punjab Auqaf Department, the department of religious endowments, which administers it to this day together with the shrine's traditional *sajjada nashins*. Late in the twentieth century the shrine had fallen to pieces; it was then restored, and extended and renovated as a mosque with Friday congregational prayer.
+NEW: Much of its valuable stone was carried off by the builders of Maharaja Ranjit Singh, who prized the material. Under British rule it came under the care of the department of ancient monuments, and in 1985 it was declared a protected site by the Punjab Auqaf Department, the department of religious endowments, which administers it to this day together with the shrine's traditional *sajjada nashins*. Late in the twentieth century the building had fallen to pieces; it was then restored, and extended and renovated as a mosque with Friday congregational prayer. Through every change of rule, the shrine has endured as a place of devotion.
+
+23. [V4 20 (modified)]
+OLD: it draws on the order of one to three thousand visitors, who come to recite the *Fatiha*, the opening chapter of the Qur'an, to tie vows,
+NEW: it draws some one to three thousand visitors, who come to recite the *Fatiha*, the opening chapter of the Qur'an, to make vows,
+
+24. [V4 22]
+OLD: the saint appeared to him and, with complete attention, bestowed on him a *shughl*
+NEW: the saint appeared to him and bestowed on him a *shughl*
+
+25. [V4 21]
+OLD: A modern story is set at the shrine too. Captain Wahid Bakhsh Sahab and Hazrat Shahidullah Sahab once went to visit the tomb, and a *majzub* there, one spiritually intoxicated and absorbed in divine love, asked Shahidullah where his hometown was. He answered, "My hometown is London"; the *majzub* laughed and said, "No, no. Your hometown is Medina!", and repeated it many times.
+NEW: [paragraph cut]
+

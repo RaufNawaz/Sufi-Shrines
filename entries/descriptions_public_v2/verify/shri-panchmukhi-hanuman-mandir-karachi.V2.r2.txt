@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: (style only) All seven round 1 changes were checked against the English and are faithful. The Hinglaj sentence no longer places the temple "at Hinglaj". "آدھا انسان آدھا شیر", "ہر چہرہ کسی سمت کی طرف رخ کیے ہوئے ہے", "ابو حنیفہ اور ہنومان جیسی متضاد ہستیاں" (= "among them"), the split Kolachi legend, "خود بخود ظاہر ہونے والی" (= svayambhu, "born of itself") all match. In the land loss sentence, "کڑے وقت بھی آئے اور اس کی زمین کا ایک حصہ ہاتھ سے نکل گیا" turns "including" into a plain "and". It still says the same thing, so this is acceptable. The rest of the text still matches the English: facts, numbers, hedges and headings.

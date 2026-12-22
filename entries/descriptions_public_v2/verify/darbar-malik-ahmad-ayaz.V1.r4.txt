@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Diff against the round 3 backup confirms only the two listed changes moved; every other sentence is as passed in round 3.
+- Change 1 checked against the team version ("After Mahmud's death Masud took the throne; in his reign his son Majdud, then a young boy, was made governor of the Punjab, and Ayaz was appointed his *atalik*, his tutor, and came with him"; "When Masud died and his son Maudud took the throne"; "Maudud tried hard to take Ayaz with him to Ghazni, but he did not agree"). "In the reign of Masud, who took the throne after Mahmud's death in 1030, Masud's young son was made governor of the Punjab, and Ayaz came with him as his *atalik*, or tutor" is supported, no longer implies Masud made the appointment, and keeps the recorded consensus joining of Schimmel's 1030 to the succession. "another of Masud's sons, Maudud, had taken the throne" is supported. Dropping "established his hold over the Punjab" loses nothing of the core and leaves no sentence misleading.
+- Change 2 is a permitted cut. "It has since known loss. Part of its ground was lost in the Sikh era and part to the surrounding market, so that the site is small today" rests on the clear statement "some of the site's space was lost during the Sikh era and some to the surrounding market"; the transcriber's unclear Ranjit Singh sentence stays out (rule 5).
+- Round 3 minor notes stand unchanged (the Shah i gada "it"; "so that the site is small today"); neither fails.

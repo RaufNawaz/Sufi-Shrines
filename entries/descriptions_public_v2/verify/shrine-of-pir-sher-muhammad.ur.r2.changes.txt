@@ -1,0 +1,9 @@
+Coordinator's round 2 edits (late round, in the verifiers' wording where usable)
+
+1. (V3 r2 issue 1, V3's wording)
+OLD: چشتی سلسلے پر تحقیق کرنے والے دو محققین کے بقول
+NEW: سلسلۂ چشتیہ پر کام کرنے والے دو محققین کے بقول
+
+2. (V3 r2 issue 2, V3's wording)
+OLD: صوبے کے دیگر مزارات کے گدی نشینوں کی طرح پاکپتن کے بابا فرید کے جانشین
+NEW: صوبے کے دیگر گدی نشینوں کی طرح پاکپتن میں بابا فرید کے جانشین

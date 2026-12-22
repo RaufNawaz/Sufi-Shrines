@@ -1,0 +1,59 @@
+# Urdu round 1 changes: gurdwara-khoohi-bhai-lalo-bhai-lalo-di-khooi
+
+[V2 1]
+OLD: روایت ہے کہ گرو نانک بھائی لالو کے جس گھر میں ٹھہرے تھے، اسے گوردوارے میں بدل دیا گیا
+NEW: بھائی لالو کے جس گھر میں روایت کے مطابق گرو نانک ٹھہرے تھے، اسے گوردوارے میں بدل دیا گیا
+
+[V3 1]
+OLD: زندہ رہا۔ بابر نے پنجاب پر حملہ کیا
+NEW: زندہ رہا۔ جب بابر نے پنجاب پر حملہ کیا
+
+[V3 2]
+OLD: دوسری آمد چوتھی اُداسی کے اختتام پر وطن لوٹتے ہوئے ہوئی، اور
+NEW: دوسری بار وہ چوتھی اُداسی کے اختتام پر وطن لوٹتے ہوئے یہاں آئے، اور
+
+[V3 3 (modified)]
+OLD: جب کروڑی گرو کے ہاتھوں ملنے والی شفا کو معجزہ کہتا ہے تو گرو اس سے فرماتے ہیں: "معجزہ نام کی کوئی چیز نہیں ہوتی"۔
+NEW: جب کروڑی اپنی شفا کو معجزہ کہتا ہے تو گرو اس سے فرماتے ہیں: "معجزہ نام کی کوئی چیز نہیں ہوتی۔"
+
+[V3 4]
+OLD: اس گوردوارے کی یاد میں محفوظ کہانی بھی انہی داستانوں میں سے ایک ہے۔
+NEW: جس کہانی کی یاد یہ گوردوارہ سنبھالے ہوئے ہے، وہ بھی انہی داستانوں میں سے ایک ہے۔
+
+[V3 5]
+OLD: یہ ساکھی اسی زمانے سے سکھ اخلاقیات کے اس اصول میں مرکزی حیثیت رکھتی آئی ہے
+NEW: یہ ساکھی تبھی سے سکھ اخلاقیات کے اس اصول کے بیان میں مرکزی حیثیت رکھتی آئی ہے
+
+[V3 6 (modified)]
+OLD: بھائی لالو بڑھئی تھے اور ان کی ذات *گیتورا* تھی
+NEW: بھائی لالو خود بھی اسی پیشے سے وابستہ تھے، اور ان کی ذات *گیتورا* تھی
+
+[V3 7]
+OLD: خراجِ عقیدت پیش کرنے آتے تھے۔ بیرونِ ملک سے سکھ بیساکھی اور گرو نانک کے یومِ پیدائش جیسے تہواروں پر پاکستان آتے تھے،
+NEW: خراجِ عقیدت پیش کرنے حاضر ہوتے تھے۔ بیرونِ ملک سے سکھ بیساکھی اور گرو نانک کے یومِ پیدائش جیسے تہواروں پر پاکستان کا رخ کرتے تھے،
+
+[V3 8]
+OLD: اس کے بارے میں انہوں نے گایا:
+NEW: اسی وحدانیت کے بارے میں انہوں نے گایا:
+
+[V3 9]
+OLD: نہیں ناپی جاتی"۔
+NEW: نہیں ناپی جاتی۔"
+
+[V3 note (tense)]
+OLD: کہ وہ اپنے گرو کا کلام راگ اور سُر کے ساتھ پڑھیں۔
+NEW: کہ اپنے گرو کا کلام راگ اور سُر کے ساتھ پڑھا کریں۔
+
+[V3 note (idiom)]
+OLD: دودھ و خون کی کہانی
+NEW: دودھ اور خون کی کہانی
+
+[V2 note (brief's نامی ایک pattern)]
+OLD: 1989 میں سردار سرجیت سنگھ پنیسر نامی ایک سکھ نے یہ جائیداد خریدی
+NEW: 1989 میں ایک سکھ، سردار سرجیت سنگھ پنیسر نے یہ جائیداد خریدی
+
+REJECTED OR MODIFIED
+- V3 3: "ایک کروڑی" is rejected because the English treats Karori as a name, so it stays a bare name. Separately, "گرو کے ہاتھوں ملنے والی شفا" is changed to "اپنی شفا", because the English says only "when Karori calls his cure a miracle" and does not say the Guru gave the cure. The full stop is moved inside the quotation marks (V3 9).
+- V3 6: modified. The English states twice that Lalo was a carpenter (born into a carpenter family, and "He was a carpenter of the Getaura caste"), so the fact is kept. Only the repeated word is removed: "خود بھی اسی پیشے سے وابستہ تھے".
+- V3 5: applied. "تبھی سے" keeps the English "ever since" (since the story).
+- V3 notes not applied, because they are style only and correct no meaning or calque: "استحصالی", the overlap of the ساکھیاں glosses, "خستہ حال ہرگز نہ تھا بلکہ اچھی حالت میں تھا" (it renders the English "far from being a worn down place, it was in good shape"), "مغل بابر" (the English has "the Mughal Babur"), and the gloss "بابا نانک".

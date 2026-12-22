@@ -1,0 +1,15 @@
+darbar-malik-ahmad-ayaz, round 2 changes (writer).
+Checker after changes: ok  v1 14437 -> v2 9092 prose chars without verse (0.63), 4 quotations, exit 0 (0.62 before).
+
+V1 1  applied in V1's wording: "the resting place of Malik Ahmad Ayaz, governor of Lahore and the slave and beloved of Sultan Mahmud Ghaznavi, the warrior king of Ghazna."
+V1 note (reaching it)  applied: "keep many people from reaching the shrine".
+V4 1  applied (same as V1 1, V1's wording).
+V4 2  applied: "Mahmud's words raised greed" (the team version: greed raised by the king's words).
+V4 3  applied: "the king's minister". The team version says "the minister" in both scenes without saying they are one man; "the king's minister" adds no identity beyond that, and does not say it is the minister of the purchase scene.
+V4 4  applied with change: Sufism glossed once at first use, "as one scholar of Sufism, or Islamic mysticism, put it"; the closing "the same scholar of Sufism" unchanged.
+V4 5  applied: the Ahl e Sunnat and silsila sentence moved unchanged to the end of The Shrine's first paragraph; the second paragraph now opens on the market.
+V4 6  applied with change: moved after "several epics have been devoted to it." as V4 asks; "post Seljuq times" rephrased as "the times after the Seljuq dynasty", not V4's "later times", which would loosen the hedge's meaning.
+V4 7  applied: "king and dervish, the poor mystic, are equal".
+V4 notes (taste)  not applied.
+
+Totals: applied 6 (V1 1, V4 1, 2, 3, 5, 7) plus V1's optional note; applied with change 2 (V4 4, 6); rejected 0.

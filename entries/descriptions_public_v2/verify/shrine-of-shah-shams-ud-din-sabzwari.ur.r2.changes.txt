@@ -1,0 +1,9 @@
+shrine-of-shah-shams-ud-din-sabzwari Urdu changes after V2 r2 FAIL and V3 r2 FAIL; both issues applied in the verifiers' wording; 10 November 2026, sched-rev-2026-11-10a. Backup of the round 2 Urdu: /tmp/claude-0/sabz.ur.r2.bak (session only).
+
+[V3 r2 issue 1 (and V2 r2 note 3)]
+OLD: ملتان میں علما نے
+NEW: ملتان میں علماء نے
+
+[V2 r2 issue 1, in V2's wording (its leading 'اور' already stands before this clause)]
+OLD: ملتان کی قدیم روایتِ عقیدت میں ان کا دربار ہمیشہ سے شامل رہا ہے۔
+NEW: ملتان کی قدیم روایتِ عقیدت میں ان کا دربار ایک مستقل مرکز کی حیثیت رکھتا ہے۔

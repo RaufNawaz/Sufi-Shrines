@@ -1,0 +1,11 @@
+VERDICT: FAIL
+ISSUES:
+1. [tangled sentence / English word order] "وہ "پاک" اور "شہید" کے القاب سے ملقب ہیں، اور موسیٰ پاک گیلانی خاندان کے جدِ امجد بھی وہی ہیں، جو ملتان کے ممتاز ترین مذہبی گھرانوں میں شمار ہوتا ہے۔" -> the relative clause "جو ... شمار ہوتا ہے" is cut off from its antecedent "خاندان" and placed after "وہی ہیں", the English "ancestor of the X family, which is ..." pattern; on first reading "جو" attaches to "وہی" (the saint), and only the singular "ہوتا" sorts it out -> وہ "پاک" اور "شہید" کے القاب سے ملقب ہیں، اور ملتان کے ممتاز ترین مذہبی گھرانوں میں شمار ہونے والے موسیٰ پاک گیلانی خاندان کے جدِ امجد بھی وہی ہیں۔
+NOTES:
+- "سید موسیٰ، سید حامد گنج بخش گیلانی اوچی کے فرزندِ دلبند تھے۔" The comma between two adjacent names is needed here and works; "صاحبزادے" or "فرزندِ ارجمند" would sit better than "فرزندِ دلبند". "فرزندِ دلبند" is a little affectionate and florid for a reference register.
+- "ان کی پرہیزگار زندگی اور پاکیزگی مشہور ہے، اور اسی پاکیزگی کی بدولت" repeats "پاکیزگی", and the next sentence repeats "روحانیت" ("غوثِ اعظم کی روحانیت سے ... اس روحانیت کا حضور"). Light repetition, could be varied.
+- "اوچ شریف میں وہاں کے گیلانی مزار کے برابر" -> "وہاں کے" is redundant after "اوچ شریف میں"; "اوچ شریف کے گیلانی مزار کے برابر" is tighter.
+- "اوچ کی اس قبر کا ملتان کے ان بزرگ سے تعلق اگر ہے تو صرف نام اور تختی کے بیان کی بنا پر۔" The elliptical ending is acceptable, but "... تعلق صرف نام اور تختی کے بیان کی بنا پر قائم کیا جاتا ہے" would be smoother.
+- "دلوں میں ان کی عقیدت کو دوام بخشا" reads acceptably as the objective genitive, but "دلوں میں ان سے عقیدت کو دوام بخشا" removes any hint of "their own devotion".
+- "شیخ عبدالحق 1577ء میں ان سے وابستہ ہوئے اور انہی کے ہاتھ پر بیعت کی۔" is slightly redundant: "1577ء میں انہی کے ہاتھ پر بیعت کی" would carry both.
+- "جیلانی" for the Shaykh and "گیلانی" for the family/sadat is the usual convention and is consistent throughout; no change needed.

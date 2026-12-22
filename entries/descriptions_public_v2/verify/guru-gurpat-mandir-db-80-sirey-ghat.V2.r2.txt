@@ -1,0 +1,14 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+Confirming round, changed sentences only, one worker for V2 and V3.
+Diff check: diff of /home/claude/bak/guru-gurpat-mandir-db-80-sirey-ghat.ur.r1.md against the current .ur.md changes exactly five lines (11, 19, 39, 45, 51). The change list has six OLD/NEW pairs (two of them on line 45). Each OLD occurs exactly once in the backup, and applying all six to the backup reproduces the current file byte for byte. Nothing else moved.
+Changed sentences checked against the English:
+1. The Sant, para 3: "In the course of his ministry he is credited with founding several Jagiasi tikanas" | "ان کی روحانی خدمت کے دوران ... سہرا بھی انہی کے سر باندھا جاتا ہے". ان کی refers to Gurpat Sahib, who is named in the sentence before. "Is credited" is kept as an attribution. Faithful.
+2. The Path of Nanak in Sindh, para 3: "In Sindh, where they are found in very large numbers, their temples hold portraits" | "سندھ میں ان برادریوں کی تعداد بہت زیادہ ہے، اور وہاں ان کے مندروں میں ...". The referent is now explicitly the communities that refused the Khalsa, not the baptised Sikhs, as in the English. This is a fix to a reference, and no fact was added.
+3. After Partition, para 2: "the government paid for a wave of restorations of temples across Sindh" | "حکومت نے پورے سندھ میں بڑے پیمانے پر مندروں کی بحالی کے اخراجات اٹھائے". بڑے پیمانے پر renders "a wave" acceptably. The sense of many restorations bunched in one period is carried by "in the early twenty first century", which is kept. No change in certainty.
+4. The Darbar Today, para 1: "By the community's reckoning, ... dates from 1931, the year 1988 of the Vikram Samvat, a Hindu calendar era" | "برادری کے بیان کے مطابق ... 1931 کی ہے، یعنی ہندو تقویم وکرم سموت کے حساب سے سن 1988 کی". The attribution to the community is kept, so it is still the community's own dating. The figures 1931 and 1988 are kept. "A Hindu calendar era" is rendered as ہندو تقویم. Faithful.
+5. The Darbar Today, para 4: "the minister Diwan Gidumal gave him 'the most precious treasure Sind had to offer, some of the dust of its saints'" | "وزیر دیوان گدومل نے اسے "..." پیش کیا". Only the word order changed. The quotation is unchanged and اسے still refers to Nadir Shah.
+Rejected V3 r1 items (notes.md, "Urdu round 1 fixes"). Both rejections are sound:
+- V3 5: "had always been proud" is pluperfect and anchored to the 1739 anecdote. "ہمیشہ سے ... ناز تھا" is correct Urdu for that sense. "ناز رہا ہے" would add a claim about the present that the English does not make.
+- V3 7: The English says "came from Pakistan twice", and "پاکستان سے آئے" says exactly that. Adding "سرحد پار گئے اور وہاں" would give a destination the English does not name, which would be an addition.

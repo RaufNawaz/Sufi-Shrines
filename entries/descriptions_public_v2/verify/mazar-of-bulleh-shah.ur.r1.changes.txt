@@ -1,0 +1,30 @@
+mazar-of-bulleh-shah: Urdu round 1 changes (V2 r1 FAIL, 1 issue; V3 r1 FAIL, 10 issues). Urdu file only.
+
+V2 1 [changed certainty]: APPLIED, merged with V3 2. The chain is now two hedged sentences: "کہا جاتا ہے کہ بلھے شاہ جانتے تھے کہ شاہ عنایت کو موسیقی اور رقص کا شوق ہے، اس لیے انہوں نے ایک رقاصہ سے یہ فن سیکھا۔ بیان کیا جاتا ہے کہ پھر ایک دن وہ خود رقاصہ کا لباس پہن کر لاہور میں آن موجود ہوئے اور شاہ عنایت کے سامنے ناچے گائے، اور شاہ عنایت ان کے فن پر ایسے ریجھے کہ ان پر پھر سے نظرِ کرم فرمائی۔" Every link (lessons, disguise, dance, being taken back) is under a hedge; the verifier's single long sentence was split in two (V3 2 wording for the first, a second hedge for the rest) so that no sentence has more than three clauses.
+V3 1: APPLIED as proposed (two sentences; ان کے مرشد).
+V3 2: APPLIED, merged into V2 1 as above.
+V3 3: APPLIED as proposed (new sentence; "lived to see" as بھی دیکھے).
+V3 4: APPLIED as proposed (جا پناہ گزیں ہوئے، جہاں انہوں نے اعلان کیا).
+V3 5: APPLIED as proposed (شاہ عنایت نے انہیں صوفیانہ تعلیم کا کلمہ تلقین کیا).
+V3 6: APPLIED as proposed (two sentences; سالِ وفات once in the second; روایت ہے کہ -> بیان کیا جاتا ہے کہ).
+V3 7: APPLIED IN PART. The mid sentence switch removed by splitting: "...جن پر سنہری گوٹا لگا ہوتا تھا۔ یہ چادریں عقیدت مند نذرانے کے طور پر لاتے ہیں۔" The present tense is kept, here and in the next paragraph (جلائے جاتے ہیں، لے جاتے ہیں، بانٹتے ہیں), because the English has the present in each place ("which devotees bring", "which are lit", "take ... as souvenirs", "buy to distribute"); the verifier's past habitual would change the English's tense.
+V3 8: APPLIED (محترم درگاہ -> متبرک درگاہ).
+V3 9: APPLIED as proposed (ان قوالوں میں ... بھی شامل رہے ہیں). The verifier's sentence replaces the old one whole, instruments included, so the instruments appear once; the next sentence (twice a day) does not repeat them.
+V3 10: APPLIED IN PART. "ضرب المثل بن چکی ہے" -> "زبان زدِ عام ہو چکی ہے"; the verifier's "آج تک" left out, since the English ("has become proverbial") has no time phrase.
+
+V3 taste notes:
+- Three اپنے: APPLIED ("اپنی اور اپنے دوستوں کی تسکین کے لیے صوفیانہ گیت گاتے رہے").
+- زیادہ تر کھنڈر -> بڑی حد تک کھنڈر: APPLIED.
+- فریم شدہ شعر -> فریم میں آویزاں شعر: APPLIED.
+- شاعر three times in the tomb interior paragraph: APPLIED (the last one -> وہ; بلھے شاہ already in the sentence before).
+- ان کا اصرار تھا twice: APPLIED in the شاعری section ("وہ زور دے کر کہتے تھے کہ"); the closing paragraph keeps its اصرار, which the next clause takes up (اسی اصرار نے).
+- "ٹھیک وہی چار چیزیں": REJECTED. The English says "as many as the items of that price", a match in number, not the same things; "وہی" would change the fact.
+- اوچ گیلانیاں / اوچ شریف: REJECTED. Facts as the English gives them (birthplace vs the qawwals' own claim; English round 1 kept them apart on purpose).
+- کنکریٹ / اینٹوں کا صحن: REJECTED. Facts as the English gives them (1980s concrete courtyard; 2000s brick courtyard under a concrete canopy).
+- "پہلا گیت" joined by اور: APPLIED (own sentence).
+
+V2 style notes:
+- منظوم قصے -> قصے ("narratives that could be sung"): APPLIED, wording only, closer to the English.
+- ظاہری مذہب: not changed (V2 called it acceptable; passed in the short v2 Urdu).
+
+Verse paragraphs untouched (byte identical to the English); no Latin letters, no dashes, Western digits, asterisks balanced (16).

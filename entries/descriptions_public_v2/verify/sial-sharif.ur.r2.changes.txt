@@ -1,0 +1,9 @@
+sial-sharif Urdu changes after V2 r2 FAIL and V3 r2 FAIL (both on the same phrase); 10 November 2026, sched-rev-2026-11-10a. V2 r2's note 2 applied as a precision fix (referent); its notes 3 and 4 and V3 r2's notes not applied. Diffed against a backup: only these strings changed.
+
+[V2 r2 issue 1 and V3 r2 issue 1, in V3's wording]
+OLD: ان اداروں میں بالائی سندھ کے کنارے واقع تونسہ کا دارالعلوم
+NEW: ان اداروں میں دریائے سندھ کے بالائی بہاؤ کے کنارے واقع تونسہ کا دارالعلوم
+
+[V2 r2 note 2 (a referent: rules out reading پیر صاحب as Shamsuddin)]
+OLD: پیر صاحب کے ذریعے سیال شریف کا سلسلہ
+NEW: پیر مہر علی شاہ کے ذریعے سیال شریف کا سلسلہ

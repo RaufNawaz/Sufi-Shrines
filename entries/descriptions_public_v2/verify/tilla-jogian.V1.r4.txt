@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff of tilla-jogian.md.bak_coord against tilla-jogian.md shows exactly the six listed changes, on lines 7, 17 (two), 39, 49 and 59. Nothing else changed.
+2. Changes 1 to 3 (Heer to Hir): these are spelling only, and the prose now matches the quotations ("Hir has been bestowed on Ranjha") and the team's sources (Usborne, Shackle, Schimmel, Kugle all write Hir). Meaning is unchanged. The one remaining "Heer" is the unchanged further-reading title on line 65 (Waris Shah, *Heer*), which copies the team version's line 124. It is a book title, not prose, so it is fine. The coordinator may still choose to leave it as it is.
+3. Change 4 ("In the tale, a prayer is answered aloud on the hill."): supported by team line 63 (Waris Shah, Usborne p. 33). "In the tale" now marks it clearly as legend, which improves the framing. The sentences before and after are unaffected.
+4. Change 5 (avatar clause moved into the Gorakhnath sentence): the relative "who" points unambiguously to Gorakhnath. The claim stays framed as belief ("is believed"), and Boivin supports it (team lines 13 and 109: "who is believed to be an avatar of Shiva"). The gloss "an earthly form" is fair. "That chronology" still refers back correctly to the two-thousand-year claim, and the clause leaves the legend framing intact. The move also removes the old "He", which could have been read as pointing at the wrong person.
+5. Change 6 ("In it, yogis sit before a bonfire and rub its ashes on their bodies."): "In it" refers to Bulleh Shah's verse, and "its ashes" still refers to the bonfire. Supported by Shackle's gloss on the lyric (team line 35: "Yogis sit in front of a bonfire (dhūāñ) and rub its ashes (bhabūt) on their bodies"). The meaning matches the previous "Its yogis".
+6. None of the changed sentences contains a dash or any source talk.

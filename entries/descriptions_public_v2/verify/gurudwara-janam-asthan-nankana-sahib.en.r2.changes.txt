@@ -1,0 +1,54 @@
+Round 2 English changes for gurudwara-janam-asthan-nankana-sahib (V4 r2 issues, V1 r2 notes 2 and 3), applied by the writer. Backup: verify/gurudwara-janam-asthan-nankana-sahib.en.r2.backup.md. V4 3 rejected (no change).
+
+1. [V4 10 (modified)]
+OLD: Accounts of the exact day differ; Sikhs celebrate his birth, the *Prakash Utsav* or *Gurpurab*, on the full moon day of the month of Kartik, in October or November. Accounts of his birthplace have not always agreed either, but it is generally held to be Talwandi.
+NEW: Accounts differ over the exact day, and at times over the birthplace too, though it is generally held to be Talwandi. Sikhs celebrate his birth, the *Prakash Utsav* or *Gurpurab*, on the full moon day of the month of Kartik, in October or November.
+
+2. [V4 1 (modified)]
+OLD: In time, under pressure from his family, he became a trader and a farmer, yet he spent most of his time with the yogis who lived in the surrounding jungles.
+NEW: Under pressure from his family he would later become a trader and a farmer, yet he spent most of his time with the yogis who lived in the surrounding jungles.
+
+3. [V4 2 (modified)]
+OLD: the episode is remembered as the *Sacha Sauda*, the "true bargain". Some six or seven years later he left Talwandi for Sultanpur.
+
+In those years, it is believed, he began to frequent a mound
+NEW: the episode is remembered as the *Sacha Sauda*, the "true bargain".
+
+In the years that followed, it is believed, he began to frequent a mound
+
+4. [V4 2 (modified)]
+OLD: It is a steep climb with no proper path, covered with shrubs of *karir*, a thorny desert bush, with shards of broken pottery underfoot.
+NEW: It is a steep climb with no proper path, covered with shrubs of *karir*, a thorny desert bush, with shards of broken pottery underfoot. Some six or seven years after the *Sacha Sauda*, Nanak left Talwandi for Sultanpur.
+
+5. [V4 4 (modified)]
+OLD: was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604. The *Guru Granth Sahib*, the scripture that Sikhs revere as their eternal living Guru, carries also the poetry
+NEW: was compiled by Guru Arjan Dev, the fifth Guru, in 1604. The *Guru Granth Sahib*, the scripture that Sikhs revere as their eternal living Guru, carries also the poetry
+
+6. [V4 5]
+OLD: making him his successor. It came to be believed that the mingling of the light of the Guru with that of Guru Angad was in accordance with God's *Riza*, the divine will, and posterity recognised Nanak as the personification of the light of God. His eldest son, Sri Chand, was not recognised as Guru by the mainstream Sikh community; the Udasi sect, which follows his tradition, is believed to have been founded by him.
+NEW: making him his successor. His eldest son, Sri Chand, was not recognised as Guru by the mainstream Sikh community; the Udasi sect, which follows his tradition, is believed to have been founded by him. It came to be believed that the mingling of the light of the Guru with that of Guru Angad was in accordance with God's *Riza*, the divine will, and posterity recognised Nanak as the personification of the light of God.
+
+7. [V1 r2 note 2]
+OLD: Long after his death, in the time of the Mughal emperor Aurangzeb, his followers counted
+NEW: In the time of the Mughal emperor Aurangzeb, his followers counted
+
+8. [V4 7]
+OLD: The *Saka*, the massacre, at Nankana became a galvanising episode in the reform struggle, and it hastened the passage of the Sikh Gurdwaras Act of 1925 and the establishment of elected management of the shrines. In 2011 the tree stood next to the portico, with a plaque to the Sikh martyrdom. A second portico, with a glass room, marks the spot where the martyrs of that day were cremated in one big pile.
+NEW: In 2011 the tree stood next to a portico, with a plaque to the Sikh martyrdom. A second portico, with a glass room, marks the spot where the martyrs of that day were cremated in one big pile. The *Saka*, the massacre, at Nankana became a galvanising episode in the reform struggle, and it hastened the passage of the Sikh Gurdwaras Act of 1925 and the establishment of elected management of the shrines.
+
+9. [V4 6 (modified)]
+OLD: their arrival gave a boost of confidence to Sikhs who had until then been dominated by the Muslim majority.
+NEW: their arrival gave a boost of confidence to the town's Sikhs, who had until then been dominated by the Muslim majority.
+
+10. [V4 9]
+OLD: So Lohri, a cultural tradition of the Punjab, was being revived by a group of Pathans, people of Pashto speech, living in the Punjab.
+NEW: So Lohri, a cultural tradition of the Punjab, was being revived by Pathans, people of Pashto speech, who lived there.
+
+11. [V4 8]
+OLD: devotees queued behind an orange robe and prostrated themselves
+NEW: devotees queued and prostrated themselves
+
+12. [V1 r2 note 3]
+OLD: when the festival of Guru Nanak is celebrated at Nankana Sahib, insisting that the Guru was from Punjab, from Nankana Sahib.
+NEW: when the festival of Guru Nanak is celebrated at Nankana Sahib, and insisted that the Guru was from Punjab, from Nankana Sahib.
+

@@ -1,0 +1,52 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [ambiguous pronoun] "زبانی روایت میں ان کی گھریلو زندگی کے سلیقے اور وقار کا ذکر ملتا ہے۔ اسی روایت کے مطابق وہ دھیمے اور منکسر مزاج کے آدمی تھے" -> the previous sentence ends on Mirza Mughal Beg and his daughter, so "ان کی" and "وہ" read as Mirza Mughal Beg, not Shah Latif, and the whole portrait that follows is misattributed -> زبانی روایت میں شاہ لطیف کی گھریلو زندگی کے سلیقے اور وقار کا ذکر ملتا ہے۔ اسی روایت کے مطابق وہ دھیمے اور منکسر مزاج کے آدمی تھے،
+
+2. [ambiguous pronoun] "مزار کے صحن میں کھڑے ایک زائر نے رنگ برنگے کپڑوں میں ملبوس عورتوں کی ایک قطار دیکھی۔ انہوں نے گھاگرے اور پھولدار اوڑھنیاں پہن رکھی تھیں" -> after "ایک زائر نے", the honorific "انہوں نے" first reads as the visitor -> مزار کے صحن میں کھڑے ایک زائر نے رنگ برنگے کپڑوں میں ملبوس عورتوں کی ایک قطار دیکھی۔ ان عورتوں نے گھاگرے اور پھولدار اوڑھنیاں پہن رکھی تھیں،
+
+3. [incomplete construction / inconsistency] "اپنی ہتھیلی سے ماتا کو دودھ پیش کیا، اور اسی لمحے مورتی جاگ اٹھی اور ماتا نے ولی کے ہاتھوں سے پیا۔" -> "پیا" has no object, and "ہتھیلی" (one palm) turns into "ہاتھوں" (both hands) in the same sentence -> کہا جاتا ہے کہ ایک طویل اور کٹھن سفر کے بعد وہ دیوی کے استھان پر پہنچے اور اپنی ہتھیلی پر رکھ کر ماتا کو دودھ پیش کیا، اور اسی لمحے مورتی جاگ اٹھی اور ماتا نے ولی کے ہاتھ سے دودھ پیا۔
+
+4. [unidiomatic collocation] "ہنگلاج میں داستان شاہ لطیف سے ایک کرامت اور ایک فرار منسوب کرتی ہے۔" -> "فرار منسوب کرنا" is not idiomatic Urdu, and putting "ہنگلاج میں" first makes it sound as if the legend itself is located in Hinglaj -> داستان کے مطابق ہنگلاج میں شاہ لطیف سے ایک کرامت ظاہر ہوئی اور پھر انہیں وہاں سے بھاگنا پڑا۔
+
+5. [elliptical comparative] "تو جوان ہو کر اور بھی بڑھ کر ہو گا" -> the predicate is missing: "بڑھ کر" what? -> تو جوان ہو کر اس سے بھی بڑھ کر زحمت کا باعث ہو گا،
+
+6. [calque] "یہ سفر آج بھی زائرین کو راہ پر نکالتا ہے۔" -> a word-for-word rendering of "sets pilgrims on the road"; "راہ پر نکالنا" is not used this way in Urdu -> یہ سفر آج بھی زائرین کو یاترا پر آمادہ کرتا ہے۔
+
+7. [calque] "نہ کوئی مضبوطی سے بندھی صوفی جماعت بنانے کی" -> "مضبوطی سے بندھی" renders "tightly knit" literally -> نہ کوئی منظم اور مربوط صوفی جماعت بنانے کی۔
+
+8. [calque] "یہ کتاب محض جسم کی خواہشات کے نکلنے کا راستہ ہے" -> "خواہشات کے نکلنے کا راستہ" is a literal "outlet for bodily desires" -> یہ کتاب محض جسمانی خواہشات کی نکاسی کا ذریعہ ہے،
+
+9. [calque] "رسالو کو اس کے مقدس قرآنی سیاق کی وجہ سے بڑی عزت دی جاتی ہے" -> "مقدس قرآنی سیاق" is English "sacred Qur'anic context" set word for word -> سندھ کی موسیقار برادریوں میں رسالو کو اس کے قرآنی پس منظر کی بنا پر بڑی عزت دی جاتی ہے،
+
+10. [unidiomatic] "مزار سے باہر ان کے ابیات محنت اور گیت کے سہارے پھیلے۔" -> "محنت اور گیت کے سہارے پھیلنا" does not make clear sense in Urdu; what is meant is work-songs -> مزار سے باہر ان کے ابیات کام کاج کے دوران گائے جانے والے گیتوں کے ذریعے پھیلے۔
+
+11. [unidiomatic] "صوفی کی جو تصویر انہی کے الفاظ کے طور پر نقل کی جاتی ہے، وہ یوں ہے:" -> a stiff, roundabout construction (English "the portrait of the Sufi quoted as his own words"). This fix keeps the hedge -> صوفی کے بارے میں یہ قول انہی سے منسوب کیا جاتا ہے:
+
+12. [wrong verb] "وہ بدبودار، پیٹو اور بدصورت کہلاتا ہے" -> "کہلانا" means to be generally known by a name. What is meant is that the poem calls him this -> اسے بدبودار، پیٹو اور بدصورت کہا گیا ہے، مگر وہ اپنے آقا کی گلاب جل جیسی صحبت میں پاک ہو جاتا ہے۔
+
+13. [English syntax] "اگرچہ شاعر نے مزار کی ذمہ داری سنبھالنے کے لیے کوئی بیٹا نہیں چھوڑا، ان کے مریدوں نے اسے..." -> an "اگرچہ" clause in Urdu needs a correlative (لیکن / تاہم / پھر بھی) -> اگرچہ شاعر نے مزار کی ذمہ داری سنبھالنے کے لیے کوئی بیٹا نہیں چھوڑا، تاہم ان کے مریدوں نے اسے شاہ لطیف سے عقیدت کا مرکز بنا دیا،
+
+14. [gloss splitting object from verb] "اور پھر مقامی فقیروں سے شاہ جو راگ، یعنی گا کر پیش کیا جانے والا شاہ لطیف کا کلام، سنتے ہیں۔" -> the gloss cuts the object off from its verb, and the term was already introduced in the opening paragraph -> اور پھر مقامی فقیروں سے شاہ جو راگ سنتے ہیں، یعنی شاہ لطیف کا وہ کلام جو گا کر پیش کیا جاتا ہے۔
+
+15. [repetition] "شاہ لطیف کا کلام پہلے پہل بول کر یا گا کر فی البدیہہ ادا ہوا اور پھر مریدوں نے اسے لکھ لیا، اور درگاہ پر ان کے مریدوں نے اسے گنج نامی تاریخی قلمی نسخے میں محفوظ کیا۔" -> "مریدوں نے اسے" twice in one sentence -> شاہ لطیف کا کلام پہلے پہل بول کر یا گا کر فی البدیہہ ادا ہوا، پھر مریدوں نے اسے لکھ لیا اور درگاہ پر گنج نامی تاریخی قلمی نسخے میں محفوظ کیا۔
+
+16. [tangled coordination] "صوفیانہ شاعری کا شوق ان میں اور مسلمان سندھیوں اور دوسروں میں مشترک تھا" -> the chained "اور ... اور" blurs who shared what -> اس سے پہلے صوفیانہ شاعری کا شوق ان میں، مسلمان سندھیوں میں اور دوسروں میں مشترک تھا،
+
+17. [awkward word order] "ہندوستان کے ہندو صوفیوں میں سب شاہ لطیف کے کلام کو سندھی شاعری اور ادب کا نچوڑ کہتے ہیں" -> "صوفیوں میں سب" is clumsy -> ہندوستان کے سبھی ہندو صوفی شاہ لطیف کے کلام کو سندھی شاعری اور ادب کا نچوڑ کہتے ہیں،
+
+18. [repetition] "شاہ لطیف کو صاحبانِ اقتدار کے مقابل لے آئی ... شاہ لطیف مٹیاری کے سادات کے مقابل آ کھڑے ہوئے۔" -> "مقابل" twice in three sentences -> شاہ لطیف کا مٹیاری کے سادات سے ٹکراؤ ہوا۔
+
+19. [repetition] "روایت میں یہ اضافہ بھی ملتا ہے کہ خود غلام شاہ کلہوڑو کی پیدائش بھی شاعر کی دعا کی برکت تھی۔" -> "بھی" twice, alongside "خود" -> روایت میں یہ اضافہ بھی ملتا ہے کہ خود غلام شاہ کلہوڑو کی پیدائش شاعر کی دعا کی برکت تھی۔
+
+20. [ambiguous relative] "وہ پہلے حرف الف سے آگے نہ بڑھے، جو خدا اور وحدت کی علامت ہے۔" -> the relative clause sits after the verb, far from "الف" -> تو وہ پہلے حرف الف سے، جو خدا اور وحدت کی علامت ہے، آگے نہ بڑھے۔
+
+NOTES:
+- The gloss "یعنی وہ ایسے سیّد تھے جو..." explains "سیّد" to Urdu readers, and "سوگ کے مہینے محرم" and "تیسرے شیعہ امام حضرت حسین" explain familiar terms. The hedge "دعوے دار" must stay. These could be lightened, and "امام حسین" is the more usual form.
+- Attribution formulas recur in a fixed pattern ("داستان آگے بتاتی ہے ... داستان کے آخر میں ہے", "قصہ آگے بتاتا ہے ... قصے کے آخر میں ہے"). They are correct and carry hedges, but they read mechanically. They could be varied, for example "روایت کے مطابق" or "بیان کیا جاتا ہے".
+- The fact that "سُر کیڈارو" was written instead of going to Karbala is told twice (in "شاعر اور ولی" and in "رسالو کا پیغام"). The meaning of "بھٹ" is also explained twice (in the introduction and in "شاہ کا ٹیلہ"). The second mentions could be shortened to recall the first.
+- "سورمی" is first used in "شاعر اور ولی" and only defined later in "رسالو کا پیغام".
+- "1940 میں بھی" appears twice in the same paragraph.
+- "شدید دردمندی" would read more naturally as "گہری دردمندی". "تنبورو پر گائی جاتی ہے" could be "تنبورو کے ساتھ گائی جاتی ہے".
+- "اس نوجوان" sits next to the honorific "ان کی" in the same sentence. This is a slight mismatch of register.
+- Punctuation is clean: Urdu ، ۔ ؛ ؟ throughout, no dashes, no Latin letters, asterisks balanced (12), and the Sindhi verse line is untouched.

@@ -1,0 +1,21 @@
+shrine-of-makhdoom-nooh-hala: English round 1 fixes (from V1.r1 FAIL and V4.r1 FAIL), 9 November 2026
+Backup of the text before: /home/claude/bak/shrine-of-makhdoom-nooh-hala.en.before_r1fix.md
+Checker (--english-only) after: ok, v1 4220 -> v2 2501 prose chars without verse (0.59), 1 quotations
+
+V1 1: APPLIED. "His rendering of the Holy Quran into Persian, the first by any of the region's religious scholars, is the achievement that secured it." -> "He is remembered as the first of the region's religious scholars to render the Holy Quran into Persian, the achievement that secured that fame." (V1's exact fix, with "it" made "that fame" for V4 4.)
+V1 2: APPLIED. Relative clause "who bear the same title of honour as he does" cut; "the *Makhdoom* line of saints" kept (now its own sentence: "It is associated, too, with the *Makhdoom* line of saints.").
+V1 note 1: APPLIED via V4 6 ("His standing among them is caught in one phrase:" cut).
+V1 note 2: APPLIED via V4 8 ("Accounts of where his shrine stands differ.").
+V1 notes 3 to 8: no change needed.
+
+V4 1: APPLIED. Overview now ends "Devotees come to his shrine throughout the year, and every year it hosts an *ʿurs* in his memory, the yearly commemoration of the saint's death." ("hosts", the team version's verb, for V4's "holds".) The last section's ʿurs sentence is cut and its next sentence opens "That annual commemoration aside, the town around the mausoleum has long been associated with Sufi devotional music." as V4 gives it.
+V4 2: APPLIED IN PART. The order is fixed so the hedge follows the century it qualifies: "Tradition places his birth around 1500 to 1505, and he is generally dated to the sixteenth century, though accounts of the century differ." Not taken: cutting "by his town he is known as Makhdoom Nooh of Hala" and "generally dated to the sixteenth century", and "accounts of his dates differ". The name and the century wording are v1 consensus choices; the sources differ over the century (no rival year is given), so "his dates" would misstate the disagreement.
+V4 3: APPLIED as given ("Beyond the order, he is also honoured with an Uwaisi lineage: a spiritual bond with a master never met in life.").
+V4 4: APPLIED IN PART. The unclear "it" is now "that fame". Not taken: "It was his Persian rendering ... the first in the region, that secured it", because it states the claim as fact, which V1 1 fails; the team version frames it as "remembered as" every time. The repetition of the Overview follows the team version, which itself restates the claim.
+V4 5: REJECTED. "his writing" and quotation marks were ruled out before: the team version says "in his work", and the quoted words are the describer's, not shown to be his own (short version's V1 r1), so quotation marks would misattribute them. Sentence unchanged.
+V4 6: APPLIED as given ("He has been called "the great Suhrawardi leader of Sind"."). The quotation itself stays (R3 needs one; it is the team version's only quotation of the saint).
+V4 7: APPLIED as given ("After his death, his resting place moved with the river.").
+V4 8: APPLIED, with V1 note 2's wording for the caveat: "... where his mausoleum now stands. Accounts of where his shrine stands differ."
+V4 9: APPLIED IN PART. Only the unsupported relative clause is cut (V1 2). Not taken: cutting the *Makhdoom* line altogether; V1 asks that it stay, it is v1's wording of the team version, and it is part of the shrine and town as devotees know them (Rauf's ruling keeps the shrine and devotion).
+V4 10: APPLIED IN PART. The verdict is now tied to the life it follows and the article ends on the shrine: "Scholar and mystic both, he is counted in Sindh among the most revered saints and scholars of the province, and his shrine remains the spiritual heart of Hala." Not taken: moving it into The Saint (it would leave the last paragraph at two sentences, under the three sentence minimum) and "For this union of scholar and mystic", which states a cause of his reverence the team version does not give.
+V4 notes: "fifty-six" and "north-east" REJECTED (Rauf's no hyphens rule; the text keeps "fifty six" and "north east"). Adding a saying or legend is outside the fixer's remit and the team version has none beyond the pearl line.

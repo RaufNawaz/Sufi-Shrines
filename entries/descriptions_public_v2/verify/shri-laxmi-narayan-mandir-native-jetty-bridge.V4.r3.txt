@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All four round 2 fixes I asked for now read correctly. "Sufism" is explained before the historian's line about "the variety of the negotiations between Sufism and Hinduism in Sindh" is quoted, and "The same historian put the meaning of those visits plainly" now follows straight on from it. Jhulelal is gone. "The Sufi orders" makes sense to this reader. The heading "Saints Shared by Two Faiths" fits the whole section. The middle section now moves from a painting, to the pattern behind it, to what the visits meant, to the sharing in both directions, and ends well on *Sab ka malik ek hai*.
+- I accept the rejection of the hyphens under the house rule. If the unhyphenated compounds still bother anyone, the first can be fixed by rephrasing alone: "A number of Sufis of nineteenth century Sindh" -> "A number of Sufis in Sindh in the nineteenth century". "In the early twenty first century" is a noun phrase, not a compound adjective, and reads well enough without a hyphen.
+- Matters of taste that remain, as noted in round 2: the four hero names (Rama Pir, Pithoro Pir, Pabuji, Guga Pir), the three-ways taxonomy, the three named Sufi poets, the Amils (never explained, though context shows they were Hindus of Sindh), and the run of figures in "Karachi and Its Hindus" (21 per cent, 246,000, a million to 800,000, the 1998 census). Together they slow the second half. The length floor explains why they stay. Each one alone does not make a reader give up.
+- The Daryapanth paragraph closes "Devotion by the Sea" on a migration date rather than on the water. It connects through "its own tradition of worshipping water", so it does not stand alone as a fact sheet. "The Nanakpanth, the path of Nanak" leaves Nanak unexplained, but he is passed over quickly and the reader does not need him.
+- The Mai Kolachi legend ("killed by a fish ... retrieved him") is still the strangest sentence in the article. It is told as legend, it is short, and it stays.
+- Quotations: four, counting the fisherfolk fragment. Each is introduced and followed by prose that moves on. That is the right number for a temple with no single figure at its heart.
+- The ending holds. "Under Threat" is three paragraphs, every paragraph is under 1,000 characters, and the close is a little stock ("a testament to the resilience") but short, and it stops. The Overview's "remarkable for where it stands" still edges towards evaluation. "It stands beneath the Native Jetty Bridge..." would be cleaner if anyone touches it again.

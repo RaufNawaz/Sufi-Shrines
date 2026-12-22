@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: Style only. (1) "feeds millions" is rendered لاکھوں لوگوں; لاکھوں is the usual loose Urdu equivalent and acceptable, though کروڑوں or دسیوں لاکھ would be closer to "millions" if a stricter figure is wanted. (2) "A minstrel named Mardana" follows the English in introducing Mardana as مردانہ نام کا ایک گویّا although Bhai Mardana appears earlier; this matches the English and is not a fidelity issue, but the writer may prefer بھائی مردانہ گرو کے اشعار گاتے ... for continuity. (3) The Gurmukhi verse lines are byte-identical to the English; dropped glosses (dervish/Sufi ascetic, yogis as ascetic holy men, gurdwara as Sikh house of worship kept) are within the brief.

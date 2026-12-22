@@ -1,0 +1,10 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All three round 2 issues are resolved. (1) "the outward sciences, the religious learning of the scholars" drops the hard word "exoteric". The gloss sits naturally between commas, and the contrast with "the inner sciences of the Sufi path" now reads at once. (2) "Abul Muali came from Delhi to Shergarh" removes the doubt about who came, and the "his master's service ... with him" that follows is clear. (3) "among them Shah Abul Muali" ends the article on a name the reader already knows, and "among them" still leaves room for other disciples without bringing in a stranger. None of the three changed sentences causes a stumble, breaks the flow or leaves a referent unclear.
+- The article as a whole reads as a clear story. It opens on the place and the person, then gives the life with its turning point (the bond with Ghaus al-Azam leading to Sayyid Hamid), then the heart of the piece, the thirty two years of devotion between master and disciple, then the shrine as a living place through the malang scene, and closes in one short paragraph that stops. The spiritual heart (night-long worship, devotion to a master, the disciple facing Shergarh on the road) comes through.
+- Taste only. "Holy and exalted presence" stays a little opaque, and the saint is still never heard in his own words. Round 2 accepted both as limits of the sources.
+- Taste only. In the closing paragraph of "The Master and His Disciple", "his master" comes three times in quick succession ("set out from his master", "wrote of his master", "after his master's death"). It is slightly repetitive but never unclear.

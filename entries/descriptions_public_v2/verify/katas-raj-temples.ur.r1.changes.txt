@@ -1,0 +1,40 @@
+katas-raj-temples, Urdu round 1: changes from V3 r1 (V2 r1 PASS). English unchanged. Backup: /home/claude/scratch/katas-raj-temples.ur.md.bak_r1
+
+1. changed. V3's "نظریہ" (theory) weakens "a truth of his own"; kept "truth", with "in his eyes" for "of his own".
+   OLD: اس دیومالائی قصے کے پہلو بہ پہلو خود شکیل کے پاس اپنی ایک سچائی بھی تھی:
+   NEW: اس دیومالائی قصے کے ساتھ ساتھ شکیل کی نظر میں ایک اور سچائی بھی تھی:
+2. applied.
+   OLD: اس مقام کا ایک بدھ ماضی بھی ہے۔
+   NEW: اس مقام کا ماضی بدھ مت سے بھی وابستہ ہے۔
+3. applied.
+   OLD: ہزاروں برس سے مقدس مقام چلا آتا ہے۔
+   NEW: ہزاروں برس سے مقدس مقام چلا آ رہا ہے۔
+4. applied. English "By 2011 its paintings had recently been renovated": renovation shortly before 2011, as V3 gives it.
+   OLD: 2011 میں حویلی کی تصویروں کی حال ہی میں تجدید ہوئی تھی۔
+   NEW: 2011 سے کچھ ہی عرصہ پہلے حویلی کی تصویروں کی تجدید ہوئی تھی۔
+5. applied. English "her husband" is Nanak's father, the same person.
+   OLD: بیان میں والدہ ترپتا اور ان کے شوہر ٹلہ
+   NEW: بیان میں ان کی والدہ ترپتا اور والد ٹلہ
+6. changed. V3's "بہت کم لوگ واقف ہیں" (few know it) is not "it has gone unrecognised at the site".
+   OLD: مگر یہ گوردوارہ اس مقام پر گمنام ہی رہا ہے۔
+   NEW: مگر خود اس مقام پر اس گوردوارے کو پہچانا نہیں گیا۔
+7. applied. English "the building" is the gurdwara.
+   OLD: اور یہ عمارت احاطے سے کچھ فاصلے پر ہے۔ / باقی عمارتوں کے برعکس اس کی مرمت نہیں ہوئی۔
+   NEW: اور یہ گوردوارہ احاطے سے کچھ فاصلے پر ہے۔ / باقی عمارتوں کے برعکس گوردوارے کی مرمت نہیں ہوئی۔
+8. applied.
+   OLD: بے توجہی کا شکار ہو چکا تھا اور عمارت کی چھت باقی نہ رہی تھی۔ وہاں بس ایک بڑی عمارت رہ گئی تھی، ... گائیڈ اس عمارت کو نہیں پہچانتے تھے،
+   NEW: بے توجہی کا شکار ہو چکا تھا اور چھت باقی نہ رہی تھی۔ بس ایک بڑا ڈھانچا رہ گیا تھا، ... گائیڈ اسے نہیں پہچانتے تھے،
+9. rejected. The English says "from the windows and alleys of the temples"; گلیوں renders "alleys"; برآمدوں (verandas) would change the fact.
+10. applied.
+   OLD: اس میں پہلے برسوں کا کچرا
+   NEW: اس میں پچھلے برسوں کا کچرا
+11. applied.
+   OLD: ٹیلی فون نمبر کھود دیے گئے۔
+   NEW: ٹیلی فون نمبر کھود دیے گئے تھے۔
+12. applied.
+   OLD: طلبہ کو واپس لوٹا دیا گیا،
+   NEW: طلبہ کو واپس بھیج دیا گیا،
+
+NOTES: none taken. Dropping محترم would lose "venerable"; naming the lingam in the bathing sentence adds a fact (the English says "the Shiva shrine"); "small ... small dome ... small room" mirrors the English; the others are taste.
+
+Checker --no-verdicts: ok, Urdu 10433 chars (0.95), exit 0.

@@ -1,0 +1,16 @@
+Round 3 changes (coordinator, late round: verifier fixes applied in the verifiers' own wording after V1 r2 PASS and V4 r2 FAIL). Backup of the text V1 r2 and V4 r2 read: verify/gurdwara-balila-sahib-bal-lila-sahib.r3.backup.md
+
+V4 r2 issue 1 APPLIED (reorder and join; no words added or cut)
+OLD: Lohri is an ancient festival of the Punjab that commemorates the change of season. It falls on the 13th of January, generally the last night of the month of Poh, and is kept with a village bonfire, dry fruit and folk songs; the children collect the wood. After the creation of Pakistan this indigenous festival of the Punjab died down, and at Nankana it was being revived by a group of Pathan men living in the Punjab.
+
+The field of the Guru's play is still a place for children's games. At Lohri,
+NEW: The field of the Guru's play is still a place for children's games. Lohri is an ancient festival of the Punjab that commemorates the change of season. It falls on the 13th of January, generally the last night of the month of Poh, and is kept with a village bonfire, dry fruit and folk songs; the children collect the wood. After the creation of Pakistan this indigenous festival of the Punjab died down, and at Nankana it was being revived by a group of Pathan men living in the Punjab. At Lohri,
+
+V1 r2 note 1 APPLIED (the brief bars 'has a long history' style colour)
+OLD: The devotion goes back a long way. In Aurangzeb's reign
+NEW: In Aurangzeb's reign
+
+V1 r2 note 2 APPLIED (keeps the janamsakhi framing explicit)
+OLD: He became well acquainted with Sayyad Hussain,
+NEW: The stories tell, too, that he became well acquainted with Sayyad Hussain,
+

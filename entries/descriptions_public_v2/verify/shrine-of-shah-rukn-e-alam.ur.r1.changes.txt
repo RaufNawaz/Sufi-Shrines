@@ -1,0 +1,42 @@
+Urdu round 1 changes: shrine-of-shah-rukn-e-alam (V2 r1 PASS, V3 r1 FAIL, 8 issues)
+
+V3 1. APPLIED
+OLD: اس پر شیخ نصیر الدین نے یہ اضافہ کیا کہ دولت ضروری نہیں، صرف علم اور حال لازم ہیں۔
+NEW: اس پر شیخ نصیر الدین نے کہا کہ دولت ضروری نہیں، صرف علم اور حال لازم ہیں۔
+
+V3 2. APPLIED
+OLD: ان کی تعلیم کے مطابق انجامِ کار حرفِ آخر ایک اور آیت ہے:
+NEW: ان کی تعلیم میں حرفِ آخر ایک اور آیت ہے:
+
+V3 3. APPLIED
+OLD: اپنے والد اور دادا کی روایت کے مطابق رکن الدین کی ملتان کی خانقاہ بھی ...
+NEW: اپنے والد اور دادا کے زمانے کی طرح ملتان میں رکن الدین کی خانقاہ بھی ...
+
+V3 4. MODIFIED. urdu-i18n/urdu-dictionary.json spells the name نظام الدین اولیاء (with hamza), and the brief binds names to the dictionary, so the name keeps the hamza and the other word is made consistent instead.
+OLD: "اولیا کے شہر"
+NEW: "اولیاء کے شہر"
+
+V3 5. MODIFIED. The English hedge ("the story goes") governs the generosity reaching far, so the hedge stays on that claim, and the story is introduced after it.
+OLD: قصہ یوں بیان کیا جاتا ہے کہ رکن الدین کی سخاوت دور دور تک پہنچتی تھی۔
+NEW: کہا جاتا ہے کہ رکن الدین کی سخاوت دور دور تک پہنچتی تھی، اور اس بارے میں ایک قصہ یوں ہے۔
+
+V3 6. APPLIED (coordinator: fine)
+OLD: انہوں نے حکم دیا کہ تدفین اور کفن کا سامان تیار کیا جائے۔
+NEW: انہوں نے حکم دیا کہ کفن دفن کا سامان تیار کیا جائے۔
+
+V3 7. APPLIED
+OLD: اور شاہ رکنِ عالم کا عرس جنوبی پنجاب بھر سے بڑے بڑے ہجوم کھینچ لاتا ہے۔
+NEW: اور شاہ رکنِ عالم کے عرس پر جنوبی پنجاب بھر سے لوگ بڑی تعداد میں آتے ہیں۔
+
+V3 8. MODIFIED. The order is given as direct speech, so it is plainly Rukn-ud-Din who is to be lifted down. No fact is added (V3's خود ... اتار دیا جائے was still open to misreading).
+OLD: انہوں نے اپنے آدمیوں کو حکم دیا کہ انہیں پالکی سے اتاریں، مگر
+NEW: انہوں نے اپنے آدمیوں کو حکم دیا کہ مجھے پالکی سے اتار دو، مگر
+
+NOTES
+V2 note 1 and V3 note on the threshold. APPLIED ("below the threshold", and it is now clear that the shaikh is stepping down)
+OLD: ایک بار مخدوم جہانیاں دہلیز کے آگے لیٹ گئے تاکہ شیخ ان کے اوپر قدم رکھ کر اتریں۔
+NEW: ایک بار مخدوم جہانیاں دہلیز کے نیچے لیٹ گئے تاکہ شیخ اتریں تو ان کے اوپر قدم رکھیں۔
+V3 note on the بیک وقت echo. APPLIED in the close ("at once" is carried by بھی ... بھی)
+OLD: پھر بھی ان کا مقبرہ بیک وقت زیارت گاہ بھی ہے
+NEW: پھر بھی ان کا مقبرہ زیارت گاہ بھی ہے
+Not applied: the merging of the Qibla of Needs sentences (the English has both sentences, "What came in went out again" and "Whatever offering came to him he spent"); the near-synonym pairs (the English lists scholars, learned men and dervishes, and avarice and greed); دو زانو for اکڑوں (the English says "squatting"); the qazi (cannot be fixed without adding facts); قلندروں without its gloss (the brief keeps the gloss for قلندر).

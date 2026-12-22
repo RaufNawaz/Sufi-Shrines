@@ -1,0 +1,34 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue 1 is applied as given: "He placed it next to the fort built by Hari Singh Nalwa, and the building stands at a little distance from the complex." Iqbal Qaiser's placing ("It is next to the fort") and the distance found on the visit are now kept apart, as in the team version and v1. The optional note on the police official is applied as well ("were turned back, a police official telling them ..."), and it no longer makes him one of the five at the gate.
+- All four quotations match the team version word for word and are correctly attributed. "Pilgrims from hundreds of kilometres away came here to purify their lives." is given inside the reconstruction, which is framed as one. The banner lines describe Prem Gupta's banner. "Ever since the Indians have stopped coming, ..." is Haroon Sarab Diyal's. "We never knew what this building was." is the guide's, at the ruin.
+- The reorders were checked for referents and order of events, and none goes wrong:
+  - The electricity and unpaid-bill passage now sits in the 2011 Shivratri night ("That night there was no electricity"). This matches the team version, which gives it with the 2011 visit (pp. 49 to 50). Haroon Sarab Diyal is introduced, leading the Peshawar buses, before he speaks.
+  - "It was not renovated with the rest" follows a sentence that ends on "the building", so "It" is the ruin.
+  - "The pond is thus held ..." still follows the legend that "thus" refers to.
+  - Shakeel is called "one of the guides" before the 2005 appointment of guides is told. That is a narrative order, not a change of fact.
+- The v1 consensus choices stand:
+  - Choa Saidanshah, with Kallar Kahar beside it.
+  - The Hindu Shahi attribution, "most often dated between the seventh and the tenth centuries".
+  - An exile of twelve years, with the building of the temples kept as a further belief.
+  - Pushkar, and "tears".
+  - Gulab Singh (the repairs) kept apart from Hari Singh Nalwa (the haveli and the fort). "The Sikh period also left the tallest building" does not tie the haveli to Gulab Singh.
+  - The gurdwara "later raised at Katas", and Nanak's visit as tradition.
+  - "about two thousand were expected" and "about a thousand people".
+  - Xuanzang's stupa "in the vicinity" is not identified with the partly excavated stupa in the complex.
+- Nothing rests on a marked reading: the damaged passage about the stream, Talwandi and "fifty kos" [OCR?], Thatta and Nausar are all absent. No citation, source narration or archive language survives.
+- The spiritual heart and core identity remain:
+  - a Hindu *tirtha* of Shiva in the Salt Range;
+  - the pond of Shiva's tears that washes away sin;
+  - the Pandava and Yaksha Prashna traditions;
+  - the Shivling shrine;
+  - Shivratri as the reason pilgrims come, with the night of worship and the ablution with the pond's water;
+  - the Sikh link through Guru Nanak and the forgotten gurdwara.
+- Minor wording, no change required:
+  - (a) "Shivratri ... has a fuller name, *Maha Shivratri*". The team version uses both names for the festival at Katas (the "Maha Shivratri" tag, "the festival of Maha Shivratri") and glosses Maha Shivratri as "the great night of Shiva", so this is a fair inference, though the team version never calls it a fuller name. If the coordinator prefers to avoid the inference: "Shivratri, the festival of Lord Shiva, is also called *Maha Shivratri*, the great night of Shiva."
+  - (b) "The guides did not know it" generalises from one guide's words. It is supported in substance, because guides had also insisted there was no gurdwara.
+  - (c) "the reason for the crowds" summarises "Pilgrims from hundreds of kilometres away", and was already accepted in round 1.
+  - (d) "Later the water level ... fell" carries v1's wording and its accepted judgement call 20.

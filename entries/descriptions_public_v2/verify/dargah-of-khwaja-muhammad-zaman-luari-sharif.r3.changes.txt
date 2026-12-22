@@ -1,0 +1,6 @@
+Round 3 fixes (coordinator; V1 r3 FAIL, V4 r3 FAIL)
+V1 1. applied: "At Luari the tomb of Khwaja Muhammad Zaman and the vaulted chambers of his successors form the shrine complex." The round 2 section reorder had left a bare "his" after the hedged Lanwari section.
+V4 1. applied: the quotation now comes first ("He was the master ..."), then "Shah Abdul Latif had praised that image in his verse, but Muhammad Zaman Lanwari turned it round." The prose "eye-glass" is gone.
+V4 2. applied: "Makhdum Muhammad Zaman Naqshbandi" (the team version uses both spellings Makhdoom and Makhdum; one spelling throughout).
+V4 3. applied: "held a place in its social order".
+V4 4. applied: Makhdum Muhammad Hashim's dates cut.

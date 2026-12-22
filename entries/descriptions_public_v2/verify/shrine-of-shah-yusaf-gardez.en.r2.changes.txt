@@ -1,0 +1,19 @@
+V1 r2 note 3
+OLD: helped make the city a centre of the faith
+NEW: helped make Multan a centre of the faith
+
+V4 r2 issue 2
+OLD: He died in the city, by tradition in the first half of the 1100s, and was buried there, and over his grave
+NEW: He died in the city, by tradition in the first half of the 1100s, and over his grave
+
+V4 r2 issue 1
+OLD: In the reign of the Mughal emperor Aurangzeb he was already counted
+NEW: By the reign of the Mughal emperor Aurangzeb, Shah Yusuf Gardez was already counted
+
+V4 r2 issue 3
+OLD: Tradition holds that his coming helped turn Multan toward the faith it would come to embody as the ‘City of Saints’.
+NEW: Multan would come to be known as the ‘City of Saints’.
+
+V1 r2 issue 1 as worded
+OLD: The name reached the region's poetry too.
+NEW: Multan had its place in the region's poetry too.

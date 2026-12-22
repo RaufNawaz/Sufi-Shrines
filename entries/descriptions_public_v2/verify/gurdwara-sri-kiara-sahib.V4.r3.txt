@@ -1,0 +1,12 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [dangling referent, introduced by the r2 fix] "Wherever he went, it is said, he would visit its religious shrines, Muslim, Hindu and of any other denomination." -> The old wording "Whenever he visited an area" gave "its" a noun to refer to. The new "Wherever he went" has none, so "its" points at nothing, and the reader has to look back for an "area" that is no longer in the sentence. -> "Wherever he went, it is said, he would visit the religious shrines there, Muslim, Hindu and of any other denomination."
+
+NOTES:
+- Round 2 issues: 1, 4, 5, 6, 7, 8 and 11 are resolved as asked. 9 and 10 are reasonably answered by the modified wording. "It and Malji Sahib lie furthest" reads cleanly, and "newcomers, recent migrants" removes the apparent contradiction with "no Sikh was left there". 2 (Aurangzeb) and 3 (Nawab) were rejected for fidelity and are not raised again.
+- No other new stumbles. "The Sikh scripture" now appears both at the Adi Granth and at the *Akhand Path*. That is consistent, and the second use now reads as a reminder rather than a first explanation. "In those last years" ties cleanly back to "the decades before the Partition of 1947".
+- Tense in the festival section: with the year 2011 gone, the past-tense scene ("came by train", "stayed three days", "looked like a little India") follows straight after the present-tense "is kept every November". It reads as a remembered festival rather than a rule, and "Most of the town's gurdwaras were kept locked" now introduces it reasonably well. Taste.
+- Malji Sahib is still a bare name, but it was settled in round 2 and is now harmless.
+- Length: the prose is about 2,110 words, and every paragraph is under 1,000 characters. The fix above changes the count by one word.
+- Overall the article reads as an engaging story: the field, then the boyhood, then the life and its message that one God stands above Hindu and Muslim, then service and the langar, then the miracle, which Nanak's own scepticism undercuts, then the shrine and its care after Partition, and finally the pilgrims. The ending does not drag, and the closing image lands. Once the one-word referent fix is made, this should pass.

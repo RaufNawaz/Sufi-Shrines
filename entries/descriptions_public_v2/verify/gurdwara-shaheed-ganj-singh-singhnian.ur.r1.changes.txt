@@ -1,0 +1,20 @@
+Urdu round 1 fixes, gurdwara-shaheed-ganj-singh-singhnian (from V3.r1 FAIL; V2.r1 PASS)
+
+V3 1 applied: "1748 سے لاہور کے صوبے دار وہ حاکم تھے جنہیں سکھ میر منو کہتے ہیں۔" ties 1748 to the governorship, not the name; honorific plural matches the following ان کے عہد میں.
+V3 2 applied: اب تک -> تب تک, so the past tense agrees; the sense is "still held, up to the rebuilding".
+V3 3 modified: relative clause now follows "سکھوں کی یادگار ہے" so جنہیں covers all the Sikhs; "above all" kept as "اور سب سے بڑھ کر ان میں شامل عورتوں اور بچوں کی" (V3's "...عورتیں اور بچے تھے" would read as "most of them were women and children", a claim the English does not make).
+V3 4 applied: second gloss of سنگھنیاں dropped (the Overview explains it).
+V3 5 modified: "اسی صدی میں شہید گنج کے محلے میں خود میر منو کا مقبرہ بھی تھا۔" keeps the name of the Shahid Ganj quarter, which V3's "اس محلے" dropped; موجود not added.
+V3 6 modified: "یہ جگہ فیضِ عام کا سرچشمہ" without "سب کے لیے", since فیضِ عام already means bounty open to all (V3's version doubled it).
+V3 7 applied: sentence split, میں شامل ہے, تاریک ترین.
+V3 8 applied: comma before اور removed, جہاں سے -> جہاں.
+V3 9 modified: "شہیدوں کی یاد کا مادّی مرکز ہے" (calque ٹھوس اور removed) rather than V3's "ایک ٹھوس نشانی", which weakens "the physical anchor" to "a sign"; second sentence applied as V3 ("ریاستی مہم کی سفاکی کا گواہ ہے").
+V3 10 applied: "یہاں حاضری دے کر خراجِ عقیدت پیش کرتے ہیں۔"
+Note (closing quotation marks) applied: "...نہیں ہوئی"۔ now matches the other quotations.
+Note (مقدس سکھ صحیفے) applied: "سکھوں کے مقدس صحیفے گرو گرنتھ صاحب".
+Note (اجازت twice) applied: "حکومت نے منظوری دے دی".
+Note (موت کے گھاٹ اتارنا three times) applied twice: samadh sentence "سکھوں کو قتل کیا گیا تھا" (put to death); room sentence "سزائے موت سے پہلے" (before their execution). The men's death keeps the idiom.
+Note (اقبال قیصر repeated) rejected: in each place the nearest plural noun (مسلمان، جناح اور علامہ اقبال) would capture a bare وہ / ان کے; the brief asks that every ان resolve to a clear person.
+Note (باقاعدہ twice) rejected: both uses are correct Urdu, and the alternatives (امرت دھاری etc.) add a term the English lacks.
+
+Checker --no-verdicts: ok, Urdu 6567 chars (0.99), exit 0.

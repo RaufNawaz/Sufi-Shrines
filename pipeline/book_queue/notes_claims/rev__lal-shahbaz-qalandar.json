@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-13T01:35:50Z",
+  "expires_at": "2026-11-13T03:05:50Z",
+  "note": "renew [renewing own claim; previous holder sched-rev-2026-11-13-0100]",
+  "released_at": "2026-11-13T01:55:14Z",
+  "released_by": "sched-rev-2026-11-13-0100",
+  "session": "sched-rev-2026-11-13-0100",
+  "slug": "rev__lal-shahbaz-qalandar",
+  "status": "released"
+}

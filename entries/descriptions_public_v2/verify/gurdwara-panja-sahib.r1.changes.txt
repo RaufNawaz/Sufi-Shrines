@@ -1,0 +1,34 @@
+gurdwara-panja-sahib round 1 changes (V1 r1 note 1, V4 r1 issues 1 to 9, V4 note on the year-round sentence). Backup of the r1 English: /tmp/claude-0/-home-claude/8f8b81b5-cb49-5128-a246-0a110b6c5e35/scratchpad/gurdwara-panja-sahib.r1.bak.md
+
+OLD: The tale's message, that spiritual grace outmatches worldly pride and that mercy answers arrogance, has made it one of the best loved episodes of Sikh sacred lore. Other legends, too, tell of Nanak and Muslim Sufis: of Hamza Ghous, who threatened to destroy Sialkot and whose people Nanak saved, and of Mian Mitha of Pasrur, a Sufi who became Nanak's devotee. The image of the hand has travelled far from Hasan Abdal: in the gurdwara at Manora in Karachi there was a poster of Nanak stopping with his hand a rock hurled at him from the top of a mountain where the Muslim saint was.
+NEW: The tale's message, that spiritual grace outmatches worldly pride and that mercy answers arrogance, has made it one of the best loved episodes of Sikh sacred lore. Its image has travelled far from Hasan Abdal: in the gurdwara at Manora in Karachi there was a poster of the scene.
+
+OLD: In one story he tells Karori, who calls his cure a miracle, that "there is no such thing as a miracle".
+NEW: In one story, when a man named Karori calls a cure a miracle, the Guru tells him that "there is no such thing as a miracle".
+
+OLD: was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604.
+NEW: was compiled into scripture by Guru Arjan Dev, the fifth of the Sikh Gurus, in 1604.
+
+OLD: The Guru composed verses on the truth of God and on divine unity, and on the oneness of God he sang:
+NEW: The Guru composed his verses on the truth of God and on divine unity, and in one of them he sang:
+
+OLD: In Aurangzeb's time the worship of his followers centred on reading their master's verses,
+NEW: In the time of Aurangzeb, the Mughal emperor, the worship of the Guru's followers centred on reading their master's verses,
+
+OLD: On 30 October 1922, at the height of the Gurdwara Reform Movement, a train carrying Sikh prisoners
+NEW: On 30 October 1922 a train carrying Sikh prisoners
+
+OLD: Until the Partition of 1947 an annual fair was held at the shrine in the martyrs' honour.
+NEW: Until the Partition of 1947 an annual fair was held at the shrine in the martyrs' honour. Since 1947 Panja Sahib has lain within Pakistan, cared for by the Evacuee Trust Property Board and the Pakistan Sikh Gurdwara Prabandhak Committee.
+
+OLD: Since 1947 Panja Sahib has lain within Pakistan, cared for by the Evacuee Trust Property Board and the Pakistan Sikh Gurdwara Prabandhak Committee. It remains one of the principal destinations of the Sikh *jathas*,
+NEW: Panja Sahib remains one of the principal destinations of the Sikh *jathas*,
+
+OLD: and women placed money on top of it. [paragraph break] Some kept watch over the water. Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, chased boys out of the pool, "This is no place to play!", as his way of performing *sewa*. Among the pilgrims, Maninder Singh, a photographer from Amritsar, said, "I actually belong to Pakistan", for his parents came from a village in Gujrat and from Shah Alamgir, and on his visit for Guru Nanak's festival the year before he had taken a brick from his mother's ancestral house.
+NEW: and women placed money on top of it. Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, kept watch over the water, chasing boys out of the pool, "This is no place to play!", as his way of performing *sewa*.
+
+OLD: A few pilgrims come all year round to pay their respects at the shrine associated with the founder of the Sikh religion, and at the festival
+NEW: A few pilgrims come all year round, and at the festival
+
+OLD: The tradition of *langar* is believed to have begun with Guru Nanak, and his followers counted
+NEW: The tradition of *langar* is believed to have begun with Guru Nanak, and those followers counted

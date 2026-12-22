@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All six round 1 fixes are in and read naturally; the moved "خصوصاً جمعرات کو اور عرس کے دنوں میں" now clearly belongs to this shrine, and "انہیں ایک ایسا ولی مانتا ہے ... جائے پناہ سمجھتا ہے" is idiomatic and complete. Remaining points are taste: "امیر و غریب اور ہر مسلک اور ہر شعبۂ زندگی کے لوگ" has two "اور" in a row and could read "امیر و غریب، ہر مسلک اور ہر شعبۂ زندگی کے لوگ"; "اس کے باوجود" still appears twice (paragraphs 2 and 8); "کئی ملین" is acceptable newspaper Urdu, though an editor might prefer a native figure if the fact allows; the gloss "یعنی نبی کریمؐ کی اولاد میں سے" after "سید" is unnecessary for Urdu readers but harmless; "صدیوں میں یہ قبر بڑھتے بڑھتے" could be "صدیوں کے دوران یہ قبر بتدریج".

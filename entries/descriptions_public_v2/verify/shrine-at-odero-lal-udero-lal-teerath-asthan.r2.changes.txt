@@ -1,0 +1,4 @@
+Round 2 fixes (coordinator, V4 r2; V1 r2 PASS)
+1. applied: "At home, for all its divisions, the shrine at Odero Lal has endured ..." (a connective only; the divisions are stated two paragraphs earlier; v1 judgement call 8's "symbol" wording kept).
+2. applied: the no settled date sentence moved, unchanged, to follow "accounts of who he was differ", so the doctrine and the camel story follow the Schimmel quotation directly.
+3. rejected: "Before Partition" adds a time anchor the team version does not give for the Daryapanth's management, and the present tense ("is managed") would contradict the Thakurs' migration told in Legacy. The team version's past tense stays.

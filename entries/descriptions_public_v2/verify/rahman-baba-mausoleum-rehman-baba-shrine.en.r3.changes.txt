@@ -1,0 +1,21 @@
+Round 3 coordinator edits (V4 r3), replace once each; backup of the round 3 text kept for the confirming diff.
+
+OLD: a dervish who shunned the powerful
+NEW: a man who shunned the powerful
+WHY: V4 r3 issue 1, as worded
+
+OLD: In March 2009 it was severely damaged by a bombing, an attack on the tolerant, musical devotion the shrine represents, though accounts of it differ.
+NEW: In March 2009 it was severely damaged by a bombing, though accounts of it differ: an attack on the tolerant, musical devotion the shrine represents.
+WHY: V4 r3 issue 2, as worded
+
+OLD: For all that, his poetry is at once
+NEW: His poetry is at once
+WHY: V4 r3 issue 3, as worded
+
+OLD: Rahman Baba's message of love, humility, tolerance and the emptiness of worldly pride has been a moral compass for the Pashtuns. His tomb
+NEW: His tomb
+WHY: V4 r3 issue 4, as worded (CUT)
+
+OLD: The sense of one of his most quoted teachings is this:
+NEW: One of his most quoted teachings runs, in substance:
+WHY: V4 r3 issue 5, narrowed: V4 r2 found "in sense" puzzling, so the plain "in substance" keeps the team version's caveat that the line gives the sense

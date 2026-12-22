@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only. (1) The Temple University, para 2: "Kashmiri Pandits still hold it sacred, using it in ritual" is rendered with an agentless passive (اور یہ مذہبی رسوم اور زائچوں کی تحریر میں استعمال ہوتا ہے); the meaning survives from context, but "اور وہ اسے مذہبی رسوم اور زائچوں کی تحریر میں استعمال کرتے ہیں" keeps the Pandits as the users explicitly. (2) The Goddess of Learning, para 2: بھجن for Adi Shankara's hymn is acceptable; استوتر would be the more exact term if preferred. (3) Italics dropped on Saraswati (سرسوتی) is consistent with the brief.

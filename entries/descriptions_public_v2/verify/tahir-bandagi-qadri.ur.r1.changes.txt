@@ -1,0 +1,34 @@
+tahir-bandagi-qadri Urdu round 1 changes (11 November 2026). Against V2 r1 (PASS, notes) and V3 r1 (FAIL, 6 issues).
+
+V3 1 (applied as given)
+OLD: کہا جاتا ہے کہ مریدوں کی کثرت کے باعث جو آسائشیں انہیں میسر تھیں، ان کے بجائے وہ یہ راتیں ذکر میں محو رہ کر گزارتے تھے
+NEW: کہا جاتا ہے کہ مریدوں کی کثرت کے باعث انہیں جو آسائشیں میسر تھیں، ان سے فائدہ اٹھانے کے بجائے وہ یہ راتیں ذکر میں محو رہ کر گزارتے تھے
+Reason: the English "rather than in the comforts" means he did not take up the comforts. The added verb says that and adds no fact.
+
+V3 2 (applied as given)
+OLD: حضرت طاہر بندگی کے پہلو میں دو اور صوفی بزرگ بھی آسودہ ہیں
+NEW: حضرت طاہر بندگی کے پہلو میں دو اور صوفی بزرگ بھی آسودۂ خاک ہیں
+
+V3 3 (rejected)
+OLD/NEW unchanged: یہ دیکھ کر انہوں نے کتابیں واپس محلے میں پھینک دیں اور چلے گئے۔
+Reason: the v2 English says "threw them back into the quarter". A quarter is a محلہ, and the next section uses the same word for "the quarter around it". V3's احاطے would change the place.
+
+V3 4 (applied as given)
+OLD: اتنے بہت سے لوگ حضرت طاہر بندگی کے قریب دفن ہونے
+NEW: اتنے زیادہ لوگ حضرت طاہر بندگی کے قریب دفن ہونے
+
+V3 5 (applied with a change)
+OLD: جس کے اندر ہزاروں نئی اور پرانی قبریں تھیں۔ اس کے اندر پختہ اینٹوں کے ایک بڑے چبوترے پر ان کا مقبرہ قائم تھا
+NEW: جس میں ہزاروں نئی اور پرانی قبریں تھیں۔ اسی احاطے میں پکی اینٹوں کے ایک بڑے چبوترے پر ان کا مقبرہ قائم تھا
+Reason: V3's wording drops "fired" from the platform, but the English says "a large platform of fired brick". پکی اینٹوں keeps that fact without repeating پختہ اینٹوں.
+
+V3 6 (rejected)
+OLD/NEW unchanged: ان کے بارے میں کہا جاتا تھا کہ ...
+Reason: the English has the past tense ("It was said of him"), as a report from his own time. Using the present tense would change the meaning.
+
+V2 note 1 (applied)
+OLD: جمعرات کے دن چاشت کے وقت ہوا
+NEW: جمعرات کی صبح ہوا
+Reason: this matches the English "Thursday morning" exactly.
+
+V2 notes 2 to 4: confirmations, no change. V3 notes: taste, not applied. None is a real ambiguity. The repeated حضرت مجدد keeps the referent clear.

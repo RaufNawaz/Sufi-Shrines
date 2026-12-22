@@ -1,0 +1,3 @@
+OLD: a son of Raja Ramchandar, Raja Ram Chand and Raja Ramchandar being Rama under other forms of his name.
+NEW: a son of Raja Ramchandar. Raja Ram Chand and Raja Ramchandar are both Rama under other forms of his name.
+WHY: V4 r3 issue 1 (V4's wording; V1 r3 note 3 proposed the same split)

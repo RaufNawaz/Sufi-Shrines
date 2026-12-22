@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Teacher of Lahore, para 3: English "the learned man of his time" (the preeminent scholar of his age) is rendered اپنے زمانے کے عالم, which can read as merely "a scholar of his time". Optional strengthening: وہ اپنے زمانے کے جید عالم اور زہد و ریاضت کے پابند فقیر مانے جاتے ہیں۔
+2. Stories, para 6: English "her considerable wealth" is rendered شہزادی کی کثیر دولت. Naming her شہزادی follows from "daughter of the Emperor" and adds no fact; ان کی دوسری بیوی کی کثیر دولت would be the literal alternative if preferred.
+3. Mastery, para 4 (P7 of the section): ان کے پیر شیخ داؤد names the pir explicitly where the English says only "his pir"; this is a correct resolution of the referent (established two paragraphs earlier), not an addition.
+4. Dropped glosses (kunyat, majzub, Ghaus al-Azam, silsila, khalifa, dum, Mochi Darwaza as alternative name, Eidgah) and removed italics on ordinary terms are consistent with the brief. Verse lines are byte-identical to the English; no Latin letters in the file; headings correspond one to one.

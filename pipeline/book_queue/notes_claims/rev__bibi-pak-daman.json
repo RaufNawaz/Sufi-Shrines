@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-12T15:21:24Z",
+  "expires_at": "2026-11-12T16:51:24Z",
+  "note": "[renewing own claim; previous holder sched-rev-2026-11-12-1500]",
+  "released_at": "2026-11-12T15:38:41Z",
+  "released_by": "sched-rev-2026-11-12-1500",
+  "session": "sched-rev-2026-11-12-1500",
+  "slug": "rev__bibi-pak-daman",
+  "status": "released"
+}

@@ -1,0 +1,56 @@
+OLD: Gurdwara Choa Sahib, the "gurdwara of the exalted spring", stands at the northern edge of Rohtas Fort near Jhelum, close to the fort's Talaqi gate; the great fort, built in the sixteenth century, is a UNESCO World Heritage Site.
+NEW: Gurdwara Choa Sahib, the "gurdwara of the exalted spring", stands at the northern edge of Rohtas Fort near Jhelum, a great fort built in the sixteenth century and a UNESCO World Heritage Site.
+
+OLD: A *gurdwara* is a Sikh house of worship, and this one keeps a tradition of Guru Nanak (1469 to 1539), the founder of the Sikh faith. Sikhs hold that the Guru, travelling with his companion Bhai Mardana, came to this waterless tract in the heat of summer after forty days at nearby Tilla Jogian, and that he brought forth a spring here.
+NEW: A *gurdwara* is a Sikh house of worship, and this one keeps a tradition of Guru Nanak (1469 to 1539), the founder of the Sikh faith: Sikhs hold that the Guru brought forth a spring here.
+
+OLD: Guru Nanak and Bhai Mardana, it is told, came to Rohtas in the heat of summer, after forty days at Tilla Jogian.
+NEW: Guru Nanak and Bhai Mardana, it is told, came to Rohtas in the heat of summer, after forty days at nearby Tilla Jogian.
+
+OLD: Accounts of how many journeys he made differ, but they are most often counted as four, and together they lasted more than twenty years.
+NEW: (cut)
+
+OLD: His own poetry stands in the Guru Granth Sahib, the Sikh scripture, beside the spiritual poetry of the Sikh Gurus and of other spiritual teachers such as Bhagat Kabir and Baba Farid. To his two companions, Bhai Bala and Bhai Mardana, the Guru gave this advice: "if one is a Muslim then one should be a good Muslim and if one is a Hindu then one should be a good Hindu".
+NEW: His own poetry stands in the Guru Granth Sahib, the Sikh scripture, beside the poetry of the Sikh Gurus.
+
+OLD: Guru Nanak was the first Guru of the Sikhs and is held to be the founder of the Sikh faith. Accounts of his dates differ, but they are most often given as 1469 to 1539.
+NEW: Accounts of Guru Nanak's dates differ, but they are most often given as 1469 to 1539.
+
+OLD: (none; after "...on the Pakistani side of the border.")
+NEW: There are several sites across the country where he is said to have stayed or performed miracles.
+
+OLD: (none; after "...Muslim, Hindu and of any other denomination.")
+NEW: Among them was the shrine of Baba Farid, whose poetry also stands in the Guru Granth Sahib, and Farid became an inspiration for Guru Nanak when the Guru visited it on his travels.
+
+OLD: He lived as a householder, and he brought a message of peace and harmony to the believers of Islam and Hinduism, two religions then mutually hostile.
+NEW: He lived as a householder, and he brought a message of peace and harmony to the believers of Islam and Hinduism, two mutually hostile religions. To his two companions, Bhai Bala and Bhai Mardana, he gave this advice: "if one is a Muslim then one should be a good Muslim and if one is a Hindu then one should be a good Hindu".
+
+OLD: People came in their multitudes from every land to become his disciples. At the end of his life he passed over his son, Lakhmi Das, and on his deathbed appointed not his son but his most loyal student, Lahna, as his successor, with the title Guru Angad.
+NEW: It is said that he travelled through most of the world, then came to the town of Batala, married, and settled in a village of Batala on the Ravi, and that people came in their multitudes from every land to become his disciples. At the end of his life he passed over his son, Lakhmi Das, and on his deathbed appointed his most loyal student, Lahna, as his successor, with the title Guru Angad.
+
+OLD: The Guru taught above all through his verse. He composed verses on the truth of God, in which he set out the unity of God in clear words and shining metaphors. On the oneness of God he sang:
+NEW: The Guru taught through his verse, in clear words and shining metaphors. He sang:
+
+OLD: His poem on the sacred thread, the *janeu*, runs:
+NEW: His poem on the *janeu*, the sacred thread, runs:
+
+OLD: His *bani*, devotional verses of supplication, entreaty, humility and reverence, is sung outside the gurdwaras too, and the singer Abida Parvin counts Guru Nanak among the poets she sings, beside Shah Hussain, Bulle Shah and Baba Farid. In Sindh, Sain Vasan Shah became famous for reciting the *banis* of Shri Guru Nanak and the *kalams*, the poems, of the Sufis.
+NEW: His *bani*, devotional verses of supplication, entreaty, humility and reverence, is sung outside the gurdwaras too, and the singer Abida Parvin counts Guru Nanak among the poets she sings. In Sindh, Sain Vasan Shah became famous for reciting both the *banis* of Shri Guru Nanak and the *kalams*, the poems, of the Sufis. Muslims, too, have claimed the Guru.
+
+OLD: Baba Farid, whose poetry also stands in the Guru Granth Sahib, became an inspiration for Guru Nanak when the Guru visited his shrine on his travels.
+NEW: A Muslim tradition holds that he was born by the blessing of Baba Naulakh Hazari, though the Sikhs do not accept it. (the Farid sentence moved to the first paragraph of the section, see above)
+
+OLD: The present building dates from 1834 and was commissioned by Maharaja Ranjit Singh, who endowed the shrine with twenty seven *ghumaon*, a Punjabi measure of land, and 260 rupees. Crowned ruler of the Punjab in 1801, Ranjit Singh spent large sums on the renovation and expansion of many gurdwaras all over the Punjab, and attached vast tracts of land to them so that their revenues could support their functioning.
+NEW: The present building dates from 1834 and was commissioned by Maharaja Ranjit Singh, crowned ruler of the Punjab in 1801, who endowed the shrine with twenty seven *ghumaon* of land, a Punjabi measure, and 260 rupees. He spent large sums on many gurdwaras across the Punjab, and attached vast tracts of land to them so that their revenues could support their functioning.
+
+OLD: A fair was held at the gurdwara on the fifteenth of *Kattak Suddi*, the bright half of the month of Kattak in the Indian calendar. In Aurangzeb's time the sum of the worship of Guru Nanak's followers was the reading of their master's verses, which they sang to melody and song.
+NEW: In the reign of the emperor Aurangzeb, the sum of the worship of Guru Nanak's followers was the reading of their master's verses, which they sang to melody and song.
+
+OLD: Among the dervishes of Hind, its religious mendicants, the Udasis, devotees of Baba Nanak, were counted as the fourth class, and their worship was to sing their master's verses.
+NEW: (cut)
+
+OLD: In more recent times Sikhs living abroad came to Pakistan for festivals such as Baisakhi, the spring harvest festival, and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims.
+NEW: A fair was once held at the gurdwara on the fifteenth of *Kattak Suddi*, the bright half of the month of Kattak in the Indian calendar.
+
+OLD: The gurdwara was reopened to pilgrims around the time of the 550th anniversary of Guru Nanak's birth, in 2019. In January that year a delegation of the Walled City of Lahore Authority, led by its Director General, Kamran Lashari, inspected it together with the nearby site of Janam Asthan Mata Sahib Kaur, and directed the local administration to restore both. That August, seventy two years after Partition, the Evacuee Trust Property Board formally reopened Gurdwara Choa Sahib for worship, at a ceremony open to Sikh pilgrims from India or any other part of the world.
+NEW: In January 2019 a delegation of the Walled City of Lahore Authority inspected the gurdwara together with the nearby site of Janam Asthan Mata Sahib Kaur, and directed the local administration to restore both. That August, seventy two years after Partition and in the year of the 550th anniversary of Guru Nanak's birth, Gurdwara Choa Sahib was formally reopened for worship, at a ceremony open to Sikh pilgrims from India or any other part of the world.

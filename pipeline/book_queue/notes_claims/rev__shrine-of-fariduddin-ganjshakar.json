@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-13T03:29:01Z",
+  "expires_at": "2026-11-13T04:59:01Z",
+  "note": "renew [renewing own claim; previous holder sched-rev-2026-11-13-0300]",
+  "released_at": "2026-11-13T03:37:44Z",
+  "released_by": "sched-rev-2026-11-13-0300",
+  "session": "sched-rev-2026-11-13-0300",
+  "slug": "rev__shrine-of-fariduddin-ganjshakar",
+  "status": "released"
+}

@@ -1,0 +1,17 @@
+Urdu round 2 changes (coordinator, late round)
+
+V2 r2 issue 1 (applied in V2's wording)
+OLD: گرو ارجن کے والد نے امرتسر یعنی امرت کا تالاب بنوانا شروع کیا تھا، اور اس کی تکمیل کا سہرا بھی انہی کے سر باندھا جاتا ہے۔
+NEW: امرتسر یعنی امرت کے تالاب کی تعمیر گرو ارجن کے والد نے شروع کروائی تھی، اور اس کی تکمیل کا سہرا خود گرو ارجن کے سر باندھا جاتا ہے۔
+
+V3 r2 issue 1 (V2 r2 note a; applied in V3's wording)
+OLD: یہ لوہا فروشوں اور برتن فروشوں کے بازاروں کے درمیان واقع تھا۔
+NEW: یہ لوہا فروشوں اور برتن فروشوں کے بازاروں کے درمیان واقع تھی۔
+
+V3 r2 issue 2 (MODIFIED: V3's wording put the haveli in a separate clause after a semicolon, outside the hedge "مانا جاتا ہے", which V2 r1 issue 2 had failed; the haveli is kept inside the hedged sentence as a relative clause, and the stacked place phrases and the double کی chain are removed)
+OLD: مانا جاتا ہے کہ گرو ارجن کو اندرونِ شہر میں رنگ محل کے قریب لاہور کے مغل دیوان کی اُس وقت کی حویلی میں ایک اور کنویں سے متصل ایک کمرے میں رکھا گیا۔
+NEW: مانا جاتا ہے کہ گرو ارجن کو اندرونِ شہر میں رنگ محل کے قریب ایک اور کنویں سے متصل ایک کمرے میں رکھا گیا، جو اُس وقت لاہور کے مغل دیوان کی حویلی کا حصہ تھا۔
+
+V2 r2 note b (a referent: "وہ" after "پانچ سکھ"; applied in V2's wording)
+OLD: یہ بھی کہا جاتا ہے کہ گرو نے اپنے کنویں کی حفاظت پر پانچ سکھ مامور کیے، اور وہ کبھی کبھی خود بھی وہاں قیام کرتے تھے۔
+NEW: یہ بھی کہا جاتا ہے کہ گرو نے اپنے کنویں کی حفاظت پر پانچ سکھ مامور کیے، اور گرو خود بھی کبھی کبھی وہاں قیام کرتے تھے۔

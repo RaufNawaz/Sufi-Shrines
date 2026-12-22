@@ -1,0 +1,43 @@
+Round 1 changes: gurdwara-babay-de-ber (English)
+
+OLD (Overview): The gurdwara is held to be the place known in Sialkot as Baba Bair, "the shrine of the Berry saint", and the quarter in which it stands is known as the *mohalla*, or locality, of Baba Bair.
+NEW: MOVED to The Gurdwara, after "A man who showed visitors round called it the grave of Pir Bairi, "the saint of berries"." and changed to: The gurdwara is held to be the place known in Sialkot as Baba Bair, "the shrine of the Berry saint", and the quarter in which it stands is known as the *mohalla* of Baba Bair.
+
+OLD: The faqir told the people of Sialkot that he would pray for forty days and, when his prayers were done, destroy the city.
+NEW: The faqir, in these tellings, told the people of Sialkot that he would pray for forty days and, when his prayers were done, destroy the city.
+
+OLD: A similar story is told of Pasrur, about thirty kilometres from Sialkot. There the Guru is said to have humbled an arrogant Muslim Sufi named Mian Mitha, who had threatened to "churn" him. Mian Mitha came barefoot, touched the Guru's feet and became his devotee, and their exchange is held to be recorded in the Guru Granth Sahib, the Sikh scripture.
+NEW: CUT
+
+OLD: His advice to Bhai Bala and Bhai Mardana, his companions, was that
+NEW: His advice to Bala and Mardana was that
+
+OLD: His poem on the sacred thread, the *janeu*, runs:
+NEW: He sang, too, of the *janeu*, the sacred thread, in words that echo his plea for mercy at Sialkot:
+
+OLD: In one of those stories he tells Karori, who calls his cure a miracle,
+NEW: In one of those stories he tells a man named Karori, who calls his cure a miracle,
+
+OLD: Guru Nanak married Sulakhini of the town of Batala, though accounts of the marriage differ, and his sons were Sri Chand and Lakhmi Das. Lakhmi Das, it is said, was a worthy son, but spiritual wealth was not his portion, and the Guru passed him over. On his deathbed he appointed not his son but his most loyal student as his spiritual successor, a Khatri named Lehna, who became Guru Angad.
+NEW: Guru Nanak married Sulakhini of the town of Batala, though accounts of the marriage differ, and his sons were Sri Chand and Lakhmi Das. Lakhmi Das, it is said, was a worthy son, but spiritual wealth was not his portion. On his deathbed the Guru appointed not a son but his most loyal student, Lehna, as his spiritual successor, and Lehna became Guru Angad.
+
+OLD: Through all these changes the ancient *ber* tree has remained the heart of the site, ... where the Guru Granth Sahib is installed.
+NEW: MOVED (unchanged) from after the revival paragraph to the end of The Gurdwara, after the paragraph ending "a mosque had newly been built next to the shrine."
+
+OLD: The gurdwara is reached through the narrow streets of its *mohalla*, though accounts of exactly where in the city it lies differ.
+NEW: When the gurdwara was visited after its renovation, it was reached through the narrow streets of its *mohalla*, or locality, though accounts of exactly where in the city it lies differ.
+
+OLD: The Guru composed verses in Hindi on the truth of God, and a singer named Mardana sang them and drew people into the snare of faith.
+NEW: The Guru composed verses in Hindi on the truth of God, and his companion Mardana, a singer, sang them and drew people to the faith.
+
+OLD: In Aurangzeb's time the heart of the worship of the followers of Baba Nanak,
+NEW: In the time of the emperor Aurangzeb the heart of the worship of the followers of Baba Nanak,
+
+OLD: The Udasis, devotees of Baba Nanak who worship the Creator after their master's way, were counted then among the dervishes, the holy mendicants, of Hind, or India.
+NEW: CUT
+
+OLD: The Guru's plea at Sialkot, that a whole community not be condemned for the sin of one, speaks directly
+NEW: The Guru's plea at Sialkot, as tradition tells it, that a whole community not be condemned for the sin of one, speaks directly
+
+OLD: a cherished station on the map of the Guru's travels through the land of the five rivers.
+NEW: a cherished station on the map of the Guru's travels through the Punjab, the land of the five rivers.

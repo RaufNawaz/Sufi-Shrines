@@ -1,0 +1,12 @@
+VERDICT: FAIL
+ISSUES:
+1. [repetition] "ان کا پنجابی کلام قوالی میں گایا جاتا ہے۔ قوالی کے فن پر ایک تحریر کے مطابق "قوال ایک لسانی سطح سے دوسری تک بڑی روانی سے آتے جاتے ہیں"، اور قوالی کی محفلوں میں رومی اور دوسرے شعرا کے فارسی اشعار سے لے کر مہر علی شاہ کی پنجابی شاعری تک سب کچھ گایا جاتا ہے۔" -> The round 1 fixes 5 and 6 landed, but between them the two sentences now use قوالی/قوال four times. "پنجابی ... گایا جاتا ہے" also appears in both sentences, so the second one sounds like an echo of the first. -> "ان کا پنجابی کلام قوالی میں گایا جاتا ہے۔ اس فن پر ایک تحریر کے مطابق "قوال ایک لسانی سطح سے دوسری تک بڑی روانی سے آتے جاتے ہیں"، اور قوالی کی محفلوں میں رومی اور دوسرے شعرا کے فارسی اشعار سے لے کر مہر علی شاہ کی پنجابی شاعری تک سب کچھ پیش کیا جاتا ہے۔"
+2. [repetition/redundancy] "...روحانی اشارہ ملا ہے" مہر علی شاہ کے مرید ہوئے۔ مہر علی شاہ نے انہیں بیعت کیا اور آگے چل کر خلافت سے بھی نوازا۔" -> After fixes 3 and 4, the full name still appears at the end of one sentence and the start of the next. "مرید ہوئے" followed by "بیعت کیا" also says the same thing twice. The version below keeps the initiation fact (بیعت) and loses the duplication. -> "...روحانی اشارہ ملا ہے" مہر علی شاہ کے ہاتھ پر بیعت ہوئے، جنہوں نے آگے چل کر انہیں خلافت سے بھی نوازا۔"
+NOTES: All eight round 1 corrections are in place, and apart from the two items above they read cleanly. Taste only:
+- In the opening sentence, "جن کا انتقال 1937 میں ہوا" sits a long way from the name it refers to. The death year also comes back in "آج کا مزار".
+- "ممتاز" appears in both the family sentence and "اپنا ممتاز مقام".
+- "براہِ راست پیر و مرشد" could simply be "پیر و مرشد".
+- "نبی کریمؐ سے یہی محبت" points back past the paragraph on the debates.
+- In the last section, "ان کے بعد آنے والے متولی" could mean after Babuji or after Mehr Ali Shah. "بھی" in "پیر غلام محی الدین بھی" is unnecessary. "تعلیمی مشن" could be "تعلیمی سلسلہ".
+- The final paragraph opens two sentences in a row with "مہر علی شاہ".
+- "سیف چشتیائی" could be set in quotation marks or italics.

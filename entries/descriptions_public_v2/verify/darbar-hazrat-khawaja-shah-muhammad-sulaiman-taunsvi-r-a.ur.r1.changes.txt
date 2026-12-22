@@ -1,0 +1,35 @@
+Urdu round 1 changes: darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a (V2 PASS r1, V3 FAIL r1). Backup: /home/claude/bak/darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a.ur.r1.md
+
+V3 ISSUES
+
+1. MODIFIED (the hedge بظاہر for "apparently" is kept; V3's present tense دکھائی دیتی ہے changed to a past passive, because the English says the biographies "took the side")
+OLD: یوں بظاہر چشتی تاریخ میں پہلی بار اس سلسلے کی روحانی سوانح عمریوں نے ایک سیاسی گروہ کے مقابلے میں دوسرے گروہ یعنی مسلمانوں کا ساتھ دیا۔
+NEW: یوں چشتی تاریخ میں بظاہر پہلی بار اس سلسلے کی روحانی سوانح عمریوں میں ایک سیاسی گروہ کے مقابلے میں دوسرے گروہ یعنی مسلمانوں کی طرف داری کی گئی۔
+
+2. APPLIED (اوچ is the "there" of the English and is already named in the sentence before; no new identification)
+OLD: یہ نوجوان عالم ان کی خدمت میں حاضر ہونے کے لیے وہاں پہنچے۔
+NEW: خواجہ محمد سلیمان ان کی خدمت میں حاضر ہونے کے لیے اوچ پہنچے۔
+
+3. APPLIED (matches the English "two historians of the order", i.e. historians writing about it)
+OLD: چشتی سلسلے کے دو مؤرخ ایک ایسے مرید کا ذکر کرتے ہیں ...
+NEW: سلسلۂ چشتیہ کی تاریخ لکھنے والے دو مؤرخ ایک ایسے مرید کا ذکر کرتے ہیں ...
+
+4. APPLIED
+OLD: دربار پر روزانہ کی نمازوں، قوالی اور نعت خوانی کا سلسلہ جاری رہتا ہے، اور سالانہ عرس پر یہاں زائرین کا بڑا ہجوم امڈ آتا ہے۔
+NEW: دربار پر روزانہ کی نمازوں، قوالی اور نعت خوانی کا سلسلہ جاری رہتا ہے، اور سالانہ عرس پر زائرین کی بڑی تعداد یہاں حاضری دیتی ہے۔
+
+V3 NOTES
+- Persian classics: APPLIED. OLD: عطار اور سعدی کی فارسی کلاسیکی کتابیں / NEW: عطار اور سعدی کی فارسی کی کلاسیکی کتابیں
+- Second look: APPLIED (subject named to keep the referent clear). OLD: ان کی توجہِ قلبی سے نبض میں جنبش ہوئی؛ دوسری نظر پر وہ ٹھیک سے چلنے لگی اور لڑکا اٹھ بیٹھا۔ / NEW: ان کی توجہِ قلبی سے نبض میں جنبش ہوئی۔ خواجہ صاحب نے دوسری بار نظر ڈالی تو نبض ٹھیک سے چلنے لگی اور لڑکا اٹھ بیٹھا۔
+- "زیادہ وسعت سے": REJECTED. The English says "spread more widely", a real comparative; بڑے پیمانے پر would drop it.
+- Word order of تونسہ میں سکونت: NOT APPLIED. V3 calls it acceptable; emphatic fronting matches the English "It was not his own choice to settle at Taunsa".
+- Sulaymaniyya as ذیلی شاخ: REJECTED as an added identification (English says only "a further branch"). Instead V2 note 1 applied: OLD: نظامی چشتیوں کی ایک اور شاخ خواجہ صاحب ہی کے نام سے سلیمانیہ کہلاتی ہے۔ / NEW: ایک اور شاخ خواجہ صاحب ہی کے نام سے سلیمانیہ کہلاتی ہے۔
+- "شیخ کے حجرے کے طاق سے": NOT APPLIED. Stylistic, not an error; شیخ was put there in the first draft so the cell is clearly Nizam al-Din's, not the servant's.
+- Two اور in the Overview: APPLIED. OLD: ... اور لنگر جاری رہتا ہے، اور سالانہ عرس پر زائرین کا بڑا ہجوم امڈ آتا ہے۔ / NEW: ... اور لنگر جاری رہتا ہے۔ سالانہ عرس پر زائرین کا بڑا ہجوم امڈ آتا ہے۔
+
+V2 NOTES
+- 1 applied (above).
+- 2 APPLIED (keeps the English "master"). OLD: فخرِ جہاں کے لقب سے مشہور حضرت فخر الدین / NEW: فخرِ جہاں کے لقب سے مشہور چشتی شیخ حضرت فخر الدین
+- 3, 4: no change needed.
+
+Checker: ok, Urdu 9111 chars (0.96), exit 0.

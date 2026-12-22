@@ -1,0 +1,9 @@
+Urdu round 1 fixes (coordinator; V2 r1 PASS, V3 r1 FAIL)
+V3 1. applied in part: "وہیں" replaced by "بھارت" (not V3's "وہاں", which would sit beside the next sentence's "وہاں"; V3's added "بھی" not used).
+V3 2. rejected: the English has two shared things, the lamp and the veneration of the Indus; V3's singular "تعظیم ... مشترک ہے" would make both objects of veneration.
+V3 3. applied in part: "ہر طرح کی تقسیم کے باوجود"; the shrine keeps the English's "Odero Lal" spelling اوڈیرو.
+V3 4. rejected: "the shrine at Odero Lal" is the village's spelling (اوڈیرو), distinct from the saint's Udero Lal (اڈیرو), as the English has it (V2 r1 note).
+V3 5. applied in part: "سندھ میں خضر کی شناخت زیادہ تر اڈیرو لال ہی سے کی جاتی ہے۔" ("most often", not V3's "سب سے بڑھ کر").
+V3 6. applied: "انتظام ٹھاکر کہلانے والی پجاریوں کی ایک ذات کے ہاتھ میں تھا، اور یہی ٹھاکر جھولے لال کے پجاری تھے۔"
+V3 7. applied: "کے مطابق".
+V3 8. applied: "سندھی ہندوؤں".

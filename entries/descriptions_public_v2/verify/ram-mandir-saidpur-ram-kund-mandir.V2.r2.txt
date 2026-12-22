@@ -1,0 +1,13 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: applying the 13 OLD/NEW pairs in ram-mandir-saidpur-ram-kund-mandir.ur.r1.changes.txt to the pre-change Urdu (/home/claude/scratch_ram-mandir-saidpur-ram-kund-mandir_ur_r1.md) reproduces ram-mandir-saidpur-ram-kund-mandir.ur.md exactly; each OLD string occurred once. Nothing changed beyond the listed edits.
+2. "Hanuman" | "رام کے بھگت ہنومان" -> بھگت (devotee) is a little warmer than "follower", but it is the standard term for Hanuman's relation to Rama and adds no fact. Acceptable.
+3. "Its skyline held a mosque, this Hindu temple and, from the early twentieth century, a Sikh gurdwara" | "گاؤں میں ایک مسجد اور یہ ہندو مندر نمایاں عمارتیں تھیں، اور بیسویں صدی کے اوائل سے ایک سکھ گوردوارہ بھی" -> the image of the skyline becomes "prominent buildings". All three buildings and the time anchor are kept.
+4. "Rama's brahm hatyā, the sin of killing a Brahmin, and of the pilgrimage he was sentenced to make" | "رام سے ایک برہمن کے قتل کا پاپ سرزد ہوا، جسے برہم ہتیا کہا جاتا ہے، اور سزا کے طور پر ان پر یہ یاترا لازم ٹھہری" -> same meaning. The legend frame ("اس یاترا کی روایت بتاتی ہے") is kept.
+5. "he fought a battle of twelve years" | "رام بارہ برس تک جنگ لڑتے رہے" and "a condition was set" | "اسی قصے کے مطابق یہ شرط رکھی گئی" -> faithful. The hedge "in the legend" is kept.
+6. "Lakshmana shared Rama's exile and his attack on Lanka" | "...لنکا پر حملے میں بھی ان کے ساتھ شریک تھے" -> faithful.
+7. "Along the route are his places of pūjā ... the resting place of Rama ... and Khari Nadi" | "ان میں رام کی آرام گاہ ... اور کھاری ندی شامل ہیں" -> both places are kept, and the relative clause about Khari Nadi is unchanged.
+8. Dropping "مسلمانوں کے تہوار" (the Muslim festival of) before عید میلاد النبی removes a gloss on a familiar word, which the brief allows. The hedge "it has been argued" (ایک مؤقف یہ ہے) is kept.
+9. "Qalandar is Ram" | "اور کہیں قلندر رام ہے" now matches the English without the added emphasis. "sung there" | "گایا گیا" fits the English participle. "The poet Sachal" | "شاعر سچل" restores the descriptor. "In his kafis" | "ان کی کافیوں میں" matches the English pronoun.
+10. Rejections: (a) V3 issue 10 was rejected correctly. The English sentence states that Rahim is a Muslim name of God, and that statement sets up the quoted "Ram and Rahim" claim, so deleting it would drop a fact. The gloss "the Merciful" was already absent. (b) The repeated "on the tenth day" was kept correctly, because the English repeats it as a time anchor. (c) Leaving out "ماضی میں" from the V3 issue 8 split was right, because it is not in the English. The stylistic rejections raise no fidelity question.

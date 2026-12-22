@@ -1,0 +1,33 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "His sister, the princess Jahanara, Shah Jahan's eldest and best loved daughter," -> the sentence before ends on "the awe that Mian Mir commanded", so "His sister" first reads as Mian Mir's sister, and the reader has already met one sister of his (Bibi Jamal). -> "Dara Shikoh's sister, the princess Jahanara, Shah Jahan's eldest and best loved daughter,"
+
+2. [stumble] "Mullah Shah's tomb lies outside Mian Mir's, and accomplished disciples of his lie by the tomb." -> "his" and "the tomb" could mean Mullah Shah's or Mian Mir's, and "outside Mian Mir's" is hard to picture. -> "Mullah Shah lies outside Mian Mir's tomb, and accomplished disciples of the saint lie beside it."
+
+3. [stumble] "Many such tales turn on his power over sickness and death." -> the paragraph tells of a choking child and then of the betel-leaf ecstasy; nothing in it is about death, and the second tale is not about sickness, so the lead sentence promises what the paragraph does not give. -> "Other tales tell of healing, and of the ecstasy his presence could kindle."
+
+4. [order] "...until Lahore itself became inseparable from his name. In Lahore he studied the sciences of his day with two teachers, Mawlana Saad Allah Lahori and Akhund Nemat Allah." -> the paragraph runs to the end of his very long life and then jumps back to his student years. -> REORDER/REPHRASE: "He settled in the leafy neighbourhood of Baghbanpura on the edge of the city beside the river Ravi, and there he studied the sciences of his day with two teachers, Mawlana Saad Allah Lahori and Akhund Nemat Allah. There he remained for the rest of a very long life, passing his days and nights in devotion, teaching and the disciplined practice of the spiritual arts, until Lahore itself became inseparable from his name."
+
+5. [stumble] "The emperor Jahangir sought the saint out, and Mian Mir, notwithstanding his great age and weakness, took the trouble to come to him" -> "sought the saint out" still reads as the emperor travelling, and then the saint is the one who comes. -> "The emperor Jahangir sought a meeting with the saint, and Mian Mir, notwithstanding his great age and weakness, took the trouble to come to him"
+
+6. [stumble / drag] "The war of succession also stopped the building work, and the building stood idle for some years; ... The marble work of its interior was built in Dara Shikoh's time, and in the nineteenth century the saint's grave, its marker of marble, was always covered with costly cloths." -> "building work, and the building" jingles, and "the saint's grave, its marker of marble" is a tangled builder's note in the closing stretch. -> "The war of succession also halted the work, which stood idle for some years; ... The marble work of its interior dates from Dara Shikoh's time, and in the nineteenth century the saint's marble grave was always covered with costly cloths."
+
+7. [catalogue] "it is a fine biography of Mian Mir and the Qadiri order in Lahore, and today one of the principal sources for his life." -> a bibliographer's note after the title has already said what the book is about. -> "still one of the principal sources for his life."
+
+8. [drag / fact sheet] "Under British rule it came under the care of the department of ancient monuments, and in 1985 it was declared a protected site by the Punjab Auqaf Department," -> one administrative stage too many in the last paragraph of a long section; the reader needs only who looks after it now. -> "In 1985 it was declared a protected site by the Punjab Auqaf Department,"
+
+9. [unexplained] "Shah Muhammad Ghaus went to Shaikh Hamid Lahori and asked him, too, for an exercise" -> the reader is not told who Shaikh Hamid is, or why one would ask him for an exercise. -> "Shah Muhammad Ghaus went to another master of the city, Shaikh Hamid Lahori, and asked him, too, for an exercise"
+
+10. [jargon] "and of his disciple's *riyazat*, his spiritual austerities, he said" -> one more foreign term in a paragraph that already carries *bay'a*, *khirqa* and *khilafat*; it is never used again. -> "and of his disciple's spiritual austerities he said"
+
+NOTES:
+- Net effect of these fixes is roughly 200 to 250 characters cut, well within the floor.
+- The opening is sound: what, whose, why people come, and the forbidden-dome teaser pays off in the couplet.
+- "The Way of Poverty" remains the heart of the piece and reads very well; the staff, "I am not a beggar; I am rich", and the refusal to write show his spirit plainly. Quotations are few but right for a saint who left no verse.
+- A careful reader may notice that the saint who rebuked his sister for working wonders is then surrounded by two paragraphs of his own wonders. The text frames them as tales devotees tell, which is enough; the tension is part of the story.
+- "the first *sajjada nashin*" does not say of what; the reader infers it is the saint's shrine. Acceptable, but the custodianship is the kind of thing a reader may want spelled out.
+- "Guru Hargobind was released" implies an imprisonment the article never mentions; the reader can follow, but it is thin.
+- "Hindustan" and "dervish" go unexplained; most readers manage both.
+- The ʿurs on 7 February against a death on 7 Rabi al-Awwal will still raise a question in some readers' minds (noted last round).
+- The Emperors section is long but now reads as a sequence and ends strongly on 1659; the Death and Tomb section is the weakest stretch, and fixes 6 and 8 tighten it. The closing paragraph is good; stop there.

@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The round 1 fixes have done their work. The piece now has a clear arc: a slave who rises, a deputy who takes fort after fort, a sultan in his own right, the Lakh Bakhsh, a sudden death at polo, a grave that was lost and rebuilt, and a last word about the poor. The opening says plainly what the place is, whose it is, and that people come to it as a monument rather than a shrine. The ending no longer drags.
+- The Persian couplet still stands with no English, and for a general reader that is a small bump. I accept the ruling that it may not be translated, and the lead in ("given here as it was written") now warns the reader honestly. I do not raise it again.
+- "He plundered the country, returned to Delhi ... Delhi was Aibak's own seat." The last sentence of that paragraph comes after Bengal and Bakhtiyar, so it lands a little out of nowhere. If the team likes, fold it into the earlier clause and cut the sentence: "He plundered the country, returned to Delhi, his own seat, and had the *khutba* ..." This is taste.
+- "took revenge on Rai Bhim Dev of Gujarat" comes straight after "marched on Gujarat". It could read "took revenge on its ruler, Rai Bhim Dev, for Ghori's earlier defeat". This is taste.
+- "also known as Sultan Shihab al-Din" adds one more al-Din to a story that already has Qutb ud-Din, Ghiyas al-Din, Taj al-Din and Shams al-Din. Cutting it would lighten the first paragraph. This is taste.
+- "and then a district and the lands around it and, step by step, Budaun" still has one "and" too many. "then a district and the lands around it, and step by step Budaun" reads more easily. This is taste.
+- "Accounts differ" still comes up often. That is accepted as consensus wording, and the reader can live with it.
+- Quotations: there is one couplet, one direct quotation (Bhutto) and one reported Persian line (the polo image, which is the best sentence in the piece). That is proportionate for a ruler who left no words of his own.

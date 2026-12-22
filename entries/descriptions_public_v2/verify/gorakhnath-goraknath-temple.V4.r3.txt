@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All eleven round 2 fixes read well. The Siddhas paragraph now follows the quotation directly, the trinity sentence is clear, Partition is dated at first mention, the Hinglaj section ends on the necklace legend, and the Bulleh Shah line is no longer paraphrased before it is quoted.
+- Hinglaj paragraph: two sentences in a row open with "It is said that". A smoother version of the second: "The piled *khichri*, a dish of rice and lentils, is said to have turned to limestone, and anyone who returned from Hinglaj wearing a necklace of these limestone pebbles would be freed from the fetters of this world." This is taste.
+- "it is told that he saved his master" leaves the reader asking what he saved him from. The text gives no answer, and the article cannot get shorter, so the line stays. It reads as a glimpse of legend, which is acceptable.
+- "eighty four Siddhas" would normally be hyphenated as "eighty-four" in house style.
+- The closing paragraph's "one of the few Hindu temples in the region still in use" echoes the opening's "one of the very few Hindu temples in the city still standing and in use". The echo frames the article, so it is acceptable, but a reader may notice it.
+- The Rushd-Nama paragraph is the densest in the piece, with the mirror simile, "the polishing of the heart" and the Gorakhbani's challenge to the qazis. The jump from the Shaikh's verses to the Gorakhbani's verses is held together only by their shared theme of outward form against inner truth. It is readable, but it is the paragraph a phone reader is most likely to skim.
+- "cult of the goddess Hinglaj", "Thatta" and "Gandhara period" remain as noted in round 2. This is taste, and glosses cannot be added.
+- Four quotations is the right number. The samadhi line and the "perfect yogi" line carry the spiritual heart, and the Bulleh Shah couplet closes the Sufi section on the meeting of the two traditions.

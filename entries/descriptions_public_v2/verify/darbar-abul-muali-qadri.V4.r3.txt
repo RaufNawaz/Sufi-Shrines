@@ -1,0 +1,13 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/darbar-abul-muali-qadri.r3.changes.txt; diff against verify/darbar-abul-muali-qadri.r3.backup.md checked.
+
+ISSUES: none
+
+NOTES:
+1. Diff: only the four changes in the change list; nothing else moved.
+2. V4 r2 issue 1 (who died): reasonably answered. The ambiguous clause is cut for fidelity rather than rephrased, so the stumble is gone. "His first wife was a daughter of Dawood Bandgi Kirmani; his second was a daughter of the Emperor Shah Jahangir" reads cleanly. A reader may wonder why there was a second marriage, but the source does not settle it and nothing in the text now misleads.
+3. V4 r2 issue 2 (tomb dates): resolved. One "In the 1880s", the graves and lattice joined into one sentence, and the line about the friends of God now closes the paragraph, where it gets its weight. "around them" clearly points to the four graves.
+4. V4 r2 issue 3 (bridge into the family paragraph): resolved. "Of his own household it is reported that Shah Abul Muali married twice" signals the close of the life after the rain story.
+5. "The saint's miracles are said to be famous by the hundreds" opens the section with a clear subject. "His best known book" reads naturally.
+6. No new stumble, broken transition or dangling reference. Net cut is about six words (the death clause), which is tiny.
+7. Earlier optional notes (merging the first two Tomb paragraphs, a gloss for "Hazrat", the vigils/reverence link, unidentified Dara Shikoh, Niyamat Ali and Hakim Afzal Agha, the couplet with no rendering) still stand as taste only and are not raised again.

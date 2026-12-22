@@ -1,0 +1,21 @@
+Round 3 coordinator edits (V4 r3), replace once each; backup of the round 3 text kept for the confirming diff.
+
+OLD: His real name is given as Lutufullah; *Makhdoom* is a title of honour meaning master. He is generally dated to the sixteenth century, though accounts of the century differ; tradition places his death about 1590, at the age of 87.
+NEW: His given name was Lutufullah; *Makhdoom* is a title of honour meaning master. He is generally dated to the sixteenth century, though accounts of the century differ.
+WHY: V4 r3 issue 1, narrowed: the consensus clause that accounts of the century differ stays; the death moves to the shrine section (issue 5)
+
+OLD: He belonged to the Suhrawardi order, one of the brotherhoods through which Sufi teaching passes from master to disciple. He is also honoured with an Uwaisi lineage, a spiritual bond with a master never met in life. In Sindh he is remembered as the founder of the Sarwari branch of the Suhrawardi order. Hala was a place where mystical leaders of that order had settled, and among them his is the best known name: he has been called "the great Suhrawardi leader of Sind".
+NEW: He belonged to the Suhrawardi order, one of the brotherhoods through which Sufi teaching passes from master to disciple, and in Sindh he is remembered as the founder of its Sarwari branch. Hala was a place where mystical leaders of that order had settled, and among them his is the best known name: he has been called "the great Suhrawardi leader of Sind". He is also honoured with an Uwaisi lineage, a spiritual bond with a master never met in life.
+WHY: V4 r3 issue 2, as worded (reorder only)
+
+OLD: His resting place has moved with the river.
+NEW: Tradition places his death about 1590, at the age of 87, and even in death his resting place has moved with the river.
+WHY: V4 r3 issue 5, narrowed: "Tradition places" kept, so the date and age stay framed as tradition
+
+OLD: Devotees come to the shrine at his annual *ʿurs*, the yearly commemoration of the saint's death, and Hala is a town long associated with Sufi devotional music.
+NEW: Devotees come to the shrine at his annual *ʿurs*, the yearly commemoration of the saint's death. Hala itself is a town long associated with Sufi devotional music.
+WHY: V4 r3 issue 6, as worded
+
+OLD: In Sindh he is remembered as one of the most revered saints and scholars of the province, and his shrine
+NEW: He is counted among the most revered saints and scholars of Sindh, and his shrine
+WHY: V4 r3 issue 7, as worded

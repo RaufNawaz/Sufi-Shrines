@@ -1,0 +1,25 @@
+Round 1 changes to shrine-of-makhdoom-nooh-hala.md (V1 r1, V4 r1)
+
+OLD: It honours Makhdoom Lutufullah, universally known as Makhdoom Nooh and often as Makhdoom Sarwar Nooh, one of the most revered saints and scholars of the province. He is remembered above all as the first religious scholar of the region to render the Holy Quran into Persian. His shrine is the spiritual heart of Hala, drawing devotees throughout the year and at his annual *ʿurs*, the yearly commemoration of the saint's death.
+NEW: It honours Makhdoom Nooh, a Sufi, or Muslim mystic, who is remembered above all as the first religious scholar of the region to render the Holy Quran into Persian. Devotees come to his shrine throughout the year.
+
+OLD: His real name is given as Lutufullah. *Makhdoom* is a title of honour meaning master, and by his town he is known as Makhdoom Nooh of Hala. Accounts of the century in which he lived differ, but he is generally dated to the sixteenth century. Tradition places his birth around 1500 to 1505 and his death about 1590, and he is said to have died at the age of 87.
+NEW: His real name is given as Lutufullah; *Makhdoom* is a title of honour meaning master. Accounts of the century in which he lived differ, but he is generally dated to the sixteenth century. Tradition places his death about 1590, and he is said to have died at the age of 87.
+
+OLD: He was a Sufi, or Muslim mystic, of the Suhrawardi order, the Sufi order founded by Shihab al-Din Suhrawardi. He is honoured also with an Uwaisi spiritual lineage, a bond with a master never met in life. In Sindh he is remembered as the founder of the *Sarwari* branch of the order.
+NEW: He belonged to the Suhrawardi order, one of the brotherhoods through which Sufi teaching passes from master to disciple. He is honoured also with an Uwaisi lineage, a spiritual bond with a master never met in life. In Sindh he is remembered as the founder of the order's *Sarwari* branch.
+
+OLD: His standing was such that he has been called "the great Suhrawardi leader of Sind".
+NEW: He has been called "the great Suhrawardi leader of Sind".
+
+OLD: His lasting fame rests above all on his scholarship. Yet alongside the scholar stood the mystic, and his own writing shows it. In his work the *dhikr*, the Sufi remembrance of God through repeated recitation, "itself is called a high priced pearl".
+NEW: His lasting fame rests on his scholarship, yet alongside the scholar stood the mystic. In his work the *dhikr*, the Sufi remembrance of God through repeated recitation, is itself called a high priced pearl.
+
+OLD: He was first buried near his native village, close to Halakandi, but the Indus, shifting its course, twice compelled the relocation of his remains. They were carried first to Mula Sanwani, about 1601, and then, in 1777, to the site of new Hala. Accounts differ over where his shrine stands, but it is at new Hala that his mausoleum now stands.
+NEW: He was first buried near his native village, but the Indus, shifting its course, twice compelled the relocation of his remains. They were carried first to Mula Sanwani, about 1601, and then, in 1777, to new Hala. That is where his mausoleum now stands, although not every account places his shrine there.
+
+OLD: The mausoleum stands in a town long associated with the *Makhdoom* line of saints, with Sufi devotional music and with the celebrated blue and white *Kashi* pottery of the region.
+NEW: The shrine draws devotees throughout the year and at his annual *ʿurs*, the yearly commemoration of the saint's death, in a town long associated with Sufi devotional music.
+
+OLD: In Sindh he is still honoured as both things at once: the first scholar of his region to bring the Quran into Persian, and the mystic for whom the remembrance of God was a high priced pearl.
+NEW: In Sindh he is remembered as one of the most revered saints and scholars of the province, and his shrine remains the spiritual heart of Hala.

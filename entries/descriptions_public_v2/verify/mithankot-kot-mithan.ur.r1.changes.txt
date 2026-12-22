@@ -1,0 +1,58 @@
+Urdu round 1 fixes: mithankot-kot-mithan (V2 r1 PASS, optional note applied; V3 r1 FAIL, 12 issues)
+
+V2 note 1 + V3 2 (Saint para 2: certainty; split sentence)
+OLD: مشہور ہے کہ انہوں نے روہی یعنی چولستان کے صحرا کی ویرانیوں میں برسوں گزارے؛ اس صحرا کے ٹیلے
+NEW: ان کی شہرت کا ایک سبب یہ ہے کہ انہوں نے روہی یعنی چولستان کے صحرا کی ویرانیوں میں برسوں گزارے۔ اس صحرا کے ٹیلے
+(V2's wording: مشہور ہے کہ read as "it is said", weakening "He is famous for". V3 2: the mark was already Urdu ؛, but split into two sentences as proposed.)
+
+V3 5 (repetition), adjusted
+OLD: خواجہ غلام فرید کی زندگی کے آخری برسوں میں ان کی گفتگو ایک کتاب میں جمع کی گئی۔ ان کے ملفوظات 1893 اور 1901 کے درمیان فارسی میں مرتب ہوئے، اور اس مجموعے کو جو نام دیا گیا اس کا مطلب ہے روحانی مجلسوں کے اسباق۔
+NEW: خواجہ غلام فرید کی زندگی کے آخری برسوں میں، 1893 اور 1901 کے درمیان، ان کی گفتگو فارسی ملفوظات کی صورت میں ایک کتاب میں جمع کی گئی۔ اس کتاب کے نام کا مطلب ہے روحانی مجلسوں کے اسباق۔
+(Adjusted to keep the English "gathered into a book", which V3's rewrite dropped.)
+
+V3 3 (floating 225), adjusted
+OLD: اپنے طویل مقدمے میں انہوں نے 225 صفحات کا ایک تہائی سے زیادہ حصہ سماع
+NEW: اپنے طویل مقدمے میں انہوں نے 225 صفحات میں سے ایک تہائی سے زیادہ صفحات سماع
+(V3's rewrite "225 صفحات پر مشتمل اپنے طویل مقدمے" states that the introduction is 225 pages, which the English ("more than a third of 225 pages") does not say. Gave the number a head noun but kept the English's scope.)
+
+V3 4 (twentieth-century shaykh): REJECTED. V3's "ایک صوفی بزرگ" drops "of the twentieth century" and replaces "shaykh"; both are in the English. Unchanged.
+
+V3 7
+OLD: شیریں ترین لوک محاورے سے یکجا
+NEW: شیریں ترین لوک بولی سے یکجا
+
+V3 9
+OLD: عشقِ حقیقی یعنی کامل روحانی وصال کا بیان کر سکیں
+NEW: عشقِ حقیقی یعنی کامل روحانی وصال کو بیان کر سکیں
+
+V3 1 (question mark, mood), adjusted
+OLD: "اگر قرآن کے اوراق سفید ہو سکتے ہیں جبکہ روشنائی کالی ہو، تو آخر اس میں کیا برائی ہے کہ وہ کالی رنگت والی عورت سے محبت کرے۔"
+NEW: "اگر قرآن کے اوراق سفید ہو سکتے ہیں اور ان کی روشنائی کالی، تو آخر اس میں کیا برائی ہے کہ وہ کالی رنگت والی عورت سے محبت کرے؟"
+(Kept "can be" (ہو سکتے ہیں) from the English quotation, which V3's سفید ہوں dropped; mood made consistent and ؟ added.)
+
+V3 11 (heavy gloss sentence), adjusted
+OLD: ان کے کلام کی ایک کتاب کے اشتہار میں اسے کوٹ مٹھن شریف کے خواجہ غلام فرید کی تصنیف بتایا گیا ہے۔ اس طرزِ تحریر میں قصبے کے نام کے ساتھ شریف کا لفظ جوڑا گیا ہے، جو مقدس مقامات کے ناموں کے ساتھ تعظیماً لگایا جاتا ہے۔
+NEW: ان کے کلام کی ایک کتاب کے اشتہار میں اسے کوٹ مٹھن شریف کے خواجہ غلام فرید کی تصنیف بتایا گیا ہے، یعنی مقدس مقامات کی طرح قصبے کے نام کے ساتھ بھی تعظیماً شریف کا لفظ لگایا گیا ہے۔
+(V3's rewrite dropped "the work of" (تصنیف) and the holy-places point; both kept.)
+
+V3 10, adjusted
+OLD: سالانہ عرس کے موقع پر بڑے بڑے ہجوم جمع ہوتے ہیں اور
+NEW: سالانہ عرس کے موقع پر بہت بڑا ہجوم جمع ہوتا ہے اور
+(V3's عقیدت مندوں کا adds a word the English lacks: "gathers great crowds".)
+
+V3 12 (ambiguous mehfils): applied V3's alternative, a split into two sentences, because the English says performances of Sufi poetry in general, not Abida Parvin's own.
+OLD: عابدہ پروین بھی ان کا کلام گاتی ہیں، اور صوفیانہ شاعری کی محفلوں کے آغاز میں جن ہستیوں کی ارواح کو پکارا جاتا ہے، ان میں خواجہ غلام فرید بھی ہیں۔
+NEW: عابدہ پروین بھی ان کا کلام گاتی ہیں۔ صوفیانہ شاعری کی محفلوں کے آغاز میں جن ہستیوں کی ارواح کو پکارا جاتا ہے، ان میں خواجہ غلام فرید بھی شامل ہیں۔
+
+V3 6, adjusted
+OLD: ثریا ملتانیکر کا کہنا ہے کہ انہیں اپنے پیر کی خاص برکت حاصل ہے، اور یہ کہ پیر کی دعا کے سبب ان کی آواز میں بہت سُر ہے۔
+NEW: ثریا ملتانیکر کہتی ہیں کہ انہیں اپنے پیر کی خاص برکت حاصل ہے اور ان کی آواز میں جو بھرپور سُر ہے وہ پیر کی دعا کا فیض ہے۔
+(V3's سوز is a word the English lacks, and its پیر ہی adds emphasis; both left out. "much sur" kept as بھرپور سُر.)
+
+V3 8
+OLD: خدا کے لیے روح کی محبت کی تصویر بنا دیا
+NEW: روح کے عشقِ الٰہی کی تصویر بنا دیا
+
+V3 NOTES (optional, not issues): not applied. "روحانی معاملات میں ... ناقد" follows the English "in matters of the spirit he was their critic"; گیت/کنسرٹ follow "lyric ... in concert"; name repetition left as is to keep referents clear.
+
+Checker: ok, Urdu 0.95 of English prose; exit 0.

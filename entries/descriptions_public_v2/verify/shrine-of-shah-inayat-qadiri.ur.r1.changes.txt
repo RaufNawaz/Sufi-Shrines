@@ -1,0 +1,57 @@
+Urdu round 1 changes, shrine-of-shah-inayat-qadiri (12 November 2026). Backup of the pre-fix Urdu: /home/claude/bak/shrine-of-shah-inayat-qadiri.ur.r1.md.
+
+V2 ISSUES
+V2-1 APPLIED
+OLD: اور ان کافیوں میں مرشد کو بار بار "سائیں" کہا گیا ہے۔
+NEW: اور ان کافیوں میں مرشد کی طرف اکثر "مالک" کہہ کر اشارہ کیا گیا ہے۔
+V2-2 APPLIED (also meets V3's note that qawwals perform, not compose: گیت, not کلام)
+OLD: قوالوں کی ایک ٹولی نے اپنے کلام کا بڑا حصہ بلھے شاہ کے روحانی سفر اور شاہ عنایت سے ان کے تعلق کے لیے وقف کیا۔
+NEW: قوالوں کی ایک ٹولی نے اپنے بیشتر گیت بلھے شاہ کے روحانی ارتقا اور شاہ عنایت سے ان کے تعلق کے لیے وقف کیے۔
+
+V3 ISSUES
+V3-1 APPLIED
+OLD: انہوں نے اس نوجوان کو مرید بنانے سے انکار کر دیا اور کہا کہ
+NEW: عبدالحکیم قادری نے اس نوجوان کو مرید بنانے سے انکار کر دیا تھا اور کہا تھا کہ
+V3-2 APPLIED (hedge کہا گیا ہے kept on the same clause)
+OLD: کہا گیا ہے کہ ان کے اس علم پر برصغیر کے لوگوں کی عرفانی روایات کو قبول کرنے کا رنگ بھی چڑھا ہوا تھا۔
+NEW: کہا گیا ہے کہ ان کے اس علم میں برصغیر کے لوگوں کی عرفانی روایات کے لیے قبولیت کا رنگ بھی جھلکتا تھا۔
+V3-3 MODIFIED: V3's "صوفیانہ راہ کی تلقین" drops the English's term kalmā ("the word, or kalmā, of his Sufi teaching"); کلمۂ تلقین is a natural collocation that keeps it.
+OLD: بلھے شاہ کو اپنی صوفیانہ تعلیم کا کلمہ شاہ عنایت ہی سے ملا۔
+NEW: بلھے شاہ نے اپنی صوفیانہ تلقین کا کلمہ شاہ عنایت ہی سے پایا۔
+V3-4 APPLIED
+OLD: اور اپنے مرید کی کھردری عوامی زبان انہیں پریشان کرتی تھی۔
+NEW: اور اپنے مرید کی کھردری عوامی زبان انہیں کھٹکتی تھی۔
+V3-5 APPLIED (the dervish association kept, moved into the story; V2's note on کیونکہ: V2 judged it acceptable, kept)
+OLD: تو وہ سارنگی اٹھا کر گانے ناچنے لگے، کیونکہ وہ قادری سلسلے میں سماع اور عقیدت بھرے رقص کے رواج سے واقف تھے۔ سارنگی وہ ساز ہے جو سیلانی درویشوں سے منسوب ہے۔
+NEW: تو وہ سیلانی درویشوں کا ساز سارنگی اٹھا کر گانے ناچنے لگے، کیونکہ وہ قادری سلسلے میں سماع اور عقیدت بھرے رقص کے رواج سے واقف تھے۔
+V3-6 APPLIED, combined with V2 note 2 (the dramatic reunion kept inside "another telling", one sentence as in the English; جب ... تو to avoid a double اور)
+OLD: ایک اور بیان کے مطابق وقت گزرنے پر مرشد نے دیکھا کہ مرید کی آزاد روی کا سرچشمہ الٰہی ہے، اور انہوں نے بلھے شاہ کو پھر سے قبول کر لیا۔ یہ ملاپ ڈرامائی تھا۔
+NEW: ایک اور بیان کے مطابق وقت گزرنے پر جب مرشد نے دیکھا کہ مرید کی آزاد روی کا سرچشمہ ذاتِ الٰہی ہے تو انہوں نے بلھے شاہ کو پھر سے قبول کر لیا، اور دونوں کا یہ ملاپ ڈرامائی تھا۔
+V3-7 MODIFIED: V3's "معنی کی ایک اور تہ کھولتا ہے" adds a claim (a further layer of meaning) the English ("Even the master's name serves the poems") does not make; نام سے کام لیا گیا ہے fixes the calque without adding. The Arabic origin is kept as V3 asked (عربی لفظ عنایت ... ہی).
+OLD: مرشد کا نام بھی ان نظموں کے کام آتا ہے، کیونکہ عربی میں عنایت کے معنی لطف و کرم کے ہیں۔
+NEW: ان نظموں میں مرشد کے نام سے بھی کام لیا گیا ہے، کیونکہ عربی لفظ عنایت کے معنی ہی لطف و کرم کے ہیں۔
+V3-8 MODIFIED: the semicolon was the Arabic ؛, not a Latin one, but replaced as asked; V3's "مزار کی روایت میں" would repeat روایت in a sentence that already has روایات, so "accounts" became بیانات and "the year the shrine keeps" a relative clause. Hedge "accounts differ" kept.
+OLD: شاہ عنایت کے سالِ وفات کے بارے میں روایات مختلف ہیں؛ مزار پر اسے تقریباً 1728 مانا جاتا ہے۔
+NEW: شاہ عنایت کے سالِ وفات کے بارے میں بیانات مختلف ہیں، اور مزار پر جو سال مانا جاتا ہے وہ تقریباً 1728 ہے۔
+V3-9 APPLIED
+OLD: اپنے دو بیٹوں اور ایک صاحبزادی کے ساتھ
+NEW: اپنے دو صاحبزادوں اور ایک صاحبزادی کے ساتھ
+
+NOTES APPLIED (meaning, agreement, referent)
+V2 note 4 (singular/plural in the last verse meaning):
+OLD: *بلھا، وہ خود اپنا پتا دیتا ہے؛
+NEW: *بلھا، وہ خود اپنا پتا دیتے ہیں؛
+V3 note 4 (ہے/تھے tense mismatch):
+OLD: آرائیں ان باغبانوں اور چھوٹے کاشت کاروں کی ذات ہے جو اپنی زمین خود جوتتے تھے۔
+NEW: آرائیں باغبانوں اور چھوٹے کاشت کاروں کی وہ ذات ہے جس کے لوگ اپنی زمین خود جوتتے آئے ہیں۔
+V3 note 1 (repeated name, the example given):
+OLD: اور پھر بلھے شاہ انہی کے ہو رہے۔
+NEW: اور پھر انہی کے ہو رہے۔
+
+NOTES NOT APPLIED
+- V2 note 1 (یہ جانتے ہوئے کہ for کیونکہ): V2 judged the current wording acceptable; taste.
+- V2 notes 3 and 5: no change asked.
+- V3 note 1 beyond its example: further replacing بلھے شاہ with وہ/مرید would create ambiguous referents between master and disciple, which the brief warns against.
+- V3 note 2: covered by V3-6/V2 note 2; "پُرتاثیر" not adopted, since the English says dramatic and V3 itself made it conditional on the source.
+- V3 note 3 (split the کئی/سولہ sentence): taste.
+- V3 note 6 (ٹوٹتی دکھائی دیتی ہیں): would soften a fact the English states as fact ("because it crossed rigid social boundaries").

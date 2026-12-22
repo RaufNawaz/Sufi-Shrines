@@ -1,0 +1,62 @@
+madho-lal-hussain, round 2 changes (V1 r2 FAIL 1 issue; V4 r2 FAIL 11 issues)
+Backup: verify/madho-lal-hussain.r2.backup.md. Checker after the round: ok, v1 56495 -> v2 31402 prose chars without verse (0.56; 0.5558), 1 quotations, exit 0.
+
+V1 1 + V4 3 (modified: merged with the signature sentence)
+OLD: in a signature that has become famous in its own right: *Kahe Hussain, faqir Sain da*, in which he calls himself the humble faqir of the Lord. In almost every closing line he is *fakir nimana*, the lowly fakir, a fakir without *ma'an*, or pride, worthless, wretched, of the lowest order.
+NEW: in a signature that has become famous in its own right, *Kahe Hussain, faqir Sain da*. In it he calls himself the Lord's faqir, and elsewhere *fakir nimana*, the lowly faqir: a faqir without *ma'an*, or pride, worthless, wretched, of the lowest order.
+
+V4 1 + V1 note 2 (modified wording)
+OLD: Above all he refuses to be called master:
+NEW: He turns, too, on his own title:
+
+V4 2
+OLD: In the nineteenth century the shrine's *sajjada nashin*, the hereditary custodian who sits on the saint's prayer carpet, held a notebook in the saint's own hand on the letters of *darvesh*, the dervish. In it *d* stands for *dard-e dil*, the pain of the heart, and *sh* for *shukr-e haqq*, thanks to God.
+NEW: (cut)
+
+V4 4
+OLD: He found them in a collection printed in Lahore around 1900 in the Gurmukhi script, in which the Sikhs write Punjabi, and in a manuscript dated 1804, the oldest textual record of his work.
+NEW: (cut)
+
+V4 5
+OLD: In the same century the Deputy Commissioner made the fair of lamps a commercial fair; many merchants brought goods for sale, and the crowd stayed two days in the gardens.
+NEW: (cut)
+
+V4 6
+OLD: His was a family of weavers that had once been Hindu, and the conversion is most often placed in the time of Sultan Firoz Shah Tughlaq.
+NEW: His was a family of weavers that had once been Hindu.
+
+V4 7
+OLD: With his band of devoted friends and followers he sang and played musical instruments while dancing through the streets of sixteenth century Lahore,
+NEW: With his band of devoted friends and followers he danced through the streets of sixteenth century Lahore,
+
+V4 8
+OLD: The Punjabi mystical verse that flowed from it is still sung
+NEW: The Punjabi mystical verse of its saint is still sung
+
+V4 9
+OLD: used to say that Hassu is Husain and Husain is Hassu,
+NEW: used to say that Hassu is Hussain and Hussain is Hassu,
+
+V4 10
+OLD: died in 1646, the year 1056 of the Islamic calendar, at the age of seventy three.
+NEW: died in 1646, at the age of seventy three.
+
+V4 11
+OLD: stands the shrine of Hazrat Madho Lal Hussain,
+NEW: stands the shrine of Madho Lal Hussain,
+
+V1 note 3
+OLD: Red is the colour of passion, and it runs through his poetry.
+NEW: Red is the colour of passion, and it runs through his poetry as *lal*.
+
+V1 note 4
+OLD: where the mystic poet Kabir had shown the same blend of Sufi and *bhakti*, Hindu devotional, ideals a century earlier.
+NEW: where a century earlier the mystic poet Kabir had shown the blend of Sufi and *bhakti*, Hindu devotional, ideals that Shah Hussain would share.
+
+Modified or rejected:
+- V1 1 + V4 3: the coordinator's sentence would repeat the signature sentence before it ("the humble faqir of the Lord" / "the Lord's faqir"), so the two are merged: the signature is named, then "In it he calls himself the Lord's faqir, and elsewhere *fakir nimana*, the lowly faqir: ...". Both forms are now given (V1), "almost every" is no longer claimed for *fakir nimana* alone, and the English word is spelled faqir throughout the prose (V4); the transliteration *fakir nimana* and the translator's "fakir" in the verse stay.
+- V4 1 + V1 note 2: "He turns, too, on his own title:" (neither "Above all" nor a paraphrase of the verse).
+- V1 note 4: rephrased so the blend has its referent: "the blend ... ideals that Shah Hussain would share" (the team version: Kabir shows "the same kind of Sufi-bhakti synthesis"; Hussain belongs to the tradition of Kabir and Guru Nanak, fusing Sufi and bhakti ideals).
+- V4 6: the Firoz Shah Tughlaq clause cut (a v1 consensus fact, omitted, not contradicted); the next sentence on the weavers of the Punjab coming into Islam still reads true.
+- V4 5: applied; the length stays above 0.555.
+- Nothing rejected. V4 taste notes not applied (round kept minimal).

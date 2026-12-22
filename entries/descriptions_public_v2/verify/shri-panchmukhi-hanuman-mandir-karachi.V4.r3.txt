@@ -1,0 +1,3 @@
+VERDICT: FAIL
+ISSUES: 1. [7] "By early November 1947, 246,000 Hindus had already left Sindh, and Hindus started leaving especially after the Karachi riots of January 1948;" -> the r2 issue 3 change makes the sentence contradict itself (246,000 had "already left", then they "started leaving" two months later) and repeats "Hindus" -> By early November 1947, 246,000 Hindus had already left Sindh, and still more left after the Karachi riots of January 1948;
+NOTES: Summary: r2 issues 1, 2 and 4 read cleanly in place; only the adjusted issue 3 wording trips the reader, and with that one rephrase the article passes.

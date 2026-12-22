@@ -1,0 +1,55 @@
+Urdu round 1 changes: gurdwara-darbar-sahib-kartarpur (V2 r1 PASS, V3 r1 FAIL, 11 issues)
+Backup: entries/descriptions_public_v2/verify/gurdwara-darbar-sahib-kartarpur.ur.md.r1.backup
+
+1 APPLIED (told in order of events. English: "a thief confessed after the kirtan: Moola Keer, one of the earliest settlers, had covered for a guest who had stolen his wife's jewellery". All four facts are kept: the guest stole, the wife was Moola Keer's, he covered for the guest, and the thief confessed after the kirtan. "one of the earliest settlers" is kept as اولین آبادکاروں میں شامل)
+OLD: بستی کی ایک کہانی میں ایک چور نے کیرتن کے بعد اپنا جرم مان لیا۔ اولین آبادکاروں میں شامل مولا کیر کی بیوی کے زیور ایک مہمان نے چرا لیے تھے، اور مولا کیر نے اس مہمان کا پردہ رکھا تھا۔
+NEW: بستی کی ایک کہانی یوں ہے کہ ایک مہمان نے اولین آبادکاروں میں شامل مولا کیر کی بیوی کے زیور چرا لیے، مولا کیر نے اس کا پردہ رکھا، اور کیرتن کے بعد اس چور نے اپنا جرم مان لیا۔
+
+2 MODIFIED (the English line is the Partition line of 1947 named in the sentence before, so "تقسیم کی لکیر" is used rather than V3's "سرحدی لکیر"; the repeated صرف is dropped)
+OLD: اس لکیر میں اگر صرف چند سینٹی میٹر کی چوک ہو جاتی تو کرتارپور صاحب کا استھان بھارت کے حصے میں چلا جاتا۔
+NEW: تقسیم کی لکیر میں اگر چند سینٹی میٹر کی بھی چوک ہو جاتی تو کرتارپور صاحب کا استھان بھارت کے حصے میں چلا جاتا۔
+
+3 MODIFIED (V3's تارکِ دنیا changes the sense. The English says "by no means a religious or monastic order", and an order is a سلسلہ, so the Urdu now reads ہرگز ... مذہبی سلسلہ یا راہبوں کی جماعت. This keeps "by no means" and both nouns)
+OLD: بستی کے لوگ کسی طور بھی کوئی مذہبی یا راہبانہ جماعت نہیں تھے:
+NEW: بستی کے لوگ ہرگز کوئی مذہبی سلسلہ یا راہبوں کی جماعت نہیں تھے:
+
+4 APPLIED (the keeper is named, then quoted. The gloss sentence for گرنتھی stays first. The English attributes the line to the granthi of that time, Inderjit, so no fact changes)
+OLD: یہاں کے گرنتھی نے بتایا: "نانک کی سمادھی کے برابر ان کی ایک قبر ہے۔" اُس وقت یہاں کے گرنتھی اندرجیت تھے۔
+NEW: اُس وقت یہاں کے گرنتھی اندرجیت تھے۔ انہوں نے بتایا: "نانک کی سمادھی کے برابر ان کی ایک قبر ہے۔"
+
+5 APPLIED
+OLD: اور ان کا کلام گانے والے مردانہ کے والدین بھی۔
+NEW: اور گرو کا کلام گانے والے مردانہ کے والدین بھی۔
+
+6 APPLIED (the gloss of the familiar word ڈیرا is dropped; "made their homes in it" is kept as آ کر بس گئے)
+OLD: اور مرید جوق در جوق اس ڈیرے یعنی بستی میں آ کر یہیں بس گئے۔
+NEW: اور مرید جوق در جوق اس ڈیرے میں آ کر بس گئے۔
+
+7 REJECTED (the English says "such humiliating tasks"; ذلت آمیز is exactly that word, while ادنیٰ, "menial", would weaken it)
+
+8 APPLIED
+OLD: یہ بانی سکھوں کی مقدس کتاب آدی گرنتھ کے حصے کے طور پر مرتب کی۔
+NEW: یہ بانی سکھوں کی مقدس کتاب آدی گرنتھ میں شامل کر کے مرتب کی۔
+
+9 APPLIED, extended (sentences 2 and 4 of the paragraph now open with انہوں نے, which follows a sentence whose subject is گرو نانک. Sentence 3, اس انتخاب کے ذریعے گرو نانک نے, keeps the name because the sentence before ends with انہیں = Lehna. Sentence 5, on his death, keeps the name. Who did what is unchanged)
+OLD: گرو نانک نے لہنا کا نام بدل کر
+NEW: انہوں نے لہنا کا نام بدل کر
+OLD: اپنے بیٹوں کی برہمی سے بچنے کے لیے گرو نانک نے گرو انگد سے کہا
+NEW: اپنے بیٹوں کی برہمی سے بچنے کے لیے انہوں نے گرو انگد سے کہا
+
+10 MODIFIED (V3's وہ would change the referent. The English has "Local people still came to the grave", a wider group than "Local Muslims" in the sentence before, so مقامی لوگ stays. The repetition is broken in the third sentence instead, "Among local Muslims there was a belief")
+OLD: مقامی مسلمانوں کا عقیدہ تھا کہ دریا
+NEW: آس پاس کے مسلمانوں میں یہ عقیدہ پایا جاتا تھا کہ دریا
+
+11 MODIFIED (V3's مل کر, "together", adds a sense the English "the singing of hymns" does not have)
+OLD: *کیرتن* یعنی بھجنوں کا گانا، اور لنگر۔
+NEW: *کیرتن* یعنی بھجن گانا، اور لنگر۔
+
+V3 notes acted on:
+- choppy opening of خالق کا مسکن joined
+OLD: گرو نانک 1469 میں ننکانہ صاحب میں پیدا ہوئے۔ اس شہر کا پرانا نام تلونڈی تھا۔ گرو نانک کی زندگی کا بڑا حصہ اس سرزمین پر گزرا جو آج پاکستان ہے۔
+NEW: گرو نانک 1469 میں ننکانہ صاحب میں پیدا ہوئے، جس کا پرانا نام تلونڈی تھا، اور ان کی زندگی کا بڑا حصہ اس سرزمین پر گزرا جو آج پاکستان ہے۔
+- لنگر three times in one sentence reduced to one
+OLD: امیر مسلمان گھرانے لنگر پکانے کے لیے رقم دیتے تھے، اور یہ اس استھان کے لیے ان کا نذرانہ تھا؛ لنگر کی لکڑی
+NEW: امیر مسلمان گھرانے اسے پکانے کے لیے رقم دیتے تھے، اور یہ اس استھان کے لیے ان کا نذرانہ تھا؛ اس کی لکڑی
+V3 notes not acted on: the eyewitness past tense (the English is in the same tense; framing it as a visit would add a fact); the mixed روایات/روایتیں and اس/اُس (both are standard); the opening sentence (V3 calls it acceptable).

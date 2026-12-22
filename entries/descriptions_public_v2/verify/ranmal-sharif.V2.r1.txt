@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Overview: "the mother shrine of that order" is rendered مرکزی آستانہ (central shrine). The meaning is close enough to pass, but اس سلسلے کا اولین اور مرکزی آستانہ would carry "mother" more exactly.
+2. The Master and His Disciples, Hafiz Tahir paragraph: English gives the saint's call in reported speech ("Hafiz Tahir was to come to him, for his share was with the saint"). The Urdu turns it into direct speech after فرمایا: (حافظ طاہر، ادھر آؤ، تمہارا حصہ ہمارے پاس ہے). The meaning is the same and there are no quotation marks, so it is acceptable. A reported form (فرمایا کہ حافظ طاہر ان کے پاس آئیں، ان کا حصہ ان کے پاس ہے) would follow the English more closely.
+3. The Shrine and Its Devotion: سالانہ عرس ... بڑی تعداد میں یہاں جمع ہوتے ہیں adds "in large numbers" where this sentence of the English has none. The Overview already says the ʿurs "draws great crowds", so the article adds no new fact. Dropping بڑی تعداد میں would match this sentence exactly.
+4. Dropped glosses (darbar, ʿurs, Hajj, qutb, wali, zikr, bai'at, pir, khalifa, jazb/sukr, karamat, majzub, faqir, sama, qawwali, naat, langar, chronogram, pir-e fayyaz) and removed italics are deliberate under the brief. They are not omissions.

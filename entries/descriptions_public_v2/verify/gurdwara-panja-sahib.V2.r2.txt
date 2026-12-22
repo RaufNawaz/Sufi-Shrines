@@ -1,0 +1,13 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope: a diff of verify/gurdwara-panja-sahib.ur.r1.backup.md against the current .ur.md shows 8 changed paragraphs (lines 11, 19, 25, 39, 45, 53, 55, 57). They match the OLD/NEW pairs in verify/gurdwara-panja-sahib.ur.r1.changes.txt and the "## Urdu round 1 fixes" section of the notes exactly. Nothing else changed.
+2. Line 11 "عام طور پر بیان کیا جاتا ہے کہ یہ واقعہ ... ایک اُداسی کے دوران پیش آیا": the English "Tradition sets it" is still a hedge, and "often dated to around 1521" and "early sixteenth century" survive. "عام طور پر" ("generally") is slightly stronger than the bare "Tradition", but it does not turn the claim into fact, and "accounts differ" still comes right before it. Acceptable. The English "it" is the Guru's coming, so "گرو ... یہاں آئے" would be closer still (see the V3 r2 notes).
+3. Line 19 "چشموں کا پانی تالابوں میں جمع ہوتا ہے اور عقیدت مند ان میں اشنان کرتے ہیں": this matches "whose waters gather into pools where devotees bathe". The "ان" refers to تالابوں. Nothing is added or lost.
+4. Line 25 "گرو نانک کے وہ عقیدت بھرے اشعار جن میں ... رنگ ہے *بانی* کہلاتے ہیں": this keeps the facts (bani, Guru Arjan Dev as the fifth Guru, 1604, compiled into scripture). The restrictive "وہ ... جن میں" could suggest that only some of his verses are bani, where the English apposition equates the two. The old wording ("ان ... اشعار ... جن میں") had the same reading and passed V2 in round 1, so this is not a new loss.
+5. Line 39 "اورنگ زیب کے زمانے کے یہ پیروکار": this correctly points back to the followers of the first sentence ("those followers"), and the split adds no link the English lacks. "مانا جاتا ہے" keeps the hedge "is believed".
+6. Line 45 "بریک لگائی": the meaning is unchanged.
+7. Line 53: "کچھ عرصہ قبل تک" = "until recently". "یہ جلوس اب ... رہنے لگا تھا" = "it now remained" in a past narrative, which is correct. ", اور اس پر کہا:" makes the speaking verb explicit, and the subject is still Avtar Kaur. That is the English sense, and nothing is added.
+8. Line 55 "نئی بنی ہوئی دو منزلہ عمارت میں تھا": newly built, two storeys and behind the residential quarters are all kept. "Hall" becomes "a hall housed in a building", which is a harmless shift.
+9. Line 57 "یہ کہہ کر": this makes explicit that Surjeet Singh spoke the quote, as the English implies. The age (35), Peshawar, Pathan Sikh and 2011 are unchanged.
+10. Mechanics: 22 asterisks (balanced, the same as the backup). There are no Latin letters, no em, en or hyphen dashes and no Eastern digits. The digits are all ones the English has. Both Gurmukhi verse passages are byte-identical to the English.

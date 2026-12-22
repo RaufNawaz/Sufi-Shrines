@@ -1,0 +1,14 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. [diff] The diff between r2.backup.md and the article shows exactly the nine changes in r2.changes.txt: V1 1 (the deletion and the addition), V1 notes 1 and 2, and V4 1 to 6. Nothing else changed.
+2. [incorrupt body] "It is told that seventy years after his death, when the Chenab was in flood, his coffin was taken out of the grave, and all who saw it were astonished that his whole body was sound." This follows Sharib (team version, line 157) closely and is framed as a wonder. It now sits after his death in The Seeker and is no longer in the shrine section next to the moves of the tomb, so it is not counted as one of them. This meets the v1 consensus choice. The Seeker's last paragraph is 843 characters, under the limit.
+3. [father] "though accounts of the father's name differ" keeps the consensus clause exactly as v1 worded it. "The father refused an order to return to Kohistan and came to Shorkot" is a supported compression of Sharib: orders to send him back, his refusal, then Shorkot. Cutting Multan adds nothing and misstates nothing.
+4. [Shah Habibullah] "saying that he did not hold the blessing Sultan Bahu deserved" keeps the team's sense ("the blessing he deserved was not with him") and does not take up the round 2 "not his to give". "he" after "Shah Habibullah ... saying" points to Shah Habibullah, which is correct.
+5. [other fixes] All supported:
+   - "at once" for "in a moment" keeps the meaning and stays framed by "it is told".
+   - "who bore him eight sons" is the team's "from the four were born eight sons".
+   - "A wonder is told of this too" matches the single gold wonder.
+   - The cut of the jugular vein sentence removes no fact the verse needs. The quoted stanza is untouched.
+   - The silver and gold sentence keeps its wording and "he writes" (team version, line 147). As the opener of the closing paragraph it is still attributed to his writings.
+6. [checks] No quotation was touched. The branch's "accounts of its name differ" clause is kept. No pronoun now points to the wrong person.

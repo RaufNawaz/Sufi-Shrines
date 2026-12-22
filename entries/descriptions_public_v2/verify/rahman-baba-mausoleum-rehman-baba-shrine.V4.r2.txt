@@ -1,0 +1,8 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 stumble] "One of his most quoted teachings runs, in sense:" -> "In sense" is still there from round 1 and still puzzles a general reader. It reads like a typo, and the reader can't tell that it means "this is the gist, not his exact words". -> Replace with: "One of his most quoted teachings runs:"
+
+2. [7 stumble / repetition] "In March 2009 it was severely damaged by a bombing, though accounts of the attack differ. It was an attack on the tolerant, musical devotion the shrine represents." -> The hedge still leaves the reader asking what is disputed, and "attack" closes one sentence and opens the next, so the pair reads as clumsy. -> Replace with: "In March 2009 it was severely damaged by a bombing, an attack on the tolerant, musical devotion the shrine represents, though accounts of it differ."
+
+NOTES: The round 1 fixes worked. The life section no longer repeats itself, the Hajj aside is gone, "For all that" now bridges the scholar's point well enough, and the close is short and ends on a strong image ("hearth of Pashto poetry"). The opening says plainly what the place is, whose it is and why poets and singers come. Every term is explained (Pashto, Sufis, Chishti, Diwan, Qur'an, rabab, ʿurs, mushaira). The structural limits remain, and cutting can't fix them. The life has no turning point. There are only two quotations, and only one is his own words, given as a prose gist rather than verse. The shrine stays abstract beyond "the rites of devotion". "Again and again, in that spirit, he preaches..." after the quotation is a little flat but carries the story on. "Pashto speaking world" would usually take a hyphen. Once the two fixes above are made, this should pass.

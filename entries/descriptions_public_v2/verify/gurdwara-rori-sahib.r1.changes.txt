@@ -1,0 +1,46 @@
+Round 1 changes to entries/descriptions_public_v2/gurdwara-rori-sahib.md (backup: scratchpad gurdwara-rori-sahib.r1.bak.md). Reorders (V4 4, V4 10) are shown as whole OLD/NEW passages; MOVED sentences noted in the notes file.
+
+OLD: the Guru and his companion Bhai Mardana, the Muslim minstrel who travelled with him. Its name
+NEW: the Guru and his companion Bhai Mardana, the Muslim minstrel who travelled with him; *Bhai*, brother, is a title of honour. Its name
+
+OLD: *Bhai*, brother, is a title given to Mardana for the exalted status he holds in the Sikh religion, and Mardana was his real name. A minstrel
+NEW: Mardana holds an exalted status in the Sikh religion. A minstrel
+
+OLD: he is said to have declared, after vanishing for a week in the stream at Sultanpur: "There is only one God. There is no Hindu, no Mussalman." The words offended both Hindus and Muslims. His advice to his two companions was
+NEW: he is said to have vanished into the stream at Sultanpur for a week and afterwards to have declared: "There is only one God. There is no Hindu, no Mussalman." His saying that there was no Hindu or Muslim offended both Hindus and Muslims. His advice to the two companions who travelled with him was
+
+OLD: carried Lalo's *roti* to Bhago's house. Whether recounted as history or as a story that teaches, the episode fixed Eminabad in Sikh memory as a place where Guru Nanak honoured the dignity of honest work. The Guru's teaching that there was no Hindu and no Muslim is said to have been questioned at the court of Malik Bhago in Eminabad, as it was elsewhere.
+NEW: carried Lalo's *roti* to Bhago's house. The Guru's teaching that there was no Hindu and no Muslim is said to have been questioned at the court of Malik Bhago in Eminabad, as it was elsewhere. Whether recounted as history or as a story that teaches, the episode fixed Eminabad in Sikh memory as a place where Guru Nanak honoured the dignity of honest work.
+
+OLD: The town is also associated with the turbulence of Babur's invasion. Babur, after two minor raids, invaded the Punjab a third time, reaching as far as Sialkot. Tradition holds that Guru Nanak witnessed the sack of Saidpur by the Mughal armies around 1520 or 1521. It is told that the Guru and Mardana were taken captive at Saidpur. The janamsakhis
+NEW: The town is also associated with the turbulence of the invasion of the Mughal Babur, who after two minor raids invaded the Punjab a third time, reaching as far as Sialkot. Tradition holds that Guru Nanak witnessed the sack of Saidpur by the Mughal armies around 1520 or 1521, and it is told that the Guru and Mardana were taken captive at Saidpur. The janamsakhis
+
+OLD: It is the poem most closely tied to Eminabad, a long poem written at the time Babur attacked the Punjab, destroying the cities of Eminabad and Lahore on the way. In it Nanak lays the blame of Babur's wrath at God's feet.
+NEW: It is the poem most closely tied to Eminabad, written when Babur attacked the Punjab and destroyed Eminabad and Lahore on the way, and in it Nanak lays the blame of Babur's wrath at God's feet.
+
+OLD: he joined Nanak at Sultanpur, and soon afterwards Nanak left Sultanpur with Mardana beside him.
+NEW: he joined Nanak at Sultanpur, and soon afterwards the two set out from there together.
+
+OLD: the divinely inspired verses that Nanak sang, his *bani*,
+NEW: the divinely inspired verses that Nanak sang, the Guru's *bani*,
+
+OLD: His *aarti*, the hymn
+NEW: The Guru's *aarti*, the hymn
+
+OLD: Ever since his time, his descendants as well as other Muslim *kirtan* performers performed at Sikh gurdwaras, a tradition that was disrupted at Partition, the division of the subcontinent in 1947.
+NEW: From his time until Partition, the division of the subcontinent in 1947, his descendants and other Muslim *kirtan* performers performed at Sikh gurdwaras; Partition disrupted the tradition.
+
+OLD: as the highest worship. Whoever arrived at midnight speaking Baba Nanak's name they treated as a brother and a friend and served, even a stranger, a thief, a highwayman or an evildoer. The tradition of *langar*, the free communal kitchen, is believed to have begun with Guru Nanak.
+NEW: as the highest worship. The tradition of *langar*, the free communal kitchen, is believed to have begun with Guru Nanak. Whoever arrived at midnight speaking Baba Nanak's name his followers treated as a brother and a friend and served, even a stranger, a thief, a highwayman or an evildoer.
+
+OLD: who came from a family of carpenters and created the effect of woodcutting from the use of bricks. Over the doorway a verse from the Guru Granth Sahib was carved with an artistic effect of bricks. Visitors took off their shoes at the portal. Beside the gateway was a small courtyard with several rooms, and the gurdwara's caretakers were Pathan Sikhs who had moved there from Nankana Sahib.
+NEW: who came from a family of carpenters and made brick look like carved wood; over the doorway a verse from the Guru Granth Sahib was carved in brick. Visitors took off their shoes at the portal.
+
+OLD: and for decades it stood largely neglected; accounts of its state in those years differ. A bazaar for the sale of buffaloes used to be set up on the gurdwara's premises.
+NEW: and for decades it stood largely neglected, and a bazaar for the sale of buffaloes used to be set up on its premises; accounts of its state in those years differ.
+
+OLD: the shrine has again received visitors: Sikh *jathas*, or pilgrim parties, travelling from India and from the worldwide diaspora. Security officials came to be posted there at all times, and Sikh pilgrims came every year. Its very name
+NEW: the shrine has again received visitors: Sikh *jathas*, or pilgrim parties, travelling from India and from the worldwide diaspora. Sikh pilgrims came every year, and security officials came to be posted there at all times. Its very name
+
+OLD: devotion. It is also a shrine of the friendship
+NEW: devotion. And it is a shrine, too, of the friendship

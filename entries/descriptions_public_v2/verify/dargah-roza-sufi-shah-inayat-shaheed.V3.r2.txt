@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The diff with .bak_coord matches the changes file exactly; no other sentence moved. All nine round 1 changes read as natural, educated Urdu. They introduce no agreement, postposition or calque fault, and the file has no Latin letters, no dashes and balanced asterisks (16). Optional notes, recorded and not applied:
+1. Change 2: "وہ چیز چاہتے تھے جسے" is a little colloquial for this register; "وہی کچھ چاہتے تھے جسے" or "اس حد تک ... جسے" would read slightly more literary.
+2. Change 3: "سجادہ نشینوں میں سے ایک صوفی حضرت عبدالستار شاہ نے" can for a moment read "ایک" as "a certain Sufi". It is acceptable; the honorific was kept on fidelity grounds (the English keeps the two names apart), which outweighs the round 1 style point.
+3. Change 4: "دلپت صوفی بھی ... اور ان کا کلام بھی" puts بھی twice in one sentence; it is tolerable, since each بھی does its own work.
+4. Change 6: "جھوک اور سندھ کی ایک اور صوفی گدی دڑازہ" puts two اور close together and might briefly parse as "of Jhok and Sindh". It is resolved at once by "وہ دو بڑی روایات", so it is not a fault.
+5. Change 7: the full name "عبدالقادر جیلانی" now appears twice in one sentence. That is preferable to the bare surname, but "ایسے ہی ایک کشف میں حضرت جیلانی نے" or "انہی بزرگ نے" would avoid the repetition, if the house style allows.
+6. Change 9: "شاہ عبداللطیف" now opens two consecutive sentences ("ممکن ہے شاہ عبداللطیف نے ..." / "شاہ عبداللطیف نے ...")؛ "انہی شاہ عبداللطیف نے" or merging the two sentences with "اور" would vary it, but the explicit name correctly resolves the pronoun round 1 flagged.

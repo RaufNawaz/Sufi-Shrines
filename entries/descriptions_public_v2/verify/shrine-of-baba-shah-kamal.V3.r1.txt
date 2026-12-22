@@ -1,0 +1,15 @@
+VERDICT: FAIL
+ISSUES:
+1. [calque / unidiomatic collocation] "اور یہ دونوں مل کر لاہور کے اس علاقے کی اس مذہبی شناخت کو پختہ کرنے میں مدد دیتے ہیں کہ یہ صوفی عقیدت کا ایک تاریخی مرکز ہے۔" -> "پختہ کرنے میں مدد دیتے ہیں" copies the English "help reinforce", the doubled "اس ... اس" is clumsy, and "یہ دونوں" is loose because the sentence has named only one shrine. -> شاہ کمال کے بھائی کا مزار آج بھی قریب ہی قائم ہے، اور یہ دونوں مزار مل کر لاہور کے اس علاقے کی یہ پہچان اور پختہ کرتے ہیں کہ وہ صوفی عقیدت کا ایک تاریخی مرکز ہے۔
+2. [tangled sentence / calque] "یوں یہ لقب انہی باہم پیوستہ صوفی سلسلوں سے شاہ کمال کی وابستگی کی طرف اشارہ کرتا ہے جن سے قریب ہی واقع ان کے بھائی کا مزار بھی منسوب ہے۔" -> "باہم پیوستہ" reads as a translation of "intertwined". The long noun chain "سلسلوں سے شاہ کمال کی وابستگی کی طرف" also puts the relative clause far from its head, so the sentence has to be read twice. -> یوں یہ لقب شاہ کمال کو انہی باہم مربوط سلسلوں سے جوڑتا ہے جن سے قریب ہی واقع ان کے بھائی کا مزار بھی منسوب ہے۔
+3. [ambiguous pronoun] "یہ مقبرہ مسجد اور قبرستان پر مشتمل ایک احاطے کا حصہ ہے، اور اس قبرستان میں اب بھی تدفین ہوتی ہے۔ یہ حکومتِ پنجاب کے محکمۂ اوقاف کی ملکیت ہے۔" -> The nearest noun is "قبرستان", so the "یہ" that opens the ownership sentence seems to point to the graveyard and not the tomb. The same applies to "اسے" in the next sentence. Name the subject. -> یہ مقبرہ حکومتِ پنجاب کے محکمۂ اوقاف کی ملکیت ہے۔ (If the ownership statement actually refers to the whole complex, use "یہ احاطہ" instead.)
+NOTES:
+- The paragraph on the saint's period opens with "روایتیں مختلف ہیں", and the paragraph before it ends with the same phrase. Consider "شاہ کمال کے زمانے کے بارے میں بھی اختلاف ہے" to avoid the echo.
+- "دونوں بھائیوں کا ذکر ہمیشہ ساتھ ساتھ ہوتا رہا" would read better as "ہوتا آیا ہے".
+- "اور بعد میں یہ بھائی ایک ساتھ" would read better as "دونوں بھائی".
+- "اور اس پر ایک ہشت پہلو گنبد تھا": "اس پر" could refer to the platform. "اور اس کے اوپر" makes clear that it means the tomb.
+- "لاہور میں ایک کے بعد ایک عمارت ڈھائی جاتی رہی، اور اس مقبرے کے بچ رہنے کا سبب..." would hold together better as "جب لاہور میں ایک کے بعد ایک عمارت ڈھائی جا رہی تھی تو اس مقبرے کے بچ رہنے کا سبب...".
+- The point that the brother's shrine is nearby comes up three times (introduction, silsila paragraph, closing). The final repetition could be trimmed.
+- "تاریخی دور کی یادگاروں" is a slightly stiff collocation. Keep it if it is the department's official category name.
+- "جس میں سہروردی نسبت کے ساتھ قادری سلسلے کا نام بھی شامل ہے" mostly restates the title just given and could be shortened.
+- Punctuation, digits, asterisks and spelling are otherwise consistent. There are no dashes and no Latin letters.

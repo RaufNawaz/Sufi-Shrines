@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: Glosses of dargah and mandir in the Delhi paragraph are folded into plain Urdu explanation without the terms repeated, which is acceptable under the brief. "Closer to home" rendered as خود اس صوبے کا حال یہ ہے, and "significant out of all proportion to its modest size" split into two clauses; both keep the meaning. All hedges (tradition, it is not settled, no consensus, roughly, partly of legend, it has been said) are preserved; quotations, dates (1947, 2000) and headings correspond.

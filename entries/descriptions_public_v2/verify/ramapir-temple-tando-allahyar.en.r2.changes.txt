@@ -1,0 +1,21 @@
+Coordinator's round 2 edits (late round, in the verifiers' wording where usable)
+
+1. (V4 r2 issue 1 (reorder: the main temple clause moves to The Temple and Its Flame))
+OLD: His principal shrine stands at Ramdevra, also called Runicha, in the Jaisalmer region of Rajasthan. The temple at Tando Allahyar, whose legend traces its flame to Ramdevra, has also been called his main temple.
+NEW: His principal shrine stands at Ramdevra, also called Runicha, in the Jaisalmer region of Rajasthan.
+
+2. (V4 r2 issue 1, V4's wording)
+OLD: At Tando Allahyar, though, he has a temple of his own, and its legend reaches back to his shrine in Rajasthan.
+NEW: At Tando Allahyar, though, he has a temple of his own, one that has also been called his main temple, and its legend reaches back to his shrine in Rajasthan.
+
+3. (V4 r2 issue 2, V4's wording except 'in his master's honour' kept from the team version (V4's 'in honour of Ramdev Pir' would interpret the source))
+OLD: The temple's legend tells that a devotee carried an earthen lamp from the original shrine at Ramdevra, some four hundred and sixty kilometres to the north east, across what is now the frontier between India and Pakistan. At Tando Allahyar, the legend continues, he enshrined its flame and founded the temple in his master's honour.
+NEW: A devotee, it is said, carried an earthen lamp from the original shrine at Ramdevra, some four hundred and sixty kilometres to the north east, across what is now the frontier between India and Pakistan, and at Tando Allahyar enshrined its flame and founded the temple in his master's honour.
+
+4. (V4 r2 issue 3, V4's wording)
+OLD: honoured inside temples dedicated to other gods, those worshipped across India:
+NEW: honoured inside the temples of the gods worshipped across India:
+
+5. (V1 r2 optional note (the two quotations are by one scholar))
+OLD: As one scholar of Sindh's devotion puts it, recalling
+NEW: As the same scholar puts it, recalling

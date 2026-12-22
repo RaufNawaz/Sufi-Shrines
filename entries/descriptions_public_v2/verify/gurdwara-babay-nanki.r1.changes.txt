@@ -1,0 +1,21 @@
+gurdwara-babay-nanki: round 1 fixes (English)
+
+V1 (PASS, no issues)
+V1 note 1: applied. "says plainly who stood first in devotion" becomes "names the most devoted", closer to "most ardent".
+V1 note 2: not changed beyond V4 issue 2 below; the river in the disappearance scene stays unnamed.
+V1 notes 3 to 6: no change needed (checks that hold).
+
+V4
+1: modified. Pronouns fixed ("her parents' home", "Tripta's marriage", "the baby had been born in her mother's family home"); the doubled "Tradition holds ... According to tradition" fixed by giving the naming as "Nanak, it is said, was in turn named after his sister"; the quotation kept with its "According to tradition" framing, introduced as the place the gurdwara is held to mark.
+2: modified. River not named (the team version does not name it in this scene); the link made with "In the story of that revelation, when Nanak disappeared in the river", which rests on the team version setting the scene in the story of Nanak's call.
+3: applied. Stops, the unexplained decision and the doubled mud and sugar removed; "visit her and her husband" rests on Khalid and Qaiser.
+4: applied. Sri Chand introduced once; "took ... into her care for a time" for "temporarily adopt".
+5: applied. Death in two sentences; "died before her brother" rests on Dhillon.
+6: applied. Bhai Bannu paragraph cut (not about Nanaki; removes the Adi Granth / Guru Granth Sahib double naming).
+7: applied. Hall and balcony paragraph cut; langar sentence moved into the early twenty first century paragraph, with "the gurdwara's grounds" so "its" cannot point at the Thara Sahib.
+8: applied. "renewal" to "repair", birth year dropped, "though he was not a Sikh" moved forward, register raised ("very poor state", "outer structure was restored", the team version's own "restored").
+9: applied. Ghulab Singh sentence and the land dispute clause cut; the buffalo pool kept.
+10: applied. "Sultanpur Lodhi" becomes "Sultanpur", the name used throughout the article.
+V4 notes: Partition gloss not added (the team version gives no wording for it beyond the Board's gloss); "It is told" and "tradition holds" thinned slightly by fix 1; heading kept.
+
+Checker: ok    gurdwara-babay-nanki  v1 11122 -> v2 6461 prose chars without verse (0.58), 3 quotations (exit 0)

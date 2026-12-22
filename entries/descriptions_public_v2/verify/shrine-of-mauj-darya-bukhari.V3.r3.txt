@@ -1,0 +1,4 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/shrine-of-mauj-darya-bukhari.ur.r3.changes.txt; diff against verify/shrine-of-mauj-darya-bukhari.ur.r3.backup.md checked.
+ISSUES: none
+NOTES: All three round 2 V3 issues are resolved, each applied in V3's own wording. (1) "کہا گیا تھا" now agrees in tense with "1880 کی دہائی میں ... ایک کتبہ تھا" in the preceding sentence. (2) "مزار کو غسل دیا جاتا ہے، چادر بدلی جاتی ہے" is the idiomatic collocation for the grave; dropping "اس کی" leaves no dangling reference, and مزار introduces no new repetition in the sentence or its neighbours. (3) "آبپاشی کے کھاری پانی کے دعا سے میٹھا ہو جانے کا قصہ" correctly puts the subject of the verbal noun in the genitive; the کے ... کے ... کا chain is a little dense but standard educated Urdu, and agreement with "منسوب ہے" and the following "اگرچہ" clause is intact. No Latin letters, dashes or new asterisks introduced by the changes.

@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The changed sentence "اور یہ دونوں مزار مل کر لاہور کے اس علاقے کی یہ مذہبی پہچان پختہ کرنے میں مدد دیتے ہیں کہ وہ صوفی عقیدت کا ایک تاریخی مرکز ہے۔" is grammatical, idiomatic Urdu. "پختہ کرنے میں مدد دیتے ہیں" is the standard construction (infinitive oblique + میں مدد دینا). The plural "دیتے ہیں" agrees with "یہ دونوں مزار", and the "یہ ... کہ" complement structure still holds after the change. Taste only: "مل کر" next to "مدد دیتے ہیں" leans a little toward redundancy, but it is natural and needs no change.

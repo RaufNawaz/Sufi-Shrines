@@ -1,0 +1,39 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Both round 1 issues are applied correctly. "Nanak is held to have been a spiritual follower of the Sufi saint Baba Farid, and at Pak Pattan, it is said, he met the saint's spiritual descendants and collected his poetry." uses V1's wording and no longer says that Pak Pattan was Baba Farid's home. "and most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims" brings back the team version's "Most of the newcomers". The Aurangzeb anchor on the followers' service of the traveller is back as well.
+- I checked every change against the team version, using the change list and a word diff against /home/claude/backup/gurdwara-sri-kiara-sahib.r1.md. Each change is supported, and no other text moved.
+  - The birth sentence was reordered and keeps its clause on differing accounts. The temple prayer keeps its hedge, now as a "though" clause.
+  - The glosses are definitional: "a dervish, or Muslim holy man"; "the Sufi line of thought, the mystical path of Islam"; "the Muslim pilgrimage"; "the house of worship there towards which Muslims turn in prayer".
+  - "Mardana, a singer" follows Bhandari's "a singer named Mardana". Treating him as the same man as Khalid's Bhai Mardana is the merger that v1 accepted (v1 notes, point 7).
+  - "It was at Sultanpur ... that he vanished into a stream" matches the team version's "vanished in the stream".
+  - "drew people to devotion" is a fair plain rendering of "drew people into the snare of devotion".
+  - The successor sentence now reads "Lehna, to whom he gave the title of Guru Angad". Bhandari's "a Khatri" has been dropped, which is a permitted cut.
+  - "when a man named Karori calls a cure a miracle" is supported by the team version's "tells Karori, who calls his cure a miracle".
+  - "Then, Kartar recalled, Giani Pratap came" keeps the order the team version implies: the barren years after Partition first, then his arrival. The decision to stay comes from the other book's sentence. v1 used the same construction and it passed.
+  - "Most of the town's gurdwaras were kept locked all year round and opened only at the time of the festival." follows "All year round most of them remain locked, only to be opened at the time of the festival".
+  - The Muslim devotion sentence was moved and still says "his shrine" (the Guru's), as the team version does. It does not place those Muslims at Kiara Sahib.
+- "At the festival of 2011, the pilgrims from India came by train ..." This year anchor is new in v2. The v1 notes (Time anchors) deliberately told the pilgrims' journey "in the past with no year". The team version gives 2011 only for the attendance and the festival's dates, and it describes the journey in the habitual present ("come by train"). Both come from the same eyewitness chapter (A White Trail, pp. 222-223), and the chapter's "this year" is 2011, so the anchor is defensible and makes the claim narrower, not wider. That is why it is not an issue. A safer form, and the one the v1 notes recorded, is "At the festival, the pilgrims from India came by train ...". If the writer keeps 2011, record the change of anchor in the v2 notes.
+- "Later, after Pak Pattan, Nanak came back to Talwandi ... and he sat by Rai Bular, who was sick and dying." comes from Dhillon's janamsakhi retelling. The Baba Farid sentence now stands between it and the earlier "they tell", so the frame from that "they tell" is weaker. The episode is not a miracle, so it is acceptable. An optional fix is "Later, after Pak Pattan, the stories go on, Nanak came back to Talwandi ...".
+- Two notes from round 1 still stand, and neither is an issue. "he came out with words that set one God above the divisions of faith" is a lead-in close to the sense of the quotation. "The same conviction runs through his hymns." is a narrative link supported by the verse that follows.
+- Quotations checked verbatim, each attributed to the right person:
+  - Prose quotations: "it is our actions and our actions alone", "There is only one God. There is no Hindu, no Mussalman.", "That would be Nanak's religion.", "Just some mud", "there is no such thing as a miracle", "the honoured field", "the one devoted to service".
+  - Verse: the English rendering *My Master is One / He is One, brother, the only One* is in the team version, and the Gurmukhi original above it is carried by the v1 file.
+- The consensus choices in the v1 notes are followed:
+  - the miracle as the site tells it, with one clause that accounts differ
+  - the name Kiara Sahib
+  - Rai Bular as the son of Rai Bhoe, the local and Muslim landlord
+  - "several" gurdwaras, with no count
+  - care after Partition, with its clause and with Kartar and Giani Pratap
+  - birth at Talwandi in 1469
+  - the temple prayer
+  - "in his childhood"
+  - the marriage on 24 September 1487, with its clause
+  - four journeys lasting more than twenty years
+  - death on 22 September 1539, with its clause
+  - Lehna as successor
+  - the Kaaba legend in Khalid's telling
+  - "the holiest town of the Sikh world after Amritsar"
+- Nothing rests on the [OCR?] "Raj Kumar". There is no citation, source narration, signposting or archive language, and no em or en dash. The core identity is kept: the place, Guru Nanak and the Sikh faith, the miracle of the field, who comes and when, and his central teaching (one God above the divisions of faith, service of the traveller, the langar). The checker (--english-only) exits 0 at 0.64 of v1.

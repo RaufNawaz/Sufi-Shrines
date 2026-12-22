@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 2 issue 1 is resolved. The sentence now reads "and in his long introduction he gave more than a third of 225 pages to explaining and defending *samaʿ*", which keeps the team version's wording ("devotes more than a third of 225 pages to the exposition and defense of") and its ambiguity as to whether the 225 pages are the introduction or the whole book, as v1 judgement call 13 intended.
+- A full recheck of every other sentence finds each one supported by the team version, with no embellishment. The one quotation (the Layla passage, set as the gist of the song) is verbatim. The verse line and its rendering are as the team version has them. The v1 consensus choices hold: 1845 with its clause, 1901 with no clause, Seraiki, Captain Wahid Bakhsh Siyal, the Sayyid Koreja family and Khwaja Farid. The uncertain "Yā-ā-r Farīd" invocation is still left out. There is no citation, source narration or process language, and the prose has no hyphens or dashes. The Bibliography is verbatim. The core identity and the spiritual heart are intact.
+- Carried over from round 2, minor and optional: "verse by poets who were not Sindhis sometimes plays a part in worship" uses the present tense where the team version uses the past ("played a liturgical role during the performances"). "sometimes played a part in worship" would match exactly.

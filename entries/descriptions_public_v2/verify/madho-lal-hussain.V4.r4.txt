@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+- Round 3 fixes read well. The *faqr* sentence now gives "Its" a clear referent. The Hir and Ranjha gloss now sits right after the mother kafi. The scribe paragraph runs in order and ends on the bards, which leads into the qawwals. "Their names, too, were woven together" puts cause and effect the right way round. "Pir Muhammad wrote" removes the ambiguous "He". The moved "The devotion here ..." paragraph follows the devotees at the twin graves, and the visitor numbers now run straight into the Mela Chiraghan.
+- Taste: "When the waters shifted the grave, he is said to have told them, they should dig ..." Madho has just been sent away, so "them" has no named antecedent. Readers will take it to mean his followers, so this is not a stumble.
+- Taste, as in rounds 2 and 3: "near Holi, the Hindu festival of colours" can still read as a place.
+- Taste: The Ranjit Singh sentence (silver bungalow, "to the north and west of the enclosure", offerings and robes of honour) is the most catalogue-like moment late in the piece. It is one sentence inside a paragraph that lands well, and there is no room to cut.
+- Taste: "To this day ... in the city today ... still" in one sentence. "Hussain, laughing like a woman" may make a reader pause, but it is vivid and comes from the source.
+- Taste: The shrine section runs to seven paragraphs, which is more than the brief's guide of about four. It moves from the scene to devotion, the building, the ʿurs, its three days, the fair's past and the close, and it does not drag. It stands, since no cuts are possible.
+- Not re-asked: the wahdat al-wujud gloss (declined for fidelity), the order of the twelve-year and twenty-year passages, the hedges on dates and on Madho in the poems, and the inseparable / Ganga miracle / mutual order.
+- The six verses are well chosen and well introduced. The police verse, the mother kafi and the "white garb" kafi carry his spirit best. The article reads as one story, from scholar to ecstatic, through the trials and the poetry, to the love, the vigil and the lamps, and the close lands.

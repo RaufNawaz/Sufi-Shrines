@@ -1,0 +1,37 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [6/4] Overview: "the shrine of Hazrat Baba Fariduddin Mas‘ud Ganjshakar" -> "Hazrat" is an unexplained honorific in the very first sentence, and "Mas‘ud" uses a different apostrophe from "Mas'ud" later on. -> "the shrine of Baba Fariduddin Mas'ud Ganjshakar"
+
+2. [4] Overview: "The master of the great Nizamuddin Auliya, he made the town..." -> A new reader has never heard of Nizamuddin, so "the great" means nothing to them. The article itself later sends him to Delhi as Farid's successor. -> "The master of Nizamuddin Auliya, who would become the great Chishti saint of Delhi, he made the town..."
+
+3. [3] Para "His father, most often named Shaikh Jamal al-Din Sulaiman, died..." -> This is a fact sheet of four names. It pulls the brother, Hansi and Ajodhan in before the reader knows them, and the next paragraph then starts again with "His mother". -> Merge it into the next paragraph as: "Farid's own given name was Mas'ud. His father, most often named Shaikh Jamal al-Din Sulaiman, was a scholar and died while his son was still a small child, and it was his mother, most often named Qursum Khatun, who exerted the greater influence on the future saint. An exceedingly pious woman who prayed through long vigils at night, she first set him on the path of prayer. She was remembered as a woman whose prayers were answered..." (the rest of that paragraph unchanged). Move the brother sentence to the mother's-disappearance paragraph (see issue 4).
+
+4. [3] "His mother is said to have vanished on the road. When he settled at Ajodhan he asked Najib al-Din to bring her there from Hansi or Delhi." -> This introduces Najib al-Din where he first matters. -> "His mother is said to have vanished on the road. His younger brother, Najib al-Din, became his disciple and *khalifa*, his deputy, and carried the family's messages between Hansi and Ajodhan; when the saint settled at Ajodhan he asked Najib al-Din to bring their mother there from Hansi or Delhi."
+
+5. [3] "Baba Farid was felt to carry an inner spiritual heat and force that could either propel others or singe them, depending on the sincerity of their approach to him." -> At the end of the salt-and-relics paragraph this sentence is orphaned. It is the natural key to the stories of power and anger. -> Move it so it directly follows "Some stories turn on his power, and on his anger." The salt paragraph then ends on the cured sick man.
+
+6. [5] "His verse is still sung. At one *ʿurs*... A song called his most popular *qawwali* runs:" -> The introduction tells the reader only that the song is popular, not why it matters, and the verse that follows is left hanging. -> "A song called his most popular *qawwali* speaks in the voice he made his own, the wife parted from her husband:"
+
+7. [7] "In one, the giving of a cap as a mark of initiation shows presumption" -> The syntax is hard to parse. -> "In one, to give a cap as the mark of initiation is presumption"
+
+8. [2/3] The Shrine section (17 paragraphs) reads as an inventory. A visitor's view, the rulers, the caste ranks, the music, the kitchen and the order all alternate. -> Reorder the paragraphs, with no change of wording, to: "With Baba Farid's death began..." / "The shrine stands on top of a mound..." / "Today there is always a rush..." / "*Qawwali*, the devotional music..." / "On one visit the *langar* hall..." / "The grandest building in the complex..." / "Its keepers have been..." / "The saint's descendants grew so numerous..." / "Around the shrine there grew..." / "Disciples regularly made religious vows..." / "The Chishti Sabiri order, which bears Sabir's name..." / "The grave chamber is closed to women..." / "For the Chishti Sabiri order..." / "Shahidullah Faridi..." / "Baba Farid is said to go on speaking..." / "Hindus and Sikhs have come too..." / "His day is kept far from Pakpattan...". This keeps what a visitor sees together (music leads straight into "the *langar* hall stood behind the *qawwals*") and introduces the Chishti Sabiri order before the women paragraph refers to it.
+
+9. [1/2] "Muhammad Ghaws, a master of the Shattari order, dreamt that he came face to face with Baba Farid in one of the highest celestial realms." -> This is a list item in the dream paragraph with an unexplained order name, and it slows the run-up to "You are my books!" -> CUT
+
+10. [1/2] "In Lahore the silk worker Shaikh Faiz Bakhsh kept seventeen *ʿurs* a year, among them Khwaja Farid al-Din's, and at each he had food cooked in plenty and given out to the poor and needy." -> This is catalogue at the tail of an already long section, just before the ʿurs. -> CUT
+
+11. [2] "The Gate remains closed throughout the year until the evening of the anniversary, when it is opened by the Diwan; to pass through it is a ritual reenactment of the saint's eternal union with God." -> This repeats what the reader was told two paragraphs earlier ("opened only once a year, at the saint's ʿurs"). -> "On the evening of the anniversary the Diwan opens the Gate, and to pass through it is a ritual reenactment of the saint's eternal union with God."
+
+12. [3] "Through Nizamuddin and Sabir the order divided. The centuries old division between its two great branches stems from his time, and the branches are named after Ala al-Din Ali Sabir and Nizamuddin Auliya." -> It says the same thing twice. -> "Through Nizamuddin and Sabir the order divided: the centuries old division between its two great branches, named after Ala al-Din Ali Sabir and Nizamuddin Auliya, stems from his time."
+
+The cuts total roughly 330 characters (issues 1, 9, 10 and 11). Everything else is reordering or rephrasing.
+
+NOTES:
+- Possible slip: the burial paragraph says "the door of the house was broken up and its bricks set in the grave", but earlier the saint "strictly forbade burnt bricks" and lived behind mud walls. An alert reader will notice. Check how the source words it; if it means unburnt bricks, "its mud bricks" would fix it.
+- Possible slip: "so saving Baba Farid from obscurity" jars with an article that calls him the Punjab's most beloved saint. If the source supports "saving his verse from obscurity", that wording would read better.
+- "The Master of Ajodhan" is very long (about 24 paragraphs). The middle stretch drags: the children list, the warrant-sealing rule, Jamal's maidservant, and the Sabir paragraph with its "all this is told as tradition" hedge. If any cut budget remains, the clearest single cut is "The fifth, Shaikh Yaqub, ... died in obscurity."
+- Several names are left unexplained because the article gives no gloss to work from, and that is acceptable: Amir Khusrau, Qazi Hamid al-Din Nagori, Khwaja Mu'in al-Din and Ajmer, Umar ibn al-Khattab, "Tughluq architecture" and "Gurmukhi". The *Nafi* pun on "benefit" will be lost on most readers (already declined).
+- The teaching paragraph of maxims ("Fasting, he said... Love has a hundred stations... Four questions...") is close to a list, but each line carries his spirit. Taste.
+- The quotations are well chosen and the two Punjabi couplets are the high point. Short prose quotations are now numerous ("Farid! Farid!", "the Second Adam", "we smaller people", "You are my books!"), but each one lands.
+- The opening and the close both do their job.

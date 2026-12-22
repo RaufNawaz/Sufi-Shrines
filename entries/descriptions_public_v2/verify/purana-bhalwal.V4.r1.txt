@@ -1,0 +1,32 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [6/4] "stands the shrine of Hazrat Shah Sulaiman Nuri." -> "Hazrat" is an honorific the reader is never told about, and it adds nothing in the first line. -> "stands the shrine of Shah Sulaiman Nuri."
+
+2. [1/3] "His father is remembered as Shaikh Abdullah, known as Mian Mangu, or simply Mangu, and is said to have lived in the village of Bhalwal. Accounts of the family's caste differ. Besides Nuri, the saint is also known as Shah Sulaiman Qadri." -> This reads like a catalogue: alternative names, a caste dispute that leads nowhere, and a second alias. It stalls the story just as the life begins. -> "His father, Shaikh Abdullah, known as Mian Mangu, is said to have lived in the village of Bhalwal."
+
+3. [7/3] Two paragraphs in a row give the master's name two ways: "Shah Maroof Khushabi of the nearby town of Khushab" and then "Shah Maruf Chishti". The reader can't tell whether this is one man or two. The order is also backwards: he is sent to Bhalwal as an accomplished disciple, and only afterwards are we told the master "marked Sulaiman out while he was still a child." -> Move the third paragraph ("In the history of the Sufi orders...") so it comes before "At the shrine his spiritual guide...", and rephrase it as: "In the histories of the Sufi orders, his line is most often traced from Shah Maruf Chishti, a master who held authority to initiate disciples in both the Qadiri and the Chishti orders. Shah Maruf is said to have marked Sulaiman out while he was still a child, and Shah Sulaiman is counted his *khalifa*, or spiritual deputy." Then start the next paragraph: "At the shrine this guide, or *pir*, is remembered as Shah Maroof Khushabi of the nearby town of Khushab." (The writer should confirm against the team version that the two names mean the same man. If they do not, say so plainly.)
+
+4. [3] "The saint's own way of devotion is remembered too." -> This is a filler sentence that tells the reader nothing. -> CUT, and start the paragraph: "It is said that he listened to *sama*..."
+
+5. [2] "His whole life was spent in guiding students." -> This repeats the earlier "spent the rest of his life in devotion, in instruction..." and lets the paragraph go flat at its end. -> CUT.
+
+6. [1] "Haji Muhammad Naushah Ganj Bakhsh, also known as Shaikh Haji Muhammad Qadri, was brought to him by Mulla Karim al-Din." -> An alias and a go-between's name, neither of which the story needs. -> "Haji Muhammad Naushah Ganj Bakhsh was brought to him."
+
+7. [3/1] The death paragraph ("Tradition gives him a remarkably long life...") comes after the paragraph that sums up his legacy, so the life ends after its own summing-up. It also repeats 1604 twice and leaves the Hijri year unexplained. "Remarkably" is the writer's colour. -> Move it to sit straight after the *sama*/*bai'at* paragraph, and rephrase: "Tradition gives him a long life, from the early sixteenth century until 1604, the year the shrine keeps, though accounts differ. He is said to have died at a great age on the night of the 27th of Ramadan, one of the most sacred nights of the Muslim calendar. That detail has only deepened the reverence in which he is held." The Naushah paragraph then closes the section.
+
+8. [3] "As the newer town of Bhalwal grew up around the railway, the shrine anchored the older village of Purana, or 'old', Bhalwal." -> This is town history inside the paragraph about what a visitor sees, and the opening already says the place is the old settlement. -> CUT.
+
+9. [1/4/7] "In the Punjab this music has a character of its own, its tunes shaped by stress and its drum marking the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*." -> This is technical musicology, and Uttar Pradesh means nothing to a general reader. It is the point where the ending starts to drag. -> CUT.
+
+10. [5] "As one scholar of Sufism put it of Sind and the Punjab, 'Both provinces have also produced hymns extolling the great masters of the mystical orders'... Their imagery 'could easily be understood by everybody in the village'." -> This is the article's only quotation, and it is a general remark about provincial hymns. It shows nothing of Shah Sulaiman's spirit. Its second fragment hangs loose: whose imagery? Meanwhile the material that is his (his ecstasy in *sama*, his feeding of the poor) has no voice at all. -> Recast it as one sentence: "The gathering draws on the Punjab's old tradition of village hymns to the Sufi masters, above all ʿAbd al-Qadir Gilani, the founder of Shah Sulaiman's own order: songs whose imagery, as one scholar of Sufism put it, 'could easily be understood by everybody in the village'." The writer should check the team version for any line by or about the saint himself. If there is none, it is right that the article quotes him nowhere.
+
+11. [2/1] "and, like many such sites, under the general oversight of the provincial Auqaf administration, the government department of religious endowments." -> Administrative fact-sheet material in the closing stretch. -> CUT. The sentence should end at "cared for by the descendants and devotees of the saint."
+
+12. [4/7] "never won the fame of the great saints Data Ganj Bakhsh or Baba Farid beyond his own region." -> These two names arrive unexplained in the last paragraph. -> "Shah Sulaiman never won the fame of the Punjab's greatest saints beyond his own region."
+
+NOTES:
+- The life is the strongest part: the "generous king" title paid off by the feeding of travellers, the ecstasy in *sama*, the death on the 27th of Ramadan. After the cuts above, the shape holds: opening, master, devotion, death, legacy, living shrine.
+- "tie threads of intention" will puzzle some readers. Leave it unless the team version says what the threads mean.
+- The closing line is sound but abstract. If the team version allows it, ending on the generosity behind *Sakhi Badshah* would carry the saint's heart to the final line better than "centre of blessing and continuity".
+- "Qadiri path" and "*Qadiriyya*" sit close together. That is acceptable, because the opening glosses the order.

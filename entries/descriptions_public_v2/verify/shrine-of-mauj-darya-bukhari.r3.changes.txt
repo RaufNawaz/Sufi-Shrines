@@ -1,0 +1,23 @@
+Round 3 changes (coordinator, late round: verifier fixes applied in the verifiers' own wording after V1 r2 PASS and V4 r2 FAIL). Backup of the text V1 r2 and V4 r2 read: verify/shrine-of-mauj-darya-bukhari.r3.backup.md
+
+V4 r2 issue 1 APPLIED (V4's alternative wording: 'this bounty' kept, sentence split, 'he')
+OLD: One story is told of a *ber* tree, the jujube, in the courtyard of her house, at a time when the saint was in the courtyard of the *khanqah*. When Miran Muhammad Shah asked where she had got this bounty, she answered that this wealth was her ancestral inheritance.
+NEW: One story is told of a *ber* tree, the jujube, in the courtyard of her house. The saint was then in the courtyard of the *khanqah*, and when he asked where she had got this bounty, she answered that this wealth was her ancestral inheritance.
+
+V4 r2 issue 2 APPLIED (reorder, part 1: sentence removed from His Household)
+OLD:  and Shihab-ud-Din was buried elsewhere. The saint's *langar*, devotees say, has continued under his descendants to this day.
+NEW:  and Shihab-ud-Din was buried elsewhere.
+
+V4 r2 issue 2 APPLIED (reorder, part 2: same sentence closes the article)
+OLD: It is also said that books about him by Muslim, Hindu and Sikh authors alike are widely read.
+NEW: It is also said that books about him by Muslim, Hindu and Sikh authors alike are widely read. The saint's *langar*, devotees say, has continued under his descendants to this day.
+
+V4 r2 issue 4 APPLIED
+OLD: came of the Sadaat of Uch Sharif, the *sayyids*, or descendants of the Prophet, of that town.
+NEW: came of the Sadaat, the *sayyids* or descendants of the Prophet, of Uch Sharif.
+
+V1 r2 note 1 APPLIED (precision: the team version puts the hundreds at more than one langar)
+OLD: Hundreds of the poor and destitute ate at his *langar*.
+NEW: Hundreds of the poor and destitute ate at his *langars*.
+
+V4 r2 issue 3 REJECTED (cut of the Persian chronogram): Rauf ruled on 30 October 2026 that the chronogram be restored (recorded in the v1 notes); v2 keeps it. The writer kept it for that reason in round 1 too.

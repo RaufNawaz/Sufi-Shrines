@@ -1,0 +1,14 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 2 coordinator changes (r2.changes.txt, confirmed by r2.diff.txt to be the only lines moved) are all cuts or rephrasings and add nothing: the Sagala and 322 BC sentence cut; "and Ahmad Sirhindi studied there" cut; "and a gathering place of scholars" cut; "is dated to the year 1071 of the Islamic calendar" says the same as the team version's "dated 1071 AH"; "Then the surrounding lanes fill with pilgrims" carries the team version's "On such occasions the surrounding lanes fill with pilgrims" after the single yearly ʿurs. None of the cuts touches the core identity or the spiritual heart.
+- Full sentence by sentence sweep of the current text against the team version: every statement is supported. Who (a missionary warrior saint and shahid, Imam Sahib, distinct from Bari Imam of Nurpur Shahan near Islamabad), where (the heart of the old city of Sialkot, at the spot where he is traditionally believed to have died), why people come (the martyr held to be present and living; intercession, baraka, prayers, votive threads, blessings), the ʿurs with music, poetry and langar, the Auqaf administration, and his place as the spiritual founder of Muslim Sialkot are all intact.
+- Legends stay framed: "traditionally believed", "local tradition credits", "In the local telling", "he is said to have brought", "Tradition holds that he was killed by an unbeliever", "by tradition their graves lie within his shrine".
+- Disagreements follow the v1 consensus choices: dates (three or four centuries; the more common local account, medieval, often thirteenth or fourteenth century, "sometimes associates him with" Firuz Shah Tughlaq); who he was and his companions given only as differing, with Arabia kept outside the local telling; death "most tell that he fell in battle", no "local Hindu ruler"; no tenth century account, Zain al-Abidin, Zanjanis or death at prayer.
+- Nothing rests on an uncertain reading (no Lahiq, no Chishti tomb words, no "by chance" arrival, no "perhaps Shal").
+- The one quotation, "a place where divine lights are made manifest", is verbatim from the team version (Bhandari's words), attributed to an unnamed chronicler in the reign of Aurangzeb, a firm anchor; "opened" is the team version's own quotation marks.
+- No citation, source narration, signposting, archive or process language. Hyphens in the prose occur only in established name spellings (Ali-ul-Haq, al-Haq, al-Din, al-Hakim); no dashes; British spelling ("centres", "centre").
+- Taste, carried from round 2 and not a fault: with Ahmad Sirhindi now cut, the section names no holy man besides the "many Sufi missionaries", so "Of all the city's holy men and scholars" could be simply "It is Imam Sahib who is regarded ..."; it adds no fact.
+- Checker (--english-only): ok, v1 9421 to v2 5254 prose characters (0.56, floor 0.55), 1 quotation, exit 0.

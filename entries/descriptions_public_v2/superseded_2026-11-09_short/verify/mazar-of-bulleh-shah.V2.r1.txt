@@ -1,0 +1,11 @@
+VERDICT: FAIL
+ISSUES:
+1. [changed certainty] English: "Knowing Shah Inayat's fondness for music and dancing, he is said to have taken lessons with a dancing girl, then reappeared in Lahore one day dressed as a dancing girl himself, and danced and sang in front of Shah Inayat, who was won over by his performance and took him back into his favour." | Urdu: "کہا جاتا ہے کہ بلھے شاہ جانتے تھے کہ شاہ عنایت کو موسیقی اور رقص کا شوق ہے، اس لیے انہوں نے ایک رقاصہ سے یہ فن سیکھا۔ پھر ایک دن وہ خود رقاصہ کا لباس پہن کر لاہور میں آن موجود ہوئے اور شاہ عنایت کے سامنے ناچے گائے۔ شاہ عنایت ان کے فن پر ریجھ گئے اور ان پر پھر سے نظرِ کرم فرمائی۔" -> In English "is said" governs the whole sequence: the lessons, the reappearance in disguise, the dance and the reconciliation. In the Urdu, "کہا جاتا ہے" governs only "بلھے شاہ جانتے تھے..." (his knowing about the fondness). The lessons after "اس لیے", and the two sentences that follow, read as plain fact. -> corrected Urdu: "بلھے شاہ جانتے تھے کہ شاہ عنایت کو موسیقی اور رقص کا شوق ہے۔ کہا جاتا ہے کہ اسی لیے انہوں نے ایک رقاصہ سے یہ فن سیکھا، پھر ایک دن خود رقاصہ کا لباس پہن کر لاہور میں آن موجود ہوئے اور شاہ عنایت کے سامنے ناچے گائے، اور شاہ عنایت ان کے فن پر ایسے ریجھے کہ ان پر پھر سے نظرِ کرم فرمائی۔"
+NOTES: Style only, none of these needs a change for fidelity.
+- All verse lines match the English byte for byte.
+- The headings correspond to the English ones.
+- The dropped glosses (Sufi, Sayyid, murshid, bai'at/deputy, mullah/pandit, qawwals, mazar, fatiha, ʿurs) and the dropped credit lines are deliberate under the brief, so they are not omissions.
+- "انہوں نے بےباکی سے اعلان کیا" adds "boldly" to "he proclaimed". This is a small colouring of tone, not a new fact. Plain "اعلان کیا" would be closer.
+- "اسے پیتے ہی" ("immediately on drinking") is a little more pointed than English "so that". It stays inside the "ایک قصہ یہ ہے" framing.
+- "ان کا دعویٰ ہے" for the qawwals' "say" is slightly more sceptical than the English. The words are still attributed to the qawwals. "ان کا کہنا ہے" would be more neutral.
+- "مزار پر درج سال" renders "the year kept at his tomb". This is a reasonable reading, though "درج" suggests an inscription, which the English does not state outright.

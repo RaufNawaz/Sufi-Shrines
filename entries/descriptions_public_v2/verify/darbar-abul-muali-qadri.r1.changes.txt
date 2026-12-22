@@ -1,0 +1,92 @@
+darbar-abul-muali-qadri, round 1 changes (V1 r1 PASS with notes; V4 r1 FAIL, 17 issues)
+Backup of the draft before these changes: verify/darbar-abul-muali-qadri.r1.backup.md
+
+V1 note 1: APPLIED (precision of time anchors, in V1's wording)
+  OLD: In the nineteenth century the tomb was an octagonal building on a high platform, and it bore Arabic words saying that the friends of God do not die.
+  NEW: In the 1880s the tomb was an octagonal building on a high platform, and in the nineteenth century it bore Arabic words saying that the friends of God do not die.
+V1 notes 2 to 6: no change needed (V1 records them as supported or acceptable). Note 3's sequence point is met by V4 4 and V4 6.
+
+V4 1: APPLIED (reorder)
+  The paragraph "He married twice ... of sixty five." moved from the end of "Teacher of Lahore" to the end of "Stories Told of Him", after the rain story.
+  Antecedent check: its opening "He" now follows a paragraph whose last subjects are "the saint" and "Allah", so the person is named again:
+  OLD: He married twice, it is reported.
+  NEW: Shah Abul Muali married twice, it is reported.
+
+V4 2: APPLIED (reorder), with the opening word adjusted
+  The first two sentences of the halting places paragraph moved into "Teacher of Lahore", directly after "He came at his uncle's command, with the instruction, it is told, to spend his life in the path of Allah."
+  OLD: It is told, too, that on his way towards Lahore every place where he halted ...
+  NEW: It is told that on his way towards Lahore every place where he halted ...
+  ("too" dropped: it no longer follows other stories.) The third sentence moved to open "Stories Told of Him" (V4 3). The mosque and seminary sentence now opens a new paragraph so the first paragraph stays short.
+
+V4 3: APPLIED
+  OLD: Several incidents are told of the saint, and they are said to be widely known among devotees. Tellings differ over who received two of his gifts, but the shrine tells both stories of Dara Shikoh.
+  NEW (section opening): His miracles are said to be famous by the hundreds, and several incidents are said to be widely known among devotees.
+  NEW (end of the turban paragraph): Tellings differ over who received these two gifts, but the shrine tells both stories of Dara Shikoh.
+  The v1 consensus clause is kept whole; it now follows the two stories it qualifies.
+
+V4 4: APPLIED
+  OLD: Devotees tell how he found his master. While he was still searching for a spiritual master, it is reported, he set out ...
+  NEW: Devotees tell how he found his spiritual master in that same uncle. While he was still searching for a master, it is reported, he set out ...
+
+V4 5: MODIFIED
+  OLD: who answered him with a verse to the effect of: "Wander ... then say." His request for allegiance was accepted.
+  NEW: who answered him with a verse whose sense runs: "Wander ... then say." His request to pledge allegiance to him as his disciple was accepted.
+  Reason: V4's "that runs, in English:" would present the line as the verse itself; the team version gives it only "to the effect of", so the hedge is kept ("whose sense runs"). The allegiance gloss is applied as given ("as his disciple" for "as a disciple").
+
+V4 6: APPLIED
+  OLD: He became his uncle's disciple and his *khalifa*, the deputy who carries on a master's teaching, receiving from him the *khirqa*, the cloak, of *khilafat*, the authority to guide others.
+  NEW: In time he became his uncle's *khalifa*, the deputy who carries on a master's teaching, receiving from him the *khirqa*, the cloak that conferred *khilafat*, the authority to guide others.
+
+V4 7: APPLIED
+  OLD: One night, between sleep and waking, his pir took him by the hand ...
+  NEW: One night, between sleep and waking, his pir, his spiritual master, took him by the hand ...
+  (Glossary: Pir, Sufi spiritual guide/master. The sentence has seven commas, under the R5 limit.)
+
+V4 8: APPLIED
+  OLD: where Abu al-Maali Iraqi sat on the right and his pir on the left
+  NEW: where a namesake, Abu al-Maali Iraqi, sat on the right and his pir on the left
+
+V4 9: APPLIED
+  OLD: into the presence of the holy and exalted one, and that he should wait for that hour.
+  NEW: into the presence of that holy and exalted one, Ghaus al-Azam, and that he should wait for that hour.
+  (The team version's next sentence takes him into the assembly of Ghawth al-Azam, so the identification adds no fact.)
+
+V4 10: MODIFIED
+  OLD: He did not agree that the bond of love is useless after death: in his view love is lawful and proper in every state. On opposing the self, he held that the self's opposition is a good omen, as the call of a crow on the roof is good news that a guest is coming.
+  NEW: He rejected the view that the bond of love is useless after death: love, he held, is lawful and proper in every state. On the struggle against one's own self, he held that the self's opposition is a good omen, just as the call of a crow on the roof is good news that a guest is coming.
+  Reason: the first sentence and "On the struggle against one's own self" as given; "the self's opposition" kept in place of V4's "the self's resistance", which is the team version's wording and avoids changing the teaching. "And" at the start not added.
+
+V4 11: APPLIED
+  OLD: In one couplet he acknowledges the favours of his pir, Shaikh Dawood, and names him:
+  NEW: Among his verses is one for his own master:
+
+V4 12: APPLIED
+  OLD: the couple are said to have given her considerable wealth and lands entirely to charitable purposes.
+  NEW: the couple are said to have given all her considerable wealth and lands to charity.
+
+V4 13: APPLIED
+  OLD: In the 1880s four graves lay on the platform inside: those of the saint, of his eldest son Shah Muhammad Baqir, of Shah Muhammad Raza and of Haji Muhammad Fazl.
+  NEW: In the 1880s four graves lay on the platform inside, among them the saint's and his eldest son Shah Muhammad Baqir's.
+  ("Around them" in the next sentence still refers to the four graves.)
+
+V4 14: APPLIED
+  OLD: The mosque was built by the saint in his lifetime and rebuilt under the Sikhs by a general of the artillery, and the well in the mosque was built by the saint himself.
+  NEW: The saint built the mosque and its well in his lifetime, and under the Sikhs a general of the artillery rebuilt the mosque.
+
+V4 15: APPLIED (reorder)
+  The paragraph "Custodianship is reported to have passed from the saint to his sons ... the department of religious endowments." moved after the mosque and complex paragraph, closing "The Tomb". It names "the saint", so no antecedent changes.
+
+V4 16: MODIFIED
+  OLD: Its programme includes the Chadar Poshi, the laying of the shroud; the Mela Chiraghan, the festival of lights; a gathering of *naʿt*; dhol drumming and *dhamal*, the ecstatic dance of the Sufis; *qawwali*, the devotional music of the Sufis; the Ghusal, the ritual washing; and *langar*.
+  NEW: Its programme includes the Chadar Poshi, the laying of the shroud, the Ghusal, the ritual washing, and the Mela Chiraghan, the festival of lights. There is *qawwali*, the devotional music of the Sufis, dhol drumming and *dhamal*, the ecstatic dance of the Sufis, a gathering of *naʿt*, and *langar*.
+  Reason: split into two sentences as V4 gives them, but "programme includes" is kept in place of V4's "rites include", because the Mela Chiraghan is a festival, not a rite.
+
+V4 17: APPLIED
+  OLD: the year the shrine keeps is 980 AH.
+  NEW: the year the shrine keeps is 980 of the Hijri calendar.
+  The later "1024 AH" left as V4 advises.
+
+V4 NOTES: not applied (taste). These are the merging of the "accounts differ" clauses (it would move a hedge across clauses), one spelling for Sheikh/Shaikh and Abul Muali/Abu al-Maali (the names stay as the team version gives them), and identifications of Dara Shikoh, Niyamat Ali's relation and Hakim Afzal Agha's office (the team version gives none of them).
+
+Counts: V1 1 applied. V4 14 applied (3 of them reorders), 3 modified (5, 10, 16), 0 rejected.
+Checker: ok    darbar-abul-muali-qadri  v1 17689 -> v2 11120 prose chars without verse (0.63), 3 quotations, exit 0.

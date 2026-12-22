@@ -1,0 +1,5 @@
+Round 2 coordinator fixes (V1 PASS r2, V4 FAIL r2).
+V4 1 applied: the birthplace quotation and the clause paraphrasing it cut; the sentence ends "Nanak, it is said, was in turn named after his sister." The gurdwara section still says it is held to stand where the home of Nanak's maternal family used to be. Two counted quotations remain ("He is a very sensible person." and the most ardent disciples line), plus "My brother will return safe".
+V4 2 applied: "Later his followers built a gurdwara here, honouring the village as the janamasthan ...", so the spot is named once.
+V1 note 1 applied: "In another story, told by one storyteller, it was his sister ...", so the mud and sugar tale is not tied to the Dera Chahal journey (the team version says nothing ties it there).
+Checker: ok, 0.57 of v1, 2 quotations.

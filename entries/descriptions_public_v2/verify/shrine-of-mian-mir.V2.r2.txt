@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+Diff result: diff of verify/shrine-of-mian-mir.ur.r1.backup.md against shrine-of-mian-mir.ur.md shows exactly four changed lines (3, 33, 35, 43), and each matches one entry in shrine-of-mian-mir.ur.r1.changes.txt. Nothing else in the file changed.
+
+1. [V2 note 1, line 3] "In the Dharampura area of Lahore, once the garden suburb of Baghbanpura" | لاہور کا علاقہ دھرم پورہ کبھی باغبان پورہ کہلانے والی باغوں بھری مضافاتی بستی تھا -> faithful. Baghbanpura is now clearly the name of the suburb, as the English apposition intends, and not a separate place it belonged to. "once" is کبھی ... تھا. Nothing is added or lost.
+2. [V3 3, line 33] "he would try to dissuade the emperor and his sons from any act he judged unjust or unethical" | ... جسے وہ خود ناانصافی یا اخلاق کے منافی سمجھتے تھے -> faithful. خود only fixes the judgment on Mian Mir, which is what the English "he judged" means. It does not change certainty or add a fact.
+3. [V3 2, line 35] "a rich body of tales of karamat gathered around Mian Mir; his wonders were said to be beyond counting" | میاں میر سے بھی بہت سی داستانیں وابستہ ہو گئیں، اور ان کی کرامات بے شمار بتائی جاتی تھیں -> faithful. The first clause no longer says "of karamat", but the second clause names کرامات in the same sentence, and the stories that follow are all wonder tales. The reader still learns that the tales are of miracles, so this is not an omission. "said to be" is kept as بتائی جاتی تھیں.
+4. [V3 1, line 43] "the Qadiri school he founded in Lahore formed a close and sympathetic link with the Sikhs of that time" | لاہور میں میاں میر کے قائم کردہ قادری مکتب کا اس زمانے کے سکھوں سے قریبی اور ہمدردانہ رشتہ استوار ہوا -> faithful. The founder is now named as Mian Mir, which is the English referent, and the earlier misreading that the Gurus founded the school is gone.

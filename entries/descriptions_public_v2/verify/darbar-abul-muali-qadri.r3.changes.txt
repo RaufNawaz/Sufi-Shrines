@@ -1,0 +1,18 @@
+Round 3 changes (coordinator, late round: verifier fixes applied in the verifiers' own wording after V1 r2 PASS and V4 r2 FAIL). Backup of the text V1 r2 and V4 r2 read: verify/darbar-abul-muali-qadri.r3.backup.md
+
+V4 r2 issues 1 and 3 MODIFIED: opening rephrased as V4 asked; the death clause is CUT rather than resolved, because the team version itself reads 'a daughter of Dawood Bandgi Kirmani, who died some time after the marriage' and does not settle whether the wife or Dawood died (resolving it would rest on an uncertain reading)
+OLD: Shah Abul Muali married twice, it is reported. His first wife was a daughter of Dawood Bandgi Kirmani, who died some time after the marriage, and his second a daughter of the Emperor Shah Jahangir; the couple are said to have given all her considerable wealth and lands to charity.
+NEW: Of his own household it is reported that Shah Abul Muali married twice. His first wife was a daughter of Dawood Bandgi Kirmani; his second was a daughter of the Emperor Shah Jahangir, and the couple are said to have given all her considerable wealth and lands to charity.
+
+V4 r2 issue 2 APPLIED
+OLD: In the 1880s the tomb was an octagonal building on a high platform, and in the nineteenth century it bore Arabic words saying that the friends of God do not die. In the 1880s four graves lay on the platform inside, among them the saint's and his eldest son Shah Muhammad Baqir's. Around them on all four sides stood a wooden lattice the height of a man.
+NEW: In the 1880s the tomb was an octagonal building on a high platform. Four graves lay on the platform inside, among them the saint's and his eldest son Shah Muhammad Baqir's, and around them on all four sides stood a wooden lattice the height of a man. In the nineteenth century the tomb bore Arabic words saying that the friends of God do not die.
+
+V1 r2 note 1 APPLIED (referent)
+OLD: His miracles are said to be famous
+NEW: The saint's miracles are said to be famous
+
+V1 r2 note 2 APPLIED (precision)
+OLD: His most famous book is
+NEW: His best known book is
+

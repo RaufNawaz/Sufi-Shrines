@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Saint, para 2: "then the great seat of learning in Sindh" | "اس زمانے میں سندھ کا سب سے بڑا علمی مرکز" -> the superlative is a shade stronger than the English. It is acceptable as the sense of "the great seat", but "سندھ کا عظیم علمی مرکز" would match the English more closely.
+2. Sindh in His Time, para 1: "The shrine, or darbar" | "ولی کا مزار یا دربار" -> "ولی کا" is a harmless specification of "shrine" and adds no fact. "مزار یا دربار" alone would also do.
+3. The glosses dropped for dargah, Sufis, khanqah, khalifas, Sayyids, pirs, qazi and Sultan al-Aulia, and the italics removed from ordinary words, follow the brief. They are not omissions.

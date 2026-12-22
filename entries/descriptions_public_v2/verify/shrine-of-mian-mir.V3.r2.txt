@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+Diff check: only lines 3, 33, 35 and 43 differ from the r1 backup, which are the four listed changes. No other text was touched, so no new fault was introduced elsewhere.
+
+1. Line 3, "کبھی باغبان پورہ کہلانے والی باغوں بھری مضافاتی بستی تھا": کہلانے والی agrees correctly with بستی (feminine). The copula تھا agrees with the subject علاقہ دھرم پورہ, as in the r1 text. This is acceptable Urdu, because the verb follows the subject when the predicate is a noun. The relation between the two places is now clear. Two compound modifiers stand before بستی (کہلانے والی and باغوں بھری), which is a little heavy but reads naturally.
+2. Line 33, "جسے وہ خود ناانصافی یا اخلاق کے منافی سمجھتے تھے": خود ties the judgment to the main subject, so the ambiguity is resolved. The main clause keeps the bare habitual کوشش کرتے and the relative clause ends in سمجھتے تھے. This mix is normal in literary Urdu and reads fine. There is no doubled word.
+3. Line 35, "میاں میر سے بھی بہت سی داستانیں وابستہ ہو گئیں، اور ان کی کرامات بے شمار بتائی جاتی تھیں": the repetition is gone. داستانیں / وابستہ ہو گئیں agree in feminine plural, and کرامات / بتائی جاتی تھیں agree in feminine plural. ان کی clearly points to Mian Mir.
+4. Line 43, "اور لاہور میں میاں میر کے قائم کردہ قادری مکتب کا ... رشتہ استوار ہوا": the founder is now clear. Repeating the name does not create a repetition inside the sentence. The previous sentence opens with میاں میر, and the next sentence has میاں میر ہی کو, but each use falls in a separate sentence, so this is acceptable.
+
+Taste: the r1 style notes that were not taken up (لنگر ... بعض اوقات دن میں دو بار بھی; آگرہ جاتے ہوئے راستے میں) remain optional and do not block a PASS.

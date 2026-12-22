@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Saint / Before the Authorities, para 4 ("before the high walls of the Red Fort in Lahore" | "لاہور کے شاہی قلعے کی اونچی سرخ فصیلوں"): the Lahore Fort is rendered by its usual Urdu name شاہی قلعہ, and "red" moves onto the walls. The meaning holds and this is the normal Urdu name, so it is not a changed fact.
+2. The Poetry, para 7 ("don't call him a master" | "اسے استاد نہ کہو"): استاد is accurate, but in a Sufi setting پیر or مرشد would carry the sense of a spiritual master better, for example "اسے پیر نہ کہو". This is a style choice for V3.
+3. The translator credit lines after the three English-only verse renderings (Naveed Alam; Ghulam Yaqoob Anwar adapted by Scott Kugle; Scott Kugle) are left out of the Urdu. The brief allows this: no credit line, no Latin, and the English page carries the credit.
+4. Familiar glosses are dropped as the brief allows (Sufi, darbar, dervish, faqir, madrasa, Siraiki, priestly caste, Shawwal, dhol, qawwali, langar, Ranjit Singh "the Sikh ruler of the Punjab", Karbala "where the Prophet's grandson Husain was martyred", Haqiqat al-Fuqara "Truth of the Saints"). None of them adds a new fact.
+5. Madho Lal, last para ("beside the friend whose name he bore" | "اسی دوست کے پہلو میں ... جس کے نام کے ساتھ ان کا نام ہمیشہ کے لیے جڑ گیا تھا"): this is a paraphrase that keeps the meaning of the joined names. A closer rendering would be "جس کا نام ان کے نام سے جڑا تھا".
+6. The Shrine, last para: "Punjab" moves from "one of the Punjab's most cherished symbols" to "پنجاب کی جس سرزمین". The meaning is the same because the English land is the Punjab.
+7. Hassu Teli story ("When challenged again" | "جب حسو نے پھر طعنہ دیا"): the Urdu names Hassu as the challenger. This makes explicit what the English implies and is not an addition.

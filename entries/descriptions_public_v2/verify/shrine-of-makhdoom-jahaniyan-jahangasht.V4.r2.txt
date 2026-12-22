@@ -1,0 +1,27 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [catalogue / order] Teaching and Prayer, last two paragraphs: "Among his other *khalifas*, or spiritual deputies, was Qazi Abd al-Malik, known as Shah Ajal." ; "Of his disciples, Shaikh Rajgiri, to whom he gave the title *Akhi*, settled at Kanauj, Shaikh Siraj Sukhta made Kalpi a centre of the order, and Sayyid Muhammad Isfahani revived it in Kashmir." ; "Ashraf Jahangir Simnani came to Uch and drew on his spiritual grace and blessings." -> five new names and three towns the reader has never met, placed just before the wonders and death, so the life story stalls in a roll call; the sentence before already says the order spread to Gujarat, the Punjab and Kashmir. -> exact fix: CUT all three sentences (about 370 characters).
+
+2. [stumble] "His successor was his younger brother, Raju Qattal, "the Slayer", who won fame for his militant evangelism; his *sajjada*, the prayer carpet and seat of a saint's successor, passed to his brother and not to his son." -> says the brother succeeded him twice in one sentence. -> exact fix: "His *sajjada*, the prayer carpet and seat of a saint's successor, passed not to his son but to his younger brother, Raju Qattal, "the Slayer", who won fame for his militant evangelism."
+   With issue 1 applied, join what remains of the two paragraphs into one: "His *sajjada*, ... militant evangelism. In his time the Suhrawardi order spread from Uch to Gujarat, the Punjab and Kashmir. *Malang* dervishes, wandering ascetics, were counted among his *murids* in every quarter, and they performed the *dhikr* aloud. His descendants and disciples spread the *Jalali* Bukhari line far and wide, a lineage of sayyids who remained religiously and politically prominent for centuries."
+
+3. [stumble] Teaching and Prayer: "On a visit to Delhi he called on Ahmad-i Khattu and embraced him, telling him that he reminded him of his friend, Baba Ishaq." -> follows the claim that his embrace drew in the other person's gift, but nothing is drawn in; two unexplained names and an anecdote with no point leave the reader wondering what happened. -> exact fix: CUT
+
+4. [unexplained] Counsel to Sultans: "the Samma ruler, Jam Jauna" -> "Samma" is a dynasty name the reader is not given and cannot place. -> exact fix: "the ruler of Thatta, Jam Jauna"
+
+5. [quotation intro / connection] "His answer was that Muslims "should pray and give the money..."" -> opens a new paragraph with an "answer" to which no question was put; the reader has to look back to see what is being answered. -> exact fix: "Instead, he taught, Muslims "should pray and give the money, which otherwise would be used on crackers and lamps, to the poor"."
+
+6. [unexplained] Wonders and Death: "the tomb of Hazrat Jamal al-Din Khandan" -> "Hazrat" is an unexplained title, and the man was introduced as "Shaikh" in the childhood story. -> exact fix: "the tomb of Shaikh Jamal al-Din Khandan"
+
+7. [catalogue] The Making of a Saint: "to finish two textbooks of Islamic law, the *Hidaya* and the *Bazdawi*, under Shaikh Musa and Maulana Majd al-Din, and then he went to Medina" -> two more teachers' names in a paragraph already full of them; they play no part. -> exact fix: "to finish two textbooks of Islamic law, the *Hidaya* and the *Bazdawi*, and then he went to Medina"
+
+(Net loss across all fixes: about 570 characters, within the 600 budget. If the budget is tighter than stated, drop issue 7 first.)
+
+NOTES:
+- "Most accounts place his grave at Uch" still reads oddly in an article about his shrine at Uch; left alone as a fidelity wording.
+- "I am not a man" still needs a word on what "man" means; cannot be fixed without adding.
+- The Overview line "He urged Sufis to visit rulers to win help for the deprived" is repeated almost verbatim at the end of the Khan Jahan story; acceptable as a summary, but the second occurrence could be tightened later.
+- The Teaching section remains a run of rulings (Shab-i Barat, Hindi names, imams, Akhi, two khirqas, Wahdat al-Wujud, three conditions); it holds together, but it is the driest stretch in the piece.
+- The Panipat saint "found Makhdoom Jahaniyan in the throes of death" at Delhi, a paragraph before his actual death bed at Uch; a reader may briefly think these are the same moment.
+- The execution of Nawahun, told without comment, may jar a general reader; taste.

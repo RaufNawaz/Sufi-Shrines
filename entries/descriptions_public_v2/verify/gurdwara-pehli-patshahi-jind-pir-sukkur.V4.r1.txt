@@ -1,0 +1,58 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [6/4] "By tradition it marks a spot graced by Guru Nanak, the first Guru, or *Pehli Patshahi*," -> a reader who has never heard of Sikhism is not told whose first Guru this is, so the opening does not say plainly whose place it is. -> "By tradition it marks a spot graced by Guru Nanak, the first Guru of the Sikhs, or *Pehli Patshahi*,"
+
+2. [4/7] "The gurdwara is a characteristic monument of Sindh's syncretic Nanakpanthi tradition, the tradition of the followers of the path of Nanak." -> "syncretic" is jargon, and "the tradition of ... the path of" is circular. -> "The gurdwara is a characteristic monument of Sindh's Nanakpanthis, the followers of the path of Nanak, among whom Hindu and Sikh devotion meet."
+
+3. [1] "His father was Kalyan Chand Das Bedi, affectionately called Mehta Kalu, accountant to the Bhatti family under Rai Bular." -> catalogue of names that never return and do not serve the story. -> CUT
+
+4. [7] "Guru Nanak, the first Guru, is believed to be the founder of Sikhism." -> repeats "the first Guru" from the opening and from item 1's fix. -> "Guru Nanak is believed to be the founder of Sikhism."
+
+5. [4] "In the same tellings he became well acquainted with the dervish Sayyad Hussain and gained an intimate knowledge of the Sufi line of thought." -> "dervish" and "Sufi" are never explained anywhere in the article, and the article's whole point is Nanak crossing between Hindu and Muslim. -> "In the same tellings he became well acquainted with a Muslim holy man, the dervish Sayyad Hussain, and gained an intimate knowledge of the Sufi, or Muslim mystical, line of thought."
+
+6. [7] "he moved to Sultanpur, around 60 kilometres from Talwandi," -> Talwandi has not been mentioned; the reader was told he was born in Nankana Sahib and will not know these are the same place. -> "he moved to Sultanpur, around 60 kilometres from his birthplace,"
+
+7. [1/4] "Like Kabir, he used the *doha*, an old popular Prakrit and Hindi metre in which a couplet is put together where the two verses rhyme." -> encyclopedic aside; Kabir and Prakrit are unexplained and the sentence breaks the run from "the unity of God" to the verse on the oneness of God. -> "He often used the *doha*, an old popular form of rhyming couplet."
+
+8. [7] "Baba Nanak, as the Guru was also called, composed verses in Hindi on the truth of God, and in them he set out the unity of God. The word *bani* means devotional verses such as his: verses of supplication, entreaty, humility and reverence." -> the definition of *bani* interrupts and reads as a glossary entry. -> REORDER/REPHRASE: "Baba Nanak, as the Guru was also called, composed verses in Hindi on the truth of God. Such devotional verses are called *bani*: verses of supplication, entreaty, humility and reverence. In them he set out the unity of God." (then item 7's sentence, then "On the oneness of God he sang:")
+
+9. [3/7] "Accounts of how many journeys he made differ, but they lasted more than twenty years." -> new section opens on a bare "he" after a verse; the reader needs the subject. -> "Accounts of how many journeys Guru Nanak made differ, but together they lasted more than twenty years."
+
+10. [7] "and drew people into the snare of devotion." -> "snare" reads as hostile to a general reader and jars with the tone. -> "and drew people into devotion."
+
+11. [1/2] "Sikh tradition also records that he came to the village of Kolachi and visited the temple of a sea god, for which he had to take a boat to an island neighbouring Kolachi." -> unexplained place, and a detour away from Sukkur just as the section reaches the gurdwara's own story. -> CUT
+
+12. [7/4] "In one, when Karori called his cure a miracle, the Guru answered" -> Karori is a name the reader has never met. -> "In one, when a man called Karori named his cure a miracle, the Guru answered"
+
+13. [4/7] "At Mecca, tradition tells, he slept with his feet towards the Kaaba; accounts of what followed differ." -> Mecca, the Kaaba and why the act matters are unexplained; the anecdote is left hanging. -> "At Mecca, tradition tells, he slept with his feet towards the Kaaba, the house of God towards which Muslims pray; accounts of what followed differ." (If this gloss counts as an addition, CUT the sentence instead.)
+
+14. [4] "This was Lahna, a Khatri, whom he gave the title Guru Angad" -> "Khatri" unexplained and unneeded. -> "This was Lahna, whom he gave the title Guru Angad"
+
+15. [7/4] "The Udasis follow the tradition of Sri Chand, ... and the Udasi sect is believed to have been founded by him." -> "Udasi" was used two sections earlier for a journey; a reader will take the sect for the journeys. -> "The Udasis, an order of ascetics whose name is not to be confused with the Guru's journeys, follow the tradition of Sri Chand, the eldest son of Guru Nanak, who was not recognised as Guru by the mainstream Sikh community; the order is believed to have been founded by him."
+
+16. [4] "In Aurangzeb's reign the Udasis were counted..." -> Aurangzeb is unexplained (and returns later). -> "In the reign of the Mughal emperor Aurangzeb the Udasis were counted..." (If the gloss counts as an addition, leave the name and accept the stumble rather than invent.)
+
+17. [1/4] "and his priests, the Thakurs, ran the Daryapanth, a cult based on the deification of the Indus River; offerings to the Indus are still made in the wider region of Sindh." -> stack of terms; "Thakurs" and "deification" read as catalogue. -> "and his priests ran the Daryapanth, the worship of the Indus as divine; offerings to the river are still made in the wider region of Sindh."
+
+18. [7] "who honour Guru Nanak without a firm confessional boundary" -> "confessional boundary" is academic jargon. -> "who honour Guru Nanak without drawing a firm line between the two faiths"
+
+19. [3/2] Paragraph "The name Zinda Pir, or Jinda Pir, also belongs to an older shrine..." -> stranded near the end after the Hindu Sufis and Partition, it reopens the shrine's history just as the article should be closing, and it explains the gurdwara's popular name far from where that name matters. -> REORDER: move the whole paragraph to sit directly after the paragraph ending "Much of its detailed history survives only in oral and community tradition.", and open it "Even its popular name has a tangled story. The name Zinda Pir, or Jinda Pir, also belongs to..."
+
+20. [7] "while images are also venerated." -> images of what? The reader is not told until two paragraphs later. -> "while pictures of the Guru and of Hindu deities are honoured beside it." (drawn from the article's own later account of these temples)
+
+21. [3] "In Aurangzeb's reign the sum of the worship of Baba Nanak's followers was the reading of their master's verses," -> jumps from the aarti verse to the seventeenth century without a bridge. -> "The Guru's verses were the heart of his followers' worship. In Aurangzeb's reign the sum of it was the reading of their master's verses,"
+
+22. [1/2] "Many upper caste Hindus in Sindh, especially from the Lohana community, refer to Nanak and his teachings, and it is common to cover one's head before walking into a *tikana*, the temple containing the Guru Granth Sahib. Inside the temples of the Nanak Panthis in Sindh and Southern Punjab hang portraits of Guru Nanak, along with Krishna, Kali Mata and other Hindu deities. Guru Nanak is mostly depicted in saffron coloured clothes." -> catalogue near the end; one more term (*tikana*) and two more names; inconsistent spelling "Nanak Panthis". -> "Many Hindus in Sindh refer to Nanak and his teachings, and it is common to cover one's head before walking into a *tikana*, a temple of the Guru Granth Sahib. Inside such Nanakpanthi temples, in Sindh and Southern Punjab, portraits of Guru Nanak, mostly in saffron clothes, hang beside Krishna, Kali Mata and other Hindu deities."
+
+23. [4/7] "named among the gods Guru Nanak, Jhulelal and Mast Qalandar, and Sain Vasan Shah became famous for reciting the *banis* of Shri Guru Nanak" -> Mast Qalandar and Sain Vasan Shah arrive unintroduced; "Shri Guru Nanak" breaks the article's naming. -> "named Guru Nanak among the gods beside Jhulelal and Mast Qalandar, and one of them, Sain Vasan Shah, became famous for reciting the *banis* of Guru Nanak"
+
+24. [2/5] "...belongs to that memory. It is said that, asked which religion to adopt, ... "That would be Nanak's religion." Many Muslims acquainted with his teachings are devoted to him too, and one Muslim painter likened him to a Muslim Sufi saint." -> the closing quotation, the best line in the piece, is buried; the article ends on a weak aside about a painter. -> REORDER: "Guru Nanak is remembered as a teacher who crossed the line between Hindu and Muslim, and a shrine kept by Hindus and Sikhs together, where the Granth and images are honoured side by side, belongs to that memory. Many Muslims acquainted with his teachings are devoted to him too, and one Muslim painter likened him to a Sufi saint. It is said that, asked which religion to adopt, he told his Hindu and Muslim companions to be true Muslims or honest Hindus: "That would be Nanak's religion.""
+
+NOTES:
+- Net cuts (items 3, 11, 7, 17, 22, minus small additions in 5, 13, 15, 19, 21) come to roughly 4 to 5 per cent of the prose, within the floor.
+- Items 5, 13, 15 and 16 add short glosses for terms the reader cannot otherwise follow (Sufi, Kaaba, Udasi order, Aurangzeb). They explain, they do not add story; if the house treats any gloss as a new fact, apply the fallback given (for 5 and 15, drop the gloss and keep the rest of the rephrasing).
+- Quotations: three Gurmukhi verses (thread, oneness, aarti) plus four short prose lines is the right weight for this material; each is introduced and none is paraphrased beforehand. The Haridwar line ("my newly ploughed fields there") still lands a little obscure without the ritual it mocks; taste, since it cannot be explained without adding.
+- The opening's lamp returns in The Gurdwara and leads into the aarti verse on lamps; that echo works and should stay.
+- "Pilgrims bow before a lamp said to have been kindled by the Guru himself" (opening) and "The lamp said to have been kindled by the Guru is kept burning day and night, and pilgrims bow before it" (The Gurdwara) are near-identical; consider "That lamp still burns day and night" in the second.
+- "Mast Qalandar" remains unexplained after item 23; taste unless a gloss is permitted.

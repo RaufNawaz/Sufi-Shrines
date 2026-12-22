@@ -1,0 +1,26 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The round 1 note was applied word for word. "Shah Sikandar is said to have told him:" now matches the team version's "is reported to have told him". The quotation that follows is verbatim from the team version and attributed to Shah Sikandar.
+2. I judged each rejected or changed V4 fix in r1.changes.txt on its merits, and all of them are sound.
+   - V4 2, 3, 7 and 14 would each have dropped or hardened a v1 consensus clause: the origin clause, "credited with" and "most often named", the "Most often ... Naqshbandi" hedge, and "hereditary".
+   - V4 4, 5, 6 and 12 would have added timing, sequence or evaluation that the team version does not give: "Then ... came the great trial", "Soon after", "Restored, he became", and parentheses.
+   - V4 8's "what he received for them" would have added payment. V4 13's "at its centre" is unsupported.
+   - V4 14's "Other saints" would have generalised beyond the two saints the team version names. "A Chishti saint and a Naqshbandi Suhrawardi saint" is the team version's own Legacy sentence.
+   - The graveyard clause now sits in the Overview, so the consensus choice "How the graveyard began" is still present.
+3. Moving "The Shrine" paragraphs to tradition, then care, then enclosure keeps every statement correctly framed:
+   - The Taraweeh vision is "said".
+   - The saint's own promise is "it is said".
+   - "by the 1880s" rests on the firm 1884 date.
+   - "then" ties "the first and largest" to that date.
+   - The rebuilding is "it is said", and the builder is no longer named, so judgement call 7 no longer applies.
+4. "a trial in his life" with "real" cut, "the quarter" for "the locality", and "on a Thursday morning" for "at the forenoon hour" are all faithful.
+5. "thousands reached high spiritual stations through him": the team version says "high stations". "Spiritual" works only as a gloss. If you want it exact, write "high stations".
+6. Cutting the chronogram quatrain, the *gham* word, the wives, Abu Muhammad Qadiri Lahori, Pir Kamal Kaithali and "subsisted by presenting them" loses nothing of the core identity or spiritual heart, so none of these cuts is an issue. The remaining quotations are the Shah Sikandar saying and *wali-e-kamil*, "perfect saint". Quotation count is for V4 to judge, not V1.
+7. Points carried over from v1 still hold, and I have not reopened them:
+   - *qutbiyat* (judgement call 11).
+   - Kanhaiya Lal's p. 292 material (judgement call 10).
+   - "among them Shaikh Muhammad Masum" (judgement call 6).
+   - The death date has no "accounts differ" clause (judgement call 1).
+   - Only the compatible details of the prophecy telling are kept: no sons' protest, no *zunnar*, no couplet.
+8. I found no citation, source narration, archive language, [OCR?] reading, dash or coined hyphen. The Bibliography matches the team version item for item.

@@ -1,0 +1,15 @@
+VERDICT: FAIL
+ISSUES:
+1. [unidiomatic collocation / tangled sentence] "یوں بظاہر چشتی تاریخ میں پہلی بار اس سلسلے کی روحانی سوانح عمریوں نے ایک سیاسی گروہ کے مقابلے میں دوسرے گروہ یعنی مسلمانوں کا ساتھ دیا۔" -> "سوانح عمریوں نے ... کا ساتھ دیا" is a calque of "hagiographies sided with": in Urdu a person "ساتھ دیتا ہے", a text does not; "بظاہر" also sits awkwardly before the time phrase. The sentence reads as though books joined a struggle -> "یوں چشتی تاریخ میں بظاہر پہلی بار اس سلسلے کی روحانی سوانح عمریوں میں ایک سیاسی گروہ کے مقابلے میں دوسرے گروہ یعنی مسلمانوں کی طرف داری دکھائی دیتی ہے۔"
+2. [ambiguous reference / calque] "یہ نوجوان عالم ان کی خدمت میں حاضر ہونے کے لیے وہاں پہنچے۔" -> "یہ نوجوان عالم" is the English "the young scholar" device; coming straight after a sentence whose subject is خواجہ نور محمد مہاروی, the reader has to stop and work out who is meant, and "ان کی" and "وہاں" then pile up further pronouns -> "خواجہ محمد سلیمان ان کی خدمت میں حاضر ہونے کے لیے اوچ پہنچے۔"
+3. [ambiguity] "چشتی سلسلے کے دو مؤرخ ایک ایسے مرید کا ذکر کرتے ہیں ..." -> "چشتی سلسلے کے مؤرخ" most naturally reads as historians who belong to the order, not historians who write about it. If the latter is meant (as the context suggests), say so -> "سلسلۂ چشتیہ کی تاریخ لکھنے والے دو مؤرخ ایک ایسے مرید کا ذکر کرتے ہیں جو مزاروں کی زیارت کا چکر لگا کر "زندہ شیخ، تونسہ کے شیخ سلیمان" کے پاس لوٹ آیا۔"
+4. [repetition] "اور سالانہ عرس پر یہاں زائرین کا بڑا ہجوم امڈ آتا ہے۔" (آج کا مزار) -> repeats almost word for word the last clause of the تعارف ("اور سالانہ عرس پر زائرین کا بڑا ہجوم امڈ آتا ہے")، alongside the repeated list of daily prayers; the echo reads as a copy rather than a deliberate return -> "دربار پر روزانہ کی نمازوں، قوالی اور نعت خوانی کا سلسلہ جاری رہتا ہے، اور سالانہ عرس پر زائرین کی بڑی تعداد یہاں حاضری دیتی ہے۔"
+NOTES:
+- "عطار اور سعدی کی فارسی کلاسیکی کتابیں" follows English adjective order; "عطار اور سعدی کی فارسی کی کلاسیکی کتابیں" or "فارسی کی کلاسیکی کتب" reads more naturally.
+- "دوسری نظر پر وہ ٹھیک سے چلنے لگی" is close to "at the second look"; "دوسری بار نظر ڈالی تو وہ ٹھیک سے چلنے لگی" is smoother.
+- "یہ نظامی شاخ پنجاب میں زیادہ وسعت سے پھیلی" has a comparative with nothing to compare against; "بڑے پیمانے پر پھیلی" would be more natural if no comparison is intended.
+- "تونسہ میں سکونت خواجہ محمد سلیمان نے اپنی مرضی سے اختیار نہیں کی تھی۔" fronts the object for emphasis; acceptable, though "خواجہ محمد سلیمان نے تونسہ میں سکونت اپنی مرضی سے اختیار نہیں کی تھی۔" is the plainer order.
+- "نظامی چشتیوں کی ایک اور شاخ ... سلیمانیہ کہلاتی ہے" can read as a branch separate from the Nizami line just described rather than a sub-branch of it; "اسی نظامی شاخ کی ایک ذیلی شاخ" would remove the doubt if that is the meaning.
+- In the Nizamuddin story, "شیخ کے حجرے کے طاق سے" inside the shaikh's own instruction is slightly stiff; "حجرے کے طاق سے" alone would do.
+- Intro, last sentence: "... اور لنگر جاری رہتا ہے، اور سالانہ عرس پر ..." has two اور in a row; a ۔ before the عرس clause would ease it.
+- Punctuation is clean: Urdu ، ۔ ؛ throughout, no dashes, no Latin, Western digits, no asterisks.

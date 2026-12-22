@@ -1,0 +1,18 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 spelling switch] The prose says "the tragic romance of *Heer and Ranjha*" and "parted from his beloved Heer", but every quotation says "Hir": "Hir has captivated my heart", "Hir has been bestowed on Ranjha", "He keeps crying 'Hir, Hir.'" -> A reader who has never heard the tale cannot tell whether Hir and Heer are the same woman. The first quotation that uses "Hir" lands in the middle of the climax, so the reader stops at the worst moment. -> REPHRASE the first mention: "the tragic romance of *Heer and Ranjha* (Hir in the translations quoted here), immortalised in the eighteenth century by the poet *Waris Shah*, a Sufi, or Muslim mystic."
+
+2. [7 reads as a claim of fact] "On the hill, such a prayer is answered aloud." -> The sentence before it steps outside the poem to a "popular belief of the Punjab countryside". "On the hill" then reads as the article saying that prayers really are answered aloud on Tilla, which is the problem that ruled out "So it proves on the hill". The sentence has to be put back inside the tale. -> Replace with: "In the tale, such a prayer is answered aloud."
+
+3. [3 paragraph logic] "That chronology is best read as legend rather than settled history, for Gorakhnath himself is usually placed centuries later, in about the eleventh or twelfth century. He is believed to be an avatar, an earthly form, of the god Shiva." -> The paragraph debunks the date and then falls back to who Gorakhnath is. Coming after a century, "He is believed" stumbles, and the next paragraph's "His followers ... devoted to Shiva" is cut off from the Shiva sentence it builds on. -> REORDER: "Tradition traces the sanctity of Tilla Jogian back some two thousand years and links its foundation to *Gorakhnath*, the revered yogi and organiser of the *Nath* tradition, who is believed to be an avatar, an earthly form, of the god Shiva. That chronology is best read as legend rather than settled history, for Gorakhnath himself is usually placed centuries later, in about the eleventh or twelfth century."
+
+4. [7 unclear pronoun] "Its yogis sit before a bonfire and rub its ashes on their bodies." -> Two different "its" in one short sentence: the first means the verse, the second the bonfire. The reader has to sort them out. -> Replace with: "In it, yogis sit before a bonfire and rub its ashes on their bodies."
+
+NOTES:
+- The round 2 fixes read well. The section now ends on "He keeps crying 'Hir, Hir.'", the Jat sentence carries the tale's verdict, and the gloss on "Sufi" now comes at the first use.
+- The Ranjha section is still the heart of the piece and it reads as one continuous scene. The quotations, two from Waris Shah, two from Bulleh Shah and four short prose lines, are the right number for the material.
+- "The guru is the Hindu holy man and teacher..." is an abrupt way to open a paragraph that otherwise starts the full telling, and "murshid" is never used again. It works, so it stays as taste.
+- "Gathering strange herbs and potent roots from the woods" and "the rings are taken out of Ranjha's ears" leave the reader unsure how the story ends. Without adding facts there is no fix, and the thread is short.
+- The jump from Bulleh Shah's verse to "The complex flourished until the Partition of 1947" has no bridge. The section break carries it.
+- "Renunciants", "put on displays" and "erotic passion" are a little stiff or academic. That is a matter of taste. The close is short and does not drag.

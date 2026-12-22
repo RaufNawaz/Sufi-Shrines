@@ -1,0 +1,35 @@
+Urdu round 1 fixes: shri-panchmukhi-hanuman-mandir-karachi (V2.r1, V3.r1)
+
+1. V2 1 (applied as proposed)
+OLD: ہنگلاج دیوی کی یاترا کا راستہ بھی کراچی ہی سے شروع ہوتا ہے، اور ہنگلاج میں اس دیوی کا مندر شہر سے کوئی ڈھائی سو کلومیٹر دور ہے۔
+NEW: ہنگلاج دیوی کی یاترا کا راستہ بھی کراچی ہی سے شروع ہوتا ہے، اور دیوی کا مندر شہر سے کوئی ڈھائی سو کلومیٹر دور ہے۔
+
+2. V3 1 (applied as proposed)
+OLD: آدھے انسان اور آدھے شیر نرسمہا
+NEW: آدھا انسان آدھا شیر نرسمہا
+
+3. V3 2 (adjusted)
+OLD: ہر چہرے کا رخ ایک سمت کی جانب ہے اور ہر چہرہ کسی الٰہی قوت کا مظہر ہے۔
+NEW: ہر چہرہ کسی سمت کی طرف رخ کیے ہوئے ہے اور کسی الٰہی قوت کا مظہر ہے۔
+Reason: V3's "ایک الگ سمت" adds "separate/different", which the English ("turned to a direction") lacks; "کسی سمت" removes the "one and the same direction" ambiguity without adding a word. Second "ہر چہرہ" dropped for flow.
+
+4. V3 3 (adjusted)
+OLD: ایک مسلمان شاعر کے لوک کلام میں ساری حد بندیاں مٹ جاتی ہیں اور متضاد ہستیاں ایک ہو جاتی ہیں، جن میں ابو حنیفہ اور ہنومان بھی شامل ہیں، اور پھر نہ کوئی ترک رہتا ہے، نہ ہندو۔
+NEW: ایک مسلمان شاعر کے لوک کلام میں ساری حد بندیاں مٹ جاتی ہیں، ابو حنیفہ اور ہنومان جیسی متضاد ہستیاں ایک ہو جاتی ہیں اور پھر نہ کوئی ترک رہتا ہے، نہ ہندو۔
+Reason: V3's "یہاں تک کہ" turns the English plain "and" into an escalation/consequence; kept "اور پھر". Trailing "جن میں" clause removed as V3 asked.
+
+5. V3 4 (applied as proposed)
+OLD: ایک داستان اس نام کی وجہ یوں بتاتی ہے کہ مائی کولاچی کہلانے والی ایک بوڑھی عورت کے بیٹے کو ایک مچھلی نے مار ڈالا تھا، مائی کولاچی نے مچھلی کو چیر پھاڑ کر بیٹے کو نکال لیا، اور یوں یہ جگہ کولاچی کہلانے لگی۔
+NEW: ایک داستان کے مطابق مائی کولاچی کہلانے والی ایک بوڑھی عورت کے بیٹے کو ایک مچھلی نے مار ڈالا تھا۔ مائی کولاچی نے مچھلی کو چیر پھاڑ کر بیٹے کو نکال لیا، اور یوں یہ جگہ کولاچی کہلانے لگی۔
+(The naming sense of "A legend explains the name" survives in "اور یوں یہ جگہ کولاچی کہلانے لگی".)
+
+6. V3 5 (adjusted)
+OLD: جدید دور میں مندر پر کڑے وقت بھی آئے، جن میں اس کی زمین کے ایک حصے کا ہاتھ سے نکل جانا شامل ہے، لیکن اس کی تجدید بھی ہوئی۔
+NEW: جدید دور میں مندر پر کڑے وقت بھی آئے اور اس کی زمین کا ایک حصہ ہاتھ سے نکل گیا، لیکن اس کی تجدید بھی ہوئی۔
+Reason: V3's "یہاں تک کہ" makes the land loss the climax of the hardships; the English says only "including". Plain "اور" keeps the meaning and removes the nominalised calque.
+
+7. V3 6 (applied as proposed)
+OLD: اس کی مرکزی مورتی خود بخود جنم لینے والی مانی جاتی ہے
+NEW: اس کی مرکزی مورتی خود بخود ظاہر ہونے والی مانی جاتی ہے
+
+Not applied (NOTES, taste only): V2 note on "ہنومان کی کہانی کو گہرے معنی"; V3 notes on یعنی twice, خود twice, پنچمکھی/پنچمکھ, "پیچھے کے", "مندر کے اپنے صوبے", "عوامی ہندو مت". Left unchanged; none was an ISSUE.

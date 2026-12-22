@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The changed sentence ("Haji Muhammad Naushah Ganj Bakhsh was brought to him, and it was with Naushah that the Naushahi way began.") reads clearly in place. Naming Naushah removes the doubt over whether "him" meant Shah Sulaiman or Naushah. It also shows the reader where the name "Naushahi" comes from, without adding any fact.
+- Taste: "Naushah" now appears three times in this short paragraph (full name, "with Naushah", "Naushah Ganj Bakhsh" at the end). For a general reader this is a small echo, not a fault, and it helps keep the line of masters clear. I would leave it.
+- I have not reopened anything passed in round 3. The round 3 taste notes (the paragraph order and "long life" / "great age") are still optional and are not raised here.

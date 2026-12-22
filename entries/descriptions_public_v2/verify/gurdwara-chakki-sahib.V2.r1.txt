@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. The Guru and His Message, last paragraph: English keeps the first Saidpur visit inside "In one janamsakhi telling". The Urdu puts "پہلی بار وہ سیاحت کے ابتدائی دنوں میں، اپنے اولین سفر کے دوران یہاں پہنچے۔" in a sentence of its own after "ایک جنم ساکھی کے مطابق ..." The attribution still carries over from the sentence before, but joining the two keeps it tighter: "ایک جنم ساکھی کے مطابق گرو نانک دو بار سید پور آئے: پہلی بار سیاحت کے ابتدائی دنوں میں، اپنے اولین سفر کے دوران۔"
+2. Devotion and Pilgrimage, last sentence: "وہ اپنے پرچم تلے اب بھی مقفل کھڑا تھا" mixes "اب بھی" (even now) with the past tense. English "still stood" is a past-tense description, so "تب بھی" or plain "مقفل کھڑا تھا" reads more cleanly.
+3. The Gurdwara: "عمارت کے اندر خود بابر کے زمانے کے دو کمرے" is fine. "گوردوارے کے اندر" would follow the English "within it" (the shrine) more literally, but the meaning is the same.
+4. Verse lines (5 Gurmukhi lines) are byte-identical to the English. The dropped glosses (Visakhi as the spring festival, Sufi saint as a mystic of Islam, kalams as poems, langar, rubab, janamsakhis as cycles of tales, which is kept as a defining clause) and the removed italics are as the brief allows.

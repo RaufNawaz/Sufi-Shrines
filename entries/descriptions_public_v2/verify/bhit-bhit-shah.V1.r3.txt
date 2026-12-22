@@ -1,0 +1,37 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [wrong referent, introduced by the V4 9 reorder] "In *Sur Sorath* the minstrel Bijal defies Rao Diach, the king of Junagarh, and the power of his lyre, the *chang*, is such that the queens start crying and the forts begin to crumble. In his hands the story becomes an allegory of the absolute power of the mystical guide..." -> Before the reorder, "his" came after a sentence about "his poetry", meaning the poet's. Now it comes straight after "his lyre", which is Bijal's, so "In his hands" reads as the minstrel's hands holding the lyre. The team version gives the allegory to the poet: the story "becomes for Shah Latif an allegory of the absolute power of the mystical guide". -> "In the poet's hands the story becomes an allegory of the absolute power of the mystical guide, for whose sweet songs the initiate gladly sacrifices everything, his life included."
+
+NOTES:
+- I checked every other changed or moved sentence against the team version. Each is supported and its referents resolve correctly:
+  - "His homes lay within a small compass: Hala Haweli, not far from Matiari, where his father was living; Kotri close by, where his father moved; and at last Bhit Shah." The team version has him living "successively in villages called Hala Haweli, Kotri and Bhit Shah", with Hala Haweli "not far from Matiari", the father "living at a place called Hala Haweli" and later going "to live in a" nearby "village called Kotri". The sentence names residences, not a birthplace, so it does not conflict with the consensus "most often given as Hala". It no longer clashes with the years of wandering either.
+  - "He was not the first in the long line of Sindhi mystical poets: his older contemporary Shah Inat Rizvi of Nasarpur, another *pir* ... strikingly similar in scope, and Sindh already had an established culture of Sufi poetry in its own language." This follows Schimmel's "not the first in the long line" and Shackle's account of Shah Inat. Its new place, closing the ancestor paragraph, is sound: "He" is the poet, and the paragraph opens by naming Shah Abdul Karim as one of the first noted mystic poets, so it still makes sense without the dropped "a century before him" sentence. The 1711 date is dropped, which is fine.
+  - "his poetry above all makes them the models of renunciation, as Sindhi Sufi poetry usually does." Boivin's "considering them the models of renunciation" and his "usually the model of renunciation in Sindhi Sufi poetry, especially in Shah Abd al-Latif's work" support it. "His own words for them mark them as Nathpanthis, followers of the Nath yogis" matches Boivin's "The technical vocabulary used by Shah Latif to name the jogis gives evidence that they were Nathpanthis". The gloss is definitional.
+  - The "Elsewhere he compares the Prophet to the cloud..." sentence, merged with "That cloud fills the rain song, *Sur Sarang*", is supported by Schimmel (*Mystical Dimensions* p. 248, and *As Through a Veil*, "the Prophet, once more the cloud of mercy").
+  - "Accounts differ on when it was raised; it is dated between 1754 and 1765." This keeps the v1 consensus, basis (d): it gives the range without choosing. "Accounts differ" does the work of "there is no consensus".
+  - The merged shrine paragraph is supported: the 1940 crowds, the 1970s minaret, tiles and tulip pillars, the father "a few paces" (a clear reading, not one of the damaged years), the female relatives and their woman caretaker, and the 1940 relics. Cutting the chronogram also removes the Hijri year entirely, so nothing is left of that consensus to misstate.
+  - "His disciples kept the elaborate tradition of performing his poetry that he himself had devised" and "his disciples at the shrine preserved them in the historic manuscript known as the *Ganj*" are faithful to Shackle without the word "cult". "his disciples made it the centre of his cult" stays, as Shackle has it.
+  - "His verse carries a fierce compassion ... and fuses the deepest mysticism of *wahdat al-wujud* ... He did not use that expression himself". "That expression" now points unambiguously to *wahdat al-wujud*.
+  - "Of his own poetry he is said to have insisted:" keeps the hedge, and the Sindhi line and Shackle's rendering that follow are byte for byte.
+  - The other changes are supported, with clear referents:
+    - "a little joke about his own friend and servant" (the poet's, per Schimmel)
+    - "the scribes" (a gloss of Sorley's "amanuenses")
+    - "measures Muslim and Hindu alike by one test" (Schimmel's gloss)
+    - "Alan Faqir, who claimed to be a *faqir*..." (already introduced as a singer)
+    - "The Sur's four parts" (the Kedaro)
+    - "Yet to Sassui herself the poet speaks this counsel:" (the colour "searching the sands" is gone)
+    - Cutting "Marui is the ideal soul." leaves no dangling reference, since Marui is still named among the heroines.
+    - Cutting the Auqaf line loses nothing of the core identity.
+- Optional precision (not failed): "Rumi runs all through the *Risalo*, so much that his own poetry is sometimes called the *Masnavi* of Sindh." Now that it follows "the Sindhi verses of his ancestor Shah Karim", with Rumi as its subject, "his own poetry" could momentarily be taken as Rumi's or Shah Karim's. The paragraph's steady "he" for the poet and the sense of the phrase settle it, and the content is Boivin's "his poetry is sometimes called the Masnawi of Sindh". If the coordinator wants it fully clear: "Rumi runs all through the *Risalo*, so much that Shah Abdul Latif's poetry is sometimes called the *Masnavi* of Sindh."
+- Quotations were checked again and are verbatim with the right credits:
+  - the Sassui verse and the Sur Kalyan couplet (Sorley)
+  - "One castle" and the prayer for Sind (Schimmel)
+  - the Sindhi line with Shackle's rendering
+  - the two Arabic sayings
+  - the Panjwani-reported prose quotation
+  - 'whose leader is Ali'
+  - 'open the lid from those things'
+
+  Alan Faqir's 'Shah Latif, he is my mentor, he is my *murshid*' has its dashes turned into commas, as in v1.
+- Legends stay framed (Hinglaj, the stillborn child, the lake, Sachal, alif, Ghulam Shah's birth, Kedaro). No reading marked damaged is used. There is no citation, source narration or process language. The spiritual heart and core identity are intact.

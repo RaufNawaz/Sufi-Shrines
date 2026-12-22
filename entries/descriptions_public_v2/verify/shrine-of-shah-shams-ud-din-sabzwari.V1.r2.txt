@@ -1,0 +1,19 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue 1 is fixed in the verifier's wording: "conversion gained momentum in the early thirteenth century, the century in which tradition sets Shah Shams." The words "the century" point back to the thirteenth century as a whole, so tradition is no longer pinned to the early part of it. This matches the team version ("the thirteenth century, the age that tradition gives Shah Shams") and Dhillon's "gained momentum in the early thirteenth century".
+- I checked each changed sentence against the team version, and each one is supported:
+  - Overview: it is now split into shorter sentences, and "renowned for spectacular miracles" is cut. The miracle itself is still told in The Saint, so nothing about who he was is lost.
+  - "Tradition associates him with the Ismaili *daʿwa* ... in Sindh and Multan": this cuts the wording but keeps the tradition framing. It joins the team version's "associated in tradition with ... the Ismaili *daʿwa*" with its "Ismaili mission in Sindh and Multan".
+  - "He died in Multan": the century is dropped here but is still given twice earlier. That matches the shrine's account (basis (a)).
+  - "to seek his blessing": this follows the team version's "to seek the blessing of a saint famed for miraculous power".
+  - "The history called each saint's tomb in the city a place where divine lights are made manifest, and a place of pilgrimage for the people": this follows Bhandari's wording ("says that the tomb of each, a place where divine lights are made manifest, is a place of pilgrimage for the people"). Crediting the claim about divine lights to the history is more faithful than saying it in the narrator's own voice. The book is already part of the story through the Aurangzeb time anchor, which v1 accepted, so I do not count this as source narration.
+  - "the spiritual beloved of Rumi" follows Schimmel's "Maulana Rumi's spiritual beloved".
+  - "flayed alive by the religious scholars" paraphrases "the mollas". It is outside quotation marks, so it is an acceptable gloss.
+  - "the Shams Tabrizi honoured at a shrine in Multan" follows Abbas's "one Hazrat Shams Tabrizi in Multan".
+- Cutting the chronogram is right: the team version does not tie it to this saint. Cutting the Nawab Shahnawaz Khan tomb is a permitted omission. Neither cut touches the spiritual heart or core identity. Who he was, where he is buried, the Ismaili association, the sun legend, why people come (blessing, Fatiha, vows, ʿurs, qawwali, langar) and his broad veneration across communities all remain.
+- The v1 consensus choices are kept: the name as the shrine keeps it, with "no settled connection" for the other names; the caution "the name and the city are the only link"; the flaying told only as a tradition about Shams-i Tabriz; "None of these traditions identifies its Shams with Shah Shams Sabzwari"; and the thirteenth century.
+- The single quotation ("Multiple shrines to the same person are not unusual.") is verbatim from Abbas. It is credited to "one scholar who was taken to that shrine", which is correct and needs no name. No uncertain reading is used (Tira, 1158, 1155, Kaura Mal, the Qarmatians, 835). There is no citation, archive or process language, and there are no dashes in the prose.
+- A minor point of taste: "already honoured ... in the reign of the Mughal emperor Aurangzeb" now follows the sentence on the shrine's name rather than the nineteenth-century tomb. Here "already" can only mean "by that early date", which is still sound. The closing legacy paragraph sits inside "The Shams of Multan"; that is a structural question for V4, not a fidelity one.

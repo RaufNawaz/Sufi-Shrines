@@ -1,0 +1,25 @@
+# tomb-of-javindi-bibi: English changes after V1 PASS and V4 FAIL (round 3), applied by the coordinator in the verifiers' wording (or as noted)
+
+1. [V4 r3 issue 1a]
+OLD: A shaikh, a Sufi master, was ordered
+NEW: A shaykh, a master among the Sufis, or Muslim mystics, was ordered
+
+2. [V4 r3 issue 1b]
+OLD: and there the shaikh founded
+NEW: and there the shaykh founded
+
+3. [V4 r3 issue 1c]
+OLD: the Suhrawardi order, one of the orders of Sufis, or Muslim mystics,
+NEW: the Suhrawardi order, one of the Sufi orders,
+
+4. [V4 r3 issue 2, keeping the source's 'a day's journey' (V4's 'excursion' not used)]
+OLD: In April 1996 its author was at the *ʿurs*, the yearly commemoration of a saint's death, at Allahabad, and on a day's journey from there he wandered through Uch Sharif with his companions.
+NEW: In April 1996 its author was at Allahabad for the *ʿurs*, the yearly commemoration of a saint's death, and a day's journey from there he and his companions wandered through Uch Sharif.
+
+5. [V4 r3 issue 3, reworded: V4's 'the group of tombs around it draws' would take her tomb out of the group that V1 r1 note 1 restored]
+OLD: and together with the tombs around it, it draws lovers of architecture and history as much as pilgrims.
+NEW: and, with the tombs around it, draws lovers of architecture and history as much as pilgrims.
+
+6. [V4 r3 issue 4, keeping 'and it forms part of the sacred fabric of the town' for the length floor (V4's own fallback)]
+OLD: As the resting place of a holy woman of the revered Bukhari line, the tomb is honoured by pilgrims who come to Uch to visit the shrines of the sayyids, and it forms part of the sacred fabric of the town. Its fame today, though, is above all as a monument: a breathtaking, wounded masterpiece that stands for the vanished splendour of medieval Uch and for the artistry of the tile workers who adorned the shrines of the Punjab's saints. It is at once a place of devotion, a heritage treasure and an elegy in brick and glaze.
+NEW: Pilgrims who come to Uch to visit the shrines of the sayyids honour it as the resting place of a holy woman of the Bukhari line, and it forms part of the sacred fabric of the town. Its fame today, though, is above all as a monument, standing for the vanished splendour of medieval Uch and for the artistry of the tile workers who adorned the shrines of the Punjab's saints: at once a place of devotion, a heritage treasure and an elegy in brick and glaze.

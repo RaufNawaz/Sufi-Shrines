@@ -1,0 +1,30 @@
+sial-sharif English changes after V1 r1 PASS and V4 r1 FAIL (all nine V4 issues applied in V4's wording; 10 November 2026, sched-rev-2026-11-10a)
+
+OLD: a Sufi brotherhood prominent in South Asia and usually counted among the most powerful Sufi orders of northern India and the Punjab. Within that order he guided a wide following.
+NEW: a Sufi brotherhood prominent in South Asia and the Punjab, within which he guided a wide following.
+
+OLD: pursued the religious sciences
+NEW: pursued religious learning
+
+OLD: Shamsuddin was thus heir to the great Chishti revival that flowed from Taunsa Sharif.
+NEW: Through Taunsvi, Shamsuddin inherited the great Chishti revival that flowed from Taunsa Sharif.
+
+OLD: That revival carried the Chishti order across the Punjab through Taunsvi. In the words
+NEW: That revival carried the Chishti order across the Punjab. Taunsvi's branch of the order had come to prominence in the eighteenth century, and in the nineteenth it spread through the upper Punjab by way of his disciples. In the words
+
+OLD: These were not only the academy called Dar al-'Ulum at Taunsa, on the upper Indus, but also other religious schools throughout the Punjab.
+NEW: His institutions included an academy at Taunsa, on the upper Indus, and other religious schools throughout the Punjab.
+
+OLD: He urged his followers to take part in resistance against Sikh aggression in the Punjab, yet he worked to keep cordial relations with Punjabi Hindus even while he opposed their Sikh neighbours. His branch of the order, the Nizami Chishtis, had come to prominence in the eighteenth century, and in the nineteenth it spread through the upper Punjab by way of his disciples.
+NEW: (cut)
+
+OLD: The shrine is a large complex. It is kept by his successors, the *sajjada-nashins*, a title meaning those who sit on the prayer carpet, and they have also continued as prominent religious figures.
+NEW: His shrine at Sial Sharif is now a large complex, kept by his successors, the *sajjada-nashins*, a title meaning those who sit on the prayer carpet, who have themselves remained prominent religious figures.
+
+OLD: More widely, the Punjab is one of the two principal regions of the *qawwali* tradition, the other being Uttar Pradesh, and the tunes of the two can be told apart mainly by their rhythm. Punjabi tunes tend to be organised rhythmically by stress.
+NEW: (cut)
+
+COORDINATOR, after measuring: with all nine applied the English fell to 0.51 of v1, under the 0.55 floor (R1), which the brief says V4's fixes may not breach. Two were therefore taken back in part:
+- Issue 6 rejected: the Overview keeps "usually counted among the most powerful Sufi orders of northern India and the Punjab. Within that order he guided a wide following." (restored in the lengthening as what the order was for a new reader).
+- Issue 1 rejected as a cut, applied as a rephrase so it reads as the character of Shamsuddin's master rather than a stray fact, and moved after the institutions sentence; "even while he opposed their Sikh neighbours" dropped as repetition:
+NEW: The master whose line Shamsuddin inherited also urged his followers to take part in resistance against Sikh aggression in the Punjab, yet he worked to keep cordial relations with Punjabi Hindus.

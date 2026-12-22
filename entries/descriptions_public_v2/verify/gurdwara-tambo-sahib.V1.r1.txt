@@ -1,0 +1,18 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [misleading cut] "In his childhood, it is said, signs of spiritual unveiling, of miracles and of wonders beyond the ordinary became manifest in him." -> The draft keeps the chronicler's miracle claim but cuts what the team version sets against it: Dhillon's "clear and emphatic disavowal of the miraculous" and Khalid's "abhorred the concept of associating miracles with religious personalities". v1 printed both together (v1 judgement 19). The v2 notes cut only the paradox line ("his biography is nothing but a story of his miracles"), but the disavowal went with it. In a section called "The Guru and His Message", a reader now learns that the Guru was marked by miracles and never learns that he is held to have rejected the miraculous. That misstates his teaching. -> Exact fix: right after that sentence, add v1's passed wording: "Yet he is held to have disavowed the miraculous and to have abhorred the association of miracles with religious figures." Or delete the whole sentence "In his childhood, it is said, ... became manifest in him." Either fix clears the issue.
+
+NOTES:
+- "while his guests were served *langar* of vegetables and lentils": the team version says "the guests were served". "his" makes them Jatha Singh's guests, which the team version does not say. v1 passed this wording. To be safe, use "while the guests were served".
+- "In the early twenty first century the town's Sikh houses grew ... to about two hundred, most of them recent migrants from Khyber Pakhtunkhwa": as written, "them" refers to the houses, but the team version says this of the town's Sikhs. Suggested: "... to about two hundred, most of the town's Sikhs being recent migrants from Khyber Pakhtunkhwa ...", or split it into two sentences.
+- "made possible by that increase in the Sikh population": "that" ties Kartar's increase to the thirty-or-forty to two hundred figure. The team version gives Kartar's cause as migration from the tribal areas and reports the house counts separately. The two are compatible and the team version's disagreement item puts them side by side, so this is acceptable. "made possible by the increase in the Sikh population" would be strictly safer.
+- "and on the oneness of God he sang:": "sang" is light colour. The team version says Mardana sang the Guru's verses and that his followers recite them in song. "he wrote" or "he said" would follow the source more closely. Not a failure.
+- "Beside a Langar Hall of a single storey, which houses the *langar*": a gloss of the name, acceptable.
+- *sadhus* (Guru section) has no gloss, though v1 glossed it as "Hindu ascetics". The overview's sentence about tying cloths to the tree comes back almost word for word at the start of Devotion and Festivals. Both are for V4, not fidelity.
+- Everything else checked out against the team version and the v1 consensus choices:
+  - All quotations are verbatim. The three Gurmukhi originals are carried by the v1 file, and their English renderings and Kartar's line match the team version.
+  - Legends keep their frames, and Bhai Mardana is kept apart from the minstrel Mardana.
+  - Birth and death follow the v1 consensus, as do one tree, no hostel count, both keepers, the Lohri prayer with no building named, and the "has been gone" sentence set aside.
+  - No [OCR?] reading is used.
+  - There is no citation or source narration. "As one writer observed" follows the pilot practice v1 recorded.

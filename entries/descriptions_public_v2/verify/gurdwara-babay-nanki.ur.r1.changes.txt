@@ -1,0 +1,20 @@
+Urdu round 1 fixes, gurdwara-babay-nanki (V3 r1 FAIL; V2 r1 PASS)
+
+V3 1 modified: "ایک سفر میں نانک اپنی بہن اور بہنوئی سے ملنے سلطان پور روانہ ہوئے اور راستے میں ڈیرہ چاہل ٹھہرے"; postposition fixed, but "ایک سفر میں" kept for "on one journey" and "set out" kept as روانہ ہوئے rather than V3's "جا رہے تھے کہ".
+V3 2 modified: "دوسری کہانی" -> "ایک اور کہانی" applied; "نانکی ہی نے" kept, since the English cleft "it was his sister who opened" carries that emphasis.
+V3 3 applied: full stop moved inside the closing quotation mark, as in the other two quotations.
+V3 4 modified: "گرو کی حیات کے ایک بیان میں" -> "گرو کی ایک سوانح میں" applied; V3's "جمع ہونے لگے" rejected (English "gathered", not "began to gather").
+V3 5 modified: V3's "جس سے اس گاؤں کو ... عزت ملی" rejected (makes the honour a result of the building; in the English the followers honour the village); written "پیروکاروں نے یہاں گوردوارہ تعمیر کیا اور یوں اس گاؤں کو بے بے نانکی کا جنم استھان، یعنی ان کی جائے پیدائش، مان کر عزت دی"; gloss no longer between noun and postposition.
+V3 6 applied: "یہ استھان ان یاتریوں کے لیے ایک الگ ہی اہمیت رکھتا ہے جو ..."; "بھی" kept as it renders English "even".
+V3 7 applied: paragraph 3 opens "روایت ہے کہ" (same hedge strength as "is said").
+V3 8 applied: "دیوار کے پیچھے ایک زعفرانی پرچم لہراتا نظر آتا تھا".
+V3 9 rejected: the English opening names the site "Gurdwara Babay Nanki", so گوردوارہ بابے نانکی (the dictionary form) stays; بے بے نانکی stays for the person; the next sentence already gives the other name (گوردوارہ جنم استھان بے بے نانکی), so no added explanation.
+Note "صرف ... ہی" applied: "صرف دولت خان اور نانکی کو یقین تھا" (English "she alone").
+Note household sentence applied: "نانکی کو بھائی کے گھرانے میں بھی ایک مقام حاصل تھا" (بھی = English "also").
+Note Sri Chand modified: "انہی کی حوصلہ افزائی سے سری چند" (V3's "وہ" rejected to keep the referent explicit).
+Note "عظیم" -> "بڑے" applied.
+Note "مشن کی ابتدا" -> "تبلیغ کا آغاز" applied.
+Note Daleep Singh applied: the bowing made its own sentence ("دلیپ سنگھ نے اس صحیفے کے آگے سر جھکایا۔"), tense unchanged.
+Note "گورسکھ" -> "گرسکھ" applied (usual spelling; not in the dictionary).
+
+Checker (--no-verdicts): ok gurdwara-babay-nanki v1 11122 -> v2 6299 prose chars without verse (0.57), 2 quotations, Urdu 6281 chars (1.00); exit 0.

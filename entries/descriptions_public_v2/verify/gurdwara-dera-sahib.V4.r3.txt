@@ -1,0 +1,14 @@
+VERDICT: FAIL (round 3 confirming round on the round 2 changes, V4 reader)
+
+ISSUES:
+1. [dangling referent, new, introduced by the V4 2 move] "... and offered a *kafi*, a Sufi lyric, for inclusion. He installed the volume in the Harmandir Sahib with Baba Buddha as its first custodian." -> A reader now takes "He" as Shah Hussein, the man just named, and is told the Sufi poet installed the Sikh scripture in the Harmandir Sahib. (Round 2 V4 issue 2 asked for the move but its own wording did not repair this pronoun; that oversight is mine to own as the reader check.) -> "The Guru installed the volume in the Harmandir Sahib with Baba Buddha as its first custodian."
+
+NOTES:
+Round 2 V4 issues, checked one by one:
+- Issue 1 (Bannu / "he was later summoned"): resolved. "when the Guru was later summoned" reads cleanly, and the second "he sent" now plainly means the Guru.
+- Issue 2 (Shah Hussein placement): resolved as to the move, settled as to "too," (dropped for the R5 comma limit, with "It is said" keeping the legend frame; acceptable). The scripture paragraph now gathers all the outside voices together, and the next paragraph's "Guru Arjan himself has the greatest number of hymns in it" turns well from others' voices to his own; "in it" reads as the scripture. The one new fault is the pronoun in issue 1 above.
+- Issue 3 (Devotion opener repetition): resolved. One sentence now, "martyrdom" appears once in it, glossing *shaheedi*; the echo of the Overview's closing words is gone.
+- Issue 4 ("where he came"): resolved with the two sentence version. "On these grounds the Guru was summoned to Lahore. He came with five of his Sikhs, ..." reads naturally.
+- Issue 5 ("relation"): resolved, "relations".
+- Round 2 V1 note 1 ("two of them"): "two letters that had been withheld, hidden in Prithi Chand's robe" reads a little heavily (two participial phrases in a row) but is clear; taste.
+Whole article reread once: apart from issue 1, the changes introduce no stumble or broken transition. The succession, building, scripture, voice and Bannu paragraphs flow in order; the martyrdom section reads as before. The taste notes from round 2 (unglossed names, Ramdaspur/Amritsar, the Granth as living Guru, past tense of the barricade paragraph) stand as recorded and are not reopened.

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Confirming round (changed sentences only; one worker for V2 and V3).
+2. Scope check: diff of /home/claude/bak/ranmal-sharif.ur.r1.md against the current ranmal-sharif.ur.md shows 8 changed lines (3, 9, 13, 25, 33, 37, 39, 43), and applying the 8 OLD/NEW pairs of ranmal-sharif.ur.r1.changes.txt to the backup reproduces the current file byte for byte. Nothing else moved.
+3. All eight NEW sentences match the English: the Hafiz Tahir opening ("A third, Hafiz Tahir, had left Islam ..."); "The year his shrine keeps is 1654" as مزار کی روایت کے مطابق (certainty unchanged); the birth story, still under کہا جاتا ہے, with وہ لوٹے referring to the father; the miracles now tied to نوشہ گنج بخش, as in the English; the ʿurs crowds (عقیدت مندوں adds nothing); the 1870s quotation, still attributed; and the ʿurs gathering without بڑی تعداد میں, which fixes round 1 V2 note 3.
+4. "His parents would not let him stay there" | والدین اس پر راضی نہ تھے کہ وہ وہاں رہیں: "would not let" means they refused, while راضی نہ تھے means they were unwilling. The meaning is close enough to pass. والدین نے انہیں وہاں رہنے نہ دیا would follow the English more exactly. Style only.
+5. "Of the devotion of his order" | اس سلسلے کے وابستگان کے بارے میں: this shifts the focus from the devotion to the order's followers. The quotation that follows describes those same people, so the meaning is kept.

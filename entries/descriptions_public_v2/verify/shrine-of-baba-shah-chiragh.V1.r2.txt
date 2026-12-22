@@ -1,0 +1,26 @@
+VERDICT: FAIL
+ISSUES:
+1. [time anchor / changed meaning] "In the time of the Sikhs, before British rule, the mosque and the rest of the shrine had held land, but by the nineteenth century little of it was left." -> The team version says the land was held "Before British rule, in the time of the Sikhs" and that little of it "was left in his day", meaning in Chishti's day. Under the brief, Chishti's material is anchored only as "in the nineteenth century". "By the nineteenth century" means "by about 1800", which the source does not say. It also clashes with the text itself: the Sikh period it names comes just before British rule, and the team version's account (Sikhs, then the English, then the kothi and the Accountant's office by the 1880s) places that period in the nineteenth century. Now that the sentence opens a new section and no longer reads "by then", its anchor is wrong. -> Replace with: "In the time of the Sikhs, before British rule, the mosque and the rest of the shrine had held land, but in the nineteenth century, under British rule, little of it was left."
+NOTES:
+1. "A disciple is remembered too." The words that follow ("though it is not settled that this master was the saint of the Mall") hedge the identification correctly, so the paragraph as a whole is faithful. Read alone, though, the opening sentence presents Shah Dargahi as Shah Chiragh's own disciple, which is more certain than the source. r1's "The name of Shah Chiragh is also tied to a disciple" was more exact. A possible fix: "The name of Shah Chiragh is also tied to a disciple."
+2. "For a long time, too, a *faqir* ... had kept the tomb, held its *ʿurs* ... and taken its income." "Kept the tomb" replaces "served as *khadim*, the attendant of the tomb". "Kept" can also mean "held" or "possessed", and the next section says the tomb "remained in the hands of the Gilani Sayyids". "Tended the tomb" or "served the tomb" would stay closer to *khadim* and avoid the overlap. This is optional.
+3. In Devotion, the sentences "The shrine had a *sajjada nashin* ..." and "For a long time, too, a *faqir* ..." come straight after "By the 1880s a *mela* ...". A reader may take those two Chishti facts as dated to the 1880s, when the brief anchors Chishti only as "in the nineteenth century". Their order did not change in this round. If the sentence is touched, "In the nineteenth century the shrine had a *sajjada nashin* ..." would remove the doubt.
+4. Overview: "in the nineteenth century it drew pilgrims, a yearly fair and music every Thursday". Every element is supported (Chishti p. 527 on pilgrimage, the yearly *mela* of the 1880s, the Thursday music under v1 call 9). However, "drew ... music" is an awkward pairing. This is a style point for V4, not a fidelity issue.
+5. Checked against the changes list. Every other changed or moved sentence is supported, and its referents are clear:
+- The title sentence ("Shah Chiragh was a title, most often taken to be that of the man named Sayyid Abdul Razzaq, son of Sayyid Abdul Wahab Gilani, though accounts differ, as they do over who gave it to him") restates the v1 one man consensus and the naming clause. "it" means the title.
+- The naming story is framed "In one telling", and its quotation is verbatim from the team version.
+- "The child grew into one of the shaikhs" is a connective only. The quotation "a man of worship and discipline, of abstinence and piety" is verbatim.
+- The merged travel and marriage sentences are fine.
+- "Accounts of the date of Shah Chiragh's death" names its referent.
+- The new verse lead in ("Its closing line names the poet and gives the saint a title") is supported.
+- In the merged Aurangzeb sentence, "it has been said" still frames the view.
+- "square limestone building ... under a roof of brick and a grand dome" is fine. "arched niches and framed panels" is a fair plain rendering of "cusped-arch niches and panelled cartouches".
+- The reordered graves sentences keep the "accounts differ" clause and do not merge accounts.
+- "a woman's devotion" is supported by the mother's bequest.
+- "Zakariya Khan's mother" follows v1 call 8 and r1's note.
+- "honoured as the pir of pirs, the master of masters" is a definitional gloss.
+- "By then the mosque stood in an enclosure of its own" refers to the 1880s, which is correct.
+- The Archaeology and Mauj Darya sentences ("is said") are correctly placed under "Today".
+- "the tomb of the lamp of the house still stands among the government buildings of modern Lahore" is supported by the team version's Legacy.
+- Cutting the chain of descent, the 887 AH entry and Shah Dargahi's grave loses nothing of the core identity.
+6. Nothing rests on an uncertain reading. The text has no citation, source narration or process language. The bibliography is verbatim. The spiritual heart and core identity are intact: a Qadiri Gilani Sayyid, the lamp of the house, his worship and abstinence, and Shah Jahan's devotion and the refused marriage. The shrine as a place of pilgrimage, the yearly fair, the Thursday music and the *ʿurs* are also all present.

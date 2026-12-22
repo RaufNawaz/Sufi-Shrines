@@ -1,0 +1,18 @@
+VERDICT: FAIL
+
+ISSUES:
+
+1. [stumble] "His first wife was a daughter of Dawood Bandgi Kirmani, who died some time after the marriage, and his second a daughter of the Emperor Shah Jahangir" -> "who died" sits right after "Dawood Bandgi Kirmani", so the reader takes it that the uncle died, not the wife; the sentence is meant to explain why there was a second marriage. -> REPHRASE (if the team version means the wife died, as the sequence implies): "His first wife, a daughter of Dawood Bandgi Kirmani, died some time after the marriage; his second was a daughter of the Emperor Shah Jahangir, and the couple are said to have given all her considerable wealth and lands to charity." (If the team version means Dawood died, rephrase instead: "His first wife was a daughter of Dawood Bandgi Kirmani, who himself died some time after the marriage, ...".)
+
+2. [stumble / repetition] "In the 1880s the tomb was an octagonal building on a high platform, and in the nineteenth century it bore Arabic words saying that the friends of God do not die. In the 1880s four graves lay on the platform inside, among them the saint's and his eldest son Shah Muhammad Baqir's. Around them on all four sides stood a wooden lattice the height of a man." -> "In the 1880s" twice in three sentences, with "in the nineteenth century" wedged between, reads as a date list and makes the reader wonder whether these are different periods; the one line with spiritual weight (the friends of God do not die) is buried mid-sentence among measurements. -> REORDER and REPHRASE: "In the 1880s the tomb was an octagonal building on a high platform. Four graves lay on the platform inside, among them the saint's and his eldest son Shah Muhammad Baqir's, and around them on all four sides stood a wooden lattice the height of a man. In the nineteenth century the tomb bore Arabic words saying that the friends of God do not die."
+
+3. [connective / fact sheet] "Shah Abul Muali married twice, it is reported." -> After the rain story the section jumps without a bridge into a family register (wives, sons, a martyrdom, a date of death), which reads as a fact sheet appended to the legends. -> REPHRASE the opening so the paragraph is plainly the close of the life: "Of his own household it is reported that Shah Abul Muali married twice." (Rest of the paragraph as in issue 1.)
+
+NOTES:
+- "The Tomb" runs five paragraphs of building and custody detail before the living shrine; it does not drag badly now, but the first two short paragraphs (where he settled and was buried; who built the tomb) could be merged into one to make the section feel lighter.
+- "Hazrat" and "Syed" in the full name in the Overview are titles a general reader will not know; "Syed" is answered later by the *sayyids* gloss, "Hazrat" never is. A two-word gloss ("Hazrat, an honorific,") would help if acceptable.
+- "Such, it is said, was his reverence for his pir, and for it he was raised to high rank" follows the night vigils on the road; the reader cannot quite see why waking all night shows reverence. Leave unless the team version makes the link clearer.
+- Dara Shikoh, "his teacher, Sheikh Imam Niyamat Ali" and "Hakim Afzal Agha" remain unidentified (r1 note; cannot be fixed without adding fact).
+- The Persian couplet still has only a description, not a rendering; a limit of the source.
+- The Ghaus al-Azam vision ("your shaikh is my heart, and the heart is on the left side"), the rain answer and the closing paragraph are the heart of the piece and land well. The round 1 reorders work: the life now closes with his death and the tomb follows naturally.
+- The fixes above are rephrasing and reordering only; net cut is nil.

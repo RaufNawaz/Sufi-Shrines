@@ -1,0 +1,8 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/darbar-abul-muali-qadri.ur.r3.changes.txt; diff against verify/darbar-abul-muali-qadri.ur.r3.backup.md checked.
+ISSUES: none
+NOTES:
+1. The diff shows exactly three changed lines (paragraphs at lines 13, 15 and 62), each matching one listed change; nothing unlisted changed.
+2. Change 1 (MODIFIED): "آبلہ پا ہو جاؤ" keeps the English "blister your feet" (آبلہ = blister) and the imperative series of the verse's sense; nothing added or lost. The MODIFIED choice is correct, and it is more faithful than V3's "پاؤں چھلنی کر لو", which would have dropped the blisters.
+3. Change 2: "ایک اور واقعے سے معلوم ہوتا ہے کہ ان کی نظر میں خود ان کے مرشد کا کیا مقام تھا" renders "A second story tells what his own master meant to him". "ایک اور" ("another") for "a second" carries no count or fact the reader loses, because the earlier story (the majzub and the uncle) is the first one; "خود ان کے مرشد" keeps "his own master" and points to Shaikh Dawood. Neither change touches a hedge; the following "روایت ہے کہ" still carries "It is told".
+4. Change 3: "جن میں سب سے پہلے حضرت حیدر علی شاہ تھے" renders "the first of whom was Hazrat Haider Ali Shah" exactly; the hedge "بیان کیا جاتا ہے" ("is reported") still governs the whole chain of custodianship.

@@ -1,0 +1,3 @@
+MOVED (V4 r3 issue 1):
+OLD (end of the second paragraph of The Sheedi Festival): Besides the fair, the shrine keeps an annual *ʿurs*, the yearly commemoration of the saint's death.
+NEW (end of the paragraph of The Saint, after "... and *Sakhi*, the generous one."): The shrine keeps an annual *ʿurs*, the yearly commemoration of his death.

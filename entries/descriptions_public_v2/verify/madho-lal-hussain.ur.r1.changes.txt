@@ -1,0 +1,85 @@
+Urdu round 1 changes (V2 r1 PASS, V3 r1 FAIL 13). Backup: verify/madho-lal-hussain.ur.r1.backup.md
+
+V3 1
+OLD: اور سال میں ایک بار یہ میلہ چراغاں سے جگمگا اٹھتا ہے، جس کا شمار خطے کے سب سے بڑے میلوں میں ہوتا ہے۔
+NEW: اور سال میں ایک بار یہ دربار میلہ چراغاں سے جگمگا اٹھتا ہے، جو خطے کے سب سے بڑے میلوں میں شمار ہوتا ہے۔
+
+V3 2
+OLD: حضرت مادھو لال حسین کا مزار واقع ہے، جس کا نام دو انسانوں کو ایک کرتا ہے۔
+NEW: حضرت مادھو لال حسین کا مزار واقع ہے، جس کے نام میں دو انسان ایک ہو گئے ہیں۔
+
+V3 3
+OLD: ان کی نظموں میں اس پیشے کا ذکر بھی آتا ہے:
+NEW: شاہ حسین کی نظموں میں اس پیشے کا ذکر بھی آتا ہے:
+
+V3 4
+OLD: پراگندہ حال ملنگ بن گیا۔
+NEW: پراگندہ حال ملنگ بن گئے۔
+
+V3 5
+OLD: اس جواب کے پیچھے قاضی پر دو الزام تھے:
+NEW: اس جواب میں قاضی پر دو الزام چھپے تھے:
+
+V3 6
+OLD: امرا اپنے طرح طرح کے کاموں کے لیے دعائیں لینے کی غرض سے ان کی سرپرستی کرنے لگے۔ امرا کی عقیدت نے شاہ حسین
+NEW: امرا طرح طرح کے معاملات میں دعا لینے کی غرض سے ان کی سرپرستی کرنے لگے۔ اس قدر دانی نے شاہ حسین
+
+V3 7
+OLD: عام لوگوں نے انہیں شاعر ہی کی حیثیت سے سنبھال رکھا ہے۔
+NEW: عام لوگوں نے انہیں سب سے بڑھ کر ایک شاعر کی حیثیت سے اپنے دلوں میں بسا رکھا ہے۔
+
+V3 8
+OLD: اس کافی میں پنجاب کے لوک کرداروں ہیر رانجھا کی عشقیہ داستان کی طرف اشارہ ہے:
+NEW: اس کافی میں پنجاب کی لوک داستان ہیر رانجھا کی طرف اشارہ ہے:
+
+V3 9
+OLD: یا عزت داری کے چار دیواری والے آنگن کو چھوڑ دے۔
+NEW: یا عزت کی چار دیواری میں گھرا آنگن چھوڑ دے۔
+
+V3 10
+OLD: یہاں تک کہ شیو کو بھی ہر کے نام سے پکارتے ہیں۔
+NEW: یہاں تک کہ خدا کو شیو کے نام ہر سے بھی پکارتے ہیں۔
+
+V3 12
+OLD: کہا جاتا ہے کہ وہ راتوں کو مادھو کے گھر کے گرد چکر لگاتے رہتے اور مادھو ان کی طرف دھیان نہ دیتے، اور مادھو کے ان کی طرف مائل ہونے سے پہلے ہی اس تعاقب نے انہیں بدنام کر دیا تھا۔
+NEW: کہا جاتا ہے کہ وہ راتوں کو مادھو کے گھر کے گرد چکر لگاتے رہتے اور مادھو ان پر دھیان نہ دیتے؛ مادھو کے مائل ہونے سے پہلے ہی اس تعاقب نے شاہ حسین کو بدنام کر دیا تھا۔
+
+V3 13
+OLD: گنگا اشنان کے لیے جانا لازم تھا، یعنی گنگا میں مذہبی غسل کے لیے، اور وہ
+NEW: گنگا اشنان کے لیے جانا لازم تھا، اور وہ
+
+V3 note (چوک)
+OLD: جب سپاہی انہیں گھسیٹ کر چوک میں لاتے ہیں
+NEW: جب سپاہی انہیں گھسیٹ کر وہاں لاتے ہیں
+
+V3 note (ایک تنہا گویّے)
+OLD: جھنگ کے ایک مزار پر تنہا گویّے کو
+NEW: جھنگ کے ایک مزار پر ایک تنہا گویّے کو
+
+V3 note (عقیدت مند)
+OLD: جو عقیدت مندوں کی روزانہ کی بھیڑ چڑھاتی ہے۔
+NEW: جو روزانہ آنے والے عقیدت مند چڑھاتے ہیں۔
+
+V3 note (بیان repeated; modified)
+OLD: لیکن روایت اسے خود شاہ حسین کے الفاظ میں بیان کرتی ہے۔
+NEW: لیکن روایت اسے خود شاہ حسین کے جواب کی روشنی میں دیکھتی ہے۔
+
+V2 note 2
+OLD: اسے استاد نہ کہو
+NEW: اسے پیر نہ کہو
+
+V2 note 5
+OLD: اسی دوست کے پہلو میں دفن کیا گیا جس کے نام کے ساتھ ان کا نام ہمیشہ کے لیے جڑ گیا تھا،
+NEW: اسی دوست کے پہلو میں دفن کیا گیا جس کا نام ان کے نام سے جڑا تھا،
+
+Rejected or modified:
+- V3 5 modified: "دو چوٹیں" would turn the English "two charges" into jibes; kept two accusations as "دو الزام چھپے تھے".
+- V3 6 modified: "امیر لوگ" means rich people, not nobles; kept "امرا" in the patronage sentence and replaced the third "امرا کی عقیدت" with "اس قدر دانی" (English: "their admiration"). "دعا" singular as suggested.
+- V3 7 modified: "زندہ ہیں" would add a claim the English lacks; the English is "It is as a poet that the common people have kept him", so "اپنے دلوں میں بسا رکھا ہے" with "سب سے بڑھ کر" for the cleft emphasis.
+- V3 10 applied after checking: the English is "he even calls on Har, Shiva" in a paragraph on the names he gives God, so Har is Shiva's name used for God.
+- V3 11 rejected: the English sentence is "He did not love him, he said; he envied his Creator, for how beautiful He had made him." "Envied" is رشک; حیران would change the meaning. "A kind of wonder" belongs to the preceding sentence, which already says حیرت.
+- V3 note "روایات" modified: writing "روایات مختلف ہیں، لیکن روایت" would repeat روایت in one sentence; instead the second "بیان کرتی ہے" became "جواب کی روشنی میں دیکھتی ہے" (English: "tradition remembers it in the saint's own answer"), which removes the بیان repetition.
+- V3 note "شیخ حسین" rejected: the English says "instead of Shaykh Hussain he came to be called Madho Lal Hussain"; the English's name is kept.
+- V3 note "دربار for دارالحکومت" rejected: the English says "Akbar had moved his capital there"; دربار would change the fact.
+- V3 note on the last paragraph (heavy but not wrong): left as passed.
+- V2 note 2 applied: "don't call him a master" refers to his title Shah, a spiritual master, so پیر.

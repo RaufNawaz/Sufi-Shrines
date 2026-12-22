@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Sehwan verse: "and yet elsewhere, Qalandar is Ram" | "اور کہیں قلندر ہی رام ہے" -> the emphatic ہی ("Qalandar himself is Ram") is slightly stronger than the English; consider "اور کہیں قلندر رام ہے۔"
+2. Sehwan lead-in: "Mai Dhadli's Urdu song, sung there at a dwelling of fakirs" | "مائی دھڈلی کا اردو گیت گایا جاتا ہے" -> habitual "is sung" for the English's simple "sung there"; harmless, but "گایا گیا" would track the English more closely. Calling the line مفہوم is right, since the Urdu gives the meaning, not the song's own words.
+3. "The poet Sachal refers to..." | "سچل رام کے ایودھیا لوٹنے کا حوالہ دیتے ہیں" -> the descriptor "poet" is dropped; "شاعر سچل" or "سچل سرمست" would keep it, though the paragraph already frames him within Sufi writing.
+4. Madho Lal Hussein verse: "Time to invoke, girl" | "ذکر کا وقت ہے، سہیلی" -> سہیلی (companion) for "girl" is an acceptable idiomatic choice for the kafi's address to a girl.
+5. Overview: "revere as the seventh incarnation ... and as the divine hero of the Ramayana" | "... اور رامائن کے الوہی ہیرو بھی وہی ہیں" -> the second clause becomes a plain statement rather than part of what Hindus revere him as; the meaning holds, since he is the epic's hero.
+6. Dropped glosses (Sufi poets as "mystics of Islam", gurdwara, Eid Milad-un-Nabi, Rahim "the Merciful", fakirs, shaykh, jogis) and removed italics on ordinary words follow the brief and are not omissions. Hedges ("traditionally", "attributed by some", "it is said", "according to legend", "in one telling", "it has been argued", "are said to be", "some held") are all kept.

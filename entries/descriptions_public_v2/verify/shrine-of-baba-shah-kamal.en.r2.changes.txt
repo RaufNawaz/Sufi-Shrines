@@ -1,0 +1,23 @@
+V4 r2 issue 2
+OLD: The two were the sons of Syed Ahmad Shah, of a family of Sayyids, descendants of the Prophet Muhammad, which the shrine traces to Jalaluddin Surkh-Posh Bukhari of Uch Sharif, though
+NEW: The two were the sons of Syed Ahmad Shah. The family were Sayyids, descendants of the Prophet Muhammad, and the shrine traces them to Jalaluddin Surkh-Posh Bukhari of Uch Sharif, though
+
+V1 r2 note 1 (v1 consensus clause on his dates restored)
+OLD: much the same years as his brother's, though no year of his death is settled.
+NEW: much the same years as his brother's, though accounts of his dates differ and no year of his death is settled.
+
+V4 r2 issue 5 (hedge kept as the team version's 'suggesting', without V4's 'it seems')
+OLD: Local devotion gives him the double title Qadiri Suhrawardi, joining to that name the Qadiri order, and so suggests an affiliation with
+NEW: Local devotion gives him the double title Qadiri Suhrawardi, adding the Qadiri order to the Suhrawardi, and so suggests an affiliation with
+
+V4 r2 issue 4 (merged; 'stands with a mosque' not used, as unsupported; Lahore Zone clause cut)
+OLD: Today the city that once lay three miles away surrounds the tomb. It forms part of a complex of mosque and graveyard, still used for burials. It belongs to the Auqaf Department, the Punjab government's department of religious endowments, which lists it among the shrines of its Lahore Zone. The Punjab Department of Archaeology and Museums catalogues it as a monument of the historic period. Its condition is now rated "Satisfactory".
+NEW: Today the city that once lay three miles away surrounds the tomb, which forms part of a complex of mosque and graveyard still used for burials. It belongs to the Auqaf Department, the Punjab government's department of religious endowments, and the Punjab Department of Archaeology and Museums catalogues it as a monument of the historic period, its condition now rated "Satisfactory".
+
+V4 r2 issue 1
+OLD: Once a year an *ʿurs* is held in his honour,
+NEW: Once a year an *ʿurs* is held in Shah Kamal's honour,
+
+V4 r2 issue 3
+OLD: Together with his brother's shrine, the tomb of Shah Kamal helps anchor the religious identity of this part of Lahore as a historic centre of Sufi devotion. It still stands near his brother's shrine, close to where the two brothers settled together at Ichhra.
+NEW: Together with his brother's shrine, which still stands nearby, the tomb of Shah Kamal helps anchor the religious identity of this part of Lahore as a historic centre of Sufi devotion.

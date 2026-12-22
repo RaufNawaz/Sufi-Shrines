@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Overview: "believed to shield it from storm and calamity" is carried by اہلِ کراچی کے نزدیک, which keeps it as the people's belief; acceptable.
+2. The Saint's Hill: "of every sect and background" is rendered ہر مسلک اور ہر شعبۂ زندگی (every walk of life); close enough, though ہر پس منظر would be nearer to "background".
+3. Final paragraph: the English "in him ... finds a saint to hold in common and a place of refuge" is split so that the refuge lies in his آستانہ; a fair reading, not a change of fact.
+4. "a modern megacity of many millions" as کئی ملین کی آبادی والے; کروڑوں کی آبادی والے would be the more idiomatic Urdu count, but it is a style choice.
+5. Dropped glosses (Sufis as mystics, Fatiha, qawwali, ʿurs) and removed italics on darbar, ghazi, qawwali, ʿurs follow the brief; دھمال is kept in italics with a short gloss, as the brief allows.

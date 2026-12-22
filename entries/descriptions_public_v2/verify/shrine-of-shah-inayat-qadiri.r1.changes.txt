@@ -1,0 +1,85 @@
+Round 1 changes: shrine-of-shah-inayat-qadiri (V1 r1 PASS with notes; V4 r1 FAIL, 12 issues)
+Backup of the round 1 text: /home/claude/bak/shrine-of-shah-inayat-qadiri.r1.md
+
+V4 1 (applied with change; keeps v1's consensus hedge on origins):
+OLD: Shah Inayat was born around 1643 at Kasur, into a farming family of the Arain community, a caste of gardeners and small cultivators who worked their own land. Accounts of his origins differ, but most tie him to Kasur. His father was Pir Muhammad. His full name, as it stands in his own works, was Hafiz Abu al-Maarif Muhammad Inayat Allah Hanafi Qadiri Shattari. *Hafiz* is the title of one who has memorised the whole Qur'an, and he is said to have known it by heart by the age of five.
+NEW: Accounts of Shah Inayat's origins differ, but most tie him to Kasur, where he was born around 1643 into a farming family of the Arain community, a caste of gardeners and small cultivators who worked their own land. *Hafiz*, the title of one who has memorised the whole Qur'an, was part of his name, and he is said to have known it by heart by the age of five.
+(Father and full name CUT. "Accounts of his origins differ, but most tie him to Kasur" kept: v1 consensus choice.)
+
+V4 2 (applied with change):
+OLD: He studied the outward sciences of religion with Maulana Sayyid Abu al-Nasr and Maulvi Abdul Hadi Lahori, and took inner guidance from Shah Ali Raza Faruqi and Shaikh Muhammad Sultan Bukhari.
+NEW: He studied the outward sciences of religion, its scholarly side, with two teachers and took inner guidance from two more.
+(V4's "the law and learning of religion with scholars" and "Sufi masters" rejected: the team version says "exoteric sciences", not law, and does not call the two inner guides Sufi masters. "who died in 1707" kept; V4's cut of it not needed.)
+
+V4 3 + V1 note 4 (applied; "most often" per V1 note 4 and v1's recorded consensus):
+OLD: He combined the Qadiri and Shattari orders, two Sufi brotherhoods, in his own practice, and his full name carries both. Even so, he is often counted simply a Qadiri, a follower of the order of Sheikh Abdul Qadir of Baghdad.
+NEW: He combined the Qadiri and Shattari orders, two Sufi brotherhoods, in his own practice, though he is most often counted simply a Qadiri, a follower of the order of Sheikh Abdul Qadir of Baghdad.
+
+V1 note 5 (applied):
+OLD: His learning in Arabic and Persian was overlaid with an acceptance ...
+NEW: His learning in Arabic and Persian, it has been said, was overlaid with an acceptance ...
+
+V4 4 (applied as given): the paragraphs "Tradition holds that Bulleh Shah was sent to him..." and "The master, it is said, set a price..." MOVED to open the section; the acceptance paragraph MOVED after them.
+OLD: His acceptance of Bulleh Shah as a disciple became one of the most retold episodes in Punjabi Sufi lore, because it crossed rigid social boundaries.
+NEW: That acceptance became one of the most retold episodes in Punjabi Sufi lore, because it crossed rigid social boundaries.
+
+V4 5 (applied as given):
+OLD: casting the master as Ranjha of the romance of Hir:
+NEW: casting the master as Ranjha, the lover in the romance of Hir and Ranjha:
+
+V1 note 1 (applied in V1's wording):
+OLD: He himself, it has been said, wrote in the veiled language of sophisticated Persian metaphor,
+NEW: He himself, it has been said, worked under the veiled language of sophisticated Persian metaphor,
+
+V1 note 2 (applied in V1's wording), plus length restored (see below):
+OLD: a disciple whose poetry was too outspoken against the priestly class.
+NEW: a disciple whose poetry he considered too outspoken against the priestly class and openly critical on matters of gender, class and caste.
+
+V4 6 (applied as given):
+OLD: It is said that he withdrew his disciple's *wilayat*, his sainthood, and later restored it.
+NEW: It is said that he withdrew his disciple's *wilayat*, his sainthood.
+
+V4 7 (applied with change; v1 judgement call 9 keeps the dance from being made the cause of the reunion):
+OLD: In time, the story continues, the teacher saw that his disciple's unorthodox ways had a divine source and took him back, and the reunion was dramatic. In the most popular tale, Bulleh Shah reappeared in Lahore one day dressed as a dancing girl, and danced and sang before Shah Inayat.
+NEW: In the most popular tale, Bulleh Shah reappeared in Lahore one day dressed as a dancing girl, and danced and sang before Shah Inayat. Another telling has the teacher see in time that his disciple's unorthodox ways had a divine source and take him back, and the reunion was dramatic.
+
+V4 8 (applied with change):
+OLD (own paragraph before the last verse): The signature verse of a *kafi*, a short mystical lyric, is the verse that carries the poet's name, and it often proclaims Bulleh Shah's powerful identification with his master, who is frequently alluded to as "the lord". In the end the master is the lord who shows himself:
+NEW (end of the section's first paragraph): In a *kafi*, a short mystical lyric, the signature verse is the one that carries the poet's name, and it often proclaims Bulleh Shah's identification with his master, who is frequently alluded to as "the lord".
+NEW (lead in to the last verse): In the end the master shows himself:
+(V4's "Most of these lines come from the signature verse" rejected: the team version does not say where the quoted lines sit in their poems. V4's lead in "In the end the master lets himself be found:" rejected: it paraphrases the verse just before quoting it.)
+
+V4 9 (applied with change):
+OLD: Shah Inayat is buried at Mozang alongside two of his sons, Zamanaullah, a Sufi poet who left no descendants, and Zahidullah, through whom the family line continued. A daughter is buried alongside him as well. In the 1870s his *mazar*, the tomb of a saint, was spoken of as radiant, and his descendants were still living in Lahore.
+NEW: Shah Inayat is buried at Mozang alongside two of his sons and a daughter. In the 1870s his *mazar*, the tomb of a saint, was spoken of as radiant, and his descendants were still living in Lahore.
+(V4's "for generations his descendants lived on in Lahore" rejected: the team version gives only that they were in Lahore in 1875. The radiant *mazar* clause kept for length; it is about the shrine.)
+
+V4 10 (applied with change):
+OLD: The *ʿurs* is observed from the 25th to the 27th of Jamadi al-Thani and draws thousands of devotees for nights of *zikr*, the remembrance of God, and *qawwali*, the devotional music of the Sufis. Some 40,000 to 60,000 people come during the festival.
+NEW: The *ʿurs* is held from the 25th to the 27th of Jamadi al-Thani, a month of the Islamic calendar. Over those three days some 40,000 to 60,000 devotees come for nights of *zikr*, the remembrance of God, and *qawwali*, the devotional music of the Sufis.
+(The month is kept and glossed rather than cut, for length; "thousands" no longer repeated.)
+
+V4 11 (applied as given):
+OLD: Some 300 to 500 visitors come each day, rising to 1,500 to 3,000 on Thursday nights.
+NEW: Visitors come every day, and most of all on Thursday nights.
+
+V4 12 (applied with change):
+OLD: At the shrine of Bulleh Shah, five of six compositions that one party of qawwals, the singers of *qawwali*, performed were narratives of Bulleh Shah's spiritual growth and of his relationship with Shah Inayat.
+NEW: At the shrine of Bulleh Shah, one party of qawwals, the singers of *qawwali*, gave most of their songs to Bulleh Shah's spiritual growth and to his relationship with Shah Inayat.
+(V4's "the qawwals sing again and again ... of his love for Shah Inayat" rejected: the team version records one party's six compositions, not a standing practice, and says "relationship", not love.)
+
+REJECTED PROPOSALS
+- V4 1: dropping "Accounts of his origins differ, but most tie him to Kasur" (v1 consensus clause); merged instead.
+- V4 2: "the law and learning of religion" and "Sufi masters" (not in the team version).
+- V4 8: "Most of these lines come from the signature verse" (unsupported); "In the end the master lets himself be found" (paraphrase just before the quotation).
+- V4 9: "for generations" (unsupported).
+- V4 12: "sing again and again", "his love for" (hardens a single recorded performance into a practice).
+- V4 notes (taste): not applied, including "the shrine keeps the year 1728" (would drop "around" and the v1 consensus clause) and "the orthodoxy the Mughal court upheld".
+- V1 note 3: no change needed.
+
+ADDED BACK FOR LENGTH (after cuts the prose stood at 0.58 of v1)
+- "and openly critical on matters of gender, class and caste" (v1 wording; team version: Abbas, "Shah Inayat dissociated himself from Bulle Shah for his outright criticism of issues of gender, class, and caste").
+- "In the 1870s his *mazar*, the tomb of a saint, was spoken of as radiant" kept (team version: Lahori, "his radiant *mazar* is in Lahore"; v1 call 14).
+- "from the 25th to the 27th of Jamadi al-Thani, a month of the Islamic calendar" kept (team version: "observed 25-27 Jamadi al-Thani"; the gloss is definitional).
+
+Checker: ok    shrine-of-shah-inayat-qadiri  v1 14983 -> v2 8941 prose chars without verse (0.60), 3 quotations, exit 0.

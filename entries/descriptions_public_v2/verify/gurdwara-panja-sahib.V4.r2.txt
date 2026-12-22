@@ -1,0 +1,19 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble / badly introduced quotation] "Nanak's *bani*, his devotional verses of supplication, entreaty, humility and reverence, was compiled into scripture by Guru Arjan Dev, the fifth of the Sikh Gurus, in 1604. His *aarti*, the hymn sung as lamps are waved in worship, begins:" -> The last person named before "His" is Guru Arjan Dev, so a reader new to Sikhism takes the *aarti* that follows to be the fifth Guru's, not Nanak's. The article's first verse is then credited to the wrong man. -> "Nanak's *bani*, his devotional verses of supplication, entreaty, humility and reverence, was compiled into scripture by Guru Arjan Dev, the fifth of the Sikh Gurus, in 1604. Nanak's *aarti*, the hymn sung as lamps are waved in worship, begins:"
+
+2. [stumble / badly introduced quotation] "Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, kept watch over the water, chasing boys out of the pool, "This is no place to play!", as his way of performing *sewa*." -> The exclamation sits between commas in the middle of the clause, so the reader trips over it and the sentence loses its point, which is that keeping watch was his *sewa*. -> "Surjeet Singh, a Pathan Sikh of thirty five from Peshawar, performed his *sewa* by keeping watch over the water and chasing boys out of the pool: "This is no place to play!""
+
+3. [stumble] "and no Muslim was allowed to venture near the gurdwara, though until recently Muslims had been allowed to pay their respects at the shrine of Baba Guru Nanak." -> After a whole article about this one shrine, "the shrine of Baba Guru Nanak" reads like a second, different place, and "Baba" has only been glossed once, many paragraphs back. -> "and no Muslim was allowed to venture near the gurdwara, though until recently Muslims had been allowed to pay their respects at the shrine."
+
+All three are rephrases or a cut of four words; no paragraph changes its sentence count, and each stays under 1,000 characters (the *kirtan* paragraph goes from about 719 to 724).
+
+NOTES:
+- The article now reads as a story with an arc: the place and the hand; the Guru and the legend, turned by his own words that "there is no such thing as a miracle"; the shrine as it is worshipped; service and langar, which lead well into the Saka; then the festival. The langar paragraph before the Saka is a good hinge: the reader has just learnt that feeding every traveller is the highest worship, and then meets men who lay down on the rails to feed prisoners.
+- The quotations are about right at five. The two verses and the Karori line carry Nanak's spirit; Avtar Kaur and the "Miracle!" pilgrim carry the living shrine.
+- The Baisakhi section has five paragraphs, one more than the brief's guide. It earns them, because it is the only place the reader sees the shrine in use. The security paragraph is the one a reader may feel as a detour, but Avtar Kaur's "That is sad." keeps it human.
+- "In the time of Aurangzeb, the Mughal emperor" still jumps about a century and a half with no bridge from the verse before it. It was kept for fidelity in round 1 and is not asked again.
+- "Pathan Sikh" appears three times without a word on who the Pathans are; most readers will cope.
+- "a wooden palanquin stood in the centre" leaves a new reader unsure what the palanquin is for. The article has nothing that would explain it without adding a fact.
+- The closing sentence remains generic; the climb to Wali Kandhari's shrine just before it is the stronger last image.

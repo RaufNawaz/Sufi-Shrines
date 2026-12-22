@@ -1,0 +1,57 @@
+V3 1
+OLD: داتا دربار جانے سے پہلے یہاں رکنے والے زائرین پیر مکی کو اسی مقدس مقام کا روحانی پیش رو مان کر ان کی تعظیم کرتے ہیں۔
+NEW: داتا دربار جانے سے پہلے یہاں رکنے والے زائرین پیر مکی کو دونوں درگاہوں کی اس مشترک مقدس سرزمین کا روحانی پیش رو مان کر ان کی تعظیم کرتے ہیں۔
+
+V3 2
+OLD: پیر مکی نے ایک بار پھر مہلت کا یقین دلایا اور کہا کہ یہ آخری بار ہے، اور لشکر پھر پلٹ گیا۔
+NEW: پیر مکی نے ایک بار پھر مہلت کا یقین دلایا اور کہا کہ یہ آخری بار ہے۔ لشکر پھر پلٹ گیا۔
+
+V3 3
+OLD: یہ مزار پاکستان کی ان درگاہوں میں سے ایک کے قریب ہے جہاں سب سے زیادہ زائرین آتے ہیں، پھر بھی
+NEW: یہ مزار داتا دربار کے پڑوس میں ہے، جو پاکستان کی ان درگاہوں میں سے ہے جہاں سب سے زیادہ زائرین آتے ہیں، پھر بھی
+
+V3 4
+OLD: کہا جاتا ہے کہ پیر مکی کے بعد بادشاہ اس مزار
+NEW: کہا جاتا ہے کہ پیر مکی کے بعد آنے والے بادشاہ اس مزار
+
+V3 5
+OLD: پیر مکی اپنی وفات تک لاہور میں درس دیتے رہے۔
+NEW: پیر مکی آخر دم تک لاہور میں درس دیتے رہے۔
+
+V3 6
+OLD: ایک ہر دل عزیز قصہ ہے
+NEW: ایک مقبول قصہ ہے
+
+V3 7
+OLD: مزار کی روایت اہلِ سنت کی ہے۔
+NEW: یہ مزار اہلِ سنت کی روایت سے تعلق رکھتا ہے۔
+
+V3 8
+OLD: وہ سید تھے، یعنی ان کا نسب نبی کریمؐ تک پہنچتا ہے، اور ان کا تعلق علمائے دین کے ایک خانوادے سے تھا۔
+NEW: ان کا تعلق علمائے دین کے ایک سادات خانوادے سے تھا۔
+
+V3 9
+OLD: سمٹی ہوئی ہے: یہ کہ لاہور
+NEW: سمٹی ہوئی ہے کہ لاہور
+
+V3 10
+OLD: وہ باقی سب کے ساتھ ایک ہی صف میں
+NEW: وہ دوسرے طالب علموں کے ساتھ ایک ہی صف میں
+
+V3 11 (reworded)
+OLD: اسی لیے یہاں کی فضا زیادہ خلوت آمیز اور پُرسکون ہے اور غور و فکر کے لیے سازگار رہتی ہے۔
+NEW: اسی لیے یہاں کی فضا زیادہ خلوت بھری اور مراقبے کی سی ہے۔
+
+V2 note 1
+OLD: یہ قصہ تاریخوں سے کم ہی میل کھاتا ہے
+NEW: یہ قصہ تاریخوں سے پوری طرح میل نہیں کھاتا
+
+V2 note 2
+OLD: اسے واقعات کی ٹھیک ٹھیک زمانی ترتیب نہیں بلکہ عقیدت کی روایت سمجھنا چاہیے۔
+NEW: یہ واقعات کی ٹھیک ٹھیک زمانی ترتیب نہیں بلکہ عقیدت کی روایت ہے۔
+
+NOTES on the changes:
+V3 1: V3's wording ("داتا دربار کا روحانی پیش رو") rejected: it identifies Peer Makki as the forerunner of Data Darbar, which the English does not ("a spiritual forerunner in the same sacred place"). Reworded so the place is the ground both shrines share, which removes the self-reference without a new identification.
+V3 3: Data Darbar named because the English's context makes it the shrine meant (the Overview and the sentence before both name it as the great shrine close by).
+V3 11: V3's wording rejected in part: "غور و فکر کے لیے سازگار رہتی ہے" adds to the English ("a more intimate, contemplative atmosphere"); now only intimate (خلوت بھری) and contemplative (مراقبے کی سی).
+REJECTED: V3 notes (بارہ سال/برس, ہند/ہندوستان, bare years, مانا جاتا ہے twice, شیخ جنید wording, ذکرِ الٰہی میں, عقیدت مندوں کا دستور, سنبھالتا ہے, نذر و نیاز): style only, none corrects meaning; the brief applies notes only where they correct meaning. ہند/ہندوستان follows the English's own Hind/India.

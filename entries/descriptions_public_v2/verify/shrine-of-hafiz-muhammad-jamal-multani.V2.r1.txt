@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. "A poem by the poet Sachal" | سچل سرمست کی ایک نظم: the Urdu gives the poet's usual full name and drops "the poet". Sachal Sarmast is the only poet this can mean, so the meaning is unchanged. A reviewer who wants the English form exactly could write سندھی شاعر سچل... but that would add "Sindhi". The current wording is acceptable.
+2. "He is remembered above all as the master who established..." | حافظ جمال کی سب سے بڑی پہچان یہ ہے کہ ... انہی کے ہاتھوں مضبوطی سے قدم جمائے: the word "master" (شیخ) is dropped here, but the closing paragraph keeps it (وہ شیخ مانا جاتا ہے). The meaning is intact.
+3. The Urdu drops these glosses: "a Sufi order prominent in South Asia", "those of nearness" (for صاحبِ قرب), "the deputies a Sufi master appoints", "the spiritual lineage handed down" and the gloss of عرس. The brief makes these drops deliberate, so none of them is an omission.
+4. "drum of twelve sides" | بارہ پہلو گردن: گردن works as the term for the drum. If you want the more technical word, use بارہ پہلو گلو / ڈرم.
+5. "part of a longer conflict over the city": the Urdu ties this clause to the Sikh attacks (یہ حملے ... کا حصہ تھے). The English allows that reading.

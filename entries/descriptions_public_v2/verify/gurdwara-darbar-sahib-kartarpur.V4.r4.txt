@@ -1,0 +1,9 @@
+VERDICT: PASS (round 4 confirming round on the round 3 change; V4 reader)
+
+ISSUES: none
+
+NOTES:
+- V4 r3 issue 1 resolved: "was on pilgrimage to Jwalamukhi when he reached Kartarpur, and he stayed on" can no longer be read as Lehna reaching and staying at Jwalamukhi. The sentence now agrees with "The Guru's successor came to him at Kartarpur."
+- I read the whole article once. The change introduces no new stumble, dangling referent or broken transition. The paragraph still leads cleanly into "Before his death Guru Nanak set aside his own sons in favour of this devoted disciple".
+- Taste only: "Kartarpur" now ends two sentences in a row ("came to him at Kartarpur" / "reached Kartarpur"). The repetition is the price of the correct referent, which V1 r3 recorded, so I do not reopen it. The earlier taste notes ("a *samadhi*, a memorial shrine" beside "The shrine"; "its keepers prepared their first *langar* there at that time"; "centimetres" against "kilometres") stay as they were and are not reopened.
+- The round 2 issue settled with a fidelity reason (Jwalamukhi is left unexplained, by the v1 consensus) stays settled.

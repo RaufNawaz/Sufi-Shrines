@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Changed sentence 1 ("اور یہ دونوں مزار مل کر لاہور کے اس علاقے کی یہ مذہبی پہچان پختہ کرتے ہیں کہ وہ صوفی عقیدت کا ایک تاریخی مرکز ہے۔"): correct and natural. Agreement holds (مزار ... کرتے ہیں, پہچان ... کہ وہ). "یہ دونوں مزار" now has a clear referent, and keeping مذہبی causes no problem.
+- Changed sentence 2 ("یوں یہ لقب اشارہ دیتا ہے کہ شاہ کمال بھی انہی باہم مربوط صوفی سلسلوں سے وابستہ تھے جن سے ...منسوب ہے۔"): grammatical, and it keeps the hedge. The relative clause now sits right next to its head, so it reads cleanly. "اشارہ دیتا ہے" is acceptable in modern Urdu, but "اس لقب سے اشارہ ملتا ہے کہ" or "یہ لقب اس طرف اشارہ کرتا ہے کہ" is more idiomatic. This is a matter of taste.
+- Changed sentence 3 ("یہ مقبرہ حکومتِ پنجاب کے محکمۂ اوقاف کی ملکیت ہے۔"): the referent is now clear, and "اسے" in the next sentence correctly points to the tomb. However, "یہ مقبرہ" now opens two sentences in a row, and three times in that paragraph if "وہ آج اس مقبرے کو" is counted. As a matter of taste, the second could become "مقبرہ حکومتِ پنجاب کے ...".
+- Change 4 ("دینی علوم کی تعلیم دی، اور بعد میں دونوں بھائی"): correct and natural.
+- Change 5 ("دونوں بھائیوں کا ذکر ساتھ ساتھ ہوتا آیا،"): acceptable in this past-tense narrative. "ہوتا آیا ہے" would also work. Taste.
+- The article as a whole reads smoothly. Digits are Western (1880), there are no Latin letters, and the asterisks are balanced (*دھمال*).

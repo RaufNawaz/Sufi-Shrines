@@ -1,0 +1,29 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. "which is why he is also called *Pir Pathan*, the Pathan guide." (V4 7) This is supported. The team version says "a Pathan family (whence his title *Pir Pathan*)". "The Pathan guide" is a definitional gloss of *pir*, the same sense the article uses later ("His *pir*, his spiritual guide"). It adds no fact.
+2. "There he finished the Arabic textbooks in a short time and so completed his formal religious studies, the outward sciences." (V4 5) This is supported. The team version says he "finished the Arabic textbooks in a short time and completed the acquisition of the outward sciences". "Formal religious studies" glosses the team version's term, and the term itself is kept. "So" adds a slight causal link where the team version has only "and", but it does not change the fact. If a stricter wording is wanted: "and completed his formal religious studies, the outward sciences."
+3. "the Chishti master Khwaja Nur Muhammad Maharvi came to Uch" (V4 6) This is supported. In the team version Nur Muhammad Maharvi stands in the chain of Chishti Nizami masters, from Kalim Allah to Sulayman, and the saint "was initiated in the Chishti-Nizami order" at his hands. The sentence "So he entered the Chishti order", two sentences later, is now slightly redundant. That is a matter of taste, not fidelity.
+4. "The mat fell from his hand, and the merchant came out and begged forgiveness." (restored) The team version has this word for word: "The mat fell from his hand, and he came out and begged forgiveness." After the split, "his" can only refer to the merchant, the subject of the previous sentence, which agrees with the team version. The story stays framed ("it is said", "Stories are told").
+5. "A servant suggested that the boy might only be in a swoon." (restored) This is word for word from the team version. "at the servant's request" now refers back to it correctly, and the order (the suggestion, then the saint finding the boy dead and looking closely) follows the team version.
+6. The quotation "consolidated the order by stressing learning through establishment of institutions" and its frame "In the words of the same historians" are cut. The paragraph on the madrasa still reads correctly: "Besides the academy at Taunsa he established other religious schools ..." follows directly from the Taunsa school, and every fact in it is supported. Two quotations remain, both word for word from the team version: "the living master, Shaykh Sulayman in Taunsa" and "resistance against Sikh aggression in the Punjab". This meets R3, because the team version has quotations.
+7. "Through him this Nizami line spread more widely in the Punjab: his *khalifas* were many, and through them it reached the upper Punjab. A further branch, the Sulaymaniyya, is named after him, and the lines that led to Sial Sharif and Golra Sharif owe much to the *khanqah* at Taunsa." (V4 3 with V1 r2 note 2) Each part is supported:
+   - The wider spread in the Punjab came about through him (Lahori's editor).
+   - His khalifas were many (Sharib).
+   - Through his disciples the Nizami branch expanded in the upper Punjab (Ernst and Lawrence).
+   - The Sulaymaniyya is named after him (the consensus choice).
+   - "The lines that led to Sial Sharif and Golra Sharif" is now the team version's exact wording.
+   "This Nizami line" refers back to "the Nizami branch of the Chishti order" at the end of the previous paragraph, which is correct.
+8. "He was also active in the politics of his day." (V1 r2 note 1) This is supported by "political activism" and "He urged his followers".
+9. The Shrine Today paragraph (V4 4) only joins the two paragraphs and replaces a comma with a semicolon. Its content matches round 2, and "Yet today" was rightly not adopted.
+10. "He is remembered as one of the principal architects of the Chishti revival in the nineteenth century Punjab, though accounts differ over whether revival is the best name for his work." (V4 1) The v1 consensus hedge is kept whole. It is only reordered.
+11. Nothing else moved. The diff against the round 2 backup (/home/claude/bak/darbar-hazrat-khawaja-shah-muhammad-sulaiman-taunsvi-r-a.r2.md) is identical to the supplied diff. The changes are lines 7, 9, 11, 29, 31, 35, 37, 39 and 45, with the former lines 47 to 49 now line 47, exactly the list in r2.changes.txt.
+12. I re-read the whole text, and it holds:
+   - Legends stay framed.
+   - The consensus choices are followed: the death year clause, c. 1770, Nur Muhammad Maharvi, the Chishti order and its Nizami branch, the Sulaymaniyya and the revival hedge.
+   - Nothing rests on an uncertain reading: the village name, Langh, Majheel and Mahl, and the chronogram are all left out.
+   - There is no citation, and no archive or process language beyond the accepted "Two historians of the order".
+   - The spiritual heart is intact: devotion to his pir, poverty, *sama'* and ecstasy, *zikr* and the daily discipline, the teaching on worship, the *shari'a* and humility, the *langar*, the madrasa, and devotion at the shrine.
+   The checker (--english-only) exits 0: v1 16606 -> v2 9537 prose chars (0.57), 2 quotations.

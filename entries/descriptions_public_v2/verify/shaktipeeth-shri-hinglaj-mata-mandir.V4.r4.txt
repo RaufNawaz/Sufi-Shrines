@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- Issue 1 (scheduled castes, para 123) is resolved. "other communities officially listed as scheduled castes" tells the reader that the term is an official category, and the sentence reads cleanly.
+- Issue 2 (unexplained names, para 91) is resolved within fidelity. The coordinator rightly did not use "his brother" and "his wife", because the team version does not state those relationships. "His companion Hanuman" and "Sita, who walked with them" place both of them in Rama's walking party, so neither reads as a stranger. The split sentence ("... only split a hill. In the end, in agony, Sita ...") reads more easily than the old long "until" clause. Lakshmana is still unglossed. He reads naturally as another of "his closest friends", so I am not counting it as an issue. Optional (rephrase only): "his companions Hanuman's stamping ... and Lakshmana's arrow" is not better, so leave it as it is.
+- Issue 3 (forward reference, para 45) is resolved. "the shrine's renovations" no longer assumes renovations the reader has already met.
+- Issue 4 (the repeated "centuries", para 83) is resolved. "it was long famous" reads smoothly.
+- Issue 5 (inconsistent name, para 81) is resolved. "Guru Gorakhnath" now matches para 101, so the fire at the station and the Nath master read as one man.
+- V1's optional changes read well. "Pilgrims enter the tunnel with a partner" (para 75) settles the antecedent. "The Aghori Baba also shows the group" (para 107) removes the ambiguous "he". "In the novel the pilgrims go to the shrine ..." (para 107) brings back the novel frame at the head of the paragraph.
+- A minor taste note, not an issue: in para 107, "early the next morning" comes straight after para 105, which ends with the pilgrims gathering at the Nagnath *akhara* in Karachi. A literal reader could take "the next morning" to mean the day after Karachi, even though para 83 says the journey took weeks or months. The phrase is the source's own (p. 131). If anyone wants to change it, cutting "the next" ("early in the morning") would remove the stumble, but it is not required.
+- No new stumble was introduced. The net length change is about +10 words, so the ratio is unchanged at about 0.57. None of the declined fixes from earlier rounds has been reopened.

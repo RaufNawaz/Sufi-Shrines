@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- Diff check: the pre-edit file and the current file differ only at the six places listed in tilla-jogian.r3.changes.txt (lines 7, 17 twice, 39, 49 and 59). Each OLD and NEW matches the change list exactly. Nothing else changed, the Bibliography is untouched, and the article is not shorter. No fact was added. Every change is a REPHRASE or REORDER of wording that was already there.
+- Issue 1 (Hir/Heer) is resolved. All three prose mentions ("*Hir and Ranjha*", "his beloved Hir", "The romance of Hir and Ranjha") now match the quotations ("Hir has captivated my heart", "Hir has been bestowed on Ranjha", "'Hir, Hir.'"). A new reader meets one name throughout. Dropping the bracketed note was the cleaner choice. Readers who know the tale as "Heer" will still recognise it.
+- Issue 2 is resolved. "In the tale, a prayer is answered aloud on the hill." puts the answered prayer back inside the story, so it no longer reads as the article's own claim about Tilla. One small point of taste: "a prayer" ties back to the countryside belief a little more loosely than "such a prayer" did. Bal Nath's prayer follows at once, though, so the thread holds.
+- Issue 3 is resolved. The Shiva clause now comes with Gorakhnath's introduction, the paragraph ends on the dating caveat, and "His followers ... devoted to Shiva" now follows straight on from "Gorakhnath himself". The opening sentence is long but clear. The relative clause after "the *Nath* tradition, who is believed to be an avatar" can only mean Gorakhnath.
+- Issue 4 is resolved as the round 3 editor prescribed. "In it, yogis sit before a bonfire and rub its ashes on their bodies." still uses "it" twice in one sentence, once for the verse and once for the bonfire, but the nearest noun makes "its ashes" clear. The paragraph also carries three earlier "its" ("its ochre dress", "its horn, bowl and beads"). If anyone wants it smoother, a possible REPHRASE is "rub the ashes on their bodies". That is taste, not a fault.
+- Points already ruled out in earlier rounds stay as taste: the abrupt "The guru is the Hindu holy man..." opening, the open-ended herbs and earrings thread, the unbridged jump to "The complex flourished until the Partition of 1947", and the slightly stiff "renunciants", "put on displays" and "erotic passion".

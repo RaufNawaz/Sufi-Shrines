@@ -1,0 +1,25 @@
+Round 2 coordinator edits (V4 r2), replace once each; backup of the round 2 text kept for the confirming diff.
+
+OLD: Through Taunsvi the order's Nizami branch spread more widely across the Punjab, in a great revival that flowed from Taunsa. In the words of two historians of the Chishti order, Taunsvi "consolidated
+NEW: Through Taunsvi the Chishti order spread across the Punjab in a great revival. Two historians of the Chishti order sum up his work: Taunsvi "consolidated
+WHY: V4 r2 issues 1 and 6; issue 6 narrowed ("what Taunsvi handed on" is not in the team version)
+
+OLD: the Sufi lodge where disciples gather, he taught
+NEW: the Sufi lodge, he taught
+WHY: V4 r2 issue 2, as worded
+
+OLD: Shamsuddin was his direct *pir*, or spiritual guide. He died in 1883 and was buried at Sial Sharif, though accounts of the year of his death differ.
+NEW: Shamsuddin died in 1883, though accounts of the year differ, and was buried at Sial Sharif.
+WHY: V4 r2 issue 3, as worded
+
+OLD: he pursued the religious sciences and
+NEW: he pursued religious learning and
+WHY: V4 r2 issue 4, as worded
+
+OLD: became a spiritual heir within the line of
+NEW: became a spiritual heir in the line of
+WHY: V4 r2 issue 4, as worded
+
+OLD: His shrine there is a large complex kept by his successors, who have continued as prominent religious figures and as its *sajjada-nashins*, custodians
+NEW: His shrine at Sial Sharif is a large complex kept by his successors, its *sajjada-nashins*, custodians
+WHY: V4 r2 issue 5, as worded, with the gloss kept

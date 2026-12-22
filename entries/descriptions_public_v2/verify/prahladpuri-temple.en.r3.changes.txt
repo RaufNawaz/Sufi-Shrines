@@ -1,0 +1,16 @@
+Coordinator edits after V4 r2 (and V1 r2 optional precision notes), applied once each:
+
+OLD: the shrine of the Sufi saint Bahauddin Zakariya
+NEW: the shrine of the Muslim mystic, or Sufi, Bahauddin Zakariya
+
+OLD: In this way Narasimha got round every term of the boon that had made the king all but invincible.
+NEW: In this way Narasimha got round every term of the king's boon.
+
+OLD: Of the thirty odd women who burned the Holika, one writer says
+NEW: Of the thirty odd women who lit the Holika bonfire, one writer says
+
+OLD: The community numbered little more than a thousand
+NEW: The city's Hindu community numbered little more than a thousand
+
+OLD: extended it into the premises of the historical Prahlad Temple
+NEW: extended the shrine into the premises of the historical Prahlad Temple

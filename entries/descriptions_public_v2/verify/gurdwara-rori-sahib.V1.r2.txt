@@ -1,0 +1,39 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unsupported detail] "His advice to the two companions who travelled with him was that a Muslim should be a good Muslim and a Hindu a good Hindu." -> The team version says only "Nanak's advice to his two companions" (Khalid, p. 95), and on the same page names Bhai Bala and Bhai Mardana as "both companions of Nanak". It says that Mardana travelled with Nanak, but nowhere that Bala did, or that two companions travelled with him. The round 1 clause "who travelled with him" therefore adds a fact the team version does not give. It also sits uneasily beside the Overview, where Mardana alone is "the Muslim minstrel who travelled with him". -> Exact fix: "His advice to his two companions was that a Muslim should be a good Muslim and a Hindu a good Hindu."
+
+NOTES:
+1. [precision, optional] "From his time until Partition, the division of the subcontinent in 1947, his descendants and other Muslim *kirtan* performers performed at Sikh gurdwaras; Partition disrupted the tradition." -> The team version says "Ever since his time, his descendants as well as other Muslim kirtan performers have performed at Sikh Gurdwaras" and that the tradition "was disrupted at partition". "Until Partition" comes close to saying that the tradition ended, which goes slightly further than "disrupted". It is not unsupported, because they did perform up to Partition and the clause after the semicolon keeps "disrupted". A closer wording would be: "Ever since his time, his descendants and other Muslim *kirtan* performers have performed at Sikh gurdwaras, a tradition that Partition, the division of the subcontinent in 1947, disrupted."
+2. [referent, optional] After the V4 4 move, "Whether recounted as history or as a story that teaches, the episode fixed Eminabad in Sikh memory ..." now follows the sentence about the court of Malik Bhago, so "the episode" could be read as the questioning at court. "Honoured the dignity of honest work" still points the reader to the Lalo story, so the sentence is not misleading. "the Lalo episode" or "the story of Lalo" would remove the doubt.
+3. Every round 1 change was checked against the team version and is supported:
+   - The *Bhai* gloss ("brother, is a title of honour") is a definitional gloss within Khalid's "a title given to him due to the exalted status he enjoys in the religion".
+   - "Mardana holds an exalted status in the Sikh religion" is supported by the same passage.
+   - "vanished into the stream at Sultanpur for a week and afterwards to have declared" is Dhillon's account, still framed "is said".
+   - The offence sentence no longer ties the framed janamsakhi scene to the reaction, which was the r1 note 1.
+   - The Malik Bhago court sentence (Khalid in his own voice) is framed "is said", with "as it was elsewhere" for Sultanpur and Talwandi.
+   - The invasion sentence follows Rizvi without his year.
+   - In the sack and capture sentence, the capture is still framed "it is told" and placed only at Saidpur. The meeting with Babur stands in its own sentence, and no order word joins it to the capture, as the v1 consensus requires.
+   - The *Babur Bani* sentence keeps Khalid's "attacked Punjab, destroying the cities of Eminabad and Lahore on the way", without the rejected "lamenting".
+   - "the two set out from there together" is Rizvi's "accompanied by Bhai Mardana, Nanak left Sultanpur".
+   - "the Guru's *bani*" and "The Guru's *aarti*" are both supported.
+   - Moving the *langar* sentence is fine. Adding "his followers" as subject keeps Bhandari's followers.
+   - "made brick look like carved wood" rephrases "the effect of woodcutting from the use of bricks". "a verse ... was carved in brick" is supported and does not attribute the verse to Ram Singh.
+   - The buffalo bazaar now sits inside the reported neglect and before "accounts of its state in those years differ", which is consistent with the v1 consensus choice.
+   - The yearly pilgrims and the security officials stay in the past tense and apart from the site's *jathas*, as the time anchors require.
+   - "And it is a shrine, too, of the friendship ..." is the site's Legacy sentence.
+4. The whole text was checked again, and the v1 consensus choices all hold:
+   - The name is framed as tradition, with "accounts ... differ".
+   - "around 1520 or 1521".
+   - Ranjit Singh's reign (1801 to 1839), "though accounts of its date and its form differ".
+   - The fire damage "is reported".
+   - Mardana "died before the Guru", with no place chosen.
+   - Dates "most often given as 1469 to 1539".
+   - Four *udasis*, "more than twenty years".
+   - *Babur Bani* and *rubab*.
+   - Bhai Ram Singh as maker of the gateway only.
+5. Quotations: all four are verbatim and correctly attributed.
+   - "There is only one God. There is no Hindu, no Mussalman." and "Mardana, Bani aaye hai" / "I have inspiration for a Bani" come from the team version.
+   - The two English verse renderings come from the team version.
+   - The two Gurmukhi originals are as the v1 file carries them.
+6. Nothing rests on a reading the team version marks uncertain or [OCR?]. There is no citation, source narration, archive or process language. The spiritual heart and core identity are intact: Eminabad, once Saidpur; Guru Nanak and his Muslim minstrel Mardana; the Sikh tradition; the pilgrimage; the oneness of God beyond Hindu and Muslim; honest labour; *kirtan* and *langar*.

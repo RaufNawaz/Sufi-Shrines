@@ -1,0 +1,11 @@
+VERDICT: FAIL
+ISSUES:
+1. [ambiguous pronoun] "وہ پانچویں سکھ گرو ارجن دیو اور چھٹے گرو ہرگوبند کے گہرے دوست تھے، اور لاہور میں ان کے قائم کردہ قادری مکتب کا اس زمانے کے سکھوں سے قریبی اور ہمدردانہ رشتہ استوار ہوا۔" -> the nearest antecedent of "ان کے" is the two Gurus, so the sentence first reads as if the Gurus founded the Qadri school -> وہ پانچویں سکھ گرو ارجن دیو اور چھٹے گرو ہرگوبند کے گہرے دوست تھے، اور لاہور میں میاں میر کے قائم کردہ قادری مکتب کا اس زمانے کے سکھوں سے قریبی اور ہمدردانہ رشتہ استوار ہوا۔
+2. [repetition] "ہر بڑے ولی کی طرح میاں میر سے بھی کرامات کی بہت سی داستانیں وابستہ ہو گئیں، اور ان کی کرامات بے شمار بتائی جاتی تھیں۔" -> "کرامات" twice in one sentence, so the second clause only repeats the first -> ہر بڑے ولی کی طرح میاں میر سے بھی بہت سی داستانیں وابستہ ہو گئیں، اور ان کی کرامات بے شمار بتائی جاتی تھیں۔
+3. [ambiguous pronoun] "شاہی ناراضی کی پروا کیے بغیر وہ شہنشاہ اور ان کے بیٹوں کو ہر اس کام سے باز رکھنے کی کوشش کرتے جسے وہ ناانصافی یا اخلاق کے منافی سمجھتے۔" -> the second "وہ" comes right after "شہنشاہ اور ان کے بیٹوں", so it is unclear whose judgment is meant -> شاہی ناراضی کی پروا کیے بغیر وہ شہنشاہ اور ان کے بیٹوں کو ہر اس کام سے باز رکھنے کی کوشش کرتے جسے وہ خود ناانصافی یا اخلاق کے منافی سمجھتے تھے۔
+NOTES:
+- "اور زائرین میں لنگر تقسیم ہوتا ہے، بلکہ بعض اوقات دن میں دو بار۔" reads more naturally as "اور زائرین میں لنگر تقسیم ہوتا ہے، بعض اوقات دن میں دو بار بھی۔"
+- "اور آگرہ کے راستے میں جا کر انہوں نے ایک اجنبی سے میاں میر کا نام سنا" would read more smoothly as "اور آگرہ جاتے ہوئے راستے میں انہوں نے ایک اجنبی سے میاں میر کا نام سنا".
+- "شہنشاہ جہانگیر میاں میر سے ملنے کے خواہاں ہوئے، اور میاں میر اپنے بڑھاپے..." and "ملا شاہ اور ملا شاہ کے جانشینوں" repeat the name where a pronoun would do. The repetition is clear, but heavy.
+- "جب یہ خبر میاں میر تک پہنچی تو انہوں نے فرمایا کہ کرامت کا اظہار منع ہے اور رزق دینے والا اللہ ہے: پھر اس طرح غلہ حاصل کرنے کی کیا ضرورت تھی؟" switches from reported to direct speech after the colon. It is acceptable, but "، پھر" with the question kept as reported speech would be more even.
+- The opening clause "دھرم پورہ کبھی باغبان پورہ کی باغوں بھری مضافاتی بستی تھا" is slightly loose about how Dharampura relates to Baghbanpura. It is acceptable as it stands.

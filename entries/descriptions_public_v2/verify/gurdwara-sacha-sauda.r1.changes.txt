@@ -1,0 +1,47 @@
+OLD: In the *janamsakhis*, the cycles of tales told of the Guru's life, his father was Kalyan Chand Das Bedi, or Mehta Kalu as he was affectionately called, accountant to the Bhatti family under Rai Bular.
+NEW: In the *janamsakhis*, the cycles of tales told of the Guru's life, his father, Mehta Kalu, was accountant to the Bhatti family under Rai Bular.
+
+OLD: At thirteen the boy refused the sacred thread, the *janeu*, the beginning of a lifelong crusade against the performing of empty rites and rituals.
+NEW: At thirteen the boy refused the sacred thread, the *janeu*, "the beginning of a lifelong crusade against the performing of empty rites and rituals".
+
+OLD: At sixteen he herded cattle, and he became well acquainted with the dervish Sayyad Hussain and gained an intimate knowledge of the Sufi line of thought.
+NEW: At sixteen he herded cattle, and he became well acquainted with Sayyad Hussain, a dervish or Sufi ascetic, and gained an intimate knowledge of the Sufi line of thought.
+
+OLD: Moved by their need, he spent the whole of his father's money on food for them, holding that no trade could be more honest or more profitable than the relief of the hungry. [paragraph break] In the janamsakhis the story is told at length. There the boy buys from the biggest wholesale grocer in Chuharkana enough food to feed fifty starving holy men.
+NEW: Moved by their need, he spent the whole of his father's money on food for them. In the janamsakhis the boy buys from the biggest wholesale grocer in Chuharkana enough food to feed fifty starving holy men. [same paragraph]
+
+OLD: When he returned empty handed, the story goes, his father reproached him for squandering the money. Nanak answered that he had made the truest bargain of all, a *sacha sauda*, for he had spent it in the service of God's creatures. In the janamsakhi telling his father calls him a failure, but Rai Bular takes the boy's part: he has used the money to feed a whole band of famished holy men, a bargain "true in the eyes of God".
+NEW: When he returned empty handed, the story goes, his father reproached him for squandering the money; in the janamsakhi telling he called the boy a failure. Nanak answered that he had made the truest bargain of all, a *sacha sauda*, for he had spent it in the service of God's creatures. In that telling Rai Bular took the boy's part: he had used the money to feed a whole band of famished holy men, a bargain "true in the eyes of God".
+
+OLD: It is believed that the tradition of *langar* began with Guru Nanak, when he fed the poor holy men at Chuharkana.
+NEW: CUT
+
+OLD: In Aurangzeb's time the followers of Baba Nanak, as the Guru was also called, counted the service of all who come and go as the greatest worship. Whoever arrived at midnight speaking Baba Nanak's name they treated as a brother and a friend and served, even a stranger, a thief or a highwayman. [in Devotion and Pilgrimage, after the visit]
+NEW: In the reign of Aurangzeb, the followers of Baba Nanak, as the Guru was also called, counted the service of all who come and go as the greatest worship. Whoever arrived at midnight speaking Baba Nanak's name they treated as a brother and a friend and served, even a stranger, a thief or a highwayman. [moved to close The True Bargain, after the langar paragraph]
+
+OLD: Then came his *udasis*, the long journeys of his travelling years. Accounts of how many journeys he made differ, but they are most often counted as four, and they lasted more than twenty years.
+NEW: Accounts of how many journeys he made differ, but his *udasis*, the long journeys of his travelling years, are most often counted as four, and they lasted more than twenty years.
+
+OLD: It was compiled as part of the Adi Granth, the first compilation of the Sikh scripture, by Guru Arjan Dev, the fifth Guru, in 1604. In Aurangzeb's time the worship of his followers centred on reading their master's verses, which they recited in song and melody. A minstrel named Mardana sang the Guru's verses and drew people into the snare of devotion.
+NEW: A minstrel named Mardana sang the Guru's verses and drew people into the snare of devotion. The verses were later gathered into the first compilation of the Sikh scripture by Guru Arjan Dev, the fifth Guru. In Aurangzeb's reign the worship of his followers centred on reading their master's verses, which they recited in song and melody.
+
+OLD: His poem on the sacred thread runs:
+NEW: His poem on the sacred thread, the *janeu*, runs:
+
+OLD: begins in one translation:
+NEW: begins:
+
+OLD: The renovation is dated to 1993 and 1994, though accounts of its timing differ, and Qaiser himself has said that he played a major part in it. Once the work was done, a new road had to be made to connect the gurdwara with Nankana Sahib. Built for Sikh pilgrims, the road takes only about twenty minutes.
+NEW: The renovation is dated to 1993 and 1994, though accounts of its timing differ. Once the work was done, a new road was made for Sikh pilgrims to connect the gurdwara with Nankana Sahib, a journey of only about twenty minutes.
+
+OLD: Nanak discoursed with the leader of the yogis.
+NEW: Nanak discoursed with the leader of the yogis, ascetic holy men.
+
+OLD: to organised parties of Sikh pilgrims, especially on the great anniversaries of Guru Nanak's life. It is one of the major shrines visited by the pilgrims who come to Nankana Sahib and Hassan Abdal.
+NEW: to organised parties of Sikh pilgrims, especially on the great anniversaries of Guru Nanak's life, and it is one of the major shrines visited by the pilgrims who come to Nankana Sahib.
+
+OLD: On one visit, made in the monsoon season during the month of Ramzan, the gurdwara
+NEW: On one of Qaiser's visits, made in the monsoon season during Ramzan, the month of fasting, the gurdwara
+
+OLD: Asked whether the bed had been made in Amritsar, Boota Singh answered that it was made in Nankana Sahib. Leaving the *sukhasan*, he walked out backwards, so that his back never faced the Guru Granth Sahib, and the visitors did likewise.
+NEW: Leaving the *sukhasan*, Boota Singh walked out backwards, so that his back never faced the Guru Granth Sahib, and the visitors did likewise.

@@ -1,0 +1,12 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [3 no lead / 7 stumble] The Sheedi Festival, end of the second paragraph: "Besides the fair, the shrine keeps an annual *ʿurs*, the yearly commemoration of the saint's death." -> it sits between the description of the Sheedi fair and the quotation about that fair, so the next paragraph's "spoke of how far the festival reaches" now reads as if it meant the ʿurs just named; the sentence also interrupts the run fair -> its reach -> its drums. -> REORDER: CUT the sentence here (the paragraph ends "... binding the shrine to a living community and its heritage.") and close The Saint instead with: "The shrine keeps an annual *ʿurs*, the yearly commemoration of his death." (after "... and *Sakhi*, the generous one.").
+
+NOTES:
+- Round 2 fixes read well in context. The Saint's "Accounts differ over whom the shrine honours, but its full name ... calls him" now resolves instead of leaving a loose end; "too" is gone from the slavery sentence; the drum paragraph now opens straight on the drums, and "themselves" ties it neatly back to the sacred crocodiles. "the Lalu Jasraj stories" is clearer than "the story".
+- Opening remains good: plain, vivid, says where, whose and why people come.
+- The spiritual heart remains thin (no teaching, story or saying of the saint, and no quotation in his voice); a limit of the material, not something a cut or reorder can supply. "The pir of the crocodiles" carries the warmth.
+- "Tradition weaves the crocodiles and the springs into the miracles of the saint himself" still promises miracles it does not tell; acceptable as a bridge. Taste.
+- Many Strands' double hedge, Mangho Pir / Pir Mangho alternation, "Mor Sahib" unglossed, "African rooted" unhyphenated: taste, already ruled on.
+- The ending is short and lands; nothing drags.

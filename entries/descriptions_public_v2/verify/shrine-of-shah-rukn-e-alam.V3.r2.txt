@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: taste.
+1. Round 1 issues: 1 (کہا), 2 (حرفِ آخر), 3 (زمانے کی طرح، ملتان میں رکن الدین کی خانقاہ), 6 (کفن دفن) and 7 (عرس پر ... بڑی تعداد میں آتے ہیں) are applied as proposed and read naturally.
+2. Issue 4 is reasonably modified. The hamza is now used throughout (اولیاء four times, no bare اولیا left), as the dictionary requires. "علما" without hamza is a different word and an accepted spelling, so it is no inconsistency.
+3. Issue 5 is reasonably modified. "کہا جاتا ہے کہ رکن الدین کی سخاوت دور دور تک پہنچتی تھی، اور اس بارے میں ایک قصہ یوں ہے۔" The framing mismatch is gone. "ایک قصہ مشہور ہے" would be a touch smoother than "ایک قصہ یوں ہے۔" before a full stop, but the current wording is correct.
+4. Issue 8 is reasonably modified. "حکم دیا کہ مجھے پالکی سے اتار دو" is idiomatic, and it removes the ambiguity better than the passive I proposed. The later "انہیں روک دیا" reads naturally as Rukn-ud-Din.
+5. Threshold note resolved: "دہلیز کے نیچے لیٹ گئے تاکہ شیخ اتریں تو ان کے اوپر قدم رکھیں۔" is clear now. "ان پر قدم رکھیں" would be slightly lighter than "ان کے اوپر".
+6. بیک وقت echo: resolved in the closing paragraph. The opening keeps بیک وقت, which reads well there.
+7. The changes introduced no new fault: agreement, gender, postpositions, izafat and punctuation are sound. No Latin letters, no Eastern digits, no asterisks, no dashes. Every heading has a blank line before it. The Quranic quotations are untouched. The Urdu prose is about 0.88 of the English prose in characters.
+8. My round 1 notes that the writer declined (merging the Qibla sentences, near-synonym pairs, اکڑوں, the qazi, the قلندر gloss) were taste or bound by the source and the brief. Declining them is acceptable.

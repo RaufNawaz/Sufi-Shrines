@@ -1,0 +1,64 @@
+--- /tmp/dargah-of-khwaja-muhammad-zaman-luari-sharif.r1.bak.md	2026-11-10 19:14:08.651288832 +0000
++++ entries/descriptions_public_v2/dargah-of-khwaja-muhammad-zaman-luari-sharif.md	2026-11-10 19:15:36.679664136 +0000
+@@ -1,14 +1,14 @@
+ ## Overview
+ 
+-Luari Sharif, some fifteen kilometres from the town of Badin in the far south of Sindh, is the *dargah*, the Sufi shrine complex, of Khwaja Muhammad Zaman (1713 to 1775), one of the most revered Naqshbandi Sufis and Sindhi mystic poets of the eighteenth century. Luari Sharif is counted among the oldest and most important Sufi sites of southern Sindh. His tomb and the vaulted chambers of his successors form the shrine, and every year his *ʿurs*, the commemoration of the saint's death, draws devotees from across the region.
++Luari Sharif, some fifteen kilometres from the town of Badin in the far south of Sindh, is the *dargah*, the Sufi shrine complex, of Khwaja Muhammad Zaman (1713 to 1775), one of the most revered Naqshbandi Sufis and Sindhi mystic poets of the eighteenth century. Sufis are Muslim mystics, and the Naqshbandis, founded by Baha-ud-Din Naqshband, are one of their orders. Luari Sharif is counted among the oldest and most important Sufi sites of southern Sindh, and every year his *ʿurs*, the commemoration of the saint's death, draws devotees from across the region.
+ 
+ ## The Saint
+ 
+-Muhammad Zaman was born into a family of the Siddiqi lineage, which claimed descent from the caliph Abu Bakr and had settled in Sindh in earlier centuries. His first teacher was his father, Shaikh Abdul Latif, a follower of the Naqshbandi order. The Naqshbandis are the order of Sufis, or Muslim mystics, founded by Baha-ud-Din Naqshband.
++Muhammad Zaman was born into a family of the Siddiqi lineage, which claimed descent from the caliph Abu Bakr and had settled in Sindh in earlier centuries. His first teacher was his father, Shaikh Abdul Latif, a follower of the Naqshbandi order.
+ 
+ He went on to study at Thatta, then the great seat of learning in Sindh. There he came under the influence of the Sufi master Khwaja Abul Masakin and became his disciple. Tradition holds that he received from Abul Masakin the honorific Sultan al-Aulia, "master of the saints". He is also known as Makhdoom Muhammad Zaman Naqshbandi, and by the title Khwaja Kalan.
+ 
+-He settled at Luari, and the *khanqah*, the Sufi lodge, that he established there became the foremost Naqshbandi centre of eighteenth century Sindh after Thatta. It was a place of study, and from it his *khalifas*, or deputies, carried the order's teaching across the province. The *khanqah* is traditionally dated to 1737, though accounts of when Luari became a Naqshbandi centre differ. When the original settlement became uninhabitable, he founded a new town, also named Luari.
++He settled at Luari, and the *khanqah*, the Sufi lodge, that he established there became the foremost Naqshbandi centre of eighteenth century Sindh after Thatta. The *khanqah* is traditionally dated to 1737, though accounts of when Luari became a Naqshbandi centre differ. It was a place of study, and from it his *khalifas*, or deputies, carried the order's teaching across the province. When the original settlement became uninhabitable, he founded a new town, also named Luari.
+ 
+ He was also a poet of note. A body of mystical verse in Sindhi is attributed to him, of which some eighty five poems are said to survive. He died in January 1775 and was buried at Luari.
+ 
+@@ -16,7 +16,7 @@
+ 
+ A Naqshbandi master of eighteenth century Sindh, called Makhdum Muhammad Zaman and Muhammad Zaman Lanwari, may be the saint of Luari, though the identification is not certain. The name fits, Lanwari may be a form of the place's name, and he lived in Sindh in the generation of the poet Shah Abdul Latif of Bhit, as his younger compatriot.
+ 
+-He has been called "the famous saint". Among his own masters was Mian Muhammad Thattawi, and the Sindhi scholar Abdur Rahim Girhori was in turn his *khalifa*. Girhori commented in Arabic on his master's sayings in Sindhi.
++Among his own masters was Mian Muhammad Thattawi, and the Sindhi scholar Abdur Rahim Girhori was in turn his *khalifa*. Girhori commented in Arabic on his master's sayings in Sindhi.
+ 
+ One image of his shows where he stood. Shah Abdul Latif praised the eye-glass in his verse, but Muhammad Zaman Lanwari used the image the other way. He was the master "who explained outward science as an eye-glass that stands between the eye and the goal of seeing".
+ 
+@@ -24,9 +24,7 @@
+ 
+ The Naqshbandi order came to Sindh from the sixteenth century onwards, with the Arghuns and the Tarkhans, two Central Asian dynasties that ruled the province. It had several important centres there, notably Luari Sharif, a village close to Badin in southern Sindh.
+ 
+-Naqshbandi scholars from Luari Sharif wrote treatises in Sindh, and the main author among them was Makhdum Muhammad Hashim (1692 to 1762), who was *qazi*, or judge, in Thatta. These scholars showed that the Muslims of Sindh did not know the Quran. They wrote paraphrases of it and then a Sindhi translation of the Arabic Quran, and they condemned some rituals, especially those labelled Hindu or Shia, as not Islamic. This came against a wider background: before the eighteenth century, few people in Sindh identified themselves as Muslims, probably because the name was restricted to the Sayyids, the descendants of the Prophet, and their dependants.
+-
+-Later Naqshbandi treatises on how to follow the rules of Islam led to the conclusion that the Sindhis, even when they were officially Muslim, did not practise "Orthodox Islam". Yet the official book devoted to the Naqshbandis of Luari Sharif was written by a Hindu follower.
++Naqshbandi scholars from Luari Sharif wrote treatises in Sindh, and the main author among them was Makhdum Muhammad Hashim (1692 to 1762), who was *qazi*, or judge, in Thatta. These scholars showed that the Muslims of Sindh did not know the Quran, and they wrote paraphrases of it and then a Sindhi translation of the Arabic Quran. Later Naqshbandi treatises on how to follow the rules of Islam led to the conclusion that the Sindhis, even when they were officially Muslim, did not practise "Orthodox Islam". The scholars also condemned some rituals, especially those labelled Hindu or Shia, as not Islamic, yet the official book devoted to the Naqshbandis of Luari Sharif was written by a Hindu follower.
+ 
+ In southern Sindh a strong Naqshbandi influence at the beginning of the eighteenth century changed the spiritual climate to a certain extent. Makhdum Muhammad Hashim and his relatives attacked the Sufis who defended the emotional side of religion, and this Naqshbandi group helped to promote a more sober mystical piety. The Naqshbandis of Sindh followed the reforming enterprise led by Shah Waliullah in Delhi, and in Sindh, as in Bengal, they tried to curb the overflowing emotionalism of the folk songs.
+ 
+@@ -34,17 +32,17 @@
+ 
+ ## Sindh in His Time
+ 
+-The Sindh of Muhammad Zaman's lifetime was a province in upheaval. After Aurangzeb's death the native Kalhoro dynasty took over the rule, first in Upper and later in Lower Sindh, only to become the vassals of the invading Nadir Shah. The Kalhoros were overthrown by the former disciples of their saintly ancestor, Adam Shah Kalhoro, and the Talpurs came to power in 1781.
+-
+-The holy men of the province held a place in its order. Before the British conquest most of Sindh's Sayyids were landowners, but they were also *pirs*, spiritual guides. The *pirs* of Sindh were mediators between the tribes, and between the rulers and the governed, and their power grew in the eighteenth century, when the Kalhoras developed the irrigation system. The *darbar*, the saint's shrine, was the sacred ground on which Sufi culture was at work.
++The Sindh of Muhammad Zaman's lifetime was a province in upheaval. After Aurangzeb's death the native Kalhoro dynasty took over the rule, first in Upper and later in Lower Sindh, only to become the vassals of the invading Nadir Shah. The holy men of the province held a place in its order. Before the British conquest most of Sindh's Sayyids were landowners, but they were also *pirs*, spiritual guides. The *pirs* of Sindh were mediators between the tribes, and between the rulers and the governed, and their power grew in the eighteenth century, when the Kalhoro rulers developed the irrigation system. The *darbar*, the saint's shrine, was the sacred ground on which Sufi culture was at work.
+ 
+-Sindh's pride in its saints lives in a story told of more than one invasion. Diwan Gidumal, the minister of the Kalhoro princes, is said to have given an invader the most precious treasure Sindh had to offer, the holy dust of its saints. The eighteenth century can be called the most important period for the formation of mystical poetry and prose in Sindh, and an Arabic saying very popular there at the time spoke of what makes a saint: "Affliction is for saintliness the same as are flames for the gold".
++Sindh's pride in its saints lives in a story told of more than one invasion. Diwan Gidumal, the minister of the Kalhoro princes, is said to have given an invader the most precious treasure Sindh had to offer, the holy dust of its saints. The eighteenth century can be called the most important period for the formation of mystical poetry and prose in Sindh, and an Arabic saying very popular there at the time ran: "Affliction is for saintliness the same as are flames for the gold".
+ 
+ ## The Shrine and Its Devotion
+ 
+-At Luari, access to the shrine complex has at times been restricted, and a police post has been maintained at its entrance since the 1980s. Its annual *ʿurs* commemorates Khwaja Muhammad Zaman and draws devotees from across the region. Across Sindh, in the later twentieth century, the trees near shrines were still decorated with many pieces of cloth, preferably red, in the shape of little flags or tiny cradles, attached there for the sake of a vow, as is usual almost everywhere in the Islamic world.
++At Luari his tomb and the vaulted chambers of his successors form the shrine complex, and his annual *ʿurs* draws devotees from across the region. Access to the complex has at times been restricted, and a police post has stood at its entrance since the 1980s.
++
++More widely across Sindh, the trees near shrines were still decorated in the later twentieth century with many pieces of cloth, preferably red, in the shape of little flags or tiny cradles, attached there for the sake of a vow, as is usual almost everywhere in the Islamic world.
+ 
+-Khwaja Muhammad Zaman is remembered as one of the most revered Naqshbandi Sufis and Sindhi mystic poets of his century. His *khalifas* carried the order's teaching across the province, and devotees still come to his tomb at Luari.
++His *khalifas* once carried the order's teaching across Sindh, and devotees still come to his tomb at Luari.
+ 
+ ## Bibliography
+ 

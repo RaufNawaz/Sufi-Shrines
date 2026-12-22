@@ -1,0 +1,21 @@
+VERDICT: FAIL
+This is the round 2 confirming round (V3 Urdu fluency). It checks only the sentences changed after round 1, compared against verify/gurdwara-darbar-sahib-kartarpur.ur.md.r1.backup, and whether the round 1 V3 issues are resolved.
+ISSUES:
+1. [new ambiguous referent, introduced by the acted-on لنگر note] "آس پاس کے دیہات کے امیر مسلمان گھرانے اسے پکانے کے لیے رقم دیتے تھے، اور یہ اس استھان کے لیے ان کا نذرانہ تھا؛ اس کی لکڑی رینجرز فراہم کرتے تھے۔" -> The noun nearest to اس کی لکڑی is now استھان, in the clause just before it, so the natural reading is "the shrine's wood was supplied by the Rangers", not the wood for cooking the langar. The old text said لنگر کی لکڑی, which was unambiguous. Saying "the wood for cooking it" removes the ambiguity without repeating لنگر, and it is also closer to the English. Corrected Urdu: آس پاس کے دیہات کے امیر مسلمان گھرانے اسے پکانے کے لیے رقم دیتے تھے، اور یہ اس استھان کے لیے ان کا نذرانہ تھا؛ اسے پکانے کی لکڑی رینجرز فراہم کرتے تھے۔ (A shrine cannot be cooked, so اسے here can only mean the langar.)
+NOTES:
+1. Step 1. The diff shows exactly the listed changes and nothing else (details in V2 r2, note 1).
+2. Round 1 V3 issues:
+   - 1 resolved. The story is now in time order, and اس چور ties the thief to the guest. مولا کیر is named twice in the sentence, which is acceptable because the name makes the referent clear.
+   - 2 resolved. تقسیم کی لکیر has a clear referent. The writer chose it over سرحدی لکیر for a meaning reason, and that choice stands. تقسیم then appears in two consecutive sentences, but this is mild and acceptable.
+   - 3 resolved in another wording. تارکِ دنیا was rejected for a recorded meaning reason, which stands. ہرگز کوئی مذہبی سلسلہ یا راہبوں کی جماعت reads naturally: سلسلہ means an institutional order, so the round 1 contradiction is gone, and the redundant کسی طور بھی کوئی has been removed.
+   - 4 resolved. The speaker is named, then quoted, and the reference of انہوں نے is clear.
+   - 5 resolved.
+   - 6 resolved.
+   - 7 rejected with a recorded meaning reason (the English has "humiliating"). The rejection stands.
+   - 8 resolved. آدی گرنتھ میں شامل کر کے مرتب کی is idiomatic, and the feminine agreement with بانی is correct.
+   - 9 resolved. انہوں نے follows a sentence whose subject is گرو نانک in each case, so there is no ambiguity, and the name is kept where the subject changes.
+   - 10 resolved in another wording. وہ was rejected for a recorded meaning reason, which stands. آس پاس کے مسلمانوں میں یہ عقیدہ پایا جاتا تھا is natural, and مقامی now occurs twice rather than three times.
+   - 11 resolved.
+3. Opening note: "گرو نانک 1469 میں ننکانہ صاحب میں پیدا ہوئے، جس کا پرانا نام تلونڈی تھا، اور ان کی زندگی ..." This is correct and common Urdu, even though جس follows the verb. It is a matter of taste, not an error.
+4. آس پاس کے now opens the last sentence of one paragraph (آس پاس کے مسلمانوں) and the second sentence of the next (آس پاس کے دیہات). This is mild repetition across a paragraph break and is taste only.
+5. In تقسیم کی لکیر میں ... چوک ہو جاتی, the form لکیر کھینچنے میں چوک would be a touch more idiomatic, but the present wording is correct. Taste only.

@@ -1,0 +1,20 @@
+mazar-of-bulleh-shah, English, round 2 fixes (V1 r2 PASS, V4 r2 FAIL)
+
+V1 issues: none.
+V1 note 1: APPLIED. "perhaps almost a century ago", the qawwals' own words.
+V1 note 2: no change needed (verifier agrees).
+V1 note 3: APPLIED, together with V4 7 (see below): the narrow streets and tangas now sit in the early 2000s paragraph, so they no longer read as an 1870s detail.
+V1 notes 4, 5: checks only, no change.
+
+V4 1: APPLIED. Introduction is now "He turned on dry scholarship with a cry that has become proverbial:"; the paragraph after the quotation opens "A single letter of love, he insisted, outweighs a library of knowledge." Quotation unchanged.
+V4 2: APPLIED. Caste sentence moved to the end of the paragraph as "But the master was an Arain, ..."; "At his hand" became "At Shah Inayat's hand".
+V4 3: APPLIED. "and he loved his master with a rapturous love;" cut; "love" was the word he used ... kept.
+V4 4: APPLIED. "and the field proved greener than before" cut.
+V4 5: APPLIED. "Another story tells of" became "With it goes the story of".
+V4 6: APPLIED. "but most tell that Bulleh Shah went away to learn music and dance and came back to win his master over" cut; the commonly told framing survives in "The most popular tale of all" and "he is said to have".
+V4 7: APPLIED IN PART. The tangas sentence was taken out of the first paragraph as asked, but not placed after the 1870s sentence (V1 note 3 warns that would tie it to the 1870s); it now opens the early 2000s paragraph, "By the early 2000s the way to it ran through extremely narrow streets, ...", followed by "Like most shrines, the tomb stood ...". The timeline runs past to present and the streets are dated to the fieldwork they come from.
+V4 8: APPLIED. "Outside the *ʿurs*, the *qawwali* need not follow a strict ritual pattern."
+V4 notes (taste: proverbs, "was a poet too", "The poet lay" echo, roster, Beyond Kasur repetition): not applied, to keep round 2 changes minimal; none is an issue.
+
+Length: 0.57 (16311) before, 0.56 (16079 of 28600, ratio 0.562) after; above the 0.555 working floor.
+Checker: ok    mazar-of-bulleh-shah  v1 28600 -> v2 16079 prose chars without verse (0.56), 2 quotations

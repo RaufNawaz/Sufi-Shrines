@@ -1,0 +1,29 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7 stumble] "Love has a hundred stations, of which the first is patience under affliction from the Friend." -> A reader new to Sufism will not know that "the Friend" means God, so the saying reads as if a human friend is the one causing harm. -> "Love has a hundred stations, of which the first is patience under affliction from the Friend, that is, God."
+
+2. [7 stumble] "By 1623 the opening of the southern door at the *ʿurs*, which let the masses of common devotees pass by the sanctum and so ritually enter heaven, was traced to the generation after the saint's death." -> The phrase "the opening ... was traced to" is hard to follow on a first reading. It is unclear who did the tracing and what is being dated. -> "By 1623 the custom of opening the southern door at the *ʿurs*, which let the masses of common devotees pass by the sanctum and so ritually enter heaven, was said to go back to the generation after the saint's death."
+
+3. [3 order] "He asked his master's leave to perform it, and the Khwaja, knowing that such exercises gave a devotee unnecessary publicity, at last permitted it. It required a man to tie a rope around his feet..." -> The reader is told about the permission before learning what the "inverted" retreat actually is, so the Khwaja's reluctance means nothing yet. -> Swap the two sentences: "Among his devotions was the arduous *chilla-e-ma‘kus*, the "inverted" *chilla*, a *chilla* being a retreat of forty days in seclusion. It required a man to tie a rope around his feet and remain suspended head down in a well for forty days and nights, fasting and praying. He asked his master's leave to perform it, and the Khwaja, knowing that such exercises gave a devotee unnecessary publicity, at last permitted it. Farid found a lonely mosque in Uch..."
+
+4. [2 drag / 4 unexplained] "A meditation circuit of the nineteenth century made Farid al-Din in Pakpattan its third station, after Qutbuddin in Delhi and Mu'in al-Din in Ajmer, and Hasan Nizami made a journey to Pakpattan, partly on foot, in emulation of the journey a saint once made to find his master Farid." -> This is the last stretch before the ʿurs section, and the reader is already tired. It brings in an unexplained "meditation circuit", an unidentified Hasan Nizami, an unnamed "saint", and a third form of the saint's name. It reads as a catalogue. -> CUT the whole sentence. The paragraph then ends on the Delhi anniversary.
+
+5. [3 transition] "Yet the crowds came." -> This follows a paragraph about him pleading for petitioners, so "Yet" contrasts with the wrong thing. The contrast the writer means is with his avoidance of the court. -> "Though he shunned the court, the crowds came."
+
+6. [7 stumble] "It is a festival of several days celebrating his death as his "marriage" with God, and at it cowrie shells, once used as the smallest units of money, are thrown over the crowd; for the Chishti Sabiri order it is a retreat of a week. The shells imitate the moment when..." -> The Sabiri clause separates the shells from the sentence that explains them. -> "It is a festival of several days celebrating his death as his "marriage" with God, and for the Chishti Sabiri order a retreat of a week. At it cowrie shells, once used as the smallest units of money, are thrown over the crowd. The shells imitate the moment when..."
+
+7. [2 drag] "On the evening of the anniversary the Diwan opens the Gate, and to pass through it is a ritual reenactment of the saint's eternal union with God." -> The same paragraph ends with "ritually reenacting the ascension", and the previous paragraph already said "ritually enter heaven". Saying it three times slows the climax. -> "On the evening of the anniversary the Diwan opens the Gate."
+
+8. [2 drag] "The crowds at the Gate have also brought tragedy. With such crowds accidents were not uncommon: in 1911 it was recalled..." -> Two sentences make the same point one after the other. -> "The crowds at the Gate have also brought tragedy: in 1911 it was recalled..."
+
+9. [7 stumble] "Through Nizamuddin and Sabir the order divided: the centuries old division between its two great branches, named after Ala al-Din Ali Sabir and Nizamuddin Auliya, stems from his time." -> The two names come up twice in one sentence, the second time in full, which makes the reader wonder whether these are different people. -> "Through Nizamuddin and Sabir the order divided: the centuries old division between its two great branches, named after the two of them, stems from his time."
+
+Cuts in total are about 70 words, mostly issue 4. That should fit inside the "sentence or two" allowance. If it does not, keep issue 4 and drop the trims in issues 7 and 8.
+
+NOTES:
+- Umar ibn al-Khattab, Farrukh Shah, Qazi Hamid al-Din Nagori, Ibn Battuta, Amir Khusrau and "Tughluq architecture" are all left unexplained. Most of them do work only as atmosphere. The genealogy clause in "The Saint" ("who traced their descent ... king of Kabul") could be cut if there is room, but I am not insisting on it.
+- "The Shrine" runs to about 17 paragraphs, and the ʿurs section ends on a closing paragraph that comes straight after the boy's martyrdom. That works, but a section break before "For the people of the Punjab..." would let the ending breathe. This is a matter of taste.
+- In the Hir and Ranjha paragraph, "Shakarganj" is the saint's name with its two halves reversed. Most readers will make the connection.
+- In the shirt-sleeve anecdote ("he left his house; a sleeve of his shirt was hung from the roof"), the cause and effect are a little unclear. It is readable.
+- The number and placing of quotations are right for a poet saint. The crow couplet, the collar couplet, "You will be a tree...", "One group has been burnt to ashes..." and "You are my books!" carry the spirit well.

@@ -1,0 +1,6 @@
+Round 2 changes to entries/descriptions_public_v2/shrine-of-hazrat-shah-daula-daryai.md (V1 r2 PASS with notes; V4 r2 FAIL, 3 issues).
+
+V4 1  applied: "Punjab Auqaf, or Religious Affairs, Department," becomes "Punjab Auqaf Department,". The gloss "the government department of religious endowments" is enough, so "Religious Affairs" is not needed.
+V4 2  applied: the 1870s paragraph moved, unchanged, to close The Saint after the *Khuda Dost* sentence. Its "he" follows "He died at a great age in Gujrat" and still refers to Shah Daula. Because it now comes after his death, the ranking no longer reads as made in his lifetime.
+V4 3  applied: the sentence about women joined to the start of the child offering paragraph, words unchanged.
+V1 n1 applied: "This is the legend as it was told, not a description of any person."

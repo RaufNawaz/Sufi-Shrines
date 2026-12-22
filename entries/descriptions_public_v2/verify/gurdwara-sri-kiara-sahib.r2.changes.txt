@@ -1,0 +1,54 @@
+# Round 2 changes: gurdwara-sri-kiara-sahib (V1 r2 PASS, V4 r2 FAIL)
+
+## V4 1 (applied)
+OLD: compiled as part of the Adi Granth by Guru Arjan Dev
+NEW: compiled as part of the Adi Granth, the Sikh scripture, by Guru Arjan Dev
+
+## V4 4 (applied)
+OLD: Whenever he visited an area, it is said, he would visit its religious shrines
+NEW: Wherever he went, it is said, he would visit its religious shrines
+
+## V4 5 (applied)
+OLD: revered as *Kiara Sahib*, "the honoured field". Accounts of the episode differ in their details.
+NEW: revered as *Kiara Sahib*, "the honoured field", though accounts of the episode differ in their details.
+
+## V1 r2 note 2 (applied; answers V4 6)
+OLD: Later, after Pak Pattan, Nanak came back to Talwandi
+NEW: After Pak Pattan, the stories go on, Nanak came back to Talwandi
+
+## V4 7 (applied)
+OLD: Yet Nanak himself is held to have abhorred the association of miracles with religious personalities.
+NEW: Yet Nanak himself, it is held, abhorred the linking of miracles to holy men.
+
+## V4 8 (applied with Sevavale kept)
+OLD: carried out in the decades before Partition. It was reconstructed in the years leading up to 1947 by Sant Gurmukh Singh, known by the epithet
+NEW: carried out in the decades before the Partition of 1947. It was reconstructed in those last years by Gurmukh Singh, a *sant*, or holy man, known by the epithet
+
+## V4 9 (modified)
+OLD: and of the gurdwaras associated with Guru Nanak in the town, Kiara Sahib and Malji Sahib are the furthest from Gurdwara Janamsthan, the shrine of his birthplace.
+NEW: and of the town's gurdwaras associated with Guru Nanak, it and Malji Sahib lie furthest from Gurdwara Janamsthan, the shrine of his birthplace.
+
+## V4 10 (modified)
+OLD: The Sikhs of the town were mostly recent migrants from Khyber Pakhtunkhwa, and most of the newcomers
+NEW: The Sikhs living in the town were mostly newcomers, recent migrants from Khyber Pakhtunkhwa, and most of them
+
+## V4 11 (reorder only)
+OLD:  Most of the town's gurdwaras were kept locked all year round and opened only at the time of the festival.
+NEW: (removed)
+
+## V4 11 (cont.)
+OLD: at ten to fifteen thousand every year.
+NEW: at ten to fifteen thousand every year. Most of the town's gurdwaras were kept locked all year round and opened only at the time of the festival.
+
+## V1 r2 note 1 (applied)
+OLD: At the festival of 2011, the pilgrims from India
+NEW: At the festival, the pilgrims from India
+
+## Rejected or modified, with reasons
+- V4 2 rejected: the team version never calls Aurangzeb "the Mughal emperor" (only "under Aurangzeb", "regnal year 40 of Aurangzeb"), and "long afterwards" adds a sequence it does not state; the bare "in Aurangzeb's reign" kept.
+- V4 3 rejected: "a Muslim nobleman" is not in the team version; "Nawab Daulat Khan" kept as the team version has it.
+- V4 6 superseded by V1 r2 note 2: "After Pak Pattan, the stories go on, Nanak came back to Talwandi" (removes the doubled "Later, after" and restores the frame).
+- V4 8: applied, the doubled time reduced ("the decades before the Partition of 1947 ... in those last years", both from the team version's "decades before Partition" and "years leading up to 1947"); *sant* glossed in its dictionary sense, holy man; *Sevavale* kept as the team version has it.
+- V4 9 modified: "only Malji Sahib lies as far" changes the team version's comparison; kept its sense ("Kiara Sahib with Malji Sahib as the furthest from Gurdwara Janamsthan") in a shorter clause: "it and Malji Sahib lie furthest".
+- V4 10 modified: "later came to live" adds a sequence; the team version's own word "newcomers" (with "recent migrants") resolves the apparent contradiction with Kartar's memory.
+- V4 11: reorder only, as asked. With V1 r2 note 1, the past tense now leads into "At the festival, the pilgrims from India came by train" (v1's anchor, no year).

@@ -1,0 +1,45 @@
+Round 1 changes to entries/descriptions_public_v2/shah-noorani-shrine-syed-bilawal-shah-noorani.md (V1 r1 FAIL, V4 r1 FAIL)
+
+1. Overview (V4 4)
+OLD: It is one of the most venerated and most inaccessible Sufi shrines in Pakistan.
+NEW: It is one of the most venerated and most inaccessible Sufi shrines in Pakistan, the shrines of Islam's mystics.
+
+2. The Saint and the Sacred Valley, para 1 (V4 11)
+OLD: His life is known more through devotion and legend than through documented history, but his sanctity is held in the highest regard, and his shrine has for centuries been a goal of arduous pilgrimage.
+NEW: His life is known more through devotion and legend than through documented history, but his sanctity is held in the highest regard.
+
+3. The Saint and the Sacred Valley, para 2 (V1 note 1, V4 6)
+OLD: In this it resembles the valley of the goddess Hinglaj, and one study of the two places sums up what they share: "Both are small oases with natural springs" and caves, set in confined valleys.
+NEW: In its springs and caves it recalls the valley of the goddess Hinglaj, and one study of Hinglaj sums up what the two share: "Both are small oases with natural springs", each with caves in a confined valley.
+
+4. The Saint and the Sacred Valley, para 4 (V4 1): CUT
+OLD: Other saints, too, are tied to the valley. Lahut is counted among the places where Shah Abdul Latif wandered, and a saint called Lal is remembered as having stopped there on a long journey through Balochistan and Sindh. These memories belong to the valley and to those saints, not to Shah Noorani.
+NEW: (paragraph removed)
+
+5. The Cave and Its Stone, para 1 (V4 7): two sentences merged
+OLD: The heart of the site is a cave. In the words of one scholar who came here, the main attraction is "the cave of the saint Shah Noorani, who is said to have lived in this valley."
+NEW: The heart of the site, in the words of one scholar who came here, is "the cave of the saint Shah Noorani, who is said to have lived in this valley."
+
+6. Devotion and Pilgrimage, para 2 (V1 1; V4 10 superseded)
+OLD: Across Balochistan, families often bring women who are emotionally disturbed to take part in the *dhamal*, which devotees hold to have healing powers.
+NEW: The *dhamal* is held by devotees more widely to have healing powers, and families often bring women who are emotionally disturbed to take part in it.
+(Unchanged: "In Balochistan such healing ceremonies are called *guāṭi*.")
+
+7. Devotion and Pilgrimage, para 3 (V4 2)
+OLD: Lahut lies on a pilgrimage route that runs from Sehwan in Sindh, where Lal Shahbaz is the starting point of the pilgrimage to the valley.
+NEW: Lahut lies on a pilgrimage route that begins at Sehwan in Sindh, at the shrine of Lal Shahbaz.
+
+8. Devotion and Pilgrimage, para 4 (V4 5): CUT
+OLD: One story shows how Lahut sits within the wanderings of the fakirs. A woman's journey may have ended there, and her husband, searching for her, wondered: "And if she was indeed in Lahut, would she trace her journey back to Sehwan or would she rather follow other fakirs and proceed to shrines in Karachi?"
+NEW: (paragraph removed)
+
+9. Devotion and Pilgrimage, paras 5 and 6 merged into one (V4 8, as rephrase)
+OLD: The route once ran further, to the Makran Coast and the abode of the goddess Hinglaj, "Nani Hinglaj", but today this path seems to have been widely forgotten.
+NEW: The route once ran further, to the Makran Coast and the abode of the goddess Hinglaj, "Nani Hinglaj", but today this longer path seems to have been widely forgotten.
+OLD: In 2010 a Punjabi pilgrim at Lahut who had come from Sehwan Sharif confirmed that the stretch from Sehwan was still frequented, but said that the longer path to Hinglaj was no longer used because of the dangerous political situation in the area.
+NEW: In 2010 a Punjabi pilgrim at Lahut who had come from Sehwan Sharif said that it was no longer used because of the dangerous political situation in the area, though the stretch from Sehwan was still frequented.
+MOVED: "Before the attack of November 2016, Lahut, like Hinglaj, saw a new wave of interest, mainly because a newly constructed road leading to the shrine had made the journey through the mountainous area easier." (wording unchanged; now the last sentence of the same paragraph instead of a paragraph of its own)
+
+10. The Attack of 2016, para 2 (V4 9)
+OLD: For all its remoteness, Shah Noorani's shrine in the sacred valley remains a powerful centre of ecstatic devotion, and a goal for the fakirs who leave Sehwan when its fair is over.
+NEW: For all its remoteness, Shah Noorani's shrine in the sacred valley remains a powerful centre of ecstatic devotion.

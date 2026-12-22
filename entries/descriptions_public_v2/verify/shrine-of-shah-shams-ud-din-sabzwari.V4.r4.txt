@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES:
+NOTES: The round 3 fix landed. "Thirteenth century" now appears once in "The Saint", as "Tradition sets him in the thirteenth century.", and that sentence leads cleanly into the twelfth and early thirteenth centuries. The arc holds: what the place is, the life and the sun legend, the puzzle over his name, the living shrine, then a short close on why he matters. The opening says plainly what the place is, whose it is and why people come.
+
+These points are taste only:
+- Two sentences in a row now begin with "Tradition" ("Tradition associates him ... Tradition sets him ..."). Merging them would read better: "Tradition associates him with the Ismaili *daʿwa*, the mission or call to the faith, in Sindh and Multan, and sets him in the thirteenth century."
+- "The Shams of Multan" would follow the sun legend more smoothly if its first "and other names" became "but other names". It still makes the same point three times ("no settled connection", "the only link", "None of these traditions identifies"). Each repeat is short, though, and cutting any of them would press on the 0.55 floor.
+- The second "Ismaili" could become "that mission", so the unexplained term appears only once. "Sufi" and "Rumi" stay unexplained because nothing may be added.
+- "By the old bank of the river" never names the river.
+- The one quotation is about another figure's shrine and shows nothing of the saint himself. That is the limit of the material, and the sun miracle carries his spirit.
+- "Devotees come to seek his blessing" mildly echoes the Overview. It can stay.

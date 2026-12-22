@@ -1,0 +1,20 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble, introduced in round 2] "The enclosure itself served the bazaar as a warehouse: the people of the bazaar rented its small rooms for their goods, cattle were kept within, and many kept their goods there under lock and paid rent." -> The clause restored for length repeats the one before it. The people "rented its small rooms for their goods", and then "many kept their goods there ... and paid rent". The reader stops to work out whether these are two different arrangements. The cattle are wedged between the two halves of the same point. -> Replace with: "The enclosure itself served the bazaar as a warehouse: the people of the bazaar rented its small rooms for their goods, many of them kept those goods under lock, and cattle were kept within." (This keeps the renting, the goods, the locks, "many" and the cattle. It drops only the second "paid rent", which "rented" already says. That is about 12 characters, and the prose stays at about 0.57.)
+
+Round 2 changes checked:
+- V4 1, 2, 3, 5, 6 and 11 are resolved, and none of them leaves a dangling pronoun or a broken transition. The opening now matches the demolition at the end. "The conflict between the brothers" now has a referent. Guru Nanak is one man throughout. The langar sentence reads cleanly. The death is ordered and then told. The close stands as a paragraph of its own.
+- V4 4 is resolved. "In Lahore itself" brings the reader back from the Beas camp to the city. The Sufi paragraph now closes "The Guru" and sets up Mian Mir for the death section, where "His friend Mian Mir" lands as a callback.
+- V4 7 (modified) is resolved. "beside another well" keeps the reader from taking it for the baoli, and that was the point. I accept leaving the Rang Mahal unexplained, since the team version does not explain it. "near the Rang Mahal in the walled city" tells the reader enough that it is a place.
+- V4 8 (modified) is resolved. The hedge now comes before the second account, the two sites by the Fort sit together, and the section ends on what the death meant. In "a motivation that held it together", the "it" is clearly the community, and I accept the wording.
+- V4 9 is resolved for the custodians, but its length restoration brought in issue 1 above. The restored raja/sardar sentence reads correctly.
+- V4 10 is resolved. The pothi paragraph now sits with Ranjit Singh's patronage, "The Maharaja gave the building..." follows it naturally, and "The Gurdwara and Its Devotion" runs in order from the 1880s to today.
+- The Jawahar Singh debts note reads more easily, as intended. The V1 Mian Mir rewording is clean.
+
+NOTES:
+- Once issue 1 is fixed, I would pass this article. The story runs from the Guru's life to the well, the Sufi friendship, the death and Mian Mir's refused offer, then the loss and recovery, the living gurdwara and the close. The spiritual centre (the scripture that gathers Sikh and non-Sikh saints, the friendship with a Sufi, the refusal of revenge) comes through.
+- Taste: "The gurdwara is tied also to the scripture ... Here too was kept" says "also" twice in two sentences. "The gurdwara is tied to the scripture as well. Here was kept..." or a similar rephrase would be lighter, but this is optional.
+- Taste: in the third-hall paragraph, "the servants got nothing of it" and "the right of the priests" set two groups side by side, and a newcomer may wonder whether they are the same people. If the team version treats them as the same staff, the writer may leave it. If not, it is fine as it stands.
+- Taste: the founding of the well (1599) is now told after the 1604 scripture. "In Lahore itself" carries the reader across that, and the Overview has already dated the visit, so I do not reopen it.
+- I have not repeated the fixes the writer rejected or modified for fidelity: "a common purpose", explaining the Rang Mahal, why people come, naming the emperor, and "Guru", "Hargobind" and "Guru Nanak" left unexplained.

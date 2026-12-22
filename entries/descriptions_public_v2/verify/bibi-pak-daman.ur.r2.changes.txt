@@ -1,0 +1,4 @@
+Urdu round 2 change applied by the coordinator in V3 r2's own wording (the one issue).
+
+OLD: پرانے تنازعات اسی فرق سے جڑے چلے آ رہے ہیں کہ بی بیاں کون تھیں اور مزار پر حق کس کا ہے۔
+NEW: اسی فرق سے جڑے پرانے تنازعات چلے آ رہے ہیں کہ بی بیاں کون تھیں اور مزار پر حق کس کا ہے۔

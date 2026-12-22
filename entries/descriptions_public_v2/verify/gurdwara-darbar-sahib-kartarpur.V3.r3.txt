@@ -1,0 +1,7 @@
+VERDICT: PASS
+This is the round 3 confirming round (V3 Urdu fluency). It checks only the sentences changed after round 2, compared against verify/gurdwara-darbar-sahib-kartarpur.ur.md.r2.backup, and whether the round 2 V3 issue is resolved.
+ISSUES: none
+NOTES:
+1. Step 1. The diff shows exactly the one listed change and nothing else (details in V2 r3, note 1).
+2. Round 2 V3 issue 1 resolved. The sentence now reads "... اور یہ اس استھان کے لیے ان کا نذرانہ تھا؛ اسے پکانے کی لکڑی رینجرز فراہم کرتے تھے۔", exactly the corrected Urdu proposed in V3 r2. اسے cannot refer to استھان, so the wood is clearly the wood for cooking the langar. Agreement is correct (لکڑی feminine with کی; رینجرز ... فراہم کرتے تھے plural), and the postpositions are correct.
+3. اسے پکانے now occurs twice in the same sentence (اسے پکانے کے لیے رقم ... اسے پکانے کی لکڑی). This mirrors the English ("to cook it ... the wood for its cooking") and is clear; a variant such as اس کے لیے ایندھن would be a matter of taste only, not an error. No change recommended, so polish does not loop.

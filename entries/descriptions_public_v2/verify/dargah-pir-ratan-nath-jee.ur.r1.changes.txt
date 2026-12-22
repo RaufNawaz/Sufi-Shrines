@@ -1,0 +1,53 @@
+Urdu round 1 changes for dargah-pir-ratan-nath-jee. V2 r1: PASS, no issues. V3 r1: 11 issues.
+
+APPLIED (V3 wording)
+V3 1
+OLD: شہر کا دوسرا بڑا ہندو تہوار دیوالی ہے، جو روشنیوں کا جشن ہے۔
+NEW: شہر کا ایک اور بڑا ہندو تہوار دیوالی ہے، جو روشنیوں کا جشن ہے۔
+
+V3 2
+OLD: آج اسے کالی باری کے ساتھ شہر کے ان گنتی کے چند مندروں میں شمار کیا جاتا ہے جہاں روزانہ عبادت ہوتی ہے۔
+NEW: آج کالی باری کے ساتھ اس کا شمار شہر کے ان چند گنے چنے مندروں میں ہوتا ہے جہاں روزانہ عبادت ہوتی ہے۔
+
+V3 5
+OLD: یہ استھان عملاً ہندو دیوتا شیو سے منسوب ہے
+NEW: یہ استھان دراصل ہندو دیوتا شیو سے منسوب ہے
+(دراصل keeps the English "in practice" contrast with the temple's name.)
+
+ADJUSTED
+V3 3 (V3 added روایتیں, a word the English lacks; used the nouns instead so ان دونوں has a clear referent)
+OLD: مندر کے نام میں مسلم اور ہندو آپس میں ملتے ہیں،
+NEW: مندر کے نام میں مسلمان اور ہندو آپس میں ملتے ہیں،
+
+V3 4 (V3's "مسلمان ولی کا مزار" makes the saint Muslim; the English says dargah is the Muslim WORD for a saint's tomb and mandir the Hindu word for a temple; kept the "word" sense, took V3's clear antecedent, and varied آستانہ per V3 note)
+OLD: یوں یہ ترکیب ایک ہی آستانے کو بیک وقت مسلمانوں کے ہاں کسی ولی کا مزار بھی کہتی ہے اور ہندوؤں کی عبادت گاہ بھی۔
+NEW: درگاہ مندر کی ترکیب ایک ہی مقام کو بیک وقت مسلمانوں کی زبان میں ولی کا مزار بھی کہتی ہے اور ہندوؤں کی زبان میں عبادت گاہ بھی۔
+
+V3 6 (dropping the sentence would drop "one of only a small handful ... still in regular use", which the English states separately from "among the last living Hindu temples"; removed the repetition by rewording both instead)
+OLD: اس قدیم سرحدی شہر کے ان آخری ہندو مندروں میں سے ہے جہاں آج بھی پوجا ہوتی ہے۔
+NEW: اس قدیم سرحدی شہر کے ان آخری ہندو مندروں میں سے ہے جو آج بھی آباد ہیں۔
+OLD: پشاور کے جو گنے چنے مندر آج بھی باقاعدگی سے استعمال میں ہیں، یہ درگاہ ان میں سے ایک ہے۔
+NEW: پشاور کے مندروں میں سے بس مٹھی بھر آج بھی باقاعدگی سے استعمال میں ہیں، اور یہ درگاہ ان میں سے ایک ہے۔
+
+V3 7 (V3's "اس سے بھی زیادہ اہمیت" loses "one stronghold among many"; kept that sense without repeating گڑھ)
+OLD: ناتھ جوگیوں کے لیے پشاور محض ایک گڑھ نہیں تھا بلکہ اس سے بڑھ کر تھا۔
+NEW: ناتھ جوگیوں کے لیے پشاور بہت سے ٹھکانوں میں سے محض ایک ٹھکانا نہیں تھا۔
+
+V3 8 (brief keeps a gloss for قلندر as unfamiliar; dropped only the Sufi gloss and fixed the tense)
+OLD: قلندر سیلانی درویش ہوا کرتے تھے، اور صوفی اسلام کے اہلِ باطن ہیں۔
+NEW: قلندر سیلانی درویش تھے۔
+
+V3 9 (V3's "مخصوص ہے" adds exclusivity and drops "borrowed from"; dropped only the familiar gloss)
+OLD: درگاہ کا لفظ مسلمانوں کے مزارات کی لغت سے آیا ہے اور صوفی بزرگ کے آستانے کے لیے بولا جاتا ہے۔
+NEW: درگاہ کا لفظ مسلمانوں کے مزارات کی لغت سے لیا گیا ہے۔
+
+V3 10 (V3's "جو ناتھ سلسلے کی پہچان ہے" adds "hallmark"; fixed the attributive calque without it)
+OLD: جو امن، سچائی اور رحم دلی کا ناتھ پیغام لے کر سرحدی علاقوں میں گھومتے رہے۔
+NEW: جو سرحدی علاقوں میں گھوم پھر کر ناتھ سلسلے کا پیغام پہنچاتے رہے، یعنی امن، سچائی اور رحم دلی کا پیغام۔
+
+V3 11 (V3 dropped "of yoga" from the discipline and the "yoga of the body" gloss of hatha; kept both, removed the second یوگ and the doubled کڑے/سخت)
+OLD: وہ یوگ کے کڑے نظم کے پابند تھے اور جسمانی یوگ کی وہ سخت ریاضت کرتے تھے جسے *ہٹھ* کہتے ہیں۔
+NEW: وہ یوگ کے کڑے نظم کے پابند تھے اور *ہٹھ* کی ریاضت کرتے تھے، جو جسم کی سادھنا ہے۔
+
+NOT CHANGED (V3 notes, not issues)
+Full stop placement with quotes: left as is; the stop is inside where the quotation is a whole sentence and outside where it ends the carrying sentence, which is consistent. Glosses of مہا شیو راتری and دیوالی kept (V3: matter of taste).

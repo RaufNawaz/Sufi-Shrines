@@ -1,0 +1,32 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [framing, optional] "Mardana and Nanak spent a lifetime on the road, and Mardana died before the Guru; ..." -> The V4 3 move took this clause out of the paragraph that opens "In the janamsakhis" and "The stories give him ...", and v1 had framed it as "In the same stories". "A lifetime on the road" is Dhillon's phrase from his janamsakhi retelling, and it now stands in the narrator's voice. It is not a miracle or a legend. The team version supports its substance outside the stories: the travels lasted more than twenty years, mostly on foot, and Mardana joined Nanak at Sultanpur and set out with him (Rizvi). So it is not unsupported or misleading, and it does not fail the round. A closer wording would be: "In the stories, Mardana and Nanak spent a lifetime on the road, and Mardana died before the Guru; ...". "Mardana died before the Guru" is the v1 consensus sentence and is correctly plain.
+2. [notes file, not the text] The v2 notes still say that the security officials and the yearly pilgrims are kept: "Consensus choices" has "the security officials and yearly pilgrims kept", and "What was cut and why" has "the pilgrims and security kept". Round 2 (V4 1) cut that sentence. The cut is fine, since it leaves out a fact and no consensus clause depends on it. The two notes lines should be updated so they match the text.
+3. Every round 2 change was checked against the team version and the backup diff. The diff shows exactly the eleven listed changes and nothing else.
+   - "It remembers two figures" (split sentence): supported.
+   - "in every area he visited he would go to its religious shrines": Khalid's "Whenever he would visit an area he would visit its religious shrines". Supported.
+   - "His advice to his two companions": the team version's own words. The round 2 issue is fixed.
+   - ", going on to Kartarpur" cut: a pure cut, and the sentence is not misleading.
+   - "the Lalo episode": the referent is now clear.
+   - "They are the verses most closely tied to Eminabad, and in them Nanak lays the blame of Babur's wrath at God's feet": the team version's "The poem most closely tied to Eminabad is the Guru's *Babur Bani*" and "lays the blame of Babur's wrath at God's feet". The plural follows the site's "hymns". Supported.
+   - The moved death sentence keeps v1's "accounts of where he died differ" whole, and it chooses no place. "Mardana and Nanak" correctly avoids "He" pointing to the Guru after the *aarti* verse (but see note 1).
+   - The *kirtan* sentence is in round 2's suggested wording, which keeps "disrupted" and does not imply that the tradition ended.
+   - "the sum of that worship among the followers of Baba Nanak ... was the recitation of their master's verses in song and melody" is Bhandari's "the sum of their worship is the recitation of their master's verses, which they sing in song and melody". Supported. The time anchor is still Aurangzeb, from the bibliography item.
+   - The fire sentence is split from the neglect sentence. "Is reported" still governs the fire, as in the team version, and "accounts of its state in those years differ" is kept.
+   - The yearly pilgrims and security sentence is cut. This is a permitted omission, and the remaining *jathas* sentence is the site's own.
+4. Whole text swept again.
+   - Every statement is supported by the team version. There is no added colour beyond the site's own evaluative words, which v1 kept under basis (a): "owes its grandeur", "imposing", "especially graceful", "anguished hymns", "great and grievous migration".
+   - The legends are framed: "tradition holds", "is said", "it is told", "many hold", "in the stories", "is believed".
+   - The v1 consensus choices all hold: the name with "accounts ... differ"; "around 1520 or 1521" with the third invasion undated; the capture framed and placed only at Saidpur, with the meeting with Babur in its own sentence; Ranjit Singh's reign with "accounts of its date and its form differ"; fire "is reported" and "accounts of its state in those years differ"; Mardana "died before the Guru" with no place; "most often given as 1469 to 1539"; four *udasis*, "more than twenty years"; *Babur Bani*; *rubab*; Bhai Ram Singh as maker of the gateway only, with no date.
+   - Nothing rests on a reading marked uncertain or [OCR?]. There is no citation, source narration, signposting, archive or process language.
+5. Quotations: all four are verbatim and correctly attributed.
+   - "There is only one God. There is no Hindu, no Mussalman." (Dhillon's janamsakhi telling)
+   - "Mardana, Bani aaye hai", "I have inspiration for a Bani"
+   - *My Master is One / He is One, brother, the only One*
+   - *In the salver of the firmament, / The sun and the moon shine as lamps*
+   - The two Gurmukhi originals are exactly as the v1 file carries them.
+6. The spiritual heart and core identity are intact: the Guru Nanak gurdwara at Eminabad (once Saidpur), its pebbles, and his Muslim minstrel Bhai Mardana. The oneness of God beyond Hindu and Muslim, honest labour (Lalo and Malik Bhago), the sack and the *Babur Bani*, *kirtan* and *langar*, and the pilgrims' return all remain.
+7. Checker (--english-only): ok, v1 15385 -> v2 9410 prose chars without verse (0.61), 4 quotations, exit 0.

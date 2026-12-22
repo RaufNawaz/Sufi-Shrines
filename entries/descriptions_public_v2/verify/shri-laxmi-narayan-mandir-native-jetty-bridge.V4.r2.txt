@@ -1,0 +1,19 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [5/3 quotation placed before its terms] "The case of Pithoro Pir shows, in the words of one historian, "the variety of the negotiations between Sufism and Hinduism in Sindh"." (end of the Ramdeo Pir paragraph) -> the quotation uses "Sufism" one paragraph before the article explains the word. "The same historian put the meaning..." then refers back across the whole three-ways paragraph to a historian the reader has forgotten. -> REORDER only, no length cost: move the sentence unchanged to the end of the paragraph "Such figures belong to a wider pattern. ... the Sufi *darbar*, or shrine, managed by Hindus." The Ramdeo Pir paragraph then ends "...and the painting in Karachi is an instance of that." Sufism is now defined before it is quoted, and "The same historian put the meaning of those visits plainly" follows directly on the historian's first line.
+
+2. [4 unexplained term] "The Thakurs were the priests of Jhulelal; they were settled in different cities of Sindh" -> Jhulelal is named and never explained. A reader who has never heard of him stops here, at the end of the section. Glossing him would add a fact. -> "The Thakurs were settled in different cities of Sindh, and from 1947 onwards they migrated to India." (CUT "the priests of Jhulelal;", 25 characters)
+
+3. [4/7 unexplained term] "In Sindh the Hindu share in the Muslim orders is more visible than in the Punjab" -> "the Muslim orders" means nothing to this reader. The article has only just introduced Sufism as "the mystical path of Islam" and has never mentioned orders. -> "In Sindh the Hindu share in the Sufi orders is more visible than in the Punjab" (length neutral)
+
+4. [7 stumble] "A number of Sufis of nineteenth century Sindh" / "In the early twenty first century the formula" -> unhyphenated compound adjectives that read as misprints in a magazine. -> "A number of Sufis of nineteenth-century Sindh" / "In the early twenty-first century the formula" (punctuation only, no change to content)
+
+5. [3/7 heading misleads] "## A Painting of Ramdeo Pir" -> only the first paragraph is about the painting. The other five are about saints and devotion shared by Hindus and Muslims, so the heading leads a reader to expect more about an object that is only "taken to be" in this temple. -> "## Saints Shared by Two Faiths"
+
+NOTES:
+- Round 2 is a clear improvement. The Valmiki and Saidpur detour and the Ram Bagh paragraph are gone. The Schimmel line now sits in the right place, so "The sharing ran the other way too" follows naturally. *Sab ka malik ek hai* now closes the shared-faith section, and it is the best ending that section could have. The fixes above are all reorders, one-word rewordings or punctuation, plus one 25-character cut, so they fit inside the length floor.
+- I accept that the length floor rules out the larger cuts I asked for in round 1. The four hero names, the three-ways taxonomy, the three Sufi poets and the Amils, the Mai Kolachi legend and the Hinglaj road, the 246,000 figure, and the Babri sentence all still slow the middle and the end. Each one alone is now a matter of taste. The Kolachi legend ("killed by a fish ... retrieved him") is still the sentence most likely to puzzle a reader. The Babri Mosque and "Partition" are left unglossed, but most readers will get them from context.
+- Sai Baba of Shirdi is left unglossed. I accept the fixer's reason for keeping him. A reader learns that he is honoured, if not who he was.
+- Quotations: four, counting the fisherfolk fragment. That is right for a temple with no single figure at its heart. After issue 1, each quotation is introduced and followed by prose that moves on.
+- The Overview still opens with "remarkable for where it stands", which is close to the evaluative word the brief warns against. "It stands beneath..." would be cleaner. "Under Threat" is three short paragraphs and ends on a slightly stock line. It is not too long, and it stops.

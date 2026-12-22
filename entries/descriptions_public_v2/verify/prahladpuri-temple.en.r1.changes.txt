@@ -1,0 +1,25 @@
+prahladpuri-temple English, round 1 fixes (V1 r1 FAIL, V4 r1 FAIL). Backup of the round 1 text was diffed; only these moved.
+
+1. [V1 2 + V4 1] OLD: The temple's whole meaning rests on a legend of faith. It belongs to the cycle of the *Narasimha* legend, one of the best known stories of Vaishnava devotion, the worship of Vishnu, and a myth canonised in the *Bhagavata Purana*, a Hindu scripture devoted to Vishnu.
+   NEW: The temple belongs to the cycle of the *Narasimha* legend, one of the best known stories of devotion to Vishnu, a myth canonised in the *Bhagavata Purana*, a Hindu scripture.
+2. [V4 2, partly] OLD: at a twilight that was neither day nor night, and so got round every term of the boon.
+   NEW: at a twilight that was neither day nor night. In this way Narasimha got round every term of the boon that had made the king all but invincible.
+3. [V1 1] OLD: Multan holds this story as its own. Hiranyakashipu is believed to have ruled the city thousands of years ago,
+   NEW: Hiranyakashipu is believed to have ruled the city of Multan thousands of years ago,
+4. [V4 3 + V4 4, partly] OLD: Known also as the temple of Prahlad Bhagat, Prahlad the devotee, it was one of the most important Hindu temples of Multan, and legend traced its line of worship back to the beginnings of the world's ages.
+   NEW: Known also as the temple of Prahlad Bhagat, Prahlada the devotee, it was one of the most important Hindu temples of Multan.
+5. [V4 5] CUT: In the days of Guru Nanak, the founder of the Sikh faith, Multan was, in one writer's words, "one of the biggest cities of Punjab and was known for the religious shrines of Muslim saints, and Jain and Hindu temples. It was a sacred space for people of all religious denominations."
+6. [V4 6] CUT: The East India Company held the fort directly for some years, before restoring the shrines to their communities around 1852.
+7. [V4 7] OLD: the Babri Masjid at Ayodhya in India was demolished
+   NEW: the Babri Masjid, a mosque at Ayodhya in India, was demolished
+8. [V4 8] OLD: continued after Partition, and over
+   NEW: continued after Partition, the division of British India, and over
+9. [V4 9] REJECTED: no change.
+10. [V4 10, adapted] The Holi section reordered. The paragraph "The public festival had lapsed and then returned. ... physically attacked." now opens the section as:
+   NEW: The festival that tradition ties to this temple had lapsed in Multan and then returned. As recently as 2010, festivals including Holi were not celebrated in the city. That year Usman Chaudary organised a token celebration of Holi in front of the Multan Press Club. Usman has been alleged to be an Indian agent, and more than once he and his friends have been physically attacked. Yet by the early 2010s Holi, though on a small scale, was celebrated every year in Multan and regularly featured in the local media.
+   OLD (second paragraph opening): In the early twenty first century the festival that tradition ties to this temple was kept in Multan, though not at the temple itself: the celebrations were held in a Hindu locality next to the railway station and in front of the city's press club.
+   NEW: The festival was kept in the city, though not at the temple itself: the celebrations were held in a Hindu locality next to the railway station and in front of the city's press club.
+11. [V4 12] CUT: The Hindus who kept the festival had lived in Multan since before it became a part of Pakistan.
+12. [V4 11] OLD: Of the thirty odd women who burned the Holika, the same writer says
+   NEW: Of the thirty odd women who burned the Holika, one writer says   (sentence joined to the end of the preceding paragraph, which it now closes)
+13. [V4 13] CUT: That its remains and the tomb of a great Muslim saint share the same eminence is itself a lesson in the layered religious history of the Indus valley.

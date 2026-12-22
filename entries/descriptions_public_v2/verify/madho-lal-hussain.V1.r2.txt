@@ -1,0 +1,35 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unsupported claim / precision] "In almost every closing line he is *fakir nimana*, the lowly fakir, a fakir without *ma'an*, or pride, worthless, wretched, of the lowest order." -> The team version (Alam) says "In almost every concluding line, Hussein addresses himself as fakir nimana (the lowly fakir) or fakir Sain da (the Lord's fakir)". The two forms together are in almost every closing line, not *fakir nimana* alone. As written, the sentence also clashes with the one before it, which says almost all the kafis close with *Kahe Hussain, faqir Sain da*: the reader is told two different signatures are each in almost every closing line. (v1 had it right: "he calls himself *fakir nimana*, the lowly fakir, or *fakir Sain da*, the Lord's fakir".) -> Exact fix: "In almost every closing line he calls himself the Lord's fakir or *fakir nimana*, the lowly fakir: a fakir without *ma'an*, or pride, worthless, wretched, of the lowest order."
+
+NOTES:
+1. [ruling] "When challenged again, Hussain silently produced a hair from Hassu's own beard" -> where the team version has "a hair from his very own beard": accepted. The team version's "his" could point to either man, but the story only works one way. The child plucked "some hairs from Shaykh Hassu's beard", and the hair Hussain produces proves he was that child, so Hassu concedes "it was as a child that you got the better of me". The article itself also says Hussain's beard was "shaved clean". Reading it as Hassu's beard settles a referent; it adds no fact. It matches the reading the v1 Urdu took when V2 ruled on it ("خود حسو کی داڑھی"). No change needed.
+2. [colour, optional] "Above all he refuses to be called master:" -> "Above all" ranks this poem above the others, which the team version does not do ("He refuses the title of master"). It is harmless, but "Most of all" has the same problem. Optional fix: "And he refuses to be called master:".
+3. [precision, optional] "Red is the colour of passion, and it runs through his poetry." -> The team version has Alam reading the red into the poetry as "the colour of passion: lal (red)". "runs through his poetry" is a fair summary. v1's "it runs through his poetry as *lal*" was closer, if a writer wants it.
+4. [referent, optional] "where the mystic poet Kabir had shown the same blend of Sufi and *bhakti*, Hindu devotional, ideals a century earlier" -> In the team version "the same" points to Shah Hussain's own blend. The article names that blend only at the very end ("the tradition of Kabir and Guru Nanak"), so here "the same blend" has no antecedent. It is not wrong, and it is a reader point more than a fidelity point.
+5. Checked and in order. Every sentence was checked against the team version, with special care for the round 1 changes, and each change is supported:
+   - Bahlol is "famous as a man of *wajd* ... and of *sama*". He is "counted the *qutb*". He made Hussain his *murid* and then honoured him with the khalifa's cloak "before he took his leave" (Sharib: the *khirqa* of *khilafat*, then he took his leave). "with the authority to guide others in his name" is a definitional gloss.
+   - The *imam* after the Ramadan recitation is supported, as is "His studies took in ...", taken from Kugle's account of his youth.
+   - The weaver and Kabir sentence is Kugle's, and "beyond the Punjab" is a gloss of Hindustan.
+   - The scribe clause is restored in v1's consensus form.
+   - "When challenged again" now follows the team version.
+   - "a reference to the love legend" follows the team version. Pathana Khan and the musician at Jhang are both supported.
+   - "another spring fair" is supported.
+   - The Ranjit Singh details (north and west, offerings and robes of honour) leave out the troops and the uncertain five hundred rupees.
+   - The Deputy Commissioner's fair is "In the same century", which does not rest on the uncertain 1880.
+   - The festival sentences ("reckoned among the greatest", "for generations", "ancient associations", "from the daily thousands ... far and wide") are supported.
+   - The custodians' building history, the mosque and graveyard sentence, and "In this the darbar ..." are supported.
+   - Madho's death paragraph is supported: 1646 = 1056 AH, seventy three, *khalifas* glossed, "within his master's enclosure", and the Bihishti Darwaza anchored to the nineteenth century.
+   - The Ganga paragraph now ends on "Their open passion, it is said, ruined Hussain's reputation ... and the two came to live together". The team version supports this order: the love became mutual and complete, and only then did they live together.
+6. Pronouns after the reorders all resolve correctly:
+   - "He was a dervish" is Bahlol.
+   - "Among those close to him" is Madho, which is right: the author of *Haqiqat al-Fuqara* was Madho's close attendant.
+   - "He wrote a Persian poem" is Shaykh Mahmud.
+   - "He found them in a collection" is Diwana.
+   - "The chief, the story goes, arrested him" is the police chief.
+7. All six quotations are word for word from the team version, and each is credited to the right person or carries no credit where the team version names no translator. They are the police chief verse, Maye ni, Rabba, "One called Shah Hussein", "To hell with your white garb" and the Basant verse (its three paragraphs joined with " / ", as in v1). The Urdu originals of the two kafis are byte for byte the team version's.
+8. Every v1 consensus choice stands: 1538, the conversion under Firoz Shah Tughlaq, thirty six, the flask, Malamati with no Qadiri, the judge and Akbar each with their clause, the scribe, Madho's name and conversion, the nature of the love, whether the poems speak of Madho, the 1599 death at about sixty, the festival date, and the nineteenth century anchors for Chishti and Kanhaiya Lal. The one-clause "accounts differ over the family's descent" in the v1 notes is now carried only by "most often" on the conversion. That is acceptable: "a family of weavers" is the established position and the descent variants rest mostly on uncertain readings.
+9. Nothing rests on an uncertain or [OCR?] reading. Left out: Mandiya, Babupura, Shahdara as Chishti's reading, the troops, the five hundred rupees, 1880, the "thousands" of wonders, Sharib's sixty three, and Chishti's chronograms.
+10. There is no citation, source narration, signposting, archive or process language.
+11. The spiritual heart and core identity are intact: who he was, where the shrine is, the Malamati path of blame, love over law, the lowly fakir, the kafi in a woman's voice, the joined names, why pilgrims come, and the Mela Chiraghan.

@@ -1,0 +1,46 @@
+Round 3 English changes for gurudwara-janam-asthan-nankana-sahib (V4 r3 issues), applied by the writer. Backup: verify/gurudwara-janam-asthan-nankana-sahib.en.r3.backup.md. Moves are given as the whole span OLD and NEW.
+
+1. [V4 2]
+OLD: Under pressure from his family he would later become a trader and a farmer, yet he spent most of his time with the yogis
+NEW: Under pressure from his family he would later become a trader and a farmer, yet even then he would spend most of his time with the yogis
+
+2. [V4 3 (modified)]
+OLD: and Nanak left the town with Bhai Mardana, who would later travel with him;
+NEW: and Nanak set out with Bhai Mardana, later his companion on the long journeys;
+
+3. [V4 1]
+OLD: away from the hub of the town. A settlement once stood there; it was destroyed, after which Rai Bhoi di Talwandi was built within a boundary wall, so that Nanak was born in the new town. As a young man
+NEW: away from the hub of the town. As a young man
+
+4. [V4 1]
+OLD: with shards of broken pottery underfoot. Some six or seven years after
+NEW: with shards of broken pottery underfoot. A settlement once stood there; it was destroyed, and Rai Bhoi di Talwandi was then built within a boundary wall, so the town Nanak was born in was the new one. Some six or seven years after
+
+5. [V4 4 (modified: no swap)]
+OLD: In a glass chamber a young boy was reading the last pages of the Granth
+NEW: The community then moved to another pavilion, where in a glass chamber a young boy was reading the last pages of the Granth
+
+6. [V4 5]
+OLD: After the Partition of 1947, when the newly drawn border left Nankana Sahib within Pakistan and the great mass of Sikhs on the Indian side, the shrine passed into the care of the state, though accounts of its care in the decades that followed differ. Today it is administered through the Evacuee Trust Property Board and the Pakistan Sikh Gurdwara Prabandhak Committee, which oversee its upkeep and the reception of pilgrims.
+NEW: Today the shrine is administered through the Evacuee Trust Property Board and the Pakistan Sikh Gurdwara Prabandhak Committee, which oversee its upkeep and the reception of pilgrims. After the Partition of 1947, when the newly drawn border left Nankana Sahib within Pakistan and the great mass of Sikhs on the Indian side, it had passed into the care of the state, though accounts of its care in the decades that followed differ.
+
+7. [V4 6]
+OLD: Kartar, whose father settled inside the Janam Asthan,
+NEW: Kartar, a Sikh of Nankana whose father settled inside the Janam Asthan,
+
+8. [V4 7 (modified)]
+OLD: The town's Sikhs were not indigenous to it but recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population. Most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims, and their arrival gave a boost of confidence to the town's Sikhs, who had until then been dominated by the Muslim majority.
+
+In 1978 Rajbir moved to Nankana with his cousin, within two months of a passionate speech by Dr. Jagjit Singh Chauhan, who had invited Pakistani Sikhs to move to Nankana Sahib and take care of its gurdwaras. There were hardly any Sikhs there at that time, he recalled, and by 2011, at seventy, he was one of the oldest employees of the Janam Asthan.
+NEW: In 1978 Rajbir moved to Nankana with his cousin, within two months of a passionate speech by Dr. Jagjit Singh Chauhan, who had invited Pakistani Sikhs to move to Nankana Sahib and take care of its gurdwaras. There were hardly any Sikhs there at that time, he recalled, and by 2011, at seventy, he was one of the oldest employees of the Janam Asthan.
+
+The town's Sikhs were not indigenous to it but recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population. Most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims, and their arrival gave a boost of confidence to the Sikhs, who had until then been dominated by the Muslim majority.
+
+9. [V4 8]
+OLD: The birthplace is remembered far from it. At Manora in Karachi, Jeeta Singh held a small festival every November, when the festival of Guru Nanak is celebrated at Nankana Sahib, and insisted that the Guru was from Punjab, from Nankana Sahib.
+
+Devotion to the Guru reaches beyond the Sikhs. The Nanak Panthis, Hindus who believe in the teachings of Guru Nanak but not in the Khalsa, the order of initiated Sikhs, keep portraits of Guru Nanak in their temples in Sindh and southern Punjab. The singer Abida Parvin has named Guru Nanak among the poets she sings, beside Baba Farid, the Sufi saint, and others such as Shah Hussain and Bulle Shah.
+NEW: Devotion to the Guru reaches beyond the Sikhs. The Nanak Panthis, Hindus who believe in the teachings of Guru Nanak but not in the Khalsa, the order of initiated Sikhs, keep portraits of Guru Nanak in their temples in Sindh and southern Punjab. The singer Abida Parvin has named Guru Nanak among the poets she sings, beside Baba Farid, the Sufi saint, and others such as Shah Hussain and Bulle Shah.
+
+And the birthplace is remembered far from it. At Manora in Karachi, Jeeta Singh held a small festival every November, when the festival of Guru Nanak is celebrated at Nankana Sahib, and insisted that the Guru was from Punjab, from Nankana Sahib.
+

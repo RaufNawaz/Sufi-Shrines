@@ -1,0 +1,9 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/gurdwara-balila-sahib-bal-lila-sahib.r3.changes.txt; diff against verify/gurdwara-balila-sahib-bal-lila-sahib.r3.backup.md checked.
+ISSUES: none
+NOTES:
+- V4 r2 issue 1 resolved: "Devotion and Festivals" now opens on the shrine ("The field of the Guru's play is still a place for children's games."), explains Lohri, and returns to the gurdwara with "At Lohri, sports competitions ...", so the festival no longer reads as a detached calendar entry; the section is four paragraphs.
+- Diff contains only the three listed changes; no other differences.
+- "The stories tell, too, that ..." follows "At sixteen, the stories go on, ..." so "stories" appears in two consecutive sentences; slightly repetitive but it reads as a deliberate chain of telling and causes no stumble. Leave as is.
+- With "The devotion goes back a long way." cut, the paragraph after the 2011 Gurpurab account jumps straight to "In Aurangzeb's reign"; the jump back in time is abrupt but the paragraph's subject (the followers' worship, service, langar) makes the link clear enough. No new dangling reference: "They counted service ..." and "His verse" still point correctly.
+- Round 2 taste points ("pilgrims come to it among the cluster", past tense of "remained locked") remain optional and are not raised again.

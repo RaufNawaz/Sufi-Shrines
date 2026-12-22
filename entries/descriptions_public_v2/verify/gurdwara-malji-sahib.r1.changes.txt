@@ -1,0 +1,93 @@
+# gurdwara-malji-sahib round 1 changes (V1 r1, V4 r1)
+
+V1 1 + V4 12 (V4 wording; neither 'his companions' nor 'Bhai Bala' kept)
+OLD: and he advised his companions Bhai Bala and Bhai Mardana that a Muslim
+NEW: and he advised that a Muslim
+
+V1 a + V4 6
+OLD: His poem on the sacred thread, the *janeu* the boy refused, begins:
+NEW: Among his poems is one on the sacred thread:
+
+V1 b
+OLD: The cobra at Mal Ji Sahib is one such story, and others are told far from Talwandi.
+NEW: The cobra at Mal Ji Sahib is one such story, and there are others.
+
+V1 c (moved after the building and widened to the Punjab, so no land reads as given to this gurdwara)
+OLD: renovated in the time of Maharaja Ranjit Singh. As sovereign of the Punjab, Ranjit Singh spent large sums on the renovation and expansion of many gurdwaras, and attached vast tracts of land to them so that their revenues could support their running. Mal Ji Sahib is larger
+NEW: renovated in the time of Maharaja Ranjit Singh. Mal Ji Sahib is larger
+
+V1 c (second half)
+OLD: each depicting a cobra in memory of the miracle.
+NEW: each depicting a cobra in memory of the miracle. More widely, as sovereign of the Punjab, Ranjit Singh spent large sums on the renovation and expansion of many gurdwaras all over the Punjab, and attached vast tracts of land to them so that their revenues could support their running.
+
+V1 d
+OLD: with the poetry of the other Sikh Gurus and of other spiritual teachers such as Bhagat Kabir, Baba Farid and Bhai Mardana.
+NEW: with the poetry of other Sikh Gurus and of other spiritual teachers such as Kabir, Baba Farid and Mardana.
+
+V4 1 (modified: the birthday kept as a fact of Nankana Sahib, not tied to this gurdwara, per v1 note 13)
+OLD: Pilgrims come to it on the great anniversaries.
+NEW: Pilgrims come to it on the great anniversaries, and Guru Nanak's birthday is kept at Nankana Sahib every November.
+
+V4 1 (follow on: avoid repeating the birthday sentence)
+OLD: Guru Nanak's birthday is kept at Nankana Sahib every November, in the festival called Guru Nanak Jayanti or Gurpurab, and official estimates
+NEW: The birthday festival is called Guru Nanak Jayanti or Gurpurab, and official estimates
+
+V4 2
+OLD: A second gurdwara of the same name stands at Kanganpur in Kasur District; it is a different site.
+NEW: (cut)
+
+V4 3
+OLD: Accounts of his birth differ in their details, but Guru Nanak is generally held to have been born at Talwandi in 1469.
+NEW: The boy under the tree is generally held to have been born at Talwandi in 1469, though accounts of his birth differ in their details.
+
+V4 4
+OLD: the cycles of tales told of the first Guru of the Sikhs, the earliest known
+NEW: the cycles of tales told of him, the earliest known
+
+V4 5 (modified: town name simplified; the hedge kept, v1 consensus on how his birth came about)
+OLD: not far from Rai Bhoi di Talwandi to pray for a child;
+NEW: not far from Talwandi to pray for a child;
+
+V4 7 (modified: v1's own fallback, basis (d): the name and its hedge dropped together)
+OLD: he became well acquainted with Sayyad Hussain, a dervish, or Muslim holy man, and gained an intimate knowledge of the Sufi line of thought, the mystical path of Islam; accounts of the dervish's name differ.
+NEW: he became well acquainted with a dervish, or Muslim holy man, and gained an intimate knowledge of the Sufi line of thought, the mystical path of Islam.
+
+V4 8
+OLD: in the years between the episode of the *Sacha Sauda*, the "true bargain", and his move to Sultanpur, a period of six to seven years, the young Nanak
+NEW: in the six to seven years before his move to Sultanpur the young Nanak
+
+V4 9 (modified: the two courts kept by place, Malik Bhago dropped)
+OLD: That saying was questioned at the court of Sultanpur, at Malik Bhago's court in Eminabad, and by friends and family at Rai Bhoi di Talwandi itself.
+NEW: That saying was questioned at court in Sultanpur and in Eminabad, and by his own friends and family at Talwandi.
+
+V4 10 (modified: the day cut, the hedge kept because Batala and the timing still rest on it)
+OLD: He married Sulakhini of the town of Batala on 24 September 1487, though accounts
+NEW: He married Sulakhini of the town of Batala, though accounts
+
+V4 13
+OLD: On a later return, after Pak Pattan, he found
+NEW: On a later return he found
+
+V4 14
+OLD: and on his deathbed the Guru appointed not a son but his most loyal student as his spiritual successor: a man named Lehna, to whom he gave the title of Guru Angad. He asked Angad Dev to move to Khadur, away from Kartarpur, to avoid the ire of his sons. His eldest son, Sri Chand, ignored by his father when it was time to appoint the next Guru, is believed
+NEW: and on his deathbed the Guru appointed his most loyal student: a man named Lehna, to whom he gave the title of Guru Angad. He asked Guru Angad to move to Khadur, away from Kartarpur, to avoid the ire of his sons. His eldest son, Sri Chand, is believed
+
+V4 15
+OLD: Giani Pratap housed the family of Kartar, a Sikh of the town, for a short time inside one of the gurdwaras in his care, and made Kartar's father a *sewaadar*, a worker, there.
+NEW: Giani Pratap housed one Sikh family of the town for a time inside a gurdwara in his care.
+
+V4 16
+OLD: Guru Nanak High School, run by Sikhs, was the only school in the country where the Granth Sahib was taught to Sikh children.
+NEW: (cut)
+
+V4 17
+OLD: the dervishes of Hind, India, and
+NEW: the dervishes of India, and
+
+V4 11 (modified): "Bhagat" and "Bhai" titles dropped (in V1 d's sentence above), but "his companion Mardana" not used: the team version names Bhai Mardana as a poet in the Guru Granth Sahib without calling him the companion there, so the plain name is kept without a new relationship.
+V4 12: answered with V1 1 above ("he advised that").
+V1 e: not applied; "true bargain" removed anyway by V4 8.
+
+Referent fix after V4 1 (the birthday sentence moved, so "he" now followed the festival's name)
+OLD: Because he spent his early years in the town
+NEW: Because Guru Nanak spent his early years in the town

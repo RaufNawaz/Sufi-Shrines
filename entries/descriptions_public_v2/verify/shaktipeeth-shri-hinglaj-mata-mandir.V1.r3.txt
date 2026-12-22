@@ -1,0 +1,38 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- I checked the whole text sentence by sentence against the team version. I checked every round 2 change in verify/shaktipeeth-shri-hinglaj-mata-mandir.r2.changes.txt against the diff from r2.backup.md, and the diff shows no other movement. Each change is supported:
+  - "the temple itself is known, affectionately, as *Nani Mandir*": the team version's "affectionately, Nani Mandir"; local Muslims "know it as Nani Mandir".
+  - "revered the shrine as that of Bibi Nani": Masson, "the shrine is considered as one of Bíbí Nánī".
+  - "*puja*, worship": a definitional gloss.
+  - "Crawling through it is the central rite of the shrine and the heart of the pilgrimage": p. 57, "The passage is the heart of the pilgrimage".
+  - "now as in the past": "now as well as then".
+  - "the Mughal emperor Aurangzeb": a gloss.
+  - "Those who came home earned a title to match": Hinglaji "equivalent to the title 'Hajji'".
+  - The novel and film sentence: pp. 320 and 126.
+  - "An Aghori ascetic, the Aghori Baba": a gloss of the name.
+  - "Ramachandra, that is Rama": a gloss.
+  - "Shah Abdul Latif, a mystic poet of Sindh": a gloss; the team version speaks of Sindhi mystical poetry.
+  - "to go East is to find illumination": Schimmel's "Ex Oriente lux" and "'go East', i.e., to find illumination".
+  - "other scheduled castes such as the Meghvar and the Bhil": p. 154.
+  - "Kali ... must be appeased ... without Kali's blessing": p. 311.
+  - "one devotee, Anoop Dan": p. 167.
+- The moves keep their referents:
+  - The Charan saying now follows the rock that buries the shrine. It is verbatim and stops at "darśan".
+  - The *upanayana* and sacred thread sentence now follows the Lohana clan goddess sentence.
+  - "From its beginning the committee" now opens its own paragraph. It refers clearly to the Hinglaj Sheva Mandali.
+  - "Crawling through it" follows the tunnel paragraph.
+  - Bhao Tulsi now comes before "Yet the road brought ... a revival of walking", which clears the round 2 note that his young men might be read as walkers.
+  - The reordered Pilgrimage section changes no words. "Only after the observances along the route" still points plainly to the route paragraph.
+- Optional precision, referent: "He also shows the group the symbols of the sun and the moon ... as he explains, by Ramachandra". The R5 split made this a new sentence. "He" now follows a sentence in which both the Aghori Baba and Abadhut ("him") appear, and Abadhut is the group's leader. In the team version (p. 132) the Aghori Baba shows the carvings and gives the explanation. Safer: "The Aghori Baba also shows the group the symbols of the sun and the moon, carved into the mountain, as he explains, by Ramachandra, that is Rama, on his journey to Hinglaj."
+- Optional precision, novel frame: "At the shrine they go early in the morning, bathe and put on fresh clothes to enter the womb of the Mother." This was "In the novel the pilgrims go to the shrine ...". It now opens a new paragraph with "they", whose nearest antecedent is the Nath guides, and without the explicit frame. The frame is still the last sentence of the paragraph before, so I do not count it as an issue. Safer, closer to p. 131: "In the novel the pilgrims go to the shrine early the next morning, bathe and put on fresh clothes to enter the womb of the Mother."
+- Minor, referent: "Pilgrims enter it with a partner." The paragraph before now ends "the climax of the journey now as in the past", so "it" is held only by "the Mother's womb" in the next sentence. Optional: "Pilgrims enter the tunnel with a partner."
+- Minor: "whenever the Goddess is kept from her sacrifice" renders the team version's "the Mother is deterred from her sacrifice" (p. 294). The article uses both epithets for the same goddess, so no referent changes. Accepted.
+- Unchanged from earlier rounds and still sound:
+  - Quotations: six (Hingol's Goddess, the priest on the roof, the Charan saying, the inscription, Giresh, and the Shah Abdul Latif rendering credited to Schimmel), plus "this is our hajj". All are verbatim and correctly attributed.
+  - Nothing rests on an [OCR?] or uncertain reading.
+  - There is no source narration or process language.
+  - Legends stay framed as legends.
+  - The v1 consensus choices hold: fifty one seats with a clause, the head, the second face, the wife of Ali, April, the journey's length, and Shah Abdul Latif's journey.
+  - The spiritual heart and core identity are intact: the Goddess and the Sati legend, the crawl through her womb as rebirth, the *yatra*, and the devotion shared across clans and faiths.
+- Style, not fidelity (for V4 if it wishes): "Lohana communities of Lasbela" now appears in two consecutive sentences of the *kuldevi* paragraph.

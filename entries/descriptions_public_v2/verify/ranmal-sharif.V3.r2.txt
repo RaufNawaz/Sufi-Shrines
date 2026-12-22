@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Confirming round (changed sentences only; one worker for V2 and V3).
+2. Scope check: the diff against the round 1 backup shows exactly the 8 lines covered by the change list, and applying the change list to the backup reproduces the current file byte for byte. No sentence was doubled and no gender or agreement slip was introduced (ہجوم امڈ آتے ہیں، حافظ طاہر تھے ... شامل ہو گئے تھے، کرامات بیان ہوئی ہیں are all correct).
+3. Round 1 issues 1 to 7 are resolved idiomatically. ابھی ... ہوئے تھے کہ ... روانہ ہو گئے and وہ لوٹے تو read as natural Urdu. مزار کی روایت کے مطابق is clean.
+4. Taste: the last paragraph under ایک زندہ سلسلہ now names نوشہ گنج بخش three times (طریقے سے وابستہ، شاعر بھی تھے، کی کرامات). Editors may write the second as وہ شاعر بھی تھے; the clarity gained in the third outweighs the repetition.
+5. Taste: والدین اس پر راضی نہ تھے کہ وہ وہاں رہیں is correct. والدین نے انہیں وہاں رہنے نہ دیا would be a little tighter.

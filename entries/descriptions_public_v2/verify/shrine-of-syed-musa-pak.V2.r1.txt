@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only. 1) Overview: "اور موسیٰ پاک گیلانی خاندان کے جدِ امجد بھی وہی ہیں، جو ملتان کے ممتاز ترین مذہبی گھرانوں میں شمار ہوتا ہے" puts the relative جو after وہی ہیں, so it reads at first as referring to the saint; smoother: "اور وہی موسیٰ پاک گیلانی خاندان کے جدِ امجد ہیں، جس کا شمار ملتان کے ممتاز ترین مذہبی گھرانوں میں ہوتا ہے". 2) Dropped glosses (پاک، شہید، فاتحہ، غوثِ اعظم، محدث، بیعت، مادۂ تاریخ، روضہ، قوالی، لنگر، عرس) and removed italics are per the brief and not counted as omissions. Verse line copied identically.

@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Luari Sharif and the Naqshbandis, para 2: "the official book devoted to the Naqshbandis of Luari Sharif" | "لواری شریف کے نقشبندیوں پر جو باقاعدہ کتاب لکھی گئی" -> "باقاعدہ" ("formal") is a fair sense of "official" here and adds nothing. "مستند" or "سرکاری" would track the English word a little more literally, but no change is needed.
+2. Luari Sharif and the Naqshbandis, para 4: "are strongly opposed" | "سخت مخالف رہی ہے" -> the present perfect still includes the present, so the meaning holds.
+3. The Saint, para 1: "the caliph Abu Bakr" | "حضرت ابوبکر صدیق" -> dropping "caliph" for a familiar figure follows the brief, and the honorific is conventional.
+4. The round 1 changes (V3 1 to 9) were checked in context. None of them adds, drops or hedges a fact. The location of Luari Sharif ("a village close to Badin") is correctly kept where the English gives it, and no hedge was added to the eye-glass quotation.
+5. The glosses dropped for dargah, ʿurs, Sufis, khanqah, khalifas, Sayyids, pirs, qazi, darbar and Sultan al-Aulia, and the italics removed from ordinary words, follow the brief. They are not omissions.

@@ -1,0 +1,5 @@
+shrine-of-shah-shams-ud-din-sabzwari English change after V1 r3 PASS and V4 r3 FAIL; 10 November 2026, sched-rev-2026-11-10a. V4's one issue applied in its wording; its taste notes not applied.
+
+[V4 r3 issue 1]
+OLD: from Sabzwar, in the Persian lands, in the thirteenth century, as a preacher
+NEW: from Sabzwar, in the Persian lands, as a preacher

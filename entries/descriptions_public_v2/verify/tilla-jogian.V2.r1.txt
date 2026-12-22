@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Seat of the Jogis, paragraph 3: English "were so called from the great rings inserted ... at initiation" is past; the Urdu "کہا جاتا ہے ... ڈال دی جاتی ہیں" is present. The meaning is unchanged, but the past would match the rest of the paragraph: ان جوگیوں کو کنپھٹے اس لیے کہا جاتا تھا کہ سلسلے میں داخلے کے وقت ان کے کانوں کی نرم ہڈی چھید کر اس میں بڑی بڑی بالیاں ڈال دی جاتی تھیں۔
+2. Ranjha Takes Jog, first verse rendering: Usborne's "guitar" is given as ساز (instrument). That is a reasonable choice for the Urdu reader, and it is the translator's word rather than a fact. If a literal match is wanted: اپنے نحیف بدن کو گٹار بنا کر.
+3. The dropped glosses ("an earthly form" for اوتار, "split-eared" for کنپھٹے, "raw sugar" for گڑ, "the court" for دربار, "his disciples" for چیلے, "spiritual guide" for مرشد, "a Muslim mystic" for صوفی, "the festival of Shiva", now folded into شیو رات کے تہوار) and the removed credit lines on the verse renderings all follow the brief. None is an omission.

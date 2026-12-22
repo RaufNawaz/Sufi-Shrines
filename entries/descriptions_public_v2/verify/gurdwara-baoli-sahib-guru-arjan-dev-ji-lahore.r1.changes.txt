@@ -1,0 +1,123 @@
+Round 1 changes: gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore
+Backup of the r1 English: /home/claude/bak/gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore.r1.md
+V1 r1 PASS (notes optional); V4 r1 FAIL (23 issues).
+
+V4 1 MODIFIED. The proposed "Sikhs come to it as one of the places ..." says that Sikhs come here, and the team version describes no present pilgrimage. "because the ground ..." adds a cause. The sentences were rearranged without new claims.
+OLD: Guru Arjan compiled the Adi Granth, the Sikh scripture, and was the first martyr of the Sikh faith, and it was in Lahore that he died. As a shrine tied to him, Baoli Sahib is a significant station on the map of Sikh Lahore, and today the site is also known as Baoli Bagh, its surroundings laid out as a garden.
+NEW: Guru Arjan compiled the Adi Granth, the Sikh scripture, and was the first martyr of the Sikh faith, and it was in Lahore that he died; as a shrine tied to him, Baoli Sahib is a significant station on the map of Sikh Lahore. Today the site is also known as Baoli Bagh, its surroundings laid out as a garden.
+
+V4 2 MODIFIED. The dates were split up: the death year and v1's consensus clause moved to open the death section. "though he was the younger of two brothers" was not used, because the team version gives no count of brothers and "though" adds a contrast. The obscure "stands at the root" sentence was cut, and the birthplace was moved into the letters sentence as V4 proposed.
+OLD: He was born in 1563 and became Guru in 1581; accounts of the year of his death differ, but it is most often given as 1606. He was the younger brother of Prithi Chand, and it was the younger son whom their father chose. Lahore, the birthplace of Guru Ram Das, stands at the root of that succession. / It is told that Prithi Chand hid the letters Arjan sent from Lahore to Ram Das, and that ...
+NEW: He was born in 1563 and became Guru in 1581. He was the younger brother of Prithi Chand, and it was the younger son whom their father chose. / It is told that when Arjan wrote to his father from Lahore, the city of Ram Das's birth, Prithi Chand hid the letters, and that Ram Das then disowned Prithi Chand and, a few days later, appointed Arjan as the next Guru.
+Restored for length, from v1: "Sikh tradition finds the root of the conflict in Arjan's journey to Lahore and the machinations of Prithi Chand."
+
+V4 3 APPLIED.
+OLD: Guru Arjan spent a lot of time in Lahore, and so did Guru Hargobind.
+NEW: (cut)
+
+V4 4 APPLIED, IN PART.
+OLD: He himself has more hymns in the Guru Granth Sahib than anyone else, ...
+NEW: He himself has more hymns in the scripture than anyone else, ...
+OLD: ... included in the Granth Sahib that Guru Arjan was compiling ...
+NEW: ... included in the scripture Guru Arjan was compiling ...
+OLD: ... on which the Granth Sahib was kept ... / ... offered to the Granth Sahib ...
+NEW: In the third hall the scripture was kept ... / ... offered to it ...
+Not used: "contributed ... its hymns". The team version's wording is "has the greatest number of hymns".
+
+V4 5 MODIFIED. "it was another follower ... who went in his place" was not used: the team version says only that the Guru sent Bhai Gurdas. The binders clause was kept for length. The sentences now sit in their own paragraph after the scripture paragraph.
+OLD: The binding of the book was Lahore work. Guru Arjan sent one of his followers, Bhai Bannu, to Lahore to bind the Adi Granth, and the Kashmiri binders who used to live in the city were known for their meticulous binding. After the compilation the Guru was summoned to answer a charge that the book held content against Muslims and Hindus. He sent Bhai Gurdas, who cleared up the misunderstanding.
+NEW: The book was bound in Lahore, where Guru Arjan sent one of his followers, Bhai Bannu, to have the work done, and the Kashmiri binders who used to live in the city were known for their meticulous binding. When the Guru was later summoned to answer a charge that the book spoke against Muslims and Hindus, he sent Bhai Gurdas, who cleared up the misunderstanding.
+
+V4 6 MODIFIED. "customs of giving" was not used, because it would cover the Amrit Sar, which is not a giving. "Ramdaspur, after which the Harmandir Sahib was built there" was cut, as proposed.
+OLD: Other institutions are credited to him. He introduced the *daswandh*, the giving of a tenth of one's earnings to the cause of the Guru, and its collection through the *masands*, the Guru's appointed collectors, began with him. He is credited, too, with completing the Amrit Sar, the tank of nectar that his father had begun at Ramdaspur, after which the Harmandir Sahib was built there.
+NEW: Beyond the book, other institutions are credited to him. He introduced the *daswandh*, a tenth of one's earnings given to the cause of the Guru, and its collection through the *masands*, the Guru's appointed collectors, began with him. He is also credited with completing the Amrit Sar, the tank of nectar his father had begun.
+
+V4 7 MODIFIED. The emperor stays unnamed, and "a Mughal emperor" was not used: the team version does not say which emperor this was (v1 call 10, call 19). "moved south" was not used because it is an inference; "for the Deccan" was cut instead. "the successor of Baba Nanak" was kept, because the next sentence needs Baba Nanak. "and then spoke for the peasants:" was applied.
+OLD: A meeting between Guru Arjan and an emperor is also remembered. As the imperial camp left Lahore for the Deccan, the emperor crossed the Beas and came to the place where the Guru, the successor of Baba Nanak, had halted.
+NEW: A meeting with an emperor is also remembered. As the imperial camp left Lahore, the emperor crossed the river Beas and came to the place where the Guru, the successor of Baba Nanak, had halted.
+OLD: The Guru, counting it an honour, presented a fitting *peshkash*, a gift offered to a ruler, and then made a petition:
+NEW: The Guru, counting it an honour, presented a fitting *peshkash*, a gift offered to a ruler, and then spoke for the peasants:
+
+V4 8 MODIFIED. "In Lahore his friend was the Sufi Mian Mir, of the Qadiri order" was applied. The Qadiri order is glossed "a Sufi brotherhood". "who had come there from Sind" was kept for length. "travelled to the Guru" was REJECTED, because the team version places the journey at Amritsar and does not say that Shah Hussain met the Guru.
+OLD: It is said that the Sufi poet Shah Hussain travelled to Amritsar to have his poetry included in the Granth Sahib that Guru Arjan was compiling, ... In Lahore the Qadiri order, the Sufi order founded by Abd al-Qadir Gilani, was represented by Mian Mir, who had come there from Sind. The friendship between Guru Arjan and Mian Mir is the subject of several folk tales.
+NEW: It is said that the Sufi poet Shah Hussain travelled to Amritsar to have his poetry included in the scripture Guru Arjan was compiling, ... In Lahore his friend was the Sufi Mian Mir of the Qadiri order, a Sufi brotherhood; Mian Mir had come to the city from Sind, and their friendship is the subject of several folk tales.
+
+V4 9 MODIFIED. The cause now comes before the death. v1's consensus clause, "most often tied to Khusrau's revolt", is kept and now introduces the cause, so the revolt is not given as settled. "Before he went, he appointed Hargobind" was not used: the team version's order is the summons, then the appointment, then the martyrdom, with no "before he went".
+OLD: Guru Arjan died in Lahore. He was summoned to the city by the emperor Jahangir over his role during the rebellion of Prince Khusrau, the emperor's son; he appointed Hargobind as the sixth Guru, and was then martyred. Khusrau, it is told, had stopped at the Guru's *langar*, the free communal kitchen, in Amritsar and sought his blessing for victory, and the *tilak*, the mark on the forehead, that the Guru gave him was counted treason by the emperor.
+NEW: Guru Arjan died in Lahore; accounts of the year of his death differ, but it is most often given as 1606. Accounts of why he died differ too, but his death is most often tied to the revolt of Prince Khusrau, the son of the emperor Jahangir. Khusrau, it is told, had stopped at the Guru's *langar* in Amritsar and sought his blessing for victory, and the *tilak*, the mark on the forehead, that the Guru gave him was counted treason by the emperor. Jahangir summoned the Guru to Lahore over his role during the rebellion; the Guru appointed Hargobind as the sixth Guru, and was then martyred.
+(The *langar* gloss moved to its first use, in The Guru section.)
+
+V4 10 APPLIED, IN PART. Murtaza Khan and the Yasa were cut. The cut of "Accounts of why he died differ, but his death is most often tied to Khusrau's revolt." was REJECTED: it is v1's consensus clause. It now opens the cause (see V4 9), so it is no longer a repetition.
+OLD: In his memoirs Jahangir called the Guru "this insignificant fellow", ordered his property handed to Murtaza Khan, and ordered that he be dealt with under the penal laws of the Yasa, the Mongol code of law, and put to death. Accounts of why he died differ, but his death is most often tied to Khusrau's revolt.
+NEW: In his memoirs Jahangir called the Guru "this insignificant fellow" and ordered him put to death.
+
+V4 11 APPLIED.
+OLD: The revolt reached Lahore itself. Dilawar Khan ... imprisoned in the fort.
+NEW: (paragraph cut)
+
+V4 12 MODIFIED. "came and" was not used, because the team version says only that he asked leave.
+OLD: Sikh belief holds that Mian Mir asked leave "to bury alive his oppressors", and that the Guru refused.
+NEW: His friend Mian Mir, Sikh belief holds, asked leave "to bury alive his oppressors"; the Guru refused.
+
+V4 13 APPLIED.
+OLD: Sikh belief tells his end, too, as a miracle. On the fifth day, it holds, the Guru took a dip ...
+NEW: On the fifth day, Sikh belief holds, the Guru took a dip ...
+
+V4 14 MODIFIED. The coordinator asked that each consensus keep one clause where v1 has one.
+- "Accounts of his end differ." KEPT (v1's death consensus).
+- "Accounts of how and when the well came to be made differ." KEPT (v1's founding consensus). It now opens the founding paragraphs, which moved under V4 15.
+- "Accounts of how it came to light differ;" CUT, as proposed. "It is most often told that ..." keeps the hedge.
+- Loss: the two sentences were joined, and the clause kept once. OLD: "Accounts of when and how the well was lost also differ. It is said that the well suffered in the turbulence of the eighteenth century, when ..." NEW: "Accounts of the well's loss differ, but it is said that the well suffered in the turbulence of the eighteenth century, when ..."
+
+V4 15 MODIFIED. The two founding paragraphs moved to the end of The Guru section, after the Mian Mir paragraph. The proposed opener, "It was on one of his visits to Lahore, in 1599, that the well was made.", was REJECTED: it dates the making of the well to 1599, which hardens v1's choice (1599 is the year of the visit, with the founding date covered by a clause). The paragraphs open with v1's clause instead. The loss and restoration open the next section. That section was not renamed "The Baoli and the Gurdwara". It was split instead, into "The Baoli Lost and Found" and "The Gurdwara and Its Devotion", so that no last section runs past about five paragraphs.
+
+V4 16 APPLIED.
+OLD: The purse, it is said, held 282 *mohars* and had been in dispute, and the dispute was settled before the Guru.
+NEW: The purse, it is said, had been in dispute, and the dispute was settled before the Guru.
+
+V4 17 MODIFIED. "at the instigation of Diwan Jaspat Rai" was cut, as proposed. "a Mughal official" was not used, because it turns the team version's definite "the Mughal Diwan of Lahore" into "a". The word is glossed instead.
+OLD: ... during the governorship of Nawab Yahya Khan, at the instigation of Diwan Jaspat Rai.
+NEW: ... during the governorship of Nawab Yahya Khan.
+OLD: ... in what was the *haveli*, the mansion, of the Mughal Diwan of Lahore, ...
+NEW: ... in what was the *haveli*, the mansion, of the Mughal *diwan*, or chief official, of Lahore, ...
+(The sentence was split in two to keep it under eight commas.)
+
+V4 18 APPLIED.
+OLD: The cost was borne by the state: the order came that one month's salary of the state be deducted to raise this lofty building. The houses that had been built over the well were levelled, and shops, sitting places and *kothras*, rooms, were built.
+NEW: The state bore the cost, and the houses that had been built over the well were levelled.
+
+V4 19 MODIFIED. "three wide halls open on one side" was not used: the team version has one building "as it were three very wide *dalans* in one". The well worked by a wheel, the trees and the fig were kept for length.
+OLD: It stood among the bazaars, with the bazaar of the iron sellers to the east and the Kasera bazaar of the sellers of vessels to the south, and its great door was on the west. An arched gateway opened on the *deorhi*, the entrance hall, and beyond lay a very wide open court with a well worked by a wheel, sets of *kothris*, small rooms, two *bel* trees and a *pipal*, the sacred fig. On the south stood the building of the Baoli itself, as it were three very wide *dalans*, halls open on one side, in one.
+NEW: It stood among the bazaars of the iron sellers and the vessel sellers. Through an arched gateway lay a very wide open court with a well worked by a wheel, two *bel* trees and a *pipal*, the sacred fig. On its south stood the building of the Baoli itself, as it were three very wide halls in one, each open on one side.
+
+V4 20 MODIFIED. The glossary terms were stripped as proposed, but "a wooden platform" was kept for length. "that worshippers offered" was not used, because the team version does not name who offered. The grant now carries its cause (Jawahar Singh's debts), since the custodians were restored for length.
+OLD: In the third *dalan* stood a *takhtposh*, a wooden platform, with a small *palang*, a bedstead, on which the Granth Sahib was kept with great honour inside costly coverings. In a small room of the same *dalan* a large *naqara*, a kettledrum, was played at two times of the day, and drummers came every day at dawn to make the offering. *Karah prashad*, ... was paid for from a monthly grant of the state, with the servants' salaries and the lamp wicks. The sugar drops, sweets and coppers offered to the Granth Sahib were the right of the *pujaris*, the priests who served there.
+NEW: In the third hall the scripture was kept with great honour inside costly coverings, on a small bedstead set on a wooden platform. A large *naqara*, a kettledrum, was played at two times of the day, and drummers came every day at dawn to make the offering. When Jawahar Singh's debts sank the income, the state released a monthly grant for the servants' salaries, the lamp wicks and *karah prashad*, the sweet offering blessed and shared at a gurdwara. The offerings to the scripture had once never been less than two rupees a day, and by the 1880s they brought no cash at all; but the sugar drops, sweets and coppers offered to it were the right of the priests who served there.
+
+V4 21 MODIFIED. The shortened version took the prose under 0.57 of v1 (the round's cuts brought it to 0.50). The paragraph was kept close to v1 and moved earlier, after the building and before the devotion paragraph, so that it no longer slows the ending.
+NEW: The stair to the water lay behind a door that was usually kept locked. One long flight of steps led down to an intermediate courtyard, and a second led on to the water, where an arched door of red stone was set in the wall of the well. Above, on the west of the upper courtyard, a small masonry tank with seven steps had long lain dry, and the wheel that once filled it from the well no longer turned.
+
+V4 22 MODIFIED. "and not elsewhere in Dabbi Bazaar" was cut. The opening was rephrased, and the paragraph is led in by "The gurdwara is tied also to the scripture that Guru Arjan compiled." The Dera Sahib sentence moved to the end of the death section, keeping v1's "in Lahore" ("chiefly commemorated" without "in Lahore" would claim more than the team version says). The cut of the 1927 sentence was REVERSED for length: it was restored to the custodians paragraph, away from the scripture.
+OLD: It was here, at Gurdwara Baoli Sahib and not elsewhere in Dabbi Bazaar, that the original manuscript of the Adi Granth, the Kartarpur *pothi*, was kept in the custody of the Sodhi family.
+NEW: The gurdwara is tied also to the scripture that Guru Arjan compiled. Here too was kept the original manuscript of the Adi Granth, the Kartarpur *pothi*, in the custody of the Sodhi family.
+OLD: The principal commemoration of the Guru's martyrdom in Lahore is held at his other shrine in the city, Gurdwara Dera Sahib by the Fort.
+NEW (end of the death section): In Lahore the principal commemoration of his martyrdom is held at his other shrine in the city, Gurdwara Dera Sahib by the Fort.
+
+V4 23 MODIFIED. The sentence says only what the team version says: the structure was demolished by 2018, when the demolition was flagged as an unaddressed grievance. It does not say who demolished it or when. "still unaddressed" was not used. The "last Guru" quotation moved to the close, as proposed, with the subject named ("Guru Arjan has been called").
+OLD: ..., and by 2018 the demolition of the gurdwara structure itself stood as a grievance that had not been addressed.
+NEW: By 2018 the gurdwara structure itself had been demolished, and the demolition stood as a grievance that had not been addressed. Guru Arjan has been called "the last Guru in the line of the Gurus who focused solely on spiritual matters".
+
+V1 note 1 SUPERSEDED by V4 19: the *deorhi* is gone, and the gateway now opens on the court ("Through an arched gateway lay a very wide open court").
+V1 note 2 SUPERSEDED by V4 2: the birthplace is now a clause in the letters sentence, and "stands at the root" is cut.
+
+Restored for length (the V4 cuts took the prose to 0.50 of v1), all from v1 and the team version, all life or devotion:
+- the Sikh tradition sentence on the root of the conflict;
+- Mian Mir's coming from Sind;
+- the custodians (Bhai Nihal Singh and the *jagir* of eight thousand rupees, Bhai Jawahar Singh Kartarpuria and the shop rents, Bhai Khazan Singh);
+- the enclosure as a warehouse;
+- 1927;
+- the stair, courtyard and dry tank paragraph;
+- the grant's cause;
+- the dwindled offerings.
+
+Checker: ok    gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore  v1 17981 -> v2 10399 prose chars without verse (0.58), 3 quotations

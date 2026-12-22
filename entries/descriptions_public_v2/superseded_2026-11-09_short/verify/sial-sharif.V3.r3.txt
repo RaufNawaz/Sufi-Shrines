@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The round 2 fix ("خواجہ سلیمان تونسوی کے روحانی سلسلے کے وارث بنے") reads naturally. Small points of taste only: in the introduction "ان کا" still opens three sentences ("ان کا تعلق"، "ان کا حلقۂ ارادت"، "ان کا دربار")؛ the last could begin "آج بھی ان کا دربار" for variety. "اسی خانقاہ میں انہوں نے ایک بڑا لنگر بھی جاری رکھا" would sit slightly better as "جاری کیا" if the sense is that he started it. "احاطے میں روزانہ نماز ادا ہوتی ہے" could be "نماز ادا کی جاتی ہے"۔ The heading "مزار آج" is acceptable if it matches the other articles; "مزار کی موجودہ صورت" would be more idiomatic.

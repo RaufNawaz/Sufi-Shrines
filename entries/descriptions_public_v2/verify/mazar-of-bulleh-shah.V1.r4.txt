@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: running `diff /tmp/claude-0/bs.r3.md entries/descriptions_public_v2/mazar-of-bulleh-shah.md` shows only the two changes listed in mazar-of-bulleh-shah.en.r3.changes.txt, on line 19 (death year) and line 34 (alif sentence cut). Nothing else changed.
+2. Death year (line 19), "the year kept at his tomb falls in 1757 or 1758": this is faithful. In the team version, line 92 reads "a Persian chronogram that gives the year of his death as A.H. 1171 ... equivalent to 1757 or 1758 C.E." (Shackle). The recorded consensus in entries/descriptions_public/mazar-of-bulleh-shah.notes.md, line 13, takes the tomb's chronogram as the shrine's position, rendered as "1757 or 1758".
+   - The new wording keeps the tomb as the basis, keeps both years, and keeps the hedge "Accounts of the year of his death at Kasur differ". It adds no certainty.
+   - "Falls in" is right, because the single Hijri year 1171 overlaps both Gregorian years.
+   - It merges no other account: Lahori's 1180/1181, Schimmel's 1752/1754, and the plain 1758 of Khaled Ahmad and Rafat are not brought in.
+   - Shackle's remark that the later year is "somewhat more probable" is left out. Omitting facts is allowed, and both years stay open, so this is not a fault.
+3. Housekeeping (not a fidelity fault): the consensus wording at line 13 of the notes file still quotes the old sentence ("1171 of the Hijri calendar ..." plus the chronogram gloss). The coordinator may want to update that record so it matches the v2 wording.
+4. Alif cut (line 34): this only removes a sentence, and no new claim comes in. The paragraph now opens "He turned on dry scholarship with a cry that has become proverbial:", which is unchanged from round 3. The Alam translation that follows ("Only one letter 'A' is all you need") still makes sense without the removed gloss, and nothing left in the text refers back to the removed sentence.

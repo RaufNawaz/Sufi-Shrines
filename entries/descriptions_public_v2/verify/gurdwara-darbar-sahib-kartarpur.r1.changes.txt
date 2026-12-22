@@ -1,0 +1,70 @@
+Round 1 changes: gurdwara-darbar-sahib-kartarpur (English). Backup: verify/gurdwara-darbar-sahib-kartarpur.md.r1.backup
+
+V1 1: APPLIED in V1's wording, at the end of the first paragraph of The Gurdwara.
+OLD: The structure was renovated in 2001, and its keepers prepared their first *langar* there at that time.
+NEW: The structure was renovated in 2001, and its keepers prepared their first *langar* there at that time. Today the *Guru Granth Sahib*, the Sikh scripture, is installed and read within, and *langar* is served to all who come.
+
+V4 1: APPLIED. Every word is from v1; the founding clause kept.
+OLD: Guru Nanak is said to have founded the settlement of Kartarpur, "the abode of the Creator", around 1504, on land beside the Ravi; accounts of when he founded it differ. The janamsakhis tell that he came to the region between the rivers Ravi and Beas and chose land on the banks of the Ravi for his permanent home.
+NEW: The janamsakhis tell that he came to the region between the rivers Ravi and Beas and chose land on the banks of the Ravi for his permanent home. There, around 1504, he is said to have founded the settlement of Kartarpur, "the abode of the Creator"; accounts of when he founded it differ.
+
+V4 2: APPLIED.
+OLD: People of every faith and religion came,
+NEW: People of every faith came,
+
+V4 3: MODIFIED. The full marriage date (24 September 1487) is kept: it is a v1 consensus choice and matches the Kiara Sahib and Patti Sahib rows. The repeated turn to householder is merged as V4 asks.
+OLD: and his wife and children joined him. Here the wandering teacher became the founder of a living community. Setting aside the ascetic's road, he took up the life of a householder and farmer and gathered around him a *sangat*, a congregation, of disciples.
+NEW: and his wife and children joined him. Here the wandering teacher became a householder and farmer, and the founder of a living community, gathering around him a *sangat*, a congregation, of disciples.
+
+V4 4: MODIFIED. Uses v1's 'the settlement', the wording V1 suggested in its notes, rather than 'Kartarpur'.
+OLD: By the end of the Guru's journeys it had grown into a full township
+NEW: By the end of the Guru's journeys the settlement had grown into a full township
+
+V4 5: APPLIED (cut).
+OLD:  Duni Chand of Lahore was among its greatest contributors.
+NEW: 
+
+V4 6: APPLIED, then split in two ("There all, ...") because the merged sentence had 9 commas (R5).
+OLD: He instituted the *langar*, the free communal kitchen, where all, whatever their caste, creed or station, sat together in a single row, or *pangat*, to eat. Three traditions took firm root there: *seva*, selfless service; *kirtan*, the singing of hymns; and the *langar*.
+NEW: Three traditions took firm root there: *seva*, selfless service; *kirtan*, the singing of hymns; and the *langar*, the free communal kitchen, where all, whatever their caste, creed or station, sat together in a single row, or *pangat*, to eat.
+
+V4 7: MODIFIED. V4's 'kept his own "kitchen" ... on a cubit of consecrated ground' and 'beneath it' say more than the team version does (it does not say the ground was his kitchen or that the bones lay beneath). Made two sentences in the team version's terms instead.
+OLD: One of the janamsakhi stories tells of a Brahmin who came to the place where the *dera* was being built, and of his "kitchen" there: a cubit of consecrated ground was dug and bones were found, and the Brahmin relented and asked to share in the *langar*.
+NEW: One of the janamsakhi stories tells of a Brahmin who came while the *dera* was being built, and of his "kitchen" there. A cubit of consecrated ground was dug and bones were found, and the Brahmin relented and asked to share in the *langar*.
+
+V4 8: MODIFIED. 'The Guru's sermon' applied (V1 2). 'Its power is remembered' rejected as colour the team version does not give. The anecdote stays in place; only 'in Kartarpur' was dropped.
+OLD: In one of the stories of the settlement, Moola Keer, one of the earliest settlers in Kartarpur, covered for a guest
+NEW: In one of the stories of the settlement, Moola Keer, one of the earliest settlers, covered for a guest
+
+V1 2 / V4 8 / V4 9: V1 2 APPLIED ('The Guru's sermon'). V4 9 MODIFIED: the gloss 'the Adi Granth, the Sikh scripture' as on gurdwara-sri-kiara-sahib (data/glossary.csv has no entry). The sentence was split so it stays under 8 commas, and 'later' was avoided. The next sentence now reads 'Among Guru Nanak's hymns', because 'his' would otherwise point to Guru Arjan Dev.
+OLD: His sermon was his *bani*, devotional verses of supplication, entreaty, humility and reverence, which was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604.
+NEW: The Guru's sermon was his *bani*, devotional verses of supplication, entreaty, humility and reverence. In 1604 Guru Arjan Dev, the fifth Guru, compiled it as part of the Adi Granth, the Sikh scripture.
+
+V4 10: APPLIED.
+OLD: Bhai Lehna, a Khatri, became his disciple
+NEW: Lehna became his disciple
+
+V4 11: APPLIED.
+OLD: in favour of this devoted disciple, his most loyal student, renaming him Angad
+NEW: in favour of this devoted disciple, renaming him Angad
+
+V4 12: APPLIED (cut). What remains says only that the keeper's family were Nanak Panthi Hindus from Faisalabad district. That is true, and nothing is left hanging.
+OLD:  At Partition his grandfather, on his way to India, was stopped near the border by the Muslims of their village, who promised him security, and the family lived there peacefully until the war of 1965.
+NEW: 
+
+V4 13: APPLIED.
+OLD: For years Indian pilgrims gathered at a raised viewing platform on their side of the border simply to gaze at the domes. Behind a fence, hundreds of people gathered every day to perform *darshan*, the devotional viewing of a holy place, looking at the shrine of Guru Nanak through binoculars.
+NEW: For years, on a raised viewing platform behind a fence on the Indian side of the border, hundreds of pilgrims gathered every day to perform *darshan*, the devotional viewing of a holy place, looking at the shrine of Guru Nanak through binoculars.
+
+V4 14: APPLIED (reorder).
+OLD: For Sikhs, Kartarpur is where their Guru laid down the pattern of a whole way of life, of work, worship and shared bread, and where he closed his earthly journey. The corridor turned a shrine long visible but out of reach into a place of living pilgrimage once more.
+NEW: The corridor turned a shrine long visible but out of reach into a place of living pilgrimage once more. For Sikhs, Kartarpur is where their Guru laid down the pattern of a whole way of life, of work, worship and shared bread, and where he closed his earthly journey.
+
+Follow-up edits after the checker and a re-read:
+OLD: Three traditions ... and the *langar*, the free communal kitchen, where all, whatever their caste, creed or station, sat together in a single row, or *pangat*, to eat.
+NEW: Three traditions ... and the *langar*, the free communal kitchen. There all, whatever their caste, creed or station, sat together in a single row, or *pangat*, to eat.
+MOVED: "Kartarpur is thus held to be the first Sikh commune and the model on which every later gurdwara has been built." from the end of the langar paragraph to the end of the paragraph before it, which now ends on the township, so that neither paragraph has more than five sentences.
+OLD: Among his hymns is the *aarti*
+NEW: Among Guru Nanak's hymns is the *aarti*
+
+Ratio after the fixes: 0.599 (10,920 / 18,237). Checker --english-only: ok, exit 0.

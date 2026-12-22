@@ -1,0 +1,18 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [3 repetition / 7 stumble] "The founding of Sadh Belo is attributed to the *Udasi* saint Baba Bankhandi Maharaj, born Balchand Sharma, whose origins are variously traced to Kero Khetar near Delhi or to Nepal." -> Section two opens by repeating the opening's sentence almost word for word, so the story seems to restart instead of moving on. -> Replace with "Baba Bankhandi, born Balchand Sharma, came from far away; his origins are variously traced to Kero Khetar near Delhi or to Nepal."
+
+2. [3 no lead] "The temple is also counted among the works of princely patrons." -> The paragraph before ends on later building under the successors. This sentence jumps to princes with no bridge, and "counted among the works" is stiff. -> Replace with "Princely patrons played their part too."
+
+3. [4 unexplained / 7 stumble] "At the time of the riots at Sukkur, when a site in the harbour there was to be rehabilitated, the local Hindus opposed it, since it lay in the harbour on the Indus" -> "The riots" are never explained, and the reader cannot tell which riots or why they matter. The sentence also says "harbour" three times. -> Replace with "When a site in Sukkur's harbour was to be rehabilitated, local Hindus opposed it, for this was the harbour"
+
+4. [3 fact sheet / order] "At the annual festival, boats ferry the pilgrims across for days of worship, music and communal meals." -> A one-sentence paragraph standing on its own between the site tour and the river crossing. -> Reorder: join it to the start of the next paragraph, so that it reads "At the annual festival, boats ferry the pilgrims across for days of worship, music and communal meals. The river crossing was already the pilgrims' way in the colonial period. When a site in Sukkur's harbour ..." (with issue 3 applied).
+
+5. [7 stumble] "the *mahant*, the superior of the monastery, its abbot," -> The reader gets two glosses stacked one after the other. -> Replace with "the *mahant*, the abbot of the monastery,"
+
+6. [7 stumble] "as Sindhi calls the temple containing the *Guru Granth Sahib*" -> It reads as if "Sindhi" were a person. -> Replace with "the Sindhi word for a temple that holds the *Guru Granth Sahib*"
+
+7. [4 unexplained / ending] "the island temple remains a monument to the syncretic devotion of Baba Bankhandi and his successors" -> The last line uses "syncretic", a term the general reader does not know. Instead of ending on the article's central image, it ends on jargon. -> Replace with "the island temple remains a monument to Baba Bankhandi, who set the *Guru Granth Sahib* and the *Bhagavad Gita* side by side, and to his successors"
+
+NOTES: The two quotations that remain (the Khairpur scholar and the harbour line) show neither the saint's spirit nor his tradition's, and the abbot's welcome is now paraphrased rather than quoted. The text gives Baba Bankhandi no words of his own, so this cannot be fixed by cutting, reordering or rephrasing. "So it stands where Hindu and Sikh devotion meet" (opening) is good, plain framing; keep it. The Udasi Path section is still the driest stretch, but r1's cuts there were rejected, so I leave it alone. The onion advice is still the most human moment in the piece. "Shiv Shankar" and "cherished anchor" are matters of taste.

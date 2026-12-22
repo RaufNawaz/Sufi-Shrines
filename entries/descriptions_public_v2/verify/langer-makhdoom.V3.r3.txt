@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: only the two listed pairs changed (lines 7 and 21). Nothing else in the file was touched.
+2. Line 7: "بتایا جاتا ہے کہ ان کی قبر اسی جگہ ہے، جو ضلع چنیوٹ کے علاقۂ لالیاں میں گاؤں چنگراں والا کے قریب ایک قبرستان میں واقع ہے۔" "اسی" now appears only once in the sentence, so the r2 repetition is resolved. "چنیوٹ" also occurs in the paragraph's first sentence ("علاقۂ چنیوٹ"), but two sentences apart. This is not a fault.
+3. Line 21: "انہیں علم حاصل کرنے اور گھر کا کھانا پکانے کی ذمہ داری سونپی گئی۔" This is correct and natural, with agreement on "ذمہ داری ... سونپی گئی". "علم حاصل کرنے کی ذمہ داری" is a little formal but idiomatic. As a matter of taste, the r2 wording "کے ساتھ ساتھ ... بھی" flowed slightly better. The sentence adds no new repetition: "میاں وڈا" and "تعلیم" occur in the sentence before, not this one.

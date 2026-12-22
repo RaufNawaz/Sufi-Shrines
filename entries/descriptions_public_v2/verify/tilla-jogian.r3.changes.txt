@@ -1,0 +1,23 @@
+1.
+OLD: the tragic romance of *Heer and Ranjha*
+NEW: the tragic romance of *Hir and Ranjha*
+
+2.
+OLD: parted from his beloved Heer,
+NEW: parted from his beloved Hir,
+
+3.
+OLD: The romance of Heer and Ranjha lives on in song.
+NEW: The romance of Hir and Ranjha lives on in song.
+
+4.
+OLD:  On the hill, such a prayer is answered aloud.
+NEW:  In the tale, a prayer is answered aloud on the hill.
+
+5.
+OLD: organiser of the *Nath* tradition. That chronology is best read as legend rather than settled history, for Gorakhnath himself is usually placed centuries later, in about the eleventh or twelfth century. He is believed to be an avatar, an earthly form, of the god Shiva.
+NEW: organiser of the *Nath* tradition, who is believed to be an avatar, an earthly form, of the god Shiva. That chronology is best read as legend rather than settled history, for Gorakhnath himself is usually placed centuries later, in about the eleventh or twelfth century.
+
+6.
+OLD:  Its yogis sit before a bonfire and rub its ashes on their bodies.
+NEW:  In it, yogis sit before a bonfire and rub its ashes on their bodies.

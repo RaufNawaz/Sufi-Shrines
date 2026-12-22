@@ -1,0 +1,26 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [4, 7] "his father, Mehta Kalu, was accountant to the Bhatti family under Rai Bular" -> Rai Bular is never said to be anyone, yet he returns two paragraphs later as the man who "took the boy's part"; the reader cannot tell who he is or why his judgment matters. -> "his father, Mehta Kalu, was accountant to Rai Bular, head of the local Bhatti family."
+
+2. [3, 2] "At sixteen he herded cattle, and he became well acquainted with Sayyad Hussain, a dervish or Sufi ascetic, and gained an intimate knowledge of the Sufi line of thought." -> The opening paragraph of the story runs as a dated checklist (thirteen, sixteen) and this sentence, with its double "and", reads as a catalogue entry rather than leading towards the bargain. -> "At sixteen, while herding cattle, he came to know Sayyad Hussain, a dervish or Sufi ascetic, and gained an intimate knowledge of Sufi thought."
+
+3. [5, 7] "Moved by their need, he spent the whole of his father's money on food for them. In the janamsakhis the boy buys from the biggest wholesale grocer in Chuharkana enough food to feed fifty starving holy men. He hires two cooks and two porters and feeds the holy men at a grove of trees. He holds to his choice: "Any dilution of my bargain will be a dilution of the truth", he says, and feeding them is "a truly selfless service"." -> The feeding is told once, then told again from the start; the tense jumps from past to present; and the quotation lands with no one for him to be answering, so "He holds to his choice" has nothing to hold against. -> "Moved by their need, he spent the whole of his father's money on them. In the janamsakhi telling he bought from the biggest wholesale grocer in Chuharkana enough food to feed fifty starving holy men, hired two cooks and two porters, and fed them at a grove of trees. Feeding them, he said, was "a truly selfless service", and he held to his choice: "Any dilution of my bargain will be a dilution of the truth"."
+
+4. [3, 4] "In the reign of Aurangzeb, the followers of Baba Nanak, as the Guru was also called, counted..." -> The story leaps across more than a century without a word of transition, and Aurangzeb is never identified for a reader who does not know him. -> "Long after, in the reign of the emperor Aurangzeb, the followers of Baba Nanak, as the Guru was also called, counted..."
+
+5. [7] "A minstrel named Mardana sang the Guru's verses" -> Mardana was already introduced as his "lifelong companion, Bhai Mardana"; reintroducing him as a stranger makes the reader wonder whether this is a second man. ("Bhai" in paragraph three is also left unexplained.) -> In paragraph three: "with his lifelong companion, Mardana." Here: "His companion Mardana, a minstrel, sang the Guru's verses and drew people into the snare of devotion."
+
+6. [5, 3] "His poem on the sacred thread, the *janeu*, runs:" -> The introduction does not tell the reader why the lines matter; the link to the boy who refused the thread at thirteen, which is what makes this quotation earn its place, is left for the reader to find eighteen paragraphs back. -> "His poem on the sacred thread, the *janeu*, that he had refused as a boy, runs:"
+
+7. [7] "the yogis Nanak fed had been meditating on top of a mound, the mound where the big gurdwara stands" -> The paragraph opens at Gurdwara Sachkand, so "the big gurdwara" reads as a third, unnamed building. -> "the yogis Nanak fed had been meditating on top of a mound, the mound on which Gurdwara Sacha Sauda stands"
+
+8. [1, 4] "The gurdwara has been opened, under arrangement with the Government of Pakistan and the Evacuee Trust Property Board, to organised parties of Sikh pilgrims," -> An official name left unexplained stalls the opening of the living-shrine section and reads like a notice. -> "Today the gurdwara is opened, under arrangement with the Government of Pakistan, to organised parties of Sikh pilgrims,"
+
+NOTES:
+- The opening does its job: what the place is, whose it is, and why people come, all in three sentences.
+- The Qaiser passages (the buffaloes and gamblers in 1993, Shah beaten for guarding the place, the backward exit from the sukhasan) are the liveliest writing in the piece and carry the shrine as a living place well.
+- "He had worked at the gurdwara for twelve years." and "a journey of only about twenty minutes" are small facts that do little for the story; keep them if length is needed.
+- In "The Guru and His Message", "whenever he visited an area he would visit its religious shrines, Muslim, Hindu and of any other denomination" repeats "visit" and is a little stiff; "wherever he went he visited the shrines of every faith, Muslim, Hindu and others" reads more easily.
+- The aarti fragment is lovely but opaque without a gloss; the three verses speak to unity and inner religion more than to service, which is the shrine's own theme, but that is a limit of the material, not a fault.
+- The closing paragraph is the right length and stops cleanly.

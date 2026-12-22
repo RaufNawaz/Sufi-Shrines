@@ -1,0 +1,3 @@
+Round 3 late round fix, applied by the coordinator (V1 r3 issue 1, V1's exact wording).
+OLD: He associated with people of the lower castes
+NEW: Guru Nanak associated with people of the lower castes

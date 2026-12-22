@@ -1,0 +1,34 @@
+Round 2 changes, shrine-of-sachal-sarmast (V1 r2 PASS with notes; V4 r2 FAIL, 5 issues). Backup of the round 2 text: /home/claude/bak/shrine-of-sachal-sarmast.r2.md
+
+V4 1 APPLIED
+OLD: The meeting is cherished as the passing of a torch from one master of Sindhi verse to the next, and Sachal, Shah Abdul Latif's younger contemporary, took up his tradition and developed it.
+NEW: The meeting is cherished as the passing of a torch from one master of Sindhi verse to the next, and Sachal took up his tradition and developed it.
+
+V4 2 APPLIED (moved to the end of The Poetry, after the Shah ʿInayat paragraph)
+OLD: Krishna, the Hindu god, is important to the Sindhi Sufis, Muslim Sufis such as Sachal among them. Sachal brings Krishna into his Sufi poetry. Sachal and Shah Abdul Latif have been called late participants in the Bhakti movement, ...
+NEW: Krishna, the Hindu god, is important to the Sindhi Sufis, Muslim Sufis like Sachal included, and Sachal brings him into his Sufi poetry. He and Shah Abdul Latif have been called late participants in the Bhakti movement, ...
+
+V4 3 APPLIED
+OLD: The poem goes on that the Beloved brought Mansur to the gallows ...
+NEW: The poem goes on to tell how the Beloved brought Mansur to the gallows ...
+
+V4 4 APPLIED (names cut only)
+OLD: Nimano Faqir's own master was a Sakhi Qabul Muhammad of Daraza, a *murshid* of Sachal's *dargah*, nicknamed Sakhi Darazi. In 1956 Pir Khwaja Abd al-Haqq II, then the new *sajjada nashin* of Daraza, made a visit to consecrate the spiritual authority of Nimano Faqir.
+NEW: Nimano Faqir's own master was a *murshid* of Sachal's *dargah*, and in 1956 the new *sajjada nashin* of Daraza made a visit to consecrate Nimano Faqir's spiritual authority.
+(Coordinator's conditions checked. With the names gone, Nimano's master can no longer be read as Sakhi Qabul Muhammad Faruqi, so the two Qabul Muhammads stay distinct (v1 consensus). The 1956 sentence still says only "made a visit" and names no place (v1 call 16). The 1956 master is also no longer linked by name to the uncle, Khwaja Abdul Haq.)
+
+V4 5 APPLIED
+OLD: With Shah Abdul Latif Bhittai, Sachal Sarmast is one of the two great poet saints of Sindh, and among the most fearless voices of *wahdat al-wujud* in all of South Asian Sufism. His multilingual verse, his ecstatic sincerity and his refusal of every veil between the soul and God have kept him beloved for two centuries, and as a Sufi poet he has been placed second only to Shah Abdul Latif.
+NEW: With Shah Abdul Latif Bhittai, Sachal Sarmast is one of the two great poet saints of Sindh, placed as a Sufi poet second only to him, and among the most fearless voices of *wahdat al-wujud* in all of South Asian Sufism. His multilingual verse, his ecstatic sincerity and his refusal of every veil between the soul and God have kept him beloved for two centuries.
+
+V1 note 3 APPLIED (V1's wording)
+OLD: When Sachal's Hindu followers migrated in the wake of Partition, some of them carried their love for singing his poetry to India.
+NEW: In the wake of Partition, some of Sachal's Hindu followers migrated to India and carried their love for singing his poetry there.
+
+V1 note 1: confirmation only, no change. V1 note 2: confirmation, no change. V1 note 4 (the closing paragraph sits under "Beyond Daraza"): shape, which V1 hands to V4; V4 r2 did not raise it, so no change.
+
+LENGTH RESTORE (after the cuts the prose stood at 0.5695, under the coordinator's 0.57; devotion material restored from the team version, "kalams written by Sindhi Sufis like Sachal Sarmast are still sung every day" at Nimano Faqir's shrine)
+OLD: His poetry is sung in all the Sufi *darbars*, the shrines, of India.
+NEW: His poetry is sung in all the Sufi *darbars*, the shrines, of India, and at Nimano Faqir's shrine *kalams* by Sindhi Sufis such as Sachal are still sung every day.
+
+Checker after: ok    shrine-of-sachal-sarmast  v1 19372 -> v2 11128 prose chars without verse (0.57), 3 quotations

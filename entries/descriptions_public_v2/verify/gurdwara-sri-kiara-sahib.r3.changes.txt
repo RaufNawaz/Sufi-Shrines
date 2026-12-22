@@ -1,0 +1,3 @@
+Round 3 late round fix, applied by the coordinator (V1 r3 issue 1 and V4 r3 issue 1, the same fix in both verifiers' wording).
+OLD: Wherever he went, it is said, he would visit its religious shrines,
+NEW: Wherever he went, it is said, he would visit the religious shrines there,

@@ -1,0 +1,8 @@
+VERDICT: PASS (round 4 confirming round on the round 3 change, V4 reader)
+
+ISSUES: none
+
+NOTES:
+Round 3 V4 issue, checked:
+- Issue 1 (dangling "He" after the Shah Hussein sentence): resolved. "The Guru installed the volume in the Harmandir Sahib with Baba Buddha as its first custodian." A reader now plainly takes the Guru, not the Sufi poet, as the one who installed the scripture, and the sentence closes the paragraph by returning from the outside voice (Shah Hussein) to the Guru's own act.
+Whole article reread once: the change introduces no new stumble or broken transition. "The Guru installed ..." followed by "Guru Arjan himself has the greatest number of hymns in it" reads naturally; the name and the title alternate rather than repeat. The one changed line is the only difference from the round 3 backup. Taste notes from earlier rounds (unglossed names, Ramdaspur/Amritsar, the Granth as living Guru, past tense of the barricade paragraph, "two letters that had been withheld, hidden in Prithi Chand's robe" reading slightly heavily) stand as recorded and are not reopened.

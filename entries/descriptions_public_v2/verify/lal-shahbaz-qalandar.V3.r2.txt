@@ -1,0 +1,16 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [ambiguity] "مزار کی فقیرنی اماں نے ولی کی سرزنش کا قصہ سنایا" -> "ولی کی سرزنش" can be read either way, as the saint's reprimand or as a reprimand of the saint. Only the next clause shows which is meant. -> مزار کی فقیرنی اماں نے ولی کی طرف سے ملنے والی سرزنش کا قصہ سنایا: قبر والے ہال میں ولی نے ان سے کہا، "میں تیرا پاؤں موڑ دوں گا!" اور وہیں پہلی بار ان کے پاؤں میں موچ آئی، پھر دوسری بار، تیسری بار، اور پھر ان کا پاؤں جل گیا۔
+2. [collocation] "غالباً صرف ولی کی مہندی ادا کرنے کے لیے" and "1981ء سے دوسرے دن کی مہندی مول چند کے خاندان کے رام چند ادا کرتے ہیں" -> Urdu says رسم ادا کرنا. "مہندی ادا کرنا" is a calque of "perform the mehndi". The article itself says "مہندی کی رسم ... ادا کریں گے" in the paragraph before. -> وہ گوشہ نشینی کی زندگی گزارتے تھے اور غالباً صرف ولی کی مہندی کی رسم کے لیے اپنے ٹھکانے سے نکلتے تھے، اور یہ رسم وہ 1962ء میں اپنی وفات تک ادا کرتے رہے؛ سیہون میں وہ مہندی بردار کہلاتے ہیں۔ / 1981ء سے دوسرے دن کی مہندی کی رسم مول چند کے خاندان کے رام چند ادا کرتے ہیں، اور یہ ذمہ داری آج بھی انہی کے پاس ہے۔
+3. [redundancy] "تیسرا دن قانون گو خاندان کا ہوتا تھا، یہاں تک کہ بعد میں وہ ہندوستان چلے گئے۔" -> "یہاں تک کہ" already means "until", so "بعد میں" is redundant, and the clause is clumsy. -> تیسرا دن قانون گو خاندان کا ہوتا تھا، یہاں تک کہ وہ ہندوستان چلے گئے۔
+
+NOTES:
+- The round 1 fixes read well, including the adapted ones: "مہندی والا تھال لا کر رکھتا ہے"، "ان کی شخصیت پر تاریخ سے زیادہ اسرار جچتا ہے"، "گویا ان کا لنگوٹ لوہے کا تھا"، "لعل سے یہ قول منسوب ہے"، and the recast Ulhasnagar sentence ("رسم کے ذریعے" sits naturally before "براہِ راست").
+- Para 5 (line 17): "ان سے منسوب ہے۔ ان سے منسوب اشعار میں" has a back-to-back repetition. A possible fix: "...ایک دیوان بھی انہی کا بتایا جاتا ہے۔ ان سے منسوب اشعار میں".
+- Line 24: celibacy is stated four times in two sentences (شادی نہیں کی، مجرد، تجرد، بن بیاہے). This is acceptable because the last instance carries the fakirs' reasoning, but it could be trimmed to "انہوں نے شادی نہیں کی اور ان کی کوئی اولاد نہ تھی۔"
+- Line 84: "ان کے مریدوں نے ان کی ایک چھوٹی سی درگاہ اسی ولی کے مزار سے تھوڑے ہی فاصلے پر بنائی جن کی خدمت لال داس کیا کرتے تھے" is a little heavy. A smoother version: "لال داس کے مریدوں نے ان کی ایک چھوٹی سی درگاہ اسی ولی کے مزار کے قریب بنائی جن کی وہ خدمت کیا کرتے تھے۔"
+- Line 72: "خوشبودار تیل اور اسپرے لگائے جاتے ہیں" would read more naturally as "خوشبودار تیل لگایا جاتا ہے اور اسپرے چھڑکا جاتا ہے" (taste).
+- Line 119: "...ایک سے زیادہ طرح ملتی ہے، لیکن یہ شعبان کی..." has a weak contrast. "تاہم" would read slightly better.
+- Line 133: "دستار بندی ہوتی ہے، جس میں ان کے سر پر رسمی پگ رکھی جاتی ہے" glosses a familiar term. Line 143: "ہیر رانجھا کی داستان کے ہیرو رانجھے" glosses the same way. Both are harmless for general readers (taste).
+- Mechanics check: no Latin letters, no em or en dashes, no Latin comma, semicolon or question mark. Asterisks are balanced (12), and the verse paragraphs are untouched.

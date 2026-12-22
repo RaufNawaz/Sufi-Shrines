@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only. (1) "Prahlad Bhagat, Prahlada the devotee": the Urdu drops the gloss of بھگت, which is familiar to an Urdu reader, so this is deliberate under the brief. (2) "Enraged, the king..." opens with کہانی کے مطابق in the Urdu; this only keeps the legend framing of the English "As the story is told" and adds no fact. (3) Overview: "stood ... immediately beside the shrine" becomes the temple قائم تھا beside a shrine that ہے; the present tense fits, since the shrine still stands. (4) The Urdu turns the English glosses of dharamshala and langar into یاتریوں کی دھرم شالہ and لنگر خانہ, and drops the italics; both are fine for an Urdu reader.

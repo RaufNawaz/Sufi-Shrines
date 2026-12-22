@@ -1,0 +1,11 @@
+Urdu round 1 fixes (V3.r1 FAIL), shrine-of-imam-ali-ul-haq
+1. applied: کتبے -> کتبوں (oblique before کی).
+2. modified: kept "settled" (طے شدہ / متعین) rather than V3's "یقین سے کہا جا سکتا ہے ... معلوم نہیں"; rephrased as "امام صاحب کے حالاتِ زندگی میں سے بہت کم باتیں طے شدہ ہیں، یہاں تک کہ وہ صدی بھی متعین نہیں جس میں وہ ہوئے" to end the echo of the صاحبِ مزار opening and the doubled طے; بھی renders the English "not even".
+3. modified: rejected "اس زمانے میں بھی" (adds a sense the English lacks); the dangling جس is removed by making the visiting part of the chronicler's description, as in the English: "ایک مؤرخ نے اس مقبرے کو "..." کہا اور بتایا کہ چھوٹے بڑے سب اس کی زیارت کو آتے ہیں".
+4. rejected: the English says "the similar honorific Imam" (Imam vs Bari Imam), so ملتے جلتے matches; مشترک would change the meaning.
+5. modified: the English itself has both sentences (seat of learning ... one of the centres), so both kept; the opener reworded to "سیالکوٹ علم و فضل کا گہوارہ بھی تھا" to avoid the verbatim restatement; V3's merge (which moved the Mughal period to the front and dropped "one of the centres") not used.
+6. modified: rejected V3's بھی (not in the English); used "ان کی شہادت کی کیفیت میں اختلاف ہے، مگر اکثر روایات کے مطابق وہ میدانِ جنگ میں کام آئے" (hedges "differ" and "most" kept one for one).
+Note فیض: applied as "فیض طلب کرنے آتے ہیں" (keeps "ask for", parallel with the other infinitives; فیض پانے would shift ask -> obtain).
+Note عقیدت بھری موسیقی / بھرپور صوفی روایت: not used (accurate for "devotional", "rich"; style only).
+Note یاد x3: not used; "اجاگر کرتی ہیں" would change "recall" to "highlight".
+Checker: ok, Urdu 4873 chars (0.93), exit 0.

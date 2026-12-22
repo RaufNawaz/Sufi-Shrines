@@ -1,0 +1,11 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- The diff between /tmp/claude-0/bs.r2.md and the current file shows exactly the seven sentence changes listed in mazar-of-bulleh-shah.en.r2.changes.txt (lines 9, 11, 17, 19, 54, 58, 60). Nothing else moved.
+- Rumi epithet cut (line 60): this only removes a fact. "considered the greatest of the Punjabi mystical poets" still matches Schimmel in the team version, line 183, and it keeps the hedge "considered".
+- Death sentence merged (line 19): "Accounts of the year of his death at Kasur differ" keeps the hedge on the year. The place stays the same as round 2 (it was a plain statement there and passed). The sentence reads cleanly.
+- Mazar sentence recast (line 54): "Kasur is known above all as the place where Bulleh Shah lies" matches team version line 90. Dropping "in the heart of Kasur" (Abbas) only removes a fact. "today his *mazar* ... is a revered shrine" is supported, and the "Tradition holds" hedge is kept.
+- *pir*/*khalifa* replaced with "master"/"deputy, who carries on the master's line" (line 11): supported by Sharib (*khirqa-e khilafat*) and Lahori (*khalifa*) in team version line 21. The core identity as Shah Inayat's disciple and successor is kept. Minor point: a reader might take "deputy" for an administrative post, but the clause "who carries on the master's line" makes the spiritual sense clear. Acceptable.
+- Sarangi "wandering holy men" (line 17): this paraphrases Khaled Ahmad's "the wandering dervish" (team version line 110). It is not a quotation in the article, so a faithful paraphrase is allowed. "Holy men" is slightly broader than "dervish" but adds no new claim.
+- "most of which they said were Bulleh Shah's own" (line 58): more precise than before. It matches Abbas (team version line 106): five of the six songs were claimed as his. This applies the optional note from my round 2 report.
+- "On parting, it is said, the elder ordered him..." (line 9): the added hedge fits the legend framing ("It is told that"). This applies the other optional note from my round 2 report.

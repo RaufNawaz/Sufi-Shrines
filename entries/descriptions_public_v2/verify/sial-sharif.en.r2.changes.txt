@@ -1,0 +1,13 @@
+sial-sharif English changes after V1 r2 FAIL (issue 1, in V1's wording) and V4 r2 FAIL (issues 1 to 3, in V4's wording); 10 November 2026, sched-rev-2026-11-10a. V4's taste notes (reordering Meher Ali Shah) not applied.
+
+OLD: Taunsvi's branch of the order had come to prominence in the eighteenth century,
+NEW: The Nizami branch of the order, to which Taunsvi belonged, had come to prominence in the eighteenth century,
+
+OLD: The master whose line Shamsuddin inherited also urged
+NEW: Taunsvi also urged
+
+OLD: he taught and guided disciples and kept
+NEW: he taught and guided them and kept
+
+OLD: who have themselves remained prominent religious figures. Within it the daily prayers go on and the *langar* is still kept. / Devotees also gather there for *naat*, poetry in praise of the Prophet, and for *qawwali*, the devotional music of the Sufis. / The town
+NEW: who have themselves remained prominent religious figures. Within it the daily prayers go on and the *langar* is still kept, and devotees gather there for *naat*, poetry in praise of the Prophet, and for *qawwali*, the devotional music of the Sufis. The town

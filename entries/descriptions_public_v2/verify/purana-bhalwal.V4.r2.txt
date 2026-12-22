@@ -1,0 +1,25 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7/4] "Thousands are said to have entered his *bai'at*, the pledge by which a disciple is initiated by his *pir*, and to have reached high degrees." -> "reached high degrees" is jargon. A general reader has no idea what degrees are meant, and the sentence ends on it. -> "Thousands are said to have entered his *bai'at*, the pledge by which a disciple is initiated by his *pir*, and to have advanced far on the path."
+
+2. [7] "Haji Muhammad Naushah Ganj Bakhsh was brought to him, and with Naushah Ganj Bakhsh the Naushahi way began." -> The long name appears twice in one sentence, and the reader trips over the repetition. -> "Haji Muhammad Naushah Ganj Bakhsh was brought to him, and it was with him that the Naushahi way began."
+
+3. [7/4] "Shah Sulaiman never won the wide fame of saints such as Data Ganj Bakhsh or Baba Farid, who are known far beyond their own regions." -> The reader has just met "Naushah Ganj Bakhsh" as Shah Sulaiman's disciple. A second, unrelated "Ganj Bakhsh" in the last paragraph makes it look as if the disciple is now held up as more famous than his master. One example makes the point. -> "Shah Sulaiman never won the wide fame of saints such as Baba Farid, who are known far beyond their own regions."
+
+4. [1/4/7] "In the Punjab this music's tunes tend to be shaped by stress, and its drum accents the beats of the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*." -> The sentence was kept, but "tunes shaped by stress" is musicologist's language no reader will follow. It is where the shrine section starts to drag. Keep the drum, which a visitor can hear, and drop the jargon. -> "In the Punjab its drum accents the beats of the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*."
+
+5. [7] "Then *qawwals*, the singers of *qawwali*, the devotional music of the Sufis, perform, and *langar*, the free communal meal, is served to all who come." -> Two glosses stacked one inside the other leave the verb "perform" stranded, and the sentence is hard to follow. -> "Then *qawwals* perform *qawwali*, the devotional music of the Sufis, and *langar*, the free communal meal, is served to all who come."
+
+6. [7] "The gathering draws on the devotional traditions of the Punjab, where, as in Sind, hymns praise the great masters of the mystical orders." -> The aside "as in Sind" (an old spelling, too) pulls the reader to another province in the middle of the sentence. -> "The gathering draws on the devotional traditions of the Punjab, where hymns praise the great masters of the mystical orders."
+
+7. [2/3] The last section runs to five paragraphs, and the brief asks for a reason when it is more than about four. The fourth paragraph ("For the cultivators of the district...") is two short sentences that lead straight into the closing thought. -> REORDER: join it to the final paragraph as one: "For the cultivators of the district the saint remains a figure of intercession and blessing, invoked at times of illness, harvest and family need. The shrine is in active use today, cared for by the descendants and devotees of the saint. Shah Sulaiman never won the wide fame of saints such as Baba Farid, who are known far beyond their own regions. Yet his *dargah* shows how Sufi devotion took root at the local level, giving small communities their own centre of blessing and continuity."
+
+8. [4] "the fertile tract between the Jhelum and the Chenab" -> A reader who has never been to Pakistan will not know these are rivers. -> "the fertile tract between the Jhelum and Chenab rivers"
+
+NOTES:
+- The two names of his master ("Shah Maruf Chishti" in the histories of the orders, "Shah Maroof Khushabi" at the shrine) will still make a careful reader wonder whether they are one man. The fact checker keeps them apart, and the paragraphs' framing ("In the histories of the Sufi orders..." / "At the shrine...") at least marks them as two traditions. I accept it as a limit of the sources.
+- Most of the round 1 fixes have helped. The life now runs in order (master, settling, devotion, death, the disciple who carries the line on), and the "generous king" title is explained by his feeding of the poor.
+- The quotation count is one, and it is about village hymns, not about him. Given the material, that is acceptable.
+- Some readers will still puzzle over "tie threads of intention", and over "he reached the condition of death" in *wajd*. Both are vivid enough to keep.
+- The closing words "centre of blessing and continuity" are abstract. Ending on the generosity behind *Sakhi Badshah* would be warmer, but that is taste.

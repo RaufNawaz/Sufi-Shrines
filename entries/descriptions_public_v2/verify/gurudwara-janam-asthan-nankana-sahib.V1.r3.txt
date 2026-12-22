@@ -1,0 +1,25 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [scope of change] A diff against verify/gurudwara-janam-asthan-nankana-sahib.en.r2.backup.md shows exactly twelve changed lines (9, 24, 26, 28, 50, 66, 68, 82, 88, 100, 108, 118). Together they are the twelve changes listed in en.r2.changes.txt: changes 3 and 4 both touch line 28, and change 3 also touches line 26. Nothing else has moved. The verse paragraphs, renderings and bibliography are unchanged.
+2. [changes checked against the team version]
+- Change 1, "Accounts differ over the exact day, and at times over the birthplace too, though it is generally held to be Talwandi." This keeps both recorded consensus clauses (the day, and the birthplace "not always agreed", with Meherban's Dera Chahal against the "unanimous" others). "At times" fairly reflects a single dissenting account. Moving the festival sentence after it changes no fact.
+- Change 2, "Under pressure from his family he would later become a trader and a farmer". This matches Rizvi's "When about sixteen ... under pressure from his family he later became a trader and farmer".
+- Changes 3 and 4. "In the years that followed, it is believed, he began to frequent a mound" follows the Sacha Sauda paragraph, which matches "It is believed that in the years between the incident of Sacha Sauda and his migration to Sultanpur, Nanak started to frequent this place". The belief frame is kept. "Some six or seven years after the *Sacha Sauda*, Nanak left Talwandi for Sultanpur" matches "That period of six to seven years".
+- Change 5, dropping "as part of the Adi Granth", is an allowed cut. "Compiled by Guru Arjan Dev, the fifth Guru, in 1604" is still verbatim in substance.
+- Change 6 reorders Sri Chand and the Riza sentence. Each statement is intact and still framed "believed" and "came to be believed".
+- Change 7 drops "Long after his death" as V1 r2 note 2 offered. "In the time of the Mughal emperor Aurangzeb" is as firm as the bibliography item.
+- Change 8 is a reorder plus "next to a portico" for the team version's "next to the portico". It is less specific, not new, and the martyrdom plaque, the glass room and the cremation are unchanged.
+- Change 9, "the town's Sikhs", is supported because the paragraph is about Nankana's Sikhs.
+- Change 10, "revived by Pathans, people of Pashto speech, who lived there". The team version has "a group of Pathan men residing in Punjab", and elsewhere "Pathan Sikhs, based in Nankana Sahib". "There" (Nankana) is supported, and the gloss is definitional.
+- Change 11 drops "behind an orange robe", an allowed cut.
+- Change 12, "and insisted that the Guru was from Punjab, from Nankana Sahib", is V1 r2 note 3's own wording and matches "He was from Punjab, Nankana Sahib".
+3. [whole text] On a re-read, the rest of the text still holds as passed in round 2:
+- Quotations are verbatim and correctly attributed: Nanak's two sayings, Kartar's two qawwali sentences, "No Muslims allowed.", Nadeem's farewell, and the four italic renderings with their Gurmukhi originals as in the v1 file.
+- Legends stay framed: the Naulakha Hazari tradition, the Kaaba, Babur, Mount Sumeru, the dead saints and Lachhman Singh's death.
+- Nothing rests on the damaged 1506 or the uncertain "Talwandi Rai Bhoi".
+- There is no source, process or archive language.
+- The spiritual heart and core identity are intact: the one God, "no Hindu, no Mussalman", honest living, the Name, service and langar, the birthplace at Nankana Sahib, and the Gurpurab pilgrimage.
+4. [carried over, minor] Round 2 note 4 still stands. "Ajay Kumar's party, from Sukkur in Sindh" gives the party Ajay Kumar's own place. This is a reasonable reading and not material.

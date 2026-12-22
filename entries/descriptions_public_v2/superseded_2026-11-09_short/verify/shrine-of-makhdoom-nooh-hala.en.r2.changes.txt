@@ -1,0 +1,27 @@
+Round 2 coordinator edits (V4 r2), replace once each; backup of the round 2 text kept for the confirming diff.
+
+OLD: Accounts of the century in which he lived differ, but he is generally dated to the sixteenth century. Tradition places his death about 1590, and he is said to have died at the age of 87.
+NEW: He is generally dated to the sixteenth century, though accounts of the century differ; tradition places his death about 1590, at the age of 87.
+WHY: V4 r2 issue 1, narrowed: keeps the consensus clause that accounts differ
+
+OLD: He is honoured also with an Uwaisi lineage, a spiritual bond with a master never met in life. In Sindh he is remembered as the founder of the order's *Sarwari* branch.
+NEW: He is also honoured with an Uwaisi lineage, a spiritual bond with a master never met in life. In Sindh he is remembered as the founder of the Sarwari branch of the Suhrawardi order.
+WHY: V4 r2 issue 2, as worded
+
+OLD: branch of the Suhrawardi order.
+
+Hala was a place where mystical leaders of the Suhrawardi order had settled, and among them his is the best known name. He has been called "the great Suhrawardi leader of Sind".
+NEW: branch of the Suhrawardi order. Hala was a place where mystical leaders of that order had settled, and among them his is the best known name: he has been called "the great Suhrawardi leader of Sind".
+WHY: V4 r2 issue 3, as worded
+
+OLD: In his work the *dhikr*, the Sufi remembrance of God through repeated recitation, is itself called a high priced pearl.
+NEW: In his work the *dhikr*, the Sufi remembrance of God through repeated recitation, is called a high priced pearl.
+WHY: V4 r2 issue 4, narrowed: "work" kept (the team version's word; "teaching" is not in it), "itself" cut
+
+OLD: That is where his mausoleum now stands, although not every account places his shrine there.
+NEW: That is where his mausoleum now stands, though accounts of the site differ.
+WHY: V4 r2 issue 5 rejected as worded (the v1 consensus keeps one clause that accounts of the site differ); the hedge is shortened instead
+
+OLD: The shrine draws devotees throughout the year and at his annual *ʿurs*, the yearly commemoration of the saint's death, in a town long associated with Sufi devotional music.
+NEW: Devotees come to the shrine at his annual *ʿurs*, the yearly commemoration of the saint's death, and Hala is a town long associated with Sufi devotional music.
+WHY: V4 r2 issue 6, narrowed: "above all" left out (not in the team version)

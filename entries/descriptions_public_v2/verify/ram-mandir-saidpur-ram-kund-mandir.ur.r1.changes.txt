@@ -1,0 +1,44 @@
+OLD: اور لنکا پر حملے میں بھی ان کے شریک تھے
+NEW: اور لنکا پر حملے میں بھی ان کے ساتھ شریک تھے
+
+OLD: ان میں رام کی آرام گاہ ہے، جسے سندھی میں *رام جھروکو* کہتے ہیں، اور کھاری ندی، جہاں لوگ سمندر میں نہاتے اور رام کی پوجا کرتے ہیں۔
+NEW: ان میں رام کی آرام گاہ، جسے سندھی میں *رام جھروکو* کہتے ہیں، اور کھاری ندی شامل ہیں، جہاں لوگ سمندر میں نہاتے اور رام کی پوجا کرتے ہیں۔
+
+OLD: کہ رام ایک برہمن کو قتل کرنے کے پاپ کے مرتکب ہوئے، جسے
+NEW: کہ رام سے ایک برہمن کے قتل کا پاپ سرزد ہوا، جسے
+
+OLD: نے رام کو شکست دی، اور وہ بارہ برس تک
+NEW: نے رام کو شکست دی، اور رام بارہ برس تک
+
+OLD: اسی قصے میں یہ شرط رکھی گئی
+NEW: اسی قصے کے مطابق یہ شرط رکھی گئی
+
+OLD: لکشمن اور رام کے پیروکار ہنومان
+NEW: لکشمن اور رام کے بھگت ہنومان
+
+OLD: گاؤں کے افق پر ایک مسجد اور یہ ہندو مندر نمایاں تھے،
+NEW: گاؤں میں ایک مسجد اور یہ ہندو مندر نمایاں عمارتیں تھیں،
+
+OLD: پہاڑی ندیوں کا پانی آتا ہے، اور یہ چشمے مقدس
+NEW: پہاڑی ندیوں کا پانی آتا ہے۔ یہ چشمے مقدس
+
+OLD: ایک مؤقف یہ ہے کہ مسلمانوں کے تہوار عید میلاد النبی
+NEW: ایک مؤقف یہ ہے کہ عید میلاد النبی
+
+OLD: مادھو لال حسین کی کافیوں میں
+NEW: ان کی کافیوں میں
+
+OLD: اور کہیں قلندر ہی رام ہے۔
+NEW: اور کہیں قلندر رام ہے۔
+
+OLD: مائی دھڈلی کا اردو گیت گایا جاتا ہے
+NEW: مائی دھڈلی کا اردو گیت گایا گیا
+
+OLD: ملتی ہے۔ سچل رام کے
+NEW: ملتی ہے۔ شاعر سچل رام کے
+
+REJECTED: V3 issue 10, reason: dropping the sentence would drop the English's statement that Rahim is a Muslim name of God (a fact, not only a gloss); kept as written.
+REJECTED: V3 note on repeated "دسویں دن", reason: the English itself repeats "on the tenth day" as a time anchor for both the goddess and the burning.
+REJECTED: V3 notes "مثالی عورت", "تقدس کی پامالی", curly quotes, reason: stylistic, not corrections of meaning.
+NOTE: V3 issue 8 applied as a split only, without "ماضی میں" (not in the English). V3 issue 6 (بھگت for follower) applied as the natural Urdu for Hanuman's relation to Rama.
+NOTE: V2 notes 1 (ہی dropped), 2 (گایا گیا), 3 (شاعر سچل) applied as meaning corrections; V3 note on repeated Madho Lal Hussein applied (subject of the preceding sentence, so ان is clear).

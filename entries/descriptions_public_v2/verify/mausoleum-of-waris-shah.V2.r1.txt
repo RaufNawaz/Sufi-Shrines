@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Secret Under the Words, allegorical key: English "the Yogi Balmath" | Urdu جوگی بالناتھ. This is the usual Urdu spelling of the same figure (Bal Nath), not a different person, so it is not an issue. A strictly literal rendering of the English would be بالمتھ. The English spelling follows Usborne.
+2. Heer, devotional frame: "an invocation of Baba Farid" | بابا فرید شکر گنج کی ثنا. ثنا (praise) is close enough for an invocation in this sense. ذکر و ثنا or مناجات would be marginally nearer if the writer wants it.
+3. The Poet Saint, paragraph 2: "much is woven from legend" | روایت کے تانے بانے. Here روایت stands in for "legend" (the next sentence, "Tradition holds", also uses روایت). The meaning and the uncertainty are kept. Using افسانوی روایات in the first sentence would separate the two words.
+4. Dropped glosses of familiar words (Sayyid "descendants of the Prophet", Chishti "the order prominent in South Asia", jogi, Five Pirs, qazis, Fatiha, qawwali, ʿurs), the removed italics on ordinary words, and the omitted translator credit lines all follow the brief. The verse (اوّل حمد خُدا دا ورد کیجے، / عشق کیتا سُو جگ دا مُول میاں) is byte-identical to the English. The headings correspond one to one. Every hedge is carried over with the same scope: accounts differ, it is said, tradition holds, probably, about/around, it has been said.

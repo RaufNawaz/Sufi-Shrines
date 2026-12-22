@@ -1,0 +1,76 @@
+Round 2 changes, samadhi-of-maharaja-ranjit-singh (V1 r2 PASS with notes, V4 r2 FAIL). Backup: verify/samadhi-of-maharaja-ranjit-singh.r2.backup.md
+
+## V4 2
+OLD: remained a devotee of the saint and respectful of its *mujawirs*, its attendants.
+NEW: remained a devotee of the saint and respectful of the tomb's *mujawirs*, its attendants.
+
+## V4 1
+OLD: MOVED: the paragraph 'A story is told of him at the tomb of Mian Mir ...'
+NEW: now directly after 'Yet he also took from older monuments ... Pakpattan.'
+NOTE: 'him' follows a sentence whose subject is the Maharaja. The legend keeps its frame ('A story is told', 'it is said', 'In the story'), and no word links it causally to the marble sentence.
+
+## V4 3a
+OLD: He is remembered, too, through the faqirs he could not buy.
+NEW: He is remembered, too, through the *faqirs*, poor wandering mystics, whom he could not buy.
+
+## V4 3b
+OLD: The *faqir*, the poor wandering mystic, answered
+NEW: The faqir answered
+
+## V4 5
+OLD: Ranjit Singh died on 27 June 1839. Ill and near his end, it is told, he sent for
+NEW: Ill and near his end, it is told, Ranjit Singh sent for
+NOTE: The date stays once, in the Overview ('until his death on 27 June 1839').
+
+## V4 4
+OLD: MOVED: the paragraph 'He was not burned alone ...'
+NEW: now directly after the deathbed paragraph ending 'he gave up his life.'
+
+## V4 4b
+OLD: Tradition holds that on that very day the faqir foretold
+NEW: Tradition holds that on the day of his death the faqir Taj Shah foretold
+NOTE: MODIFIED: 'the faqir Taj Shah' named, since the paragraph before is now the pyre and no longer mentions the faqir.
+
+## V4 4c
+OLD: Construction of the samadhi began in the month after his death, under Kharak Singh,
+NEW: Construction of the samadhi began in the month after the Maharaja's death, under Kharak Singh,
+NOTE: Pronoun check: the section before now ends on Duleep Singh leaving Lahore, so 'his death' is named.
+
+## V4 6
+OLD:  When he took it, Qazi Nizam-ud-Din was the city's *qazi*, or judge.
+NEW: (cut)
+
+## V4 7
+OLD: Ranjit Singh conquered Multan in 1818, and besides the Punjab, Kashmir and the Derajat were in his possession. His empire reached
+NEW: Ranjit Singh conquered Multan in 1818, and his empire reached
+
+## V4 8
+OLD: Faqir Aziz al-Din held the offices
+NEW: At his court Faqir Aziz al-Din held the offices
+
+## V4 9
+OLD: but came with Kharak Singh and stayed
+NEW: but came with the Maharaja's son Kharak Singh and stayed
+NOTE: MODIFIED: 'his son' could point to Suchet Singh, named just before; 'the Maharaja's son' used.
+
+## V4 10
+OLD: He first erected the present structure of Dera Sahib,
+NEW: He first erected the present structure of the gurdwara of Dera Sahib,
+
+## V4 11
+OLD: carved with images of Ganesha, of Devi, the Goddess, and of Brahma, though accounts
+NEW: carved with images of the Hindu gods Ganesha and Brahma and of Devi, the Goddess, though accounts
+NOTE: Consensus clause kept.
+
+## V4 12
+OLD: In the *dalan*, a hall open on one side, stood a movable marble baradari, one that could be carried wherever one wished, holding an image of a *devi*, or goddess, a bull and a marble lion.
+NEW: In the *dalan*, a hall open on one side, a movable marble pavilion held an image of a goddess, a bull and a marble lion.
+
+## V4 13
+OLD: It fell twelve days after the commemoration of Guru Arjan's death anniversary in the same complex, and a police official sat
+NEW: It fell twelve days after Guru Arjan's death anniversary was commemorated in the same complex. A police official sat
+
+## V1 2
+OLD: The baradari first stood on eight marble columns.
+NEW: The marble baradari at the centre first stood on eight marble columns.
+

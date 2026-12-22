@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. diff of bak/shrine-of-sachal-sarmast.ur.r2.md against the current file shows exactly three changed lines (53, 61, 63), each matching an entry in shrine-of-sachal-sarmast.ur.r2.changes.txt word for word; nothing else moved.
+2. Line 53, "ہندوؤں میں بہت مقبول صوفی روایات میں سب سے اہم دو روایات دڑازہ اور جھوک کی تھیں" against "Daraza and Jhok were the two main Sufi traditions that were very popular among the Hindus": same claim; "two" kept, "very popular among the Hindus" kept, "main" as سب سے اہم (as accepted in round 2). The second clause (large number of followers among the Hindu trade castes of northern Sindh) is unchanged and intact.
+3. Line 61, "الہاس نگر کی "مقبول منزل" میں": the quotation marks only mark the proper name Maqbul Manzil; no fact added or lost. Day, hours and the rest of the paragraph unchanged.
+4. Line 63, "اور ان سے بھی اوپر دڑازہ میں واقع سچل سرمست کا دربار دکھایا گیا ہے": "the darbar of Sachal Sarmast at Daraza" is now rendered exactly, the darbar being the one located at Daraza; it no longer suggests the depiction is at Daraza. Nothing added beyond the implicit "is shown" already accepted in round 2.

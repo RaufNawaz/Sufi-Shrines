@@ -1,0 +1,12 @@
+V1 English fidelity, round 4 (confirming): entries/descriptions_public_v2/bibi-pak-daman.md
+
+Diff check: the round 3 backup (verify/bibi-pak-daman.r3.backup.md) and the current file differ in exactly one line, line 15, the first paragraph of "The Journey from Karbala". The only change in that line is "Her husband" -> "Sayyida Ruqayya's husband", which matches the single OLD/NEW pair in verify/bibi-pak-daman.r3.changes.txt. Nothing else moved.
+
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Support: the team version (entries/descriptions/bibi-pak-daman.md, line 21) has "Sayyida Ruqayya was the wife of Muslim ibn Aqeel, the cousin and emissary whom Imam Hussain had sent ahead to Kufa, and who was betrayed and martyred there together with his young sons." The changed sentence says the same thing and adds no new fact.
+- The change restores the antecedent exactly as round 3 V1 issue 1 asked. The rest of the sentence ("the emissary whom Imam Hussain had sent ahead to the city of Kufa ... young sons") is unchanged from round 3, where it was found faithful.
+- The round 3 minor note on "known as Data Ganj Bakhsh and the patron saint of Lahore" still stands. It was not applied and is not a fidelity issue.

@@ -1,0 +1,66 @@
+Urdu round 1 changes: darbar-abul-muali-qadri (V2 r1 PASS, no issues; V3 r1 FAIL, 13 issues)
+Backup: verify/darbar-abul-muali-qadri.ur.r1.backup.md
+
+V3 1  MODIFIED
+  old: ان کے اشعار میں ایک شعر اپنے مرشد کے لیے بھی ہے:
+  new: ان کے اشعار میں ایک شعر ان کے مرشد کے لیے بھی ہے:
+  reason: reflexive fixed as V3 asks; kept کے لیے ("one for his own master") rather than V3's کے بارے میں ("about"), which changes the sense.
+
+V3 2  APPLIED
+  old: چچا کے ہاتھ پر بیعت ہو کر مرید بننے کی ان کی درخواست قبول ہو گئی۔
+  new: چچا نے ان کی بیعت کی درخواست قبول کر لی اور انہیں اپنا مرید بنا لیا۔
+
+V3 3  MODIFIED
+  old: کہا جاتا ہے کہ انہیں شیخ عبدالقادر جیلانی سے گہری محبت تھی۔ شیخ جیلانی ... تعظیم پاتے ہیں، اور شاہ ابو المعالی کو ان سے خاص نسبت اور بے پایاں عقیدت تھی۔
+  new: کہا جاتا ہے کہ انہیں شیخ عبدالقادر جیلانی سے گہری محبت تھی۔ شیخ جیلانی سلسلۂ قادریہ کے بانی ہیں اور غوثِ اعظم کے لقب سے معروف ہیں۔ شاہ ابو المعالی کو ان سے خاص نسبت اور بے پایاں عقیدت تھی۔
+  reason: V3's merge drops "loved deeply" and puts the unhedged nisbat and devotion under "it is said". The English has both claims and hedges only the love, so both stay, split into separate sentences.
+
+V3 4  APPLIED (inside the V3 3 sentence)
+  old: غوثِ اعظم کے لقب سے تعظیم پاتے ہیں
+  new: غوثِ اعظم کے لقب سے معروف ہیں
+
+V3 5  MODIFIED
+  old: عقیدت مند بیان کرتے ہیں کہ بادشاہ اپنی حاجتیں لے کر ان کے پاس آتے تھے، شاہ ابو المعالی امیر اور غریب میں کبھی فرق نہیں کرتے تھے، اور انہوں نے بہت سے چلے کاٹے اور ذکر میں متعدد راتیں بسر کیں۔
+  new: عقیدت مند بیان کرتے ہیں کہ بادشاہ اپنی حاجتیں لے کر ان کے پاس آتے تھے اور شاہ ابو المعالی امیر اور غریب میں کبھی فرق نہیں کرتے تھے۔ عقیدت مندوں ہی کے بقول شاہ ابو المعالی نے بہت سے چلے کاٹے اور متعدد راتیں ذکر میں بسر کیں۔
+  reason: split as V3 asks, but with no مگر, which adds a contrast the English lacks. The chillas sentence keeps the "devotees relate" hedge, which V3's split dropped, and names the saint so its subject cannot be the kings.
+
+V3 6  REJECTED
+  old/new: دسیوں لاکھ افراد نے ان کے ہاتھ پر بیعت کی، اور ان کی بدولت دسیوں لاکھ لوگ دائرۂ اسلام میں داخل ہوئے۔ (unchanged)
+  reason: V3's اتنے ہی لوگ claims that the two numbers are equal, which the English does not. Any other word (لاکھوں) narrows "millions". The repetition mirrors the English "millions ... millions".
+
+V3 7  MODIFIED
+  old: کہا جاتا ہے کہ صاحبِ مزار کی سینکڑوں کرامات مشہور ہیں، اور ان کے کئی واقعات عقیدت مندوں میں بہت معروف بتائے جاتے ہیں۔
+  new: کہا جاتا ہے کہ صاحبِ مزار کی سینکڑوں کرامات مشہور ہیں اور ان کے کئی واقعات عقیدت مندوں میں زبان زدِ عام ہیں۔
+  reason: the second hedge is removed and one کہا جاتا ہے now governs both clauses, as "said" does in the English for both. "Famous" is kept (V3 dropped مشہور); the مشہور/معروف repetition is removed with زبان زدِ عام.
+
+V3 8  MODIFIED
+  old: اور بتایا جاتا ہے کہ وہ کہتے ہیں کہ یہاں ان کی دعائیں قبول ہوتی ہیں۔
+  new: اور بتایا جاتا ہے کہ ان کے بقول یہاں ان کی دعائیں قبول ہوتی ہیں۔
+  reason: the double کہ is removed, but the English "are reported to say" keeps its "reported" (V3's fix dropped it).
+
+V3 9  REJECTED
+  old/new: شہنشاہ شاہ جہانگیر کی صاحبزادی (unchanged)
+  reason: the v2 English deliberately keeps the source's name form "the Emperor Shah Jahangir". Normalising it to جہانگیر would tidy a name the English leaves as the source has it.
+
+V3 10  REJECTED
+  old/new: ایک بار وہ شاہ ابو المعالی کے ہمراہ ان کے استاد شیخ امام نعمت علی کے دربار میں گئے (unchanged)
+  reason: the English "his teacher" does not say whose teacher, and V3 itself is conditional ("if the teacher is the saint's"). Resolving it would decide who the teacher belongs to. This needs the coordinator or the English to settle it first.
+
+V3 11  APPLIED
+  old: یہاں سلام پیش کرنے، دعا مانگنے، شفا کی طلب میں اور اس لنگر میں شریک ہونے آتے ہیں
+  new: یہاں سلام پیش کرنے، دعا مانگنے، شفا طلب کرنے اور اس لنگر میں شریک ہونے آتے ہیں
+
+V3 12  MODIFIED
+  old: ان کا تعلق کرمانی سادات سے تھا، یعنی کرمان کے ان سادات سے جو نبی کریم کی اولاد ہیں۔
+  new: ان کا تعلق کرمانی سادات سے تھا۔
+  reason: the gloss is dropped as asked (brief: familiar words lose their gloss). The name keeps the dictionary and v1 form کرمانی سادات rather than V3's کرمان کے سادات.
+
+V3 13  MODIFIED
+  old: کہا جاتا ہے کہ وہ اپنے پیر کا ادب اسی طرح کرتے تھے، اور اس ادب کے صلے میں انہیں بلند مرتبہ عطا ہوا۔
+  new: کہا جاتا ہے کہ یہ اپنے پیر کے لیے ان کے ادب کا عالم تھا، اور اسی ادب کے صلے میں انہیں بلند مرتبہ عطا ہوا۔
+  reason: the referent is made clear as asked. V3's "یہ سب ... کا حصہ تھا" ("all this was part of") reshapes the English "Such ... was his reverence"; "یہ ... ادب کا عالم تھا" keeps it.
+
+Optional notes
+  V2 note 1  APPLIED: اپنے زمانے کے عالم -> اپنے زمانے کے جید عالم ("the learned man of his time", precision).
+  V2 notes 2-4: no change (V2 itself calls them acceptable).
+  V3 notes: not applied. They are style only (کی صورت, جواب میں, منسوب, the قدِ آدم order, درگاہ کی روایت کے مطابق, hedge frequency, ﷺ), and several carry English meaning: "the form of his full name", "answered him with a verse", the hedges. "محمد باقر" and "شاہ محمد باقر" both stand as the English has them. The content remark (1024 AH and Dara Shikoh) concerns the English and is passed to the coordinator.

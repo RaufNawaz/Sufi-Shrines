@@ -1,0 +1,37 @@
+Round 2 changes, gurdwara-pehli-patshahi-jind-pir-sukkur (backup of the r2 English: /home/claude/backup/gurdwara-pehli-patshahi-jind-pir-sukkur.r2.md)
+
+V1 1 (applied in V1's exact wording)
+OLD: Within, the *Guru Granth Sahib*, the Sikh scripture, is installed and its *prakash*, the ceremonial opening of the scripture, is performed, while images are also venerated. That lamp, said to have been kindled by the Guru himself, is kept burning day and night.
+NEW: Within the gurdwara, the *Guru Granth Sahib*, the Sikh scripture, is installed and its *prakash*, the ceremonial opening of the scripture, is performed, while images are also venerated. The lamp said to have been kindled by the Guru himself is kept burning day and night.
+
+V4 1 (applied: a definitional gloss in the word's dictionary sense)
+OLD: The gurdwara is a characteristic monument of the Nanakpanthis of Sindh,
+NEW: The gurdwara, as a Sikh temple is called, is a characteristic monument of the Nanakpanthis of Sindh,
+
+V4 2 (applied as given)
+OLD: In the janamsakhis, the cycles of tales told of the first Guru's life, at the age of thirteen he refused the sacred thread,
+NEW: The janamsakhis, the cycles of tales told of the first Guru's life, tell that at the age of thirteen he refused the sacred thread,
+
+V4 3 (applied as given)
+OLD: In them he set out the unity of God, and like the poet Kabir he used the *doha*, an old popular metre in which the two verses of a couplet rhyme. On the oneness of God he sang:
+NEW: Like the poet Kabir he used the *doha*, an old popular metre in which the two verses of a couplet rhyme, and in such verses he set out the unity of God:
+
+V4 4 (applied as given)
+OLD: When he set out, the janamsakhis say, he was dressed in a strange garb, an approximate combination of what the holy men of Hinduism and of Islam would wear.
+NEW: When he set out on his travels, the janamsakhis say, he was dressed in a strange garb, a mixture of what the holy men of Hinduism and of Islam would wear.
+
+V4 6 (applied as given)
+OLD: This was Lahna, whom he gave the title Guru Angad
+NEW: This was Lahna, to whom he gave the title Guru Angad
+
+V4 5a (applied: each statement keeps its own frame; the Aurangzeb sentence moved to 5b)
+OLD: The Udasi sect, which shares its name with the Guru's journeys, is believed to have been founded by Sri Chand, the eldest son of Guru Nanak, who was not recognised as Guru by the mainstream Sikh community; the Udasis follow his tradition. In Aurangzeb's reign the Udasis were counted as a fourth class among the dervishes of Hind: devotees of Baba Nanak who worshipped the Creator in the way of their master. Jhulelal was worshipped by some of the Hindus of Sindh, and his priests ran the Daryapanth, the worship of the Indus River as divine; offerings to the Indus are still made in the wider region of Sindh.
+NEW: Jhulelal was worshipped by some of the Hindus of Sindh, and his priests ran the Daryapanth, the worship of the Indus River as divine; offerings to the Indus are still made in the wider region of Sindh. The Udasi sect, which shares its name with the Guru's journeys, is believed to have been founded by Sri Chand, the eldest son of Guru Nanak, who was not recognised as Guru by the mainstream Sikh community; the Udasis follow his tradition.
+
+V4 5b (applied as given; 'In Aurangzeb's reign' and 'In that reign' keep each statement anchored to the reign)
+OLD: Verse was at the heart of his followers' worship too. In Aurangzeb's reign the sum of the worship
+NEW: Verse was at the heart of his followers' worship too. In Aurangzeb's reign the Udasis were counted as a fourth class among the dervishes of Hind: devotees of Baba Nanak who worshipped the Creator in the way of their master. In that reign the sum of the worship
+
+V4 7 (rejected): "Hindus who followed the Sufi path" is not said by the team version, which uses "Hindu Sufis" without defining it; the sentence is left as it is.
+
+V1 optional note, "which shares its name with the Guru's journeys," (not applied): V1 found the clause acceptable as written. It was added in round 1 because V4 r1 issue 15 found that a reader would take the Udasi sect for the journeys, and cutting it would bring that confusion back.

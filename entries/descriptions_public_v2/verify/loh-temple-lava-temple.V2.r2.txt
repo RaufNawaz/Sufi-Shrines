@@ -1,0 +1,9 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: taste.
+1. Diff against /tmp/loh.ur.bak: only the five listed sentences changed (lines 7, 11, 15, 17, 25); nothing else in the file moved.
+2. Lohana sentence (Lava, Son of Rama, paragraph 3): بعض سندھی ... یوں بیان کرتے ہیں keeps the claim attributed to some Sindhis, and جنہیں اس کہانی میں لاوا کہا گیا ہے still keeps "called Lava" inside the story. "Caste" survives as برادری. The word کہانی no longer appears in the main clause, though, so the "a story" hedge now rests only on the demonstrative اس کہانی. Meaning is intact, but the V3 fix suggested below would put "a story" back in plain view: بعض سندھی لوہانہ برادری کی ابتدا کی ایک کہانی سناتے ہیں جس میں رام کے بیٹے کو لاوا کہا گیا ہے اور انہی کے نام پر اس برادری کا نام پڑا۔
+3. Harder-history sentence (By the Alamgiri Gate): کہیں زیادہ کٹھن is "far harder", a little stronger than the English "harder". This is a matter of degree, not of fact, and it is acceptable in Urdu, where a bare زیادہ کٹھن would read as unfinished.
+4. Dating sentence (The Temple, paragraph 2): بیانات مختلف ہیں still governs the dating, and غالباً still governs only the timing (during or shortly after the 1799 conquest). Turning the semicolon into a full stop changes nothing.
+5. Kusha sentence: اسی روایت میں now puts Kusha's founding of the nearby town explicitly inside "the tradition the temple keeps", as the English does. This resolves r1 note 1. منسوب کی جاتی ہے is kept.
+6. آج کل اس مقام کا انتظام keeps "now manages" exactly.

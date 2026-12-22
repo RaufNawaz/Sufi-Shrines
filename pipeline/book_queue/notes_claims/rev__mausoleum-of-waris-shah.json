@@ -1,0 +1,10 @@
+{
+  "claimed_at": "2026-11-12T09:32:47Z",
+  "expires_at": "2026-11-12T11:02:47Z",
+  "note": "v2 revision verify-ur [renewing own claim; previous holder sched-rev-2026-11-12-0859]",
+  "released_at": "2026-11-12T09:45:08Z",
+  "released_by": "sched-rev-2026-11-12-0859",
+  "session": "sched-rev-2026-11-12-0859",
+  "slug": "rev__mausoleum-of-waris-shah",
+  "status": "released"
+}

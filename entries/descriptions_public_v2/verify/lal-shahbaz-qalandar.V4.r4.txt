@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+- Both round 3 fixes read well. The *mehndi* run now goes wedding procession, then the henna's meaning, then who sets the order, then who leads, then why Hindus lead, then Mulchand, with no backtracking. "The order of the procession" has a clear referent. "The famous song in his honour" no longer clashes with the later "not chiefly his own verse".
+- The opening does its job. It says what the place is (his golden domed *darbar* at Sehwan), whose it is (a thirteenth-century wandering *qalandar*), and why people come (prayers, vows, the evening *dhamal*, the *ʿurs*). Terms are glossed where they first appear throughout.
+- Quotations: five is right for this material. The *dhamal* lines ("I dance over fire ... I am not afraid of this disrepute / To dance in every bazaar") carry his spirit best and are well placed. The Persian couplet and *Dama Dam Mast Qalandar* are each introduced with a reason.
+- "Murad Shah, Gul Muhammad's eldest son": Gul Muhammad is never otherwise named, but "in his father's place" tells the reader who he was. This is settled from round 2 and fine.
+- "Bodlo Bahar" in the *dhamal* paragraph may still look like a second person to some readers. This is settled for fidelity.
+- The shrine section is long (about eighteen paragraphs). It holds because it is ordered as a day, from the bathing to the drums to the closing of the doors, then the song, the bombing and the dancing the next evening. The "Beyond Sehwan" section is three paragraphs and stops cleanly. With length at the floor, nothing should go.
+- Small points of taste that remain: "told" twice in the burial paragraph; tense shifts between past and present in the shrine scenes; "Before the blaze of lamps" just after the five lamps lost in 2013; "places a tray on which the henna lies" (places it where?); and "Jhulelal and Mast Qalandar, that is, Lal Shahbaz Qalandar", which may puzzle a reader told earlier that the saint is himself called Jhule Lal.

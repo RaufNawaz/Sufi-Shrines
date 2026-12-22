@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Style only. Who the Bibis Were, para 1: سید احمد تختہ ترمذی matches urdu-dictionary.json line 1045 ("Sayyid Ahmad Tokhta Tirmidhi"), but line 611 spells the same saint سید احمد توختہ ترمذی, which is closer to "Tokhta" and is the usual Lahore spelling. The dictionary should settle on one spelling. The text is not wrong as it stands.
+2. Style only. The Journey from Karbala, para 4: "قرأت اور تفسیرِ قرآن کی عالمہ" refers to the Bibis as a group, so عالمات (plural) reads better than عالمہ.
+3. Accepted: the dropped glosses (Ahl al-Bayt "People of the House", khichri, langar, qawwali, Fatiha, mannat, waseela, adab, darbar) and the dropped literal gloss of Pak Daman ("the pure of hem") are deliberate under the brief. The Persian verse line is identical, and its Urdu rendering is faithful. "One scholar of women's Sufi ritual" becomes محققہ (a woman scholar). That fits the cited author and is not an addition.
+4. Every hedge (it is said, it is told, tradition holds, accounts differ, remembered as, named in local tradition, about 1600) is kept with the same scope. The headings correspond one to one.

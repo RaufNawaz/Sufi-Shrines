@@ -1,0 +1,39 @@
+V4 r1 issue 1 (opening)
+OLD: At once a temple, a fabled university and a holy seat of the Goddess, it holds a singular place in the cultural and religious memory of Kashmir.
+NEW: Once a temple, a university and a seat of the Goddess, it is now a roofless ruin close to the Line of Control, which divides the parts of Kashmir held by Pakistan and by India, and it remains a spiritual lodestar for the Kashmiri Pandits, the Hindu Brahmin community of Kashmir.
+
+V4 r1 issue 1 (gloss not repeated)
+OLD: which Kashmiri Pandits, the Hindu Brahmin community of Kashmir, revere
+NEW: which Kashmiri Pandits revere
+
+V4 r1 issue 4
+OLD: At Sharada, tradition holds, it was her right hand, and here she is worshipped in her form as Sharada.
+NEW: At Sharada, tradition holds, it was her right hand.
+
+V1 r1 issue 1 as worded (in place of V4 r1 issue 2, which would tie the painting to the site)
+OLD: On the wall of one temple, Saraswati is pictured as "the female deity of knowledge, music, arts and science", and it was this side of her that Sharada made its own. Here devotion and scholarship were joined
+NEW: In a painting on the wall of another temple, Saraswati is pictured as "the female deity of knowledge, music, arts and science". At Sharada Peeth, devotion and scholarship were joined
+
+V4 r1 issue 3
+OLD: the great teacher Adi Shankara
+NEW: the great Hindu philosopher Adi Shankara
+
+V4 r1 issue 8
+OLD:  The place is associated in memory with the philosopher Adi Shankara and with Kalhana, the historian whose *Rajatarangini* is a chronicle of the kings of Kashmir.
+NEW: 
+
+V4 r1 issue 5
+OLD: roofless walls of large squared and dressed stone blocks, standing within a walled enclosure.
+NEW: roofless walls standing within a walled enclosure.
+
+V4 r1 issue 1 (later glosses cut)
+OLD: close to the Line of Control, which divides the parts of Kashmir held by Pakistan and by India. In effect it was cut off from the Kashmiri Pandits, for whom it remained a spiritual lodestar.
+NEW: close to the Line of Control. In effect it was cut off from the Kashmiri Pandits.
+
+V4 r1 issue 6, without "So" and keeping "seeking to rekindle"
+OLD: In recent years Kashmiri Pandit organisations have campaigned for access to the site and for its preservation, and there have been proposals for a pilgrimage corridor. On the Indian side of the Line of Control, a new Sharada temple was consecrated in Kupwara in 2023, seeking to rekindle the devotional link with the ancient seat.
+NEW: In recent years Kashmiri Pandit organisations have campaigned for access to the site and for its preservation, with proposals for a pilgrimage corridor to the site. In 2023, on the Indian side, a new Sharada temple was consecrated in Kupwara, seeking to rekindle the devotional link with the ancient seat.
+
+V4 r1 issue 7, keeping the team version's own words
+OLD: Sharada Peeth endures as one of the most poignant and evocative sacred sites of the subcontinent. It once embodied the highest achievements of Kashmiri learning and piety, and it remains a powerful emblem of Kashmir's ancient identity, even as its weathered stones await the care their history so richly merits.
+NEW: Sharada Peeth once embodied the highest achievements of Kashmiri learning and piety. Its weathered stones remain an emblem of Kashmir's ancient identity, still waiting for the care their history deserves.

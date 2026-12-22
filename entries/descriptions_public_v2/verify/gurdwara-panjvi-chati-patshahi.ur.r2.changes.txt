@@ -1,0 +1,5 @@
+Urdu round 2 change: gurdwara-panjvi-chati-patshahi (V2 r2 PASS, V3 r2 FAIL with 1 issue), applied by the coordinator in V3's exact wording
+
+V3 1: applied as given (passive kept; does not say who made the mark; English: 'the mark of blessing was counted treason by the emperor')
+OLD: اسی روایت کے مطابق بادشاہ نے دعا کے اس نشان کو غداری شمار کیا۔
+NEW: اسی روایت کے مطابق دعا کے طور پر لگائے گئے نشان کو بادشاہ نے غداری شمار کیا۔

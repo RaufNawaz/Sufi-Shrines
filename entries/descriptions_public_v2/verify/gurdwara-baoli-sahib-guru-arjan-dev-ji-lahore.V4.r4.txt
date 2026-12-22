@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+Round 3 change checked:
+- V4 r3 issue 1 is resolved. The warehouse sentence now reads "the people of the bazaar rented its small rooms for their goods, many of them kept those goods under lock, and cattle were kept within." The duplicated "paid rent" is gone, the renting, the locks, "many" and the cattle all remain, and the cattle now close the list rather than splitting one point in two. "Those goods" refers clearly back to "their goods". The sentence follows naturally from Jawahar Singh's shop rents, and the next section's "By the 1880s" still picks up from it.
+- The diff shows only this one line changed (line 41). Nothing else moved, and the change introduces no new fault.
+
+NOTES:
+- The article now reads as a clear story: the place and the Guru, the scripture that gathers Sikh and non-Sikh saints, the well, the friendship with Mian Mir, the death and the refused revenge, the loss and recovery of the baoli, the living gurdwara, and a short close. The taste notes from round 3 (the doubled "also", servants and priests, the order of 1599 and 1604) stand as optional, and I do not reopen them.

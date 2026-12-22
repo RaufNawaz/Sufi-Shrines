@@ -1,0 +1,54 @@
+Round 1 English changes, shrine-of-syed-musa-pak (V4 r1 FAIL issues 1-11, V1 r1 note 1). Each OLD is the round 1 text; each NEW its replacement. CUT = removed with no replacement; MOVED = the same content placed elsewhere.
+
+1. Overview (V4 1)
+OLD: He is honoured with the titles *Pak*, "the pure", and *Shaheed*, "the martyr", and he was the ancestor of the Gilani (Musa Pak) sayyids, one of Multan's most eminent religious families.
+NEW: He is honoured with the titles *Pak*, "the pure", and *Shaheed*, "the martyr", and he was the ancestor of the Musa Pak Gilani family, one of Multan's most eminent religious families.
+
+2. The Saint, first paragraph (V4 2)
+OLD: The first of the Qadiri line to arrive in the Punjab was Sayyid Muhammad Ghaus Uchi Jili Gilani, whose ancestors had left Baghdad in the time of Hulagu Khan, and he settled at Uch. This is the story of the order, not of Musa Pak's own household. In the age of Guru Nanak, in one historian's words, the Qadiris had "made the Panjab the main centre of their activities".
+NEW: The order had reached the Punjab by way of Uch, where the first of the Qadiri line to arrive settled.
+
+3. The Saint, second paragraph (V4 3)
+OLD: When Musa had completed his training before his father, he was given the title Jamal al-Din Abu al-Hasan. His name at full length is Sayyid Jamal al-Din Abu al-Hasan Musa Pak Shaheed Gilani Multani, and he flourished in Multan in the sixteenth century.
+NEW: When Musa had completed his training under his father, he was given the title Jamal al-Din Abu al-Hasan.
+
+4. The Saint, inner life paragraph, end (V4 5, V1 note 1)
+OLD: His whole life, it is said, passed in austerity, struggle, worship, teaching and instruction.
+NEW: His whole life, it is said, passed in austerity, struggle, worship, teaching and instruction. He left a book of his own, *Taisir al-Thaqalain*, on litanies and observances (*awrad* and *ma'mulat*). A separate work, *Bahr al-Sarair*, is devoted to his conditions and practices.
+(MOVED from the cut writings paragraph, item 7; printing place and year dropped; "Another work" becomes "A separate work".)
+
+5. His Disciple and His Martyrdom, first paragraph (V4 6)
+OLD: Great *ulama*, scholars of religion, became his disciples, and Shaikh Abdul Haq Muhaddith Dehlvi, too, was his sincere disciple. Abdul Haq became attached to him on 6 Shawwal 985 AH (1577 CE). He took the *bai'at*, the oath of allegiance by which a disciple enters a Sufi order, at Musa Pak's hand, and the shaikh gave his disciple special attention.
+NEW: Great *ulama*, scholars of religion, became his disciples, among them Shaikh Abdul Haq Muhaddith Dehlvi, whose title *muhaddith* marks a scholar of the Prophet's sayings. Abdul Haq became attached to him in 1577. He took the *bai'at*, the oath of allegiance by which a disciple enters a Sufi order, at Musa Pak's hand, and the shaikh gave him special attention.
+
+6. Abd al-Wahhab paragraph (V4 7)
+OLD: After the saint's death Abdul Haq went on to Shaikh Abd al-Wahhab, the *khalifa*, or deputy, of Shaikh Ali Muttaqi. From him he received *faiz*, spiritual grace, and a *khirqa-e tabarruk*, a robe given as a blessing.
+NEW: CUT.
+
+7. Writings paragraph (V4 5)
+OLD: Musa Pak left a work of his own, *Taisir al-Thaqalain*, on litanies and observances (*awrad* and *ma'mulat*), which was printed at Ferozepur in 1309 AH. Another work, *Bahr al-Sarair*, is devoted to his conditions and practices.
+NEW: CUT here; MOVED, shortened, to item 4.
+
+8. Martyrdom paragraph (V4 8)
+OLD: Accounts of the year of his death differ, and there is no settled view; it is placed between 998 and 1001 AH. His disciple Abdul Haq marked the death with a chronogram, a phrase whose letters, read as numbers, give a year, and from it he derived the year 998 AH. These three words, the disciple's own on the death of his master, are the chronogram:
+NEW: Accounts of the year of his death differ, placing it between 998 and 1001 of the Islamic calendar. His disciple Abdul Haq marked it with a chronogram, a phrase whose letters, read as numbers, give a year; from these three words he derived the year 998:
+
+9. Chronogram caption (V4 9; the Persian line شمع جمع سیادت is unchanged)
+OLD: *The chronogram on the saint's death by his disciple Shaikh Abdul Haq Muhaddith Dehlvi, from which he derived the year 998 AH.*
+NEW: *The chronogram on the saint's death, by his disciple Shaikh Abdul Haq Muhaddith Dehlvi.*
+
+10. Burial paragraph (V4 10)
+OLD: He was buried in Multan, where his shrine arose.
+NEW: He was buried in Multan, where his shrine arose. At Uch Sharif, beside the Gilani shrine there, stands a dilapidated fifteenth century octagonal structure where, in one traveller's words, "the grave of Moosa Pak Shaheed once existed", and a board put up by the Department of Archaeology says that his body was later shifted to Multan. The board may bear on this saint; the link rests on the name and on what the board says.
+(MOVED from the cut Uch paragraph, item 12; the quoted words are Khalid's, verbatim from the team version.)
+
+11. The Shrine and Its Devotion, first paragraph (V4 11)
+OLD: The shrine of Syed Musa Pak in Multan is kept by his Gilani descendants. [...] In the 1870s his *rauza*, or tomb, in Multan was a place of pilgrimage for God's creatures.
+NEW: In the 1870s his *rauza*, or tomb, in Multan was a place of pilgrimage. Today the shrine is kept by his Gilani descendants. [...]
+(The 1870s sentence MOVED from the end of the paragraph to its start; "for God's creatures" dropped. The sentences in between are unchanged.)
+
+12. Uch paragraph (V4 10)
+OLD: Another building, at Uch Sharif rather than at Multan, may bear on this saint. Next to the Gilani shrine at Uch stands a fifteenth century octagonal structure, built in the typical Multani fashion with blue tiles and now in a dilapidated condition. A board beside it, put up by the Department of Archaeology, says that the grave of Moosa Pak Shaheed once lay there and that his body was later shifted to Multan. The link with the saint of Multan rests on the name and on that board; the structure at Uch is a separate building from the shrine in Multan.
+NEW: CUT here; MOVED, shortened, to item 10.
+
+Not changed: V4 issue 4 (Ghaus al-Azam identification) rejected; see the notes, "## Round 1 fixes".

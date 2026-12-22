@@ -1,0 +1,13 @@
+Urdu round 3 changes (coordinator, late round: V2 r2 PASS, V3 r2 FAIL with three issues each; applied in V3's own wording unless marked). Backup of the Urdu V2 r2 and V3 r2 read: verify/darbar-abul-muali-qadri.ur.r3.backup.md
+
+V3 r2 issue 1 MODIFIED: V3's پاؤں چھلنی کر لو drops the blisters of the English ('blister your feet'); آبلہ پا ہو جاؤ keeps them and is idiomatic
+OLD: پاؤں میں چھالے ڈال لو،
+NEW: آبلہ پا ہو جاؤ،
+
+V3 r2 issue 2 APPLIED
+OLD: ایک دوسرا واقعہ بتاتا ہے کہ
+NEW: ایک اور واقعے سے معلوم ہوتا ہے کہ
+
+V3 r2 issue 3 APPLIED
+OLD: جن میں پہلے حضرت حیدر علی شاہ تھے
+NEW: جن میں سب سے پہلے حضرت حیدر علی شاہ تھے

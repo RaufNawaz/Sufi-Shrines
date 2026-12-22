@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Diff of the r3 backup against the current text shows exactly two changed lines (49 and 51), matching the two entries in gurdwara-rori-sahib.r3.changes.txt. Nothing else changed.
+2. "In the stories, Mardana and Nanak spent a lifetime on the road, and Mardana died before the Guru; accounts of where he died differ, and no grave marks the spot where he was buried." -> Supported. "had spent a lifetime on the road" is Dhillon's janamsakhi retelling (p. 184); "died before Nanak" is Dhillon (p. 257); the differing accounts and "no grave marks the spot where Mardana was buried" are Khalid (pp. 288, 304), themselves given as stories. The new frame applies round 3 V1 note 1 and is accurate for every clause it governs; it chooses no place of death, so the v1 consensus holds. Referent and grammar are sound: "the stories" picks up the janamsakhis and "the stories" of lines 38-40.
+3. "His followers treated whoever arrived at midnight speaking Baba Nanak's name as a brother and a friend and served them, even a stranger, a thief, a highwayman or an evildoer." -> Supported: Bhandari (p. 519), "whoever arrives at midnight speaking Baba Nanak's name they treat as a brother and a friend and serve, even a stranger, a thief, a highwayman or an evildoer". Only the word order changes; "His followers" refers back to "the followers of Baba Nanak" two sentences earlier (the intervening *langar* sentence names Guru Nanak, so "His" reads as the Guru's, which is correct). "them" for "whoever" is standard singular-they usage. Meaning unchanged; no new fault.
+4. [style, optional] "In the stories" now opens both line 40 ("In the stories Mardana would take up...") and line 49; a mild echo, not a fault.

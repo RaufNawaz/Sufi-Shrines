@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Saint, para 1: English "he is remembered as a preacher whose presence helped make Multan a centre of the faith even before the coming of the great Suhrawardi masters" is split into مشہور ہے کہ ... and a separate sentence یہ اس وقت کی بات ہے جب ... The timing is now stated outside the hedge. The meaning survives, but a tighter version keeps it all under one hedge: مشہور ہے کہ وہ مبلغ تھے اور سہروردی سلسلے کے بڑے مشائخ کی آمد سے پہلے ہی ملتان کو دین کا مرکز بنانے میں ان کا بھی حصہ تھا۔
+2. The Saint, para 2: English hedges only the date ("He died in the city, by tradition in the first half of the 1100s"); the Urdu روایت کے مطابق also covers the place. This widens a hedge rather than adding certainty, so it is acceptable.
+3. Overview: "a founding figure in the spread of Islam in Multan" is rendered as ملتان میں اسلام کی داغ بیل ڈالنے والوں میں; the sense is close enough for a general reader. Dropped glosses (Hazrat, Sufi, Suhrawardi line, Fatiha, ʿurs; the sayyid gloss is kept) and removed italics on کاشی and عرس follow the brief.

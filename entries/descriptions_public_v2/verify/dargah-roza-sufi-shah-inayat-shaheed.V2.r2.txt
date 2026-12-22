@@ -1,0 +1,13 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The diff between dargah-roza-sufi-shah-inayat-shaheed.ur.md.bak_coord and dargah-roza-sufi-shah-inayat-shaheed.ur.md touches exactly the seven paragraphs, and only the ten sentences or sentence parts, listed in verify/dargah-roza-sufi-shah-inayat-shaheed.ur.r1.changes.txt. Nothing else moved. Each change checked against the English:
+1. "ان کی شہادت" for "a martyr's death": same fact.
+2. "شاہ عنایت واقعی کس حد تک وہ چیز چاہتے تھے جسے آج کے مفہوم میں زرعی اصلاح کہا جاتا ہے" keeps "how far he really aimed at", "land reform" and "in the modern sense", and the "cannot be known" hedge still governs the whole clause.
+3. The added "ایک" now renders "One of the holders of the seat" exactly. Keeping "حضرت" follows the English, which styles this man "Sufi Hazrat Abdul Sattar Shah" and does not say he is the same man as the Sufi Abd al-Sattar Shah of the earlier sentence.
+4. Dropping "خود" before "بھی" loses no fact: Dalpat Sufi is still a follower of Jhok Sharif and his poetry is still sung at Jhok. The English "himself" only stresses the point and does not identify him with the unnamed poet.
+5. The merged sentence keeps both claims, the pivotal role of the Sufi centre and its reach beyond Muslims. Only the order is reversed, and the following sentence about Hindu Sufis now leads on from it.
+6. Jhok and Daraza are still the two main traditions popular among Hindus, and Daraza is still "another Sufi seat of Sindh". The second "صوفی" ("Sufi traditions") was dropped, but it is carried by "صوفی گدی" in the same clause and by the paragraph, so nothing is lost.
+7. "ایک مرید کے بارے میں ان کی اپنی طریقت کی شاعری میں آتا ہے" keeps the attribution of "is said" to the poetry of his own path. "عبدالقادر جیلانی" for "al-Jilani" is the same person, already named in the clause.
+8. "تاہم" for "though": the contrast is the same.
+9. "شاہ عبداللطیف نے" for "he" ("Its author", the author of the Risalo): the referent is correct.
+Optional: in change 7, "آتا ہے" is a little firmer than "is said"; "بیان کیا جاتا ہے" would be a closer hedge, but the attribution to the poetry is kept and the sense is not altered.

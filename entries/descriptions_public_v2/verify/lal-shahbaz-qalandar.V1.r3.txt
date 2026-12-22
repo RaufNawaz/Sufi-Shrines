@@ -1,0 +1,39 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+a. All round 2 issues are fixed as the team version requires. (1) "The shrine has been remodelled again and again since" now names the shrine, so the remodelling, the facades, the dome and "Its long courtyard" no longer attach to Sehwan. (2) "Over the saint's own tomb hung the *guluband*, a heart shaped necklace that belonged to him" now comes before the disciple's little grave, which matches Abbas ("hung over his tomb"). (3) The close of the ghusl is now in the past tense and follows Kasmani's November 2011 account almost word for word ("As the cleaning drew to a close, the Auqaf manager walked over to the three doors ... sprinkled rose water"; "people flocked ... brought new covers ... offered sweets and money"). It no longer clashes with the 2018 sentence before it.
+b. Each sentence changed since r2.backup was checked against the team version and is supported:
+   - "both Benazir Bhutto and her father, Zulfiqar Ali Bhutto, took a personal part": Kasmani says "both father and daughter were personally involved", in the context of Benazir's premiership. The conjecture about Shiʿi influence stays out.
+   - "the state that built it": the new structure.
+   - The "long ago" lingam sentence is cut, which is allowed. The 1970s sentence keeps Kasmani's own level of certainty ("what some locals describe as an object like a Shiva lingam"). "The emblem of Shiva" is a definition. "The bells at the doors" stands for "the doorbells".
+   - "the hall" for the durbar in three places, and "the Auqaf manager": both match the source.
+   - "Thronged all year round by Hindu and Muslim communities, local and from afar, who both take part in the worship of the saint": this merges the site summary with Schaflechner's "local and translocal Hindu and Muslim communities alike visit this shrine regularly, and both take part in the worship". It is supported.
+   - "the second day's *mehndi*, or henna, procession": a definitional gloss.
+   - "every piece of Bodlo's butchered body rose up": this shortens the legend and loses nothing. It is still framed as legend ("the story goes" in the paragraph before).
+   - "with music composed by Ashiq Hussain": Kasmani has "composed by Ashiq Hussain" and "musically arranged for a Punjabi film".
+   - "The Bukhari brothers, who directed and produced the film number": Kasmani has "the director-producer duo responsible for the film number".
+   - Lotevalis: the cut clause only repeated "One tradition survives in Sindh only here".
+   - Lahut now follows the three-day ʿurs ("After 'the culmination of the three-day annual fair'"). It reads correctly there.
+   - The state and elite sentence now follows the protocol sentence, where it fits Kasmani p. 84.
+   - Murad Shah: Boivin says "the eldest son of Gul Muhammad, Murad Shah, has replaced him to lead the mehndi of the first day" and calls him "the head of the Lakkiyyaris, Murad Shah". "Now" is supported. The second and third days led by Hindus are supported too.
+   - Mulchand reorder: "Mulchand chose to stay" (Boivin p. 71). "Through its ritual role in the *mehndi*, his family was fully part of the town's dominant groups" (Boivin p. 71). The two are joined by a semicolon and no causal link is claimed. Sobhraj now stands alone and matches Boivin p. 179.
+   - "the *sajjada nashin*, the head (literally, the one who sits on the prayer carpet)": a definitional gloss.
+   - The Hindu disciple initiating Muslims into the path of the qalandars that bears his name: Boivin p. 20 (Qalandariyya shahbaziyya). It moved without any change of wording, and it fits beside the shared shrine and fair.
+   - "At Sehwan he lived as a *qalandar* ... for the last year or two of his life": Kasmani says "settled in Sehwan for the last year or two of his life".
+   - "He was known as the famous scholar and saint of Sehwan": Sorley's phrase.
+c. No pronoun or referent is left wrong by the reorders. Checked: "Its one annual fair" (the one shrine); "his name" in the tariqa sentence (the saint, as the context reads); "its golden dome", "it", "Its long courtyard"; "At its centre stands the tomb" and "drape it"; "whose head, Murad Shah"; "through its ritual role" (his family); "his son" (Lal Das). The paragraph break before "Its order reflects the balance ..." leaves "Its" pointing back to "The procession" at the end of the paragraph before. That reading matches Boivin's "The protocol of the urs reflects the balance", so nothing is misstated.
+d. Every quotation was re-checked and is verbatim and correctly attributed:
+   - the Persian couplet and its rendering;
+   - the two dhamal verse parts, with the ellipsis line, as reported of the saint;
+   - the Dama Dam refrain and its rendering;
+   - Reshma's lyric and its English;
+   - "Whoever comes to me must first go to Bodlo." (Lal, as the Sehwan saying goes);
+   - "I will bend your foot!" (the saint to Amma).
+   The Bibliography is verbatim, all 18 items in order. The checker (--english-only) passes at 0.57 of v1.
+e. The consensus choices hold (name, birth around 1177, Marwand "most often", arrival 1272 "considered more reliable", death "most often" 1274, the order with no settled view, "often said" for Bahauddin, the ʿurs dates with "told in more than one way", "scores" killed, June 1960, Jamshoro, fourteen kafis, Navani and Kanungo, Ramchand "of Mulchand's family", the Kanungos leaving "later", Lal Gul "said to be his son", "One man in Sehwan" for Murad). Nothing rests on a damaged or uncertain reading. There is no citation, source narration, signposting or archive language, and no em or en dash in the prose.
+f. Optional, reader level only (no fact at stake):
+   - "The heart of the shrine is the octagonal audience hall": the team version says only that it is the octagonal audience hall where hundreds circle the tomb. Since the tomb stands at its centre, "heart" here reads as a description of where things are, not invented colour. "The octagonal audience hall at the centre of the shrine" is not given either, so the current wording is acceptable.
+   - Gul Muhammad appears only as Murad Shah's father, and "in his father's place" leaves the reader to infer that the father led the first day before. That is true (Boivin: "Before partition, the first procession was led by Gul Muhammad Lakkiyyari"). Nothing is misleading.
+   - The spiritual heart and core identity are intact: the ecstatic qalandar outside the law, the dhamal and fana fi Allah, the unity of faiths, the ʿurs as a wedding with God, the daily rites, and why people come.

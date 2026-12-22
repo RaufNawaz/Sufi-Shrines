@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. The English gives the verse only in English translation, so the Urdu necessarily renders it in Urdu italics rather than copying it byte for byte. All three renderings (Kanz/Quduri line, syrup of the ocean of love, "Welcome, welcome") carry the same meaning, and dropping the Schimmel credit line follows the brief (no Latin, and the English page carries the credit).
+2. Dropped glosses of familiar words (Sayyid, Muslim mystic, murshid, madrasa, hadith, dargah, gaddi, faqirs, qawwals, ʿurs, sajjada nashin, Sakhi "the generous", darbar, kalam, Rohani Rah "the spiritual path", Shair-e-Haft-Zaban "the poet of seven languages") are deliberate under the brief and are not omissions.
+3. "those killed by their overwhelming divine love" | عشقِ الٰہی کی طغیانی میں جان دینے والوں: "those who gave their lives" is close enough. If closer wording is wanted: عشقِ الٰہی کی طغیانی کے ہاتھوں مارے جانے والوں.
+4. "kept by its master in Sindh" | دڑازہ کے مرشد کے دم سے قائم ہے، جو سندھ ہی میں رہتے ہیں: "who live in Sindh" makes explicit what the English implies. It adds no new fact.

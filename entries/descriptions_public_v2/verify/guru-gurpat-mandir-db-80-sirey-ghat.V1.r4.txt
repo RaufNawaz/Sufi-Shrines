@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- The round 3 issue is fixed. The sentence now reads "Dalpat Sufi seems to have stayed in a place in Hyderabad that can be called a *darbar*." This is word for word the V1 wording that the v1 consensus approved (judgement call 9). It rests on Boivin's note in the team version: "Apparently, he used to stay in a place in Hyderabad which can be called a darbar" (p. 209, folio 196). "seems to have" carries his "Apparently", and "a place" carries his indefinite article. "itself" is gone.
+- Neighbours: the sentence still closes The Darbars of Sindh and still follows "and was known as Guru Sehwani's place". Because it now says "a place", a reader no longer takes it for the *astano* just described, which was the reason for consensus choice 9. The sentence before it and the After Partition heading after it are unchanged and read correctly.
+- Minor, not a fault: the habitual sense of "used to stay" becomes "seems to have stayed". The same choice appears in the approved consensus wording, so it stands.

@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All six round 2 fixes read well in place. "set out for Mecca" now names the journey where it begins; "The child is remembered as a *wali*" leaves no doubt whose birth is meant; the Nanu sentence now carries its cause and effect in one breath; "Of the devotion of his order, it was said in the 1870s that ..." lets the quotation deliver "ecstasy" itself; the second *ʿurs* mention now says who comes rather than repeating the opening; and "and so, hanging, they danced" makes the image clear.
+- Taste: "and so, hanging, they danced for an hour or two; failing that, they were dragged" is clear but comma heavy, and "failing that" has to reach back past the dancing to the hanging. It is the right sense and not a stumble; leave it unless a later pass touches the sentence.
+- Taste: "own" appears twice in neighbouring sentences ("Pak Rahman's own radiant tomb", "Four of the saint's own disciples"), and again in "the saint's own death". Dropping the first would smooth the turn from deputies to the four majzubs ("Pak Rahman's radiant tomb").
+- Taste: the shirt that saves Hafiz Tahir and the shirt the dying saint gives Shah Abdullah now fall close together; this is a happy echo for the reader and worth keeping as it is.
+- Earlier taste notes (two Shah Sulaiman namings, Mulla Karim al-Din, the repeated "In the 1870s") were considered and kept for the length floor; they do not hurt the story.
+- As a whole the piece now reads as a story: birth legends, the retreat and the meeting with a master, the four majzubs leading naturally into the deathbed teaching with its quotation as the punchline, then the living shrine and a short close. The spiritual heart (rapture, detachment amid attachments, the ecstatic devotion of the order) comes through clearly.

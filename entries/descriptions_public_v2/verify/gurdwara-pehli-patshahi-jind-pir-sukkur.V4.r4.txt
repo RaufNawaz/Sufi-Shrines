@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The only change is "in such verses" -> "in his verses". The referent is clear: "his" is Baba Nanak, the subject of the whole paragraph. The sentence reads cleanly and still leads straight into the oneness couplet.
+- The round 3 V4 report raised no issue on this sentence, so there was nothing to resolve. The change introduces no new reading fault.
+- A small point of taste, not a fault: "his verses" comes soon after "verses in Hindi" and "devotional verses", so the word "verses" appears three times in the paragraph. It reads naturally as the paragraph returns to its subject.

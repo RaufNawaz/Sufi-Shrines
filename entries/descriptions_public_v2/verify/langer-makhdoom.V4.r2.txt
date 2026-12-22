@@ -1,0 +1,13 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- Round 1's main faults are fixed. The opening now says plainly what the place is (a village and its shrine), whose it is (Makhdoom Burhan-ud-din) and why people come (Friday gatherings, the spring festival), and it explains both halves of the name. "A House of Teaching" now runs as a story: the place, its master, the link in the chain, then two pupils. The ending is two short paragraphs and stops.
+- The one stumble left: the Overview puts the saint's shrine at Langar Makhdoom, but "The Saint" puts his grave "in a burial ground near the village of Changranwala". A careful reader will wonder whether these are the same place. The editor's reply says the source joins them and gives no more, so no cut or rephrase can settle it without stating something the source does not. I accept it as it stands. If length allows, the editor could cut "near the village of Changranwala," so the reader does not trip over a second village. That is optional.
+- "Shaikh Muhammad Ismail became Abdul Karim's pupil at the age of five." brings in a new name abruptly. "Among Abdul Karim's pupils was Shaikh Muhammad Ismail, who became his pupil at the age of five" would ease it, but this is taste.
+- "it is said ... there his grave is said to lie" uses "said" twice in one sentence. Taste.
+- "Hazrat" in the Overview is still unexplained. The honorific is clear enough from context. Taste.
+- The *langar* is explained twice, in the Overview and again in "The Shrine and Its Devotion". The second time develops the idea (hospitality, the equality of all before God), so the repeat is acceptable. Mian Wadda's years of cooking for the household now prepare the reader for that passage, which gives the piece its quiet theme of service. That is as much spiritual heart as this thin material allows.
+- There is one quotation, and it is about Baba Farid, not this saint. It is now introduced clearly as remembering the age the saint belonged to. Given the material, it is enough.

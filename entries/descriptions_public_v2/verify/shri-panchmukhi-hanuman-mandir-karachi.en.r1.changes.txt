@@ -1,0 +1,44 @@
+Round 1 fixes, English (shri-panchmukhi-hanuman-mandir-karachi). Prose 7755 -> 6916 chars (0.67 -> 0.60 of v1).
+
+[V4 9]
+OLD: In classical iconography they represent Hanuman himself together with *Narasimha*, half man and half lion, *Garuda*, the eagle, *Varaha*, the boar, and *Hayagriva*, the form with the head of a horse.
+NEW: In classical iconography they represent Hanuman himself and four other forms: *Narasimha*, half man and half lion; *Garuda*, the eagle; *Varaha*, the boar; and *Hayagriva*, the form with the head of a horse.
+(adjusted: "four other divine forms" -> "four other forms"; the team version calls each face's power divine, not the forms; "with the head of a horse" kept as v1's gloss.)
+
+[V4 1] REORDER: "The temple's own origins are wreathed in legend. ..." and "That devotion fills the temple at its festivals. ..." moved unchanged to the end of "The Five Faced Image". Heading OLD: ## Tradition and Renewal / NEW: ## Loss and Renewal.
+
+[V4 2, V1 note 1]
+OLD: Hanuman's stories are told well beyond this temple. In two legends set beyond Karachi, Hanuman makes water flow. On the pilgrim road that starts from Karachi ... Sita, Rama's wife. Further along the same road, in the Hinglaj valley, pilgrims have even put a small statue of Hanuman at a *parav*, a halting place whose dedication is contested.
+NEW: Hanuman's stories are told in many places beyond Karachi. In two legends set beyond the city, he makes water flow. In one, on the pilgrim road that starts from Karachi ... Sita, Rama's wife.
+OLD: Another legend holds that the Ram Thamman pool was first dug by Hanuman. In the telling, he "created this ancient pool, digging with a shovel only two and a half times". His image appears elsewhere too. In the nineteenth century a marble image of Hanuman stood in the southern niche of the *samadh* ... of Ranjit Singh ... and at Chandrat he was among the pictures on the walls, beside Ganesh, the elephant headed god. In the early twenty first century, on the wall of a Valmiki temple, he was painted "carrying an entire mountain on his hand while flying back to Lanka", the kingdom of Ravana.
+NEW: In the other, the Ram Thamman pool was first dug by Hanuman, who "created this ancient pool, digging with a shovel only two and a half times". His image appears elsewhere too: in the early twenty first century, on the wall of a Valmiki temple, he was painted "carrying an entire mountain on his hand while flying back to Lanka", the kingdom of Ravana.
+(adjusted: the two paragraphs merged and the catalogue cut (parav, Ranjit Singh's samadh, Chandrat) as asked, but the Valmiki temple quotation kept in one tightened sentence rather than cut: a single image is not a catalogue, and the caller asked to keep quoted lines while holding length near 0.6. Opening uses V1 note 1's "in many places beyond Karachi" so it does not imply the stories are told at this temple; "at Ram Thamman" not used, the legend keeps "the Ram Thamman pool was first dug by Hanuman" as the team version has it.)
+
+[V4 3] REJECTED (rule a): "addressing Rama" identifies the "you" of the verse, which the team version leaves unnamed (it says only that the poet "recalls the epic of Rama"). Line unchanged.
+
+[V4 4, V1 note 2]
+OLD: The story has also been read for a deeper meaning. ... In the folk verse of one Muslim poet, in which all categories collapse, paired opposites become one and the same, and among them are Abu Hanifa and Hanuman; there is no longer Turk, Hindu or Peshawari.
+NEW: Hanuman has also been given a deeper meaning. ... In the folk verse of one Muslim poet, where all categories collapse, opposites become one and the same, Abu Hanifa and Hanuman among them, and there is no longer Turk or Hindu.
+(adjusted: V4's "stand side by side" weakens the source's "are one and the same", so "one and the same" kept; "Peshawari" dropped as V4 asks; "all categories collapse" kept from the team version. Intro sentence per V1 note 2, so it covers the folk verse too; "Hanuman" for "Hanuman's name" to avoid repeating the previous paragraph's opening.)
+
+[V1 1, V4 5]
+OLD: The Sufis of Sindh, the temple's own province, knew his name as well. Sachal and Qutub Ali Shah, counted among the Sufis of nineteenth century Sindh, brought Krishna into their poetry and named Hanuman's circle too. Sachal mentions Hindu gods such as Rama, Hanuman, Sita and especially Krishna, and Qutub Ali Shah gives the names of Laxman, Rama's brother, and Sita, Rama and Krishna.
+NEW: Sufi poets in Sindh, the temple's own province, named Hanuman and his circle as well. Sachal and Qutub Ali Shah, counted among the Sufis of nineteenth century Sindh, brought Krishna into their poetry. Sachal mentions Rama, Hanuman, Sita and especially Krishna, and Qutub Ali Shah names Laxman, Rama's brother, with Sita, Rama and Krishna.
+(V1 1 applied in V1's words, "him" -> "Hanuman" for a clear referent after the folk verse. V4 5 adjusted: the duplicate "named Hanuman's circle too" removed; V4's text not used because "named Rama's brother Laxman among them" blurs that Qutub Ali Shah did not name Hanuman (V1 1) and drops "counted among", a v1 choice.)
+
+[V4 6]
+OLD: Karachi has other Hindu temples. ... It has been suggested that, along with the temple at Clifton, it was a historical Hindu temple in the time of Guru Nanak, the founder of the Sikh faith. The Clifton temple has been identified as the temple which Nanak visited on his tour of Sindh. At Port Grand a newly constructed mosque for tourists had been built on top of another temple, whose rooms were reserved for different deities and whose mural showed Jhule Lal, a male deity sitting on top of a giant fish.
+NEW: The Hanuman temple is not the city's only Hindu temple. ... It has been suggested that this temple and the one at Clifton both stood in the time of Guru Nanak, the founder of the Sikh faith, and the Clifton temple has been identified as the one Nanak visited on his tour of Sindh.
+(applied; "not the city's only one" -> "not the city's only Hindu temple" for clarity.)
+
+[V4 7]
+OLD: The city is also the start of the pilgrim road to Hinglaj Devi, whose temple at Hinglaj lies about two hundred and fifty kilometres away, and the staging city for pilgrims from India.
+NEW: Karachi is also where the pilgrim road to Hinglaj Devi begins, about two hundred and fifty kilometres from her temple, and it is the staging city for pilgrims from India.
+(applied; "some" -> "about", the team version's word.)
+
+[V4 8, V1 note 3]
+OLD: Sindh is the province of Pakistan with the most significant Hindu population, home to the majority of Pakistan's Hindus. In 1941 Hindus made up about 21 per cent of its population. By early November 1947, 246,000 Hindus had already left Sindh by sea, air or rail, and the Hindu Sindhis started leaving especially after the Karachi riots in January 1948. Accounts of how many left in all differ, but the number is most often put at around a million. ... Karachi has also known violence against Hindus, and by the census of 1998 the Hindus were the largest minority in the country.
+NEW: Sindh is the province of Pakistan with the most significant Hindu population, and in 1941 Hindus made up about 21 per cent of its people. By early November 1947, 246,000 Hindus had already left Sindh, and the Hindu Sindhis left especially after the Karachi riots of January 1948; accounts differ, but the number who left in all is most often put at around a million. ... Karachi has also known violence against Hindus. By the census of 1998 the Hindus were the largest minority in the country.
+(adjusted: V4's "After 1947 ... they left" is wrong (246,000 had left by November 1947) and drops the firm 246,000, which the v1 consensus pairs with the "most often put" million (rule c), so that figure is kept, tightened; "yet" before the census rejected as an implied contrast the team version does not make (V1 note 3 split used instead).)
+
+[V1 note 4] skipped: V1 calls "That devotion fills the temple at its festivals" acceptable; taste.

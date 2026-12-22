@@ -1,0 +1,11 @@
+VERDICT: FAIL
+ISSUES:
+1. [addition] The Goddess, para 2: "Vishnu released his discus" | "وشنو نے اپنا سدرشن چکر چھوڑا" -> names the discus (Sudarshan), an identification the English does not make -> "وشنو نے اپنا چکر چھوڑا"
+2. [addition / changed fact] Her Many Peoples, para 7: "they revered the shrine as that of Bibi Nani" | "اسے بی بی نانی کا مزار سمجھتے تھے" -> مزار makes it a tomb; the English says only "shrine" for 1842 (the grave readings come later and are attributed separately) -> "اسے بی بی نانی کا آستانہ سمجھتے تھے"
+3. [addition] The Festival Today, para 4: "In its place a goat is offered to Kali by cutting into its ear" | "قربانی کی جگہ اب ایک علامتی نذر نے لے لی ہے: بکرے کے کان پر ..." -> "symbolic" is the translator's characterisation, not in the English -> "اب قربانی کی جگہ بکرے کے کان پر ہلکا سا چیرا لگا کر خون کے چند قطرے گرائے جاتے ہیں، یوں اسے کالی کی نذر کیا جاتا ہے، اور پھر اسے وادی ہی میں آزاد چھوڑ دیا جاتا ہے۔"
+NOTES:
+- The Pilgrimage, Rama paragraph: "دیوی کے راج میں داخلے کے راستے پر ان کی فوج پہرا دیتی ہے" follows a sentence whose subject is Rama, so ان کی can momentarily read as Rama's army; the next sentence resolves it, but "دیوی کی فوج" would remove the doubt.
+- The Pilgrimage, verse paragraph: the English keeps the original term "(uluhiyyat)" after "divine essence"; "ذاتِ الٰہی" is fine, though "الوہیت" would carry the original word.
+- Shah Abdul Latif is given as "شاہ عبداللطیف بھٹائی" on first mention; this is the conventional Urdu name and not counted as an addition.
+- "a tunnel shaped like a U" rendered "نعل نما سرنگ" (horseshoe-shaped): acceptable equivalent.
+- Dropped glosses (puja, arti, Hajj, pruhur, faqir) and dropped italics on ordinary words are per the brief and not counted.

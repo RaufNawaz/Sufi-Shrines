@@ -1,0 +1,9 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/gurdwara-balila-sahib-bal-lila-sahib.r3.changes.txt; diff against verify/gurdwara-balila-sahib-bal-lila-sahib.r3.backup.md checked.
+ISSUES: none
+NOTES:
+- Diff shows exactly the three listed changes (the Sayyad Hussain sentence, the Lohri reorder and join, the cut of "The devotion goes back a long way."); no other differences.
+- "The stories tell, too, that he became well acquainted with Sayyad Hussain ..." : supported by the team version (Dhillon, *Janamsakhis*: "became well acquainted with the dervish Sayyad Hussain and gained an intimate knowledge of the Sufi line of thought"). The added frame is janamsakhi attribution, not a new fact; the hedge "though accounts of the dervish's name differ" stays beside the name; "he" still points at Nanak.
+- Lohri reorder: no words added or cut. Every Lohri fact is from the team version (Khalid, *A White Trail*: ancient festival commemorating the change of season, 13th of January, last night of Poh, bonfire, dry fruit, folk songs, children collecting wood, "died down" after Pakistan); "The field of the Guru's play is still a place for children's games" is the team version's own Legacy line. The consensus regularity hedge stays on the "At Lohri, sports competitions ..." clause, where it belongs; no hedge moved.
+- Cut of "The devotion goes back a long way.": a pure cut of connective colour; the dated Aurangzeb passage (Bhandari) is unchanged, so no fact or hedge is lost. Correctly applied per the brief's bar on "has a long history" phrasing.
+- No rejection or modification in the change list to review on fidelity; all three items were applied in the verifiers' own wording.

@@ -1,0 +1,26 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [2 drags towards the end / 3 order] The section order "The Saint" -> "A Master of the Same Name" -> "Luari Sharif and the Naqshbandis of Sindh" -> "Sindh in His Time" -> "The Shrine and Its Devotion" -> the dynastic chronicle (Kalhoros, Nadir Shah, Sayyids as landowners, irrigation) arrives just before the shrine section, so the article runs downhill into general history at the very point where it should be closing. The one line in the article that shows a spiritual stance (the eye-glass) sits in the middle and is gone before the end. -> REORDER the sections, with no change to their text except as below: Overview, The Saint, Sindh in His Time, Luari Sharif and the Naqshbandis of Sindh, A Master of the Same Name, The Shrine and Its Devotion. "Sindh in His Time" then steps back from his death to the world he lived in; the Naqshbandi section moves from that world to his order's sober stance against the emotional, *wujudi* poetry of Sindh; the hedged master's eye-glass saying, set against Shah Abdul Latif's praise of the eye-glass, comes straight after that contrast and becomes the spiritual high point; the shrine follows. No length is lost.
+
+2. [7 stumble] "These scholars showed that the Muslims of Sindh did not know the Quran, and they wrote paraphrases of it" -> "showed" states a sweeping judgement on a whole people as established fact, which jolts a general reader, and "they" could mean the Muslims of Sindh rather than the scholars. -> Replace with: "These scholars held that the Muslims of Sindh did not know the Quran, and the scholars themselves wrote paraphrases of it"
+
+3. [4 unexplained term] "Before the British conquest most of Sindh's Sayyids were landowners" -> "Sayyids" is never explained; the reader does not know who they are or why they would be holy men. -> Replace with: "Before the British conquest most of Sindh's Sayyids, families claiming descent from the Prophet, were landowners" (the gloss as the project glossary gives it; if the glossary words it differently, use its wording).
+
+4. [4 / 7 stumble] "The *darbar*, the saint's shrine, was the sacred ground on which Sufi culture was at work." -> a third word for the shrine (after *dargah* and *khanqah*), introduced as if it were new, in a sentence that reads like a textbook. -> Replace with: "The shrine, or *darbar*, was the sacred ground on which Sufi culture was at work."
+
+5. [7 stumble] "and the Sufis to whom Sindh's Hindu Sufis look all belong to the *wujudi* school, the school of the unity of being, which leaves out the Naqshbandis." -> glosses the unity of being a second time in one sentence and folds back on itself ("which leaves out"); a reader has to read it twice. -> Replace with: "and the Sufis to whom Sindh's Hindu Sufis look all belong to this school, not to the Naqshbandis."
+
+6. [7 stumble] "and he lived in Sindh in the generation of the poet Shah Abdul Latif of Bhit, as his younger compatriot." and "but Muhammad Zaman Lanwari used the image the other way." -> "as his younger compatriot" is stiff, and "used the image the other way" leaves the reader unsure what was done to the image before the quotation explains it. -> Replace with: "and he lived in Sindh in the same generation as the poet Shah Abdul Latif of Bhit, though he was the younger man." and "but Muhammad Zaman Lanwari turned the image round."
+
+7. [7 repetition] (shrine section) "and his annual *ʿurs* draws devotees from across the region." -> repeats the Overview's "draws devotees from across the region" word for word, and the closing line says devotees come a third time. -> Replace the shrine section's first sentence with: "At Luari his tomb and the vaulted chambers of his successors form the shrine complex, the focus of his annual *ʿurs*."
+
+NOTES:
+- The fixer's length floor is respected: issues 1 to 7 are reorders and rephrasings; none removes more than a few words.
+- "He is also known as Makhdoom Muhammad Zaman Naqshbandi, and by the title Khwaja Kalan." still lists unexplained titles; I accept the consensus reason for keeping it, but it is the sentence a reader will skim.
+- "a village close to Badin in southern Sindh" in the Naqshbandi section repeats the Overview; "notably Luari Sharif." would do, if length allows.
+- "After Aurangzeb's death" and "Nadir Shah" are unexplained names; the sentence is readable without knowing them, so taste.
+- The Arabic saying "Affliction is for saintliness the same as are flames for the gold" is not about him, and is introduced by a catalogue-like sentence ("can be called the most important period..."); it is worth keeping as the material is thin, but it reads as context, not his voice.
+- "majority of the Naqshbandis there are strongly opposed" sits in the present tense among past tenses; harmless.
+- "Sharif", "Khwaja" and "outward science" remain unglossed; a reader will manage.
+- As in round 1: the life still says little of what he taught or how he lived, and none of his eighty five poems is quoted; that is the material, not the writing.

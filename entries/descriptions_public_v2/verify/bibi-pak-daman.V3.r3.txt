@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The changed sentence "اسی فرق سے جڑے پرانے تنازعات چلے آ رہے ہیں کہ بی بیاں کون تھیں اور مزار پر حق کس کا ہے۔" resolves V3 r2 issue 1: the participle phrase now modifies تنازعات in normal attributive order, and the awkward "جڑے چلے آ رہے ہیں" is gone.
+2. The کہ clause after the verb is the usual Urdu placement for a clause spelling out a noun's content (as in "یہ سوال چلا آ رہا ہے کہ ..."), so it reads naturally and still attaches clearly to تنازعات.
+3. Fit with the paragraph: "اسی فرق" picks up "دوسری طرف ... سنی ہے" directly, and the next sentence "اس کے باوجود عملاً ..." follows on smoothly. Agreement (تنازعات ... چلے آ رہے ہیں) and punctuation are correct. No new fault.
+4. Diff check: only this sentence changed from the round 2 text.

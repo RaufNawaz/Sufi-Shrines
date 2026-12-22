@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES:
+(none)
+NOTES: Both round-3 fixes are in. The *alif* sentence is cut, so the "Enough of learning" cry now has a single introduction. The death date now reads "the year kept at his tomb falls in 1757 or 1758", with no unexplained "Hijri". The article reads as a clear, engaging story. The opening says plainly what the place is, whose it is and why people come. The conflict between the proud Sayyid and his Arain master drives the life. The six quotations suit a poet saint, and each is introduced by a sentence that says why it matters. The evening of dancing at the shrine pays off The Dancing Disciple. The close stops at the right place. Remaining points are taste:
+- With the *alif* sentence gone, "Only one letter 'A' is all you need" is left without a gloss. Most readers will take it as a figure for the one essential thing, but some may wonder why 'A'. This is a cost of the cut, not a fault.
+- The name explanation ("Bullha is the familiar form of Abdullah, and Bulleh Shah the honorific form proper to a Sayyid") is the most likely small stumble for a reader. Together with the birthplace and the father's name, it keeps that paragraph the most encyclopedic one in the piece, though it is short.
+- "allegedly for being too outspoken" sounds a little legalistic for a magazine. "it is said" would match the voice used elsewhere, but this is optional.
+- The Dancing Disciple still comes after the account of his death. "Tradition holds that the orthodox once shunned his grave" still echoes the burial story. "Much of his poetry is spoken in a woman's voice" still sits a little loosely. The turn from "Love, not lineage" to *sama* is still abrupt. "He died a disenchanted man" still sits against the hopeful close. None of these needs a change.

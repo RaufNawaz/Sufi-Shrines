@@ -1,0 +1,68 @@
+[V4 1]
+OLD: Shah Inayat Shaheed, a Sufi saint who died in 1718.
+NEW: Shah Inayat Shaheed, a Sufi, or Muslim mystic, who died in 1718.
+
+[V4 1]
+OLD: Shah Inayat, a Sufi or Muslim mystic, belonged
+NEW: Shah Inayat belonged
+
+[V4 2]
+OLD: His own master was Sayyid Shah Mehmud Shah al-Qadiri, a Sufi master from Jhok Sharif who was buried at Bijapur, in Karnataka. The lodge at Jhok belongs to the Qadiri order, the Sufi order founded by Abd al-Qadir al-Jilani, and is tied to it through the holders of its seat.
+NEW: His own master, Sayyid Shah Mehmud Shah al-Qadiri, was a Sufi master from Jhok Sharif, though he was buried at Bijapur, in Karnataka in India. The lodge at Jhok belongs to the Qadiri order, the Sufi brotherhood founded by Abd al-Qadir al-Jilani.
+
+[V4 3 (MOVED from the end of the maxim paragraph)]
+OLD: Accounts of the commune differ, and how far he really aimed at a land reform in the modern sense of the word cannot be known; much that is told in his favour is strongly mixed with legend.
+NEW: (removed here)
+
+[V4 3 (MOVED to the end of the followers paragraph)]
+OLD: at Jhok flourished.
+NEW: at Jhok flourished. Accounts of the commune differ, and how far he really aimed at a land reform in the modern sense of the word cannot be known; much that is told in his favour is strongly mixed with legend.
+
+[V4 4]
+OLD: In 1717 he was persecuted under the pretext that he was trying to overthrow the established rule. His adversaries denounced him at court and accused him of conspiracy against the Mughal throne.
+NEW: In 1717 he was persecuted: his adversaries denounced him at court, accusing him of conspiracy against the Mughal throne and of trying to overthrow the established rule.
+
+[V4 5]
+OLD: The shrine of Sufi Shah Inayat at Jhok Sharif is a revered darbar of lower Sindh. Jhok Sharif is a village in the far south of Sindh with an important Sufi centre, though accounts describe its exact location in different terms.
+NEW: Accounts describe the exact location of Jhok Sharif in different terms, but it is a village in the far south of Sindh, the home of an important Sufi centre, and his shrine there is a revered darbar of lower Sindh.
+
+[V4 6, V1 note 1]
+OLD: One of them, Sufi Abd al-Sattar Shah, initiated into the Qadiri path a disciple who spent many years at Jhok Sharif. He set the disciple to cleaning the stable of his master's mare, and when the disciple had reached the highest spiritual degree, that of salvation, he allowed him to give *nam*, the initiatory name, to disciples of his own. At Jhok itself, one of the holders of the seat, Sufi Hazrat Abdul Sattar Shah, spoke in the language of unity, of *jam wahdat jo*, "the cup of unity".
+NEW: One of them, Sufi Abd al-Sattar Shah, initiated into the Qadiri path a disciple who spent many years at Jhok Sharif and was set to cleaning the stable of his master's mare. When the disciple had reached the highest spiritual degree, that of salvation, Abd al-Sattar Shah allowed him to give *nam*, the initiatory name, to disciples of his own. One of the holders of the seat, Sufi Hazrat Abdul Sattar Shah, spoke in the language of unity, of *jam wahdat jo*, "the cup of unity"; Hazrat is a title of reverence for saints.
+
+[V4 7]
+OLD: The *kafis*, short mystical lyrics, of one Sindhi Sufi poet are still part of the main poetry sung at the *ʿurs*, and the *kalam*, or poetry, of Dalpat Sufi is sung at Jhok Sharif too. A style of singing performed on the *capṛi*, the castanets, is known as the tradition of Shah Inayat of Jhok; it is not found in the poetry of the Sindhi poet Shah Abdul Latif, whose moods are more mellow.
+NEW: The *kafis*, short mystical lyrics, of a Sindhi Sufi poet are still part of the main poetry sung at the *ʿurs*, and the *kalam*, or poetry, of Dalpat Sufi, himself a follower of Jhok Sharif, is sung there too. Singing to the *capṛi*, the castanets, is known as the tradition of Shah Inayat of Jhok; the poetry of the Sindhi poet Shah Abdul Latif, whose moods are more mellow, does not have it.
+
+[V4 9 (the two paragraphs swapped, MOVED, and reworded)]
+OLD: Jhok was a place of initiation for many. At about the age of forty Rakhiyyal Shah adopted the Sufi path and went to the dargah of Jhok Sharif, where he stayed under the guidance of his master. Rohal Faqir was a disciple of Shah Inayat, and Dalpat Sufi was himself a follower of Jhok Sharif. The poetry of one disciple's own path tells that from his early childhood he had visions of Abd al-Qadir al-Jilani, and that in one of them al-Jilani told him it was time for him to reach Jhok Sharif and take *nam* from the Sufi master there.
+
+The Sufi centre of Jhok Sharif came to play a pivotal role: most of the Hindu Sufis were in touch with Jhok, directly or indirectly, often through their own Sufi master. Daraza, another Sufi seat of Sindh, and Jhok were the two main Sufi traditions that were very popular among the Hindus, and one Hindu Sufi path counts Shah Inayat among the four masters whose death anniversaries, or *versi*, it keeps.
+NEW: Jhok's reach went beyond Muslims. The Sufi centre of Jhok Sharif came to play a pivotal role: most of the Hindu Sufis, Hindus who followed Sufi masters, were in touch with Jhok, directly or indirectly, often through their own Sufi master. Daraza, another Sufi seat of Sindh, and Jhok were the two main Sufi traditions that were very popular among the Hindus, and one Hindu Sufi path counts Shah Inayat among the four masters whose death anniversaries, or *versi*, it keeps.
+
+Jhok was a place of initiation for many. Rohal Faqir was a disciple of Shah Inayat, and at about the age of forty Rakhiyyal Shah adopted the Sufi path and went to the dargah of Jhok Sharif, where he stayed under the guidance of his master. The poetry of one disciple's own path tells that from his early childhood he had visions of Abd al-Qadir al-Jilani, and that in one of them al-Jilani told him it was time for him to reach Jhok Sharif and take *nam* from the Sufi master there.
+
+[V4 9 (new boundary)]
+OLD: That bond crossed the border.
+NEW: The bond between Jhok and its Hindu followers crossed the border.
+
+[V4 8 (gloss only), V4 10]
+OLD: from the 17th to the 19th of Muharram, as it is at Jhok Sharif, though this attempt at creating a Muslim Sufi pilgrimage from Sindh in India does not
+NEW: from the 17th to the 19th of Muharram, the first month of the Islamic year, as it is at Jhok Sharif, though this attempt at creating in India a Muslim Sufi pilgrimage from Sindh does not
+
+[V4 12]
+OLD: Shah Inayat wrote in Persian, and his verse is quoted in the *Risalo* of Shah Abdul Latif, the great classic of Sindhi poetry, a work with very few Persian quotations. The words *bar khez ba-dih sāqī*, half of a verse, come from one of his *ghazals*, or lyric poems, and a second Persian verse in the *Risalo* is also his.
+NEW: Shah Inayat wrote in Persian, and two of his Persian lines are quoted in the *Risalo* of Shah Abdul Latif, the great classic of Sindhi poetry, a work with very few Persian quotations.
+
+[V4 16 (MOVED from the end of the Hallaj paragraph)]
+OLD: The Sindhi poet Sachal Sarmast speaks of Shah Inayat too, and Sachal's litany of the afflicted tells of ʿInayat killed 'in the fighting arena'.
+NEW: (removed here)
+
+[V4 14, V4 16 (MOVED here)]
+OLD: Among them was Janullah of Rohri, a mystic of the Suhrawardi order, another Sufi brotherhood, and one of the outstanding Persian poets of Sindh in the second half of the eighteenth century.
+NEW: Among them was Janullah of Rohri, one of the outstanding Persian poets of Sindh. The Sindhi poet Sachal Sarmast speaks of Shah Inayat too, and Sachal's litany of the afflicted tells of ʿInayat killed 'in the fighting arena'.
+
+[V4 15]
+OLD: Hallaj traversed Sindh shortly after 900, and he is a very popular figure there;
+NEW: Hallaj, a mystic who traversed Sindh shortly after 900, is a very popular figure there;
+

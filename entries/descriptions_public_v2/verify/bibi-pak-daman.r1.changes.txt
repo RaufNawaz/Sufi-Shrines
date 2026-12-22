@@ -1,0 +1,96 @@
+bibi-pak-daman round 1 changes (V1 r1 FAIL 1 issue, V4 r1 FAIL 15 issues). Backup of the text before these changes: verify/bibi-pak-daman.r1.backup.md.
+
+1. V4 1 (applied)
+OLD: [paragraphs 'Tradition remembers the Bibis as learned ...' and 'Devotional tradition also tells of an astrologer ...' in Who the Bibis Were]
+NEW: [moved unchanged into The Journey from Karbala, after '... and stayed among them as their servant.']
+
+2. V4 2 (applied)
+OLD: through Muharram, the month in which the martyrs of Karbala are mourned.
+NEW: through Muharram, the month in which Imam Hussain, the grandson of the Prophet, and the martyrs of Karbala are mourned.
+
+3. V4 2 and 3 (applied)
+OLD: the aftermath of Karbala, where in 61 AH Imam Hussain, the grandson of the Prophet, was martyred with his companions.
+NEW: the aftermath of Karbala, where Imam Hussain was martyred with his companions.
+
+4. V4 3 (applied)
+OLD: reflected in the shrine's traditional founding date of about 63 AH, in the first century of Islam,
+NEW: reflected in the shrine's traditional founding in the first century of Islam,
+
+5. V4 4 (modified)
+OLD: Pak Daman, "the pure of hem".
+NEW: Pak Daman, literally "the pure of hem", that is, the chaste.
+
+6. V4 5 (applied)
+OLD: a daughter of Hazrat Ali, the Prophet's son in law,
+NEW: a daughter of Ali, the Prophet's son in law,
+
+7. V4 5 (applied)
+OLD: Hazrat Zain al-Abideen, Hussain's son and the surviving Imam, is said
+NEW: Zain al-Abideen, Hussain's son, is said
+
+8. V4 6 (modified)
+OLD: He had served in Yazid's own palace and had once spoken harshly to the holy women, but he was bound to them by a hidden love, and he was trusted precisely because their destination was to be kept from strangers.
+NEW: He had once served in Yazid's own palace and had spoken harshly to the holy women, but he was bound to them by a hidden love, and he was trusted with a destination that was to be kept from strangers.
+
+9. V4 7 (applied)
+OLD: Tradition preserves the women's lament in their own voice: first the parting from their brothers and the calamity of Karbala, then a strange land where no one understood even their speech, where they were poor travellers, wronged and homeless, beyond all help.
+NEW: Tradition remembers the women lamenting the parting from their brothers and the calamity of Karbala, and a strange land where no one understood even their speech, where they were poor travellers, wronged and homeless, beyond all help.
+
+10. V4 8 (modified)
+OLD: The tradition is steeped in the devotion of Karbala. On the frontispiece of one of its major histories stands the old Persian line of the lovers of the martyrs, a verse of devotion to the martyrs of the House of the Prophet:
+NEW: The tradition is steeped in the devotion of Karbala, and one of its major histories carries on its frontispiece an old Persian line of devotion to the martyrs of the Prophet's house:
+
+11. V4 9 (applied)
+OLD: Tradition places the six Bibis in two adjoining walled enclosures, Bibi Haj, Bibi Taj and Bibi Noor in the first and Bibi Hoor, Bibi Gauhar and Bibi Shahbaz in the second, their tombs built up in lime and plaster. Counted among them is the grave of their maidservant, Bibi Halima, remembered affectionately as Bibi Tanoori.
+NEW: Tradition places the six Bibis in two adjoining walled enclosures, three in each, their tombs built up in lime and plaster, and counts among them the grave of their maidservant, Bibi Halima.
+
+12. V4 10 (modified)
+OLD: In the nineteenth century the oldest parts of the fabric were attributed to Sultan Mahmud of Ghazni, who brought Lahore under Muslim rule in the early eleventh century, and in the reign of the Mughal emperor Akbar many buildings were raised and the graveyard was laid out. Holy men of later centuries sought burial in the women's company. Within the complex stands a domed masonry tomb of about 1600 CE, in which lies Sayyid Jalaluddin Haider Bukhari, of the celebrated Bukhari sayyids of Uch, and in the nineteenth century people called it the tomb of the Bibis' teacher.
+NEW: In the nineteenth century the oldest parts of the shrine were attributed to Sultan Mahmud of Ghazni, who brought Lahore under Muslim rule in the early eleventh century, and many buildings were said to have been raised in the reign of the Mughal emperor Akbar. Holy men of later centuries sought burial in the women's company, and one domed tomb of about 1600 CE was known in the nineteenth century as the tomb of the Bibis' teacher.
+
+13. V4 11 (applied)
+OLD:  He is said to have refused to return to his old faith and to have sat as the attendant of the women's tomb.
+NEW: [cut]
+
+14. V4 12 (applied)
+OLD: and the shrine gives its own devotional identity simply as Syed and Shia,
+NEW: and the shrine itself describes its devotion as Shia,
+
+15. V4 13 (modified, coordinator's wording)
+OLD: Its visitors are not only Muslims: in the early twenty first century a Hindu activist from Lahore, whose family lived near the shrine, visited it often.
+NEW: Its visitors are not only Muslims: a Hindu activist whose family lived nearby visited it often.
+
+16. V1 1 / V4 14 (V1 wording)
+OLD: Reshma, a renowned singer of Sufi poetry, said that "she sings
+NEW: The same scholar records that Reshma, a renowned singer of Sufi poetry, "sings
+
+17. V4 15 (applied: Overview sentence cut, paragraphs joined)
+OLD: and Sunni and Shia Muslims alike revere it.
+
+Most pilgrims honour
+NEW: and Sunni and Shia Muslims alike revere it. Most pilgrims honour
+
+18. V4 15 (applied)
+OLD:  Their shrine is one of the rare great shrines of the subcontinent whose sanctity is that of women.
+NEW: [cut]
+
+19. V4 15 (modified)
+OLD: but for a purity and courage so absolute that they are said to have chosen to be swallowed by the earth rather than be seen by strangers.
+NEW: but for their purity and courage.
+
+20. V4 15 (applied)
+OLD: it endures as a place of refuge and of blessing, one of the deepest spiritual anchors of the old city.
+NEW: it endures as a place of refuge and of blessing.
+
+Modified or rejected, with reasons:
+- V4 4 modified: V4's ": the chaste" became ", that is, the chaste"; the word is the team version's own ("the pure, chaste ladies"), so no fact is added.
+- V4 6 modified: V4's "they trusted him with a destination kept secret" kept the team version's "had once spoken harshly to the holy women" (dropped by V4) and does not make the women the ones who trusted him; the causal "precisely because" is removed, as V4 asked.
+- V4 8 modified: V4's "One of the shrine's major histories opens with" would make it the shrine's history and move the line from the frontispiece; the team version says "on the frontispiece of one of its major histories" (the tradition's). Rephrased to keep both, the redundant second mention of the martyrs removed.
+- V4 10 modified: V4's "Rulers from Mahmud of Ghazni to the Mughal emperor Akbar are remembered as its builders" generalises ("rulers from ... to") and drops the nineteenth century anchor of the attributions; kept as attributions ("were attributed to", "were said to have been raised", which also takes V1's optional note on Akbar). "Holy men of later centuries sought burial in the women's company" kept: the team version says the tomb is "a sign of how holy men of later centuries sought to be buried in the women's company". "about 1600 CE" keeps CE.
+- V4 13 modified: "Even non-Muslims come" generalises from one visitor (the team version names only Prem Gupta); the coordinator's wording used.
+- V4 14 replaced by V1 1: V4's "was said to sing" would add a hedge the team version does not have; V1's wording attributes the report to the scholar, as the team version does.
+- V4 15 modified: "a purity and courage that would not yield" adds colour beyond the source; the sentence now ends "but for their purity and courage". The Overview sentence and the closing "one of the deepest spiritual anchors of the old city" are cut as V4 asked; the Overview's two paragraphs are joined (five sentences).
+- V4 notes not applied: moving the Data Ganj Bakhsh paragraph (taste); identifying Nusrat Fateh Ali Khan (the team version gives him only as a musician discussed in the scholar's book).
+- V1 optional note (Akbar as attribution): applied within V4 10.
+
+Checker after the changes: ok    bibi-pak-daman  v1 20435 -> v2 12041 prose chars without verse (0.59), 3 quotations, exit 0.

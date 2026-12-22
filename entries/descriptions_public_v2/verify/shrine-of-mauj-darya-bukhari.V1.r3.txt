@@ -1,0 +1,10 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/shrine-of-mauj-darya-bukhari.r3.changes.txt; diff against verify/shrine-of-mauj-darya-bukhari.r3.backup.md checked.
+ISSUES: none
+NOTES:
+- Diff: exactly five hunks (Overview Sadaat sentence; langar/langars; ber tree split; langar-continues sentence removed from His Household; same sentence appended to the end of Devotion). All match the change list word for word; no other difference.
+- Sadaat reorder: "came of the Sadaat, the *sayyids* or descendants of the Prophet, of Uch Sharif" keeps the team version's "of the Sadaat of Uch Sharif"; only the gloss moves. No fact added.
+- "ate at his *langars*": supported by the team version (Lahori: the langar ran in two places, Lahore and Tibala, and hundreds of the poor and destitute ate there; Chishti counts three). No count is stated, so the "how many langars" disagreement is not resolved by the text.
+- Ber tree: "The saint was then in the courtyard of the *khanqah*, and when he asked..." matches Lahori ("while he is in the courtyard of the khanqah; Miran Muhammad Shah asked where she had got this bounty"). "then" renders "while"; "he" can only mean the saint named in the clause before it; "this bounty" and "ancestral inheritance" are kept verbatim. No hedge lost or added.
+- Moved sentence: "The saint's *langar*, devotees say, has continued under his descendants to this day." is verbatim from the team version (line 59, and the site's account in the disagreements list), with the hedge "devotees say" kept. In its new place "his" follows "books about him" and "The saint's", so it still points at the saint. His Household now ends "...and Shihab-ud-Din was buried elsewhere.", which completes "The division in the household outlived the saint" without leaving a dangling reference.
+- Rejection of V4 r2 issue 3 (the chronogram cut) is sound on fidelity: it follows Rauf's recorded ruling of 30 October 2026 in the v1 notes. Keeping it adds no unsupported fact.

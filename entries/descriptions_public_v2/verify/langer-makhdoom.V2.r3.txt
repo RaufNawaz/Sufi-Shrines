@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: comparing /tmp/langer.ur.bak2 with the current Urdu shows changes on line 7 and line 21 only. Each change is exactly one of the two listed OLD/NEW pairs. Nothing else changed.
+2. Life and Teaching, paragraph 1: "in the Lalian area of the district" | "جو ضلع چنیوٹ کے علاقۂ لالیاں میں ...". The English "the district" means Chiniot district, which the introduction names ("پنجاب کے ضلع چنیوٹ"). Naming it here adds no fact and changes no reference. The location still sits inside the "بتایا جاتا ہے کہ" clause, so the hedge "is said to lie" still covers it.
+3. A House of Teaching, paragraph 3: "He was set to study and to cooking for the household" | "انہیں علم حاصل کرنے اور گھر کا کھانا پکانے کی ذمہ داری سونپی گئی". Both study and cooking are now assigned to him, as in the English. Nothing is omitted or added, and the certainty is unchanged.

@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. Heading 'The Hill and Its Survival' | 'پہاڑی اور مندر کی بقا': the Urdu names the temple where the English has 'Its'. The section covers both the temple's survival through Partition and the hill's protection, so the meaning holds. A closer heading would be 'پہاڑی اور اس کی بقا', but no change is needed.
+2. 'because she rides a tiger' | 'کیونکہ وہ شیر پر سواری کرتی ہیں': in everyday Urdu شیر usually means a lion. It is the conventional word behind the name شیراں والی and fits the name, so it is acceptable. 'باگھ' would be the stricter word for tiger if the editors want one.
+3. Glosses dropped as the brief allows: 'the One with the Tiger', 'mother' for Mata, 'an earthen pot' for matka, 'victory' for Jai, 'a cloth worn over the head' for chunri, 'or devotional songs' for bhajans, and 'teacher' before Guru Nanak. Italics were also removed from familiar words. None of these counts as an omission.
+4. Durga worship in general stays general throughout. The Holi shout is placed in Multan, and the Navratri pilgrimage and the chunri purchase are set at 'درگا کے کسی مندر' and 'درگا کے ایک مندر'. Neither is placed at Churrio Jabal, which matches the English. The hedges are all kept and govern the same clauses: 'بعض اندازوں کے مطابق' (by some estimates), 'کہا جاتا ہے' (said to), 'بہت سوں کے بقول' (by many accounts), 'ایک روایت' (one story), and the 'not securely documented' qualifier.

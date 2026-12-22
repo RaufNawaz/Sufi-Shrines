@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- "دکانوں میں بیٹھے اور موٹر سائیکلوں پر سوار مسلمان شہر میں سے گزرتے ان مقامی سکھوں کے جلوس کو شدید تجسس سے دیکھتے رہے۔" On a first reading, "مسلمان شہر میں سے گزرتے" can attach to the Muslims, as if they were the ones passing through. Putting the procession first would remove that: "... سوار مسلمان ان مقامی سکھوں کے جلوس کو، جو شہر میں سے گزر رہا تھا، شدید تجسس سے دیکھتے رہے۔" This is a matter of taste. The current sentence is grammatical and the context makes it clear.
+- "کرتار نے لکڑی کی ایک کھڑکی توڑ کر ڈھیر میں ڈالی، اس پر تیل چھڑک کر آگ لگائی گئی، اور بچوں نے ..." The sentence moves from active to passive and back to active. This is acceptable in narrative prose, but it could be smoothed if desired.
+- Pitti is described as a wooden board twice: "پٹی لکڑی کی وہ تختی تھی" in the introduction and "پٹی لکڑی کی ایک ہموار تختی ہوتی تھی" at the start of the next section. The pilgrims sentence also appears in both the introduction and the festivals section, though the second one is now varied with "کا رخ کرتے ہیں". This is acceptable for a reference article that readers may enter at any section.
+- The round 1 fixes read naturally, including the modified ones ("داخل ہونے پر ... نظر آتی تھی", "ان مقامی سکھوں کے جلوس", "موسم کی تبدیلی کے موقع پر"). Spellings are now consistent ("سکھ مت", "ننکانہ صاحب", "انہوں"). Punctuation is Urdu throughout. There are no dashes or Latin letters, digits are Western, the asterisks are balanced (28), and the verse paragraphs are untouched.

@@ -1,0 +1,29 @@
+--- /home/claude/backup/gurdwara-babay-nanki.en.r2.md	2026-11-10 15:15:27.876040161 +0000
++++ entries/descriptions_public_v2/gurdwara-babay-nanki.md	2026-11-10 15:15:39.746481614 +0000
+@@ -4,7 +4,7 @@
+ 
+ ## Bebe Nanaki
+ 
+-Bebe Nanaki was born, by tradition, around 1464, some five years before her brother. Their mother, Mata Tripta, belonged to Dera Chahal. As the story is retold, Tripta, five months pregnant, went to her parents' home in the village, and there, about six years after Tripta's marriage, a daughter was born. The child's grandmother suggested the name Nanaki, since the baby had been born in her mother's family home, *Nanaka* in Punjabi. Nanak, it is said, was in turn named after his sister, and the gurdwara is held to mark the very place of her birth: "According to tradition, she was born in a house that was situated where the gurdwara now stands."
++Bebe Nanaki was born, by tradition, around 1464, some five years before her brother. Their mother, Mata Tripta, belonged to Dera Chahal. As the story is retold, Tripta, five months pregnant, went to her parents' home in the village, and there, about six years after Tripta's marriage, a daughter was born. The child's grandmother suggested the name Nanaki, since the baby had been born in her mother's family home, *Nanaka* in Punjabi. Nanak, it is said, was in turn named after his sister.
+ 
+ From his earliest childhood she is said to have seen in Nanak a spiritual greatness that others overlooked, and she became his steadfast supporter and protector. In the stories of his youth she stands between the boy and their father's displeasure. In one telling she brings her father a glass of hot milk mixed with almonds and defends her brother: "He is a very sensible person."
+ 
+@@ -16,7 +16,7 @@
+ 
+ In the story of that revelation, when Nanak disappeared in the river, Daulat Khan and she alone believed that he was alive. "My brother will return safe," she said. Disciples gathered round him at Sultanpur, and one retelling of his life names the most devoted: "the most ardent of these disciples were his sister Nanki and her husband Jai Ram".
+ 
+-She rejoiced at her brother's returns from his journeys, and once, at her plea, he put off his departure. It is told that on one journey Nanak set out to visit her and her husband at Sultanpur, stopping on the way at Dera Chahal. In one storyteller's tale it was his sister who opened the bags on the mules and found the mud in them changed into sugar and *gur*, unrefined cane sugar.
++She rejoiced at her brother's returns from his journeys, and once, at her plea, he put off his departure. It is told that on one journey Nanak set out to visit her and her husband at Sultanpur, stopping on the way at Dera Chahal. In another story, told by one storyteller, it was his sister who opened the bags on the mules and found the mud in them changed into sugar and *gur*, unrefined cane sugar.
+ 
+ She also had a place in her brother's household. It is told that she was particularly sympathetic towards his wife, Sulakhni. Having no child of her own, she took their eldest son, Sri Chand, into her care for a time, and with her encouragement he followed his father's spiritual pursuits.
+ 
+@@ -24,7 +24,7 @@
+ 
+ ## The Gurdwara
+ 
+-Dera Chahal was the village of Guru Nanak's *nanake*, his mother's family, and the Guru is remembered to have visited it on more than one occasion. Later his followers built a gurdwara here to mark the spot. It honours the village as the *janamasthan*, the birthplace, of Bebe Nanaki, and it is held to stand on the exact spot where the home of Nanak's maternal family used to be. When Maharaja Ranjit Singh became the sovereign of Punjab at the end of the eighteenth century, he spent large sums on renovating and expanding many gurdwaras, this one among them, and attached vast tracts of land to them for their upkeep.
++Dera Chahal was the village of Guru Nanak's *nanake*, his mother's family, and the Guru is remembered to have visited it on more than one occasion. Later his followers built a gurdwara here, honouring the village as the *janamasthan*, the birthplace, of Bebe Nanaki, and it is held to stand on the exact spot where the home of Nanak's maternal family used to be. When Maharaja Ranjit Singh became the sovereign of Punjab at the end of the eighteenth century, he spent large sums on renovating and expanding many gurdwaras, this one among them, and attached vast tracts of land to them for their upkeep.
+ 
+ Like the other sites of the Lahore region associated with Nanak, the gurdwara was largely abandoned after 1947 and passed to the Evacuee Trust Property Board, the state body that administers the properties of communities displaced at Partition. Accounts differ over how far it stayed open to Sikhs in the years that followed, but it has continued to receive Sikh visitors, especially on pilgrimages that take in the great shrines of Nankana Sahib and Kartarpur. Its repair came from a son of the village. Malik Meraj Khalid, born to a poor farming family of Dera Chahal, became interim Prime Minister between November 1996 and February 1997, and though he was not a Sikh, one of his first orders approved funds to renovate the gurdwara. It was then in a very poor state, and only its outer structure was restored.
+ 

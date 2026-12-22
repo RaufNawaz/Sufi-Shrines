@@ -1,0 +1,74 @@
+V1 note 1 (applied)
+OLD: he came back with words that would offend both Hindus and Muslims:
+NEW: he came back with words that offended both Hindus and Muslims:
+
+V4 3 (applied)
+OLD: There he bathed in the Bein and gathered
+NEW: There he bathed in the stream, the Bein, and gathered
+
+V4 4 (modified: no travel added; 'two' dropped so the advice does not clash with the one named companion, as on gurdwara-chakki-sahib)
+OLD: His advice to his two companions was
+NEW: His advice to his companions was
+
+V4 2 (modified: 'On his deathbed' kept, the team version's words; 'or Guru Angad Dev' and the Lakhmi Das sentence cut)
+OLD: On his deathbed the Guru appointed not his son but his most loyal student as his spiritual successor: Lehna, to whom at the hour of death he gave the title of Guru Angad, or Guru Angad Dev. His son Lakhmi Das, it was said, was a worthy son, but spiritual fortune was not his.
+NEW: On his deathbed the Guru appointed not his son but his most loyal student, Lehna, as his spiritual successor, and gave him the title of Guru Angad.
+
+V4 1 (applied: paragraph moved unchanged to open Malik Bhago's Feast)
+OLD: Nanak himself is held to have abhorred the association of miracles with religious personalities, yet the stories of his life are full of them. In one of those stories he tells Karori, who calls his cure a miracle, that "there is no such thing as a miracle". The story this gurdwara keeps is another of them.
+
+## Bhai Lalo
+NEW: ## Bhai Lalo
+
+V4 1 (applied, insertion)
+OLD: ## Malik Bhago's Feast
+NEW: ## Malik Bhago's Feast
+
+Nanak himself is held to have abhorred the association of miracles with religious personalities, yet the stories of his life are full of them. In one of those stories he tells Karori, who calls his cure a miracle, that "there is no such thing as a miracle". The story this gurdwara keeps is another of them.
+
+V4 5 (applied)
+OLD: when he came from Sultanpur by way of Talwandi. The second was at the end of the fourth, on his way home, about the time of Babur's third incursion
+NEW: when he came from Sultanpur. The second was at the end of the fourth, on his way home, about the time of the Mughal Babur's third incursion
+
+V4 5 (applied)
+OLD: When the Mughal Babur attacked the Punjab
+NEW: When Babur attacked the Punjab
+
+V1 1 (applied in V1's wording)
+OLD: Nanak's answer, as it is told, is the lesson this place remembers: "in God's eyes
+NEW: Nanak answered, it is told, that "in God's eyes
+
+V1 note 2 and V4 6 (prescience clause cut: V4 calls it a dead end, V1 asks it not be joined to the hymn; the bhajan merge rejected, see below)
+OLD: The hymn he sings opens with the words of the creed, *Ik Onkar Satnam*, there is only one God, and Lalo, it is told, marvels at the prescience the Guru displays.
+NEW: The hymn he sings opens with the words of the creed, *Ik Onkar Satnam*, there is only one God.
+
+V4 7 (modified: no summoner named, the team version names none; the Guru made the subject)
+OLD: Summoned to explain himself, Guru Nanak is remembered to have taken Bhai Lalo's coarse bread
+NEW: The Guru was summoned to explain himself, and he is remembered to have taken Bhai Lalo's coarse bread
+
+V4 8 (modified: reorder only; 'There' not added, since the courts sentence and the humbling are not tied to one scene)
+OLD: In the janamsakhis Malik Bhago, humbled, came to realise the Guru's spiritual depth. The Guru's teaching that there was no Hindu and no Muslim, it is told, was questioned at three courts, and one of them was the court of Malik Bhago in Eminabad.
+NEW: The Guru's teaching that there was no Hindu and no Muslim, it is told, was questioned at three courts, and one of them was the court of Malik Bhago in Eminabad. In the janamsakhis Malik Bhago, humbled, came to realise the Guru's spiritual depth.
+
+V4 9 (modified: order kept as team version and v1, preserved then covered; the third spelling of the name cut)
+OLD: was made into a gurdwara remembered as Bhai Lalu Di Khoi, and the well from which the Guru is said to have drunk is still preserved within it.
+NEW: was made into a gurdwara, and within it the well from which the Guru is said to have drunk was preserved.
+
+V4 10 (applied)
+OLD: One visitor came to the gurdwara through the town. Old men in a market guided him and his companion into an alley, where there was a lock at the entrance of the gurdwara, the site of the house of Bhai Lalo. Far from being a worn down place, it was in good shape, counted among the most popular Sikh shrines in Pakistan and visited by hundreds of devotees of Nanak. The gurdwara was kept locked at all times, and the keys were probably with members of the Sikh community at the nearby Gurdwara Rori Sahib.
+NEW: One visitor found his way to it through the town: old men in a market guided him and his companion into an alley, where there was a lock at the entrance of the gurdwara, the site of the house of Bhai Lalo. The gurdwara was kept locked at all times, and the keys were probably with members of the Sikh community at the nearby Gurdwara Rori Sahib. Yet far from being a worn down place, it was in good shape, counted among the most popular Sikh shrines in Pakistan and visited by hundreds of devotees of Nanak.
+
+V4 11 (modified: the two accounts not merged, since the festivals are told of Pakistan at large; 'several' dropped and 'Across Pakistan' added to end the clash with 'thousands')
+OLD: At pilgrimage time several Sikhs came to pay tribute to the memory of Guru Nanak and Bhai Lalo. Sikhs from abroad came to Pakistan for festivals such as Baisakhi and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims. The tradition of *langar*, the free communal kitchen, is believed to have begun with Guru Nanak.
+
+The hospitality of Lalo's house lived on among the Guru's followers. In Aurangzeb's reign
+NEW: At pilgrimage time Sikhs came here to pay tribute to the memory of Guru Nanak and Bhai Lalo. Across Pakistan, Sikhs from abroad came for festivals such as Baisakhi and the birthday of Guru Nanak, which were attended by thousands of Indian pilgrims.
+
+The tradition of *langar*, the free communal kitchen, is believed to have begun with Guru Nanak, and the hospitality this house remembers was prized by his followers too. In Aurangzeb's reign
+
+V4 6, partly rejected: the bhajan sentence is unchanged. In the team version Lalo sings a bhajan of Kabir as he sweeps and Nanak asks him to lead "one of Bhagat Kabir's hymns" at two different moments. V4's merge would make the requested hymn the bhajan. Only the prescience clause is cut (see above).
+V4 11, merge rejected: the festivals are told of Pakistan at large, not of this gurdwara, so they stay a separate sentence. The langar sentence was moved as V4 asked, in V1 issue 2's wording, without "lived on among".
+V4 4, modified: "the two companions who travelled with him" is rejected because the team version says only "his two companions".
+V4 9, modified: the well is kept in the order the team version and v1 give it, preserved and then covered.
+
+Totals: applied V1 1, V1 2, V1 notes 1 and 2, V4 1, 3, 5, 10; modified V4 2, 4, 7, 8, 9, 11; partly rejected V4 6.

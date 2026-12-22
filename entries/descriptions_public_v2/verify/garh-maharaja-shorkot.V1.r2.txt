@@ -1,0 +1,36 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [consensus / merged accounts, rule 4] "Sultan Bahu's shrine has a history bound to the wandering of the Chenab: the river's floods forced the tomb to be moved and rebuilt more than once. One wonder is told of the river in flood: seventy years after the saint's death, it is said, his coffin was taken out of the grave, and all who saw it were astonished that his whole body was sound. Accounts of where his grave has lain differ, ..." -> This sentence was moved in round 1. It now comes straight after the floods that forced the tomb to be moved, it is tied to them by "of the river in flood", and the next sentence is about where his grave has lain. A reader will take the opening of the coffin as one of the moves of the tomb. The team version keeps the two apart. Its "Where the Sources Disagree" section lists them as rival accounts under "The moving of the tomb", where Sharib records one opening of the grave and "says nothing of a reburial or a rebuilding". The v1 consensus choice, which stands, says the incorrupt body is "kept only as a framed wonder ..., in its own paragraph, not joined to the moves and not counted as one of them". The framing ("One wonder is told", "it is said") is correct, but the placement merges the two accounts. -> In "The Shrine and Devotion", delete the sentence "One wonder is told of the river in flood: seventy years after the saint's death, it is said, his coffin was taken out of the grave, and all who saw it were astonished that his whole body was sound." In "The Seeker", replace the paragraph's last sentence "He died in 1691 and was buried in his homeland; accounts of the year of his death differ." with: "He died in 1691 and was buried in his homeland; accounts of the year of his death differ. It is told that seventy years after his death, when the Chenab was in flood, his coffin was taken out of the grave, and all who saw it were astonished that his whole body was sound." The paragraph then runs to about 860 characters, under R4. Every word is from the team version and v1, and the prose length does not change.
+
+NOTES:
+1. [precision, optional] "Wonders are told of this too:". This sentence was changed in round 1. "Of this" now ties the wonders to his ploughing and livelihood, and the plural suggests more than one. The team version tells one ("One of the wonders told of him finds him at the plough"). Closer to the source: "A wonder is told of this too:".
+2. [referent, minor] "His father was Bayazid Muhammad, though accounts of his name differ. He was an official of the Mughal administration ..." In the first sentence, "his name" most naturally means the father's name, and the next "He" means the father. "The father settled at Multan" settles it a sentence later. Acceptable as it stands. If the coordinator wants it beyond doubt: "though accounts of the father's name differ".
+3. [round 1 changes checked] Every other change is supported and introduces no fault:
+   - The father sentences.
+   - The name clause placed before the saint's own words, which stay verbatim and rightly attributed.
+   - "Ali", "Shah Habibullah" and "Abdul Rahman Qadiri" with the honorifics dropped. The Delhi master is now named only as Abdul Rahman Qadiri. With the chain sentence cut, he is not merged with or split from any other figure.
+   - "it is known as the Sarwari Qadiri, though accounts of its name differ" keeps the consensus clause.
+   - The four wives and eight sons are moved, with Sharib's count.
+   - The plough legend is moved, still framed ("it is said", "the story ends").
+   - The 1870s sentence (Lahori 1875, firm) and "He was counted then".
+   - "In one performance" matches the team's "derives her speech from Sultan Bahu ... comparing them with the genuine believer".
+   - "The jugular vein is an allusion to the Quran" (the team gives the allusion).
+   - "He wrote books as well" (v1 note 1, applied).
+   - "In his verse he sings that the heart in which the Beloved dwells needs no other pilgrimage" (the site's words, the cut half removed).
+   - "In them" now refers to the works and the diwan just named, which is right.
+4. [quotation] Checked by script against the team version and the v1 file:
+   - The Punjabi line, the alif saying, Alam's lines, Abbas's transliteration and its English rendering are byte for byte as in the team version.
+   - The site's jasmine line and Schimmel's stanza match v1, with the em dashes turned to commas as the recorded v1 choice allows.
+   - The Alam credit is correct. No other rendering carries a credit, as in v1.
+5. [cuts] The spiritual heart and core identity survive:
+   - who he was, and where he was born and lies
+   - the Qadiri and Sarwari Qadiri tradition
+   - the search for a master and dispossession
+   - tawakkul
+   - Hoo and dhikr
+   - love over learning
+   - the master who plants God in the heart
+   - the shrine's prayer, qawwali, abyat, langar and spring ʿurs
+   The cut chain, khalifa, sons' names, fort of Shorkot, twenty four titles, the learning dispute and the teaching against rag are intended omissions. None leaves a sentence misleading. The Hijri date and the Ravi and Chenab distance were never in v1.
+6. [language] No citation, source narration, signposting, archive or uncertainty language remains. No dashes. Nothing rests on a reading the team version marks uncertain: the word printed as hua, the book title "printed as", Naurang and Mulla Maani, and the uncertain son are all absent.

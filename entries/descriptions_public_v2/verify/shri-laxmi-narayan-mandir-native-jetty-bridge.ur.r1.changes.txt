@@ -1,0 +1,9 @@
+Urdu round 1 fixes (coordinator; V2 r1 PASS, V3 r1 FAIL)
+V3 1. applied: "سندھی ہندوؤں کی روانگی نے اصل زور جنوری 1948 کے کراچی فسادات کے بعد پکڑا۔" ("started leaving especially after", without contradicting the 246,000 already gone).
+V3 2. applied: "رامہ پیر دراصل رام دیو پیر ہی ہیں، اور سندھ میں آج بھی رامہ پیر کے نام سے معروف ہیں۔"
+V3 3. applied in part: "یہاں رام دیو پیر اب ان مندروں میں جگہ پا چکے ہیں ..." without V3's "بھی", which the English lacks.
+V3 4. applied: "اسلامی تصوف کے ایک ماہر نے".
+V3 5. applied: "شرڈی".
+V3 6. applied: "ہندوستان سے مسلمان مہاجروں کی آمد".
+V3 7. applied: "شری لکشمی نارائن مندر ایک چھوٹی مگر بے مثال یادگار ہے۔ ... اپنی جگہ قائم ہے، اور آج بھی ایسی برادری ..." ("endures" carried by "اپنی جگہ قائم ہے").
+V3 8. applied: "ہندوستان سے آئے مہاجرین نے".

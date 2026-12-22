@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff of verify/bibi-pak-daman.ur.r2.backup.md against bibi-pak-daman.ur.md: exactly one line differs (para 41), and within it only the sentence listed in bibi-pak-daman.ur.r2.changes.txt. The change is a word-order move ("اسی فرق سے جڑے" placed before "پرانے تنازعات"); no word is added or dropped. Nothing else moved.
+2. Fidelity of the changed sentence "اسی فرق سے جڑے پرانے تنازعات چلے آ رہے ہیں کہ بی بیاں کون تھیں اور مزار پر حق کس کا ہے۔" against English para 41 "Old disputes have gathered around this difference, over who the Bibis were and over who may claim the shrine.": پرانے تنازعات = old disputes; اسی فرق = this difference, which still points back to the Shia devotion and Sunni administration of the previous two sentences; "سے جڑے" (connected to) keeps the English "around" without saying the difference caused the disputes, so no cause is added; both subjects of dispute are present (who the Bibis were, who may claim the shrine). "چلے آ رہے ہیں" carries the long-running sense of "have gathered"; this wording was already accepted by V2 r2 and the reorder does not change it.
+3. Nothing added or lost.

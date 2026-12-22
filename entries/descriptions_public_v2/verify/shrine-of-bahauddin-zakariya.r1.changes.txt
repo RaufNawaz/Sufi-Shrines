@@ -1,0 +1,186 @@
+Round 1 changes to entries/descriptions_public_v2/shrine-of-bahauddin-zakariya.md (backup: verify/shrine-of-bahauddin-zakariya.r1.backup.md)
+
+1. [V4 1 applied; V4 12 adapted (the Overview no longer repeats the faqirs saying kept in the body)]
+OLD: He lived from around 1170 to 1267. He moved among sultans and was himself extremely rich, yet he held that for those who have embraced poverty the presence and the absence of wealth are the same, and he used his riches in charity and hospitality.
+NEW: Living from around 1170 to 1267, he moved among sultans and was himself extremely rich. Yet in his view worldly wealth had no reality, and he used his riches in charity and hospitality.
+
+2. [V4 2 applied]
+OLD:  His grandfather, Kamal al-Din Ali Shah Qureshi, a dervish by nature,
+NEW:  His grandfather, a dervish by nature,
+
+3. [V4 2 applied]
+OLD:  His father was Shaikh Wajih al-Din Muhammad and his mother Bibi Fatima, whose father is most often named Maulana Husam al-Din Tirmizi.
+NEW: CUT
+
+4. [V4 3 applied]
+OLD: His father died when he was twelve. As a boy he memorised the Quran.
+NEW: As a boy he memorised the Quran. His father died when he was twelve.
+
+5. [V4 4 applied]
+OLD:  On his travels he met the dervishes of Khurasan, Bukhara, Mecca, Medina and Bait al-Muqaddas, Jerusalem.
+NEW: CUT
+
+6. [V4 5 adapted (Umar is not identified with the master in the team version; the name is dropped, not identified)]
+OLD: and the Prophet told Umar to clothe
+NEW: and the Prophet gave the order to clothe
+
+7. [V4 6 applied]
+OLD: Bahauddin had the qalandar's garment taken off him and brought him
+NEW: Bahauddin had him put off the qalandar's garment and brought him
+
+8. [V4 7 applied]
+OLD: Coming from Baghdad, he took up permanent residence in Multan, and many became his disciples.
+NEW: At Multan he took up permanent residence, and many became his disciples.
+
+9. [V4 8 adapted (sentence recast so that 'who' cannot attach to Farid)]
+OLD: Unlike the Chishtis, who embraced absolute poverty and kept their distance from the courts, he represented the Suhrawardi temper.
+NEW: The Chishtis, the order of his friend Baba Farid, embraced absolute poverty and kept their distance from the courts, but he represented the Suhrawardi temper.
+
+10. [V4 11 (referent after the move: 'His own life' contrasted with the wealth paragraph, which now follows)]
+OLD: His own life was one of simplicity and contentment, and he ate very little, but strong food.
+NEW: He himself lived with simplicity and contentment, and he ate very little, but strong food.
+
+11. [V4 9 adapted ('absorption in God' and 'known for' not used; the team version's words shortened)]
+OLD: and forbearance and patience, ardour and longing, rapture and absorption were his marked qualities.
+NEW: and patience, longing and absorption were his marked qualities.
+
+12. [length restored after cuts (team version: 'he was very charitable and unconcerned with the world')]
+OLD: He gave thanks in every condition and greatly honoured
+NEW: He was very charitable and unconcerned with the world. He gave thanks in every condition and greatly honoured
+
+13. [V4 9 applied (cut)]
+OLD:  In his early life he fasted much, but in his last years he did not fast daily.
+NEW: CUT
+
+14. [V4 10 applied (the gloss moved to the opening)]
+OLD: At Delhi he once sat in judgement at a trial.
+NEW: At Delhi he once sat in judgement at a *mahzar*, a gathering of *ulama* and Sufis called to decide an important dispute.
+
+15. [V4 10 applied (MOVED to the trial's opening sentence)]
+OLD:  Such an assembly, a *mahzar*, was a gathering of *ulama* and Sufis called to decide an important dispute.
+NEW: CUT
+
+16. [V4 10 adapted ('involved in the charge' for 'at the centre of the charge', which says more than the team version)]
+OLD: questioned the woman in the case,
+NEW: questioned the woman involved in the charge,
+
+17. [V4 11 applied (letters now precede the trial; the serpent saying MOVED to close the trial paragraph; 'he' made 'Bahauddin')]
+OLD:  At this one Bahauddin met a man who had questioned his riches in letters.
+NEW:  Hamid ad-Din was at the same assembly, and there Bahauddin defended his wealth in words that show how he held it: "Although wealth is a serpent, someone who has learnt the incantation to overcome the venom, need not have any fear from the serpent." It is told that in the end, pressed further, Bahauddin was left without a reply.
+
+18. [V1 note 4 applied]
+OLD: is an obstacle to union with God
+NEW: is held to be an obstacle to union with God
+
+19. [V4 11 (MOVED into the trial paragraph)]
+OLD: When the two men met at Delhi, Bahauddin defended his wealth in words that show how he held it: "Although wealth is a serpent, someone who has learnt the incantation to overcome the venom, need not have any fear from the serpent." It is told that in the end, pressed further, he was left without a reply. 
+NEW: CUT
+
+20. [V4 12 applied]
+OLD: , and the company of a snake harms the one who does not know its charm
+NEW: CUT
+
+21. [V4 13 applied]
+OLD: in honour of Ghaus al-Azam Shaikh Abd al-Qadir Jilani,
+NEW: in honour of the saint Shaikh Abd al-Qadir Jilani,
+
+22. [V4 13 applied]
+OLD: Another couplet opens with a plea to the Shah of Jilan for help:
+NEW: Another couplet opens:
+
+23. [V4 13 applied (the sense now follows the line)]
+OLD: Accounts of his attitude
+NEW: It is a plea to the Shah of Jilan for help. Accounts of his attitude
+
+24. [V4 14 applied]
+OLD: One of them, Abu Bakr, who came from Multan to visit Nizam ad-Din's teacher, recalled
+NEW: One of them, Abu Bakr of Multan, recalled
+
+25. [V4 15 applied]
+OLD:  In the same period Bahauddin and Muin al-Din Chishti were both preaching divine love and union.
+NEW: CUT
+
+26. [V4 16 adapted (names cut; 'the stories of four of them follow' not used, as signposting)]
+OLD:  Among them were Sayyid Jalal al-Din Surkh Bukhari, Lal Shahbaz, Shaikh Hasan Afghan and the Persian poet Fakhr-ud-Din Iraqi.
+NEW: CUT
+
+27. [referent after V4 16 (the list of names is gone)]
+OLD: Hasan Afghan could neither read nor write,
+NEW: One of them, Hasan Afghan, could neither read nor write,
+
+28. [referent after V4 16 (paragraph before ends on Lal Shahbaz)]
+OLD: Sayyid Jalal al-Din Surkh Bukhari came to Multan and became his *murid*, his disciple.
+NEW: Another, Sayyid Jalal al-Din Surkh Bukhari, came to Multan and became Bahauddin's *murid*, his disciple.
+
+29. [V4 17 applied; V1 note 2 applied (name for 'His', since the sentence before is about Iraqi)]
+OLD: where he met Sadruddin Qonawi and perhaps Jalaluddin Rumi. The master's own line stayed in Multan.
+NEW: where he perhaps met Jalaluddin Rumi. Bahauddin's own line continued through his sons.
+
+30. [V4 18 adapted (consensus clause kept; 'by most accounts' not used; name for 'He', since the paragraph before ends on Shah Rukn-e-Alam)]
+OLD: He died at Multan in 1267, full of years and honour; accounts of the year of his death differ. The day of his death was the seventh of Safar, the second month of the Islamic year.
+NEW: Bahauddin Zakariya died at Multan in 1267, full of years and honour, on the seventh of Safar, the second month of the Islamic year; accounts of the year of his death differ.
+
+31. [V4 18 applied]
+OLD: and by Aurangzeb's reign many
+NEW: and centuries later many
+
+32. [V4 19 applied (the CUT option; the present tense rewording would turn a seventeenth century description into a claim about today)]
+OLD:  In Aurangzeb's reign the resting place lay inside the fort, and over the tomb, where divine lights were held to be made manifest, a lofty dome of brick and lime had been raised.
+NEW: CUT
+
+33. [V4 20 adapted (cut: 'have visited' would make a present claim from an undated source, and no firm time anchor is available)]
+OLD:  Thousands of devotees visited the shrine every day.
+NEW: CUT
+
+34. [V4 23 applied]
+OLD: drawn to the holy mound
+NEW: drawn to the place
+
+35. [V4 21 applied]
+OLD: The tomb has had its keepers and its petitioners. ... and there he would be buried. (whole paragraph)
+NEW: CUT
+
+36. [V4 22 applied (cut; V1 note 3 falls away with it)]
+OLD:  One saint, it is told, spent the night of Eid there in the remembrance of God.
+NEW: CUT
+
+37. [V4 22 adapted ('during a war of succession' is not in the team version; Dara Shikoh and the date cut instead)]
+OLD: When the imperial camp lay near Multan in the pursuit of Dara Shikoh, the emperor went on the ninth of Muharram to visit the tomb, and there sought
+NEW: An emperor came too: with the imperial camp near Multan, he went to visit the tomb and there sought
+
+38. [V1 note 1 applied]
+OLD: The Punjabi poets remembered the pilgrimage too.
+NEW: The Punjabi poets remembered him too.
+
+39. [V4 11 applied]
+OLD: Master of Multan order: khanqah, temper and wealth, own life, rules, trial, letters, serpent ...
+NEW: MOVED: khanqah, own life ('He himself lived ...'), rules, temper and wealth ('The Chishtis ...'), the letters ('His wealth was enough ...'), the trial, the trial's close with the serpent saying, the sayings on wealth
+
+40. [V4 23 applied]
+OLD: Shrine order: mausoleum, pilgrims, temple, keepers, travellers, poets, Five Pirs and Sindh, close
+NEW: MOVED: mausoleum, temple ('It is one of the most popular Muslim shrines ...'), pilgrims, travellers, poets, Five Pirs and Sindh, close
+
+41. [length restored to keep R1 at or above 0.57, from v1 and the team version]
+OLD: accounts of how the office came to him differ.
+NEW: accounts of how the office came to him differ. He also had a *madrasa*, a school, in Multan, where the children of the local Nawab and other important officials were taught.
+
+42. [length restored to keep R1 at or above 0.57, from v1 and the team version]
+OLD: the two poles of early Indian Sufism. Their spheres
+NEW: the two poles of early Indian Sufism. The Chishti Khwaja Qutb al-Din Bakhtiyar Kaki, coming from Baghdad through Khurasan, reached Multan and formed a friendship with him there. Their spheres
+
+43. [length restored to keep R1 at or above 0.57, from v1 and the team version]
+OLD: he stayed in his master's circle for nearly twenty five years.
+NEW: he stayed in his master's circle for nearly twenty five years and dedicated *qasidas*, odes, to him.
+
+44. [referent after V4 11 (the paragraph before now ends on Hamid ad-Din)]
+OLD: At Delhi he once sat in judgement
+NEW: At Delhi Bahauddin once sat in judgement
+
+45. [referent after V4 8 ('he' could be read as Baba Farid)]
+OLD: kept their distance from the courts, but he represented
+NEW: kept their distance from the courts, but Bahauddin represented
+
+46. [referent after V4 22 (the sentence before is about the emperor)]
+OLD: His image travels beyond Multan too: at Uch
+NEW: The saint's image also travels beyond Multan: at Uch
+

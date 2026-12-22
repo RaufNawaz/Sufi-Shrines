@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff: only line 9 differs from verify/garh-maharaja-shorkot.ur.r2.backup.md, and only through the listed swap "بیان کیا جاتا ہے کہ" -> "روایت ہے کہ". The rest of the file is byte identical.
+2. "روایت ہے کہ سلطان باہو کا نام بی بی راستی ہی نے رکھا تھا، اگرچہ اس بارے میں بیانات مختلف ہیں۔" is natural, grammatical Urdu. The echo between "بیان کیا جاتا ہے" and "بیانات" is gone, so V3 r2 issue 1 is resolved.
+3. Paragraph check: "روایت" now appears only once in this paragraph, so no new repetition. The surrounding sentences (ولیہ مانی جاتی ہیں، باہو کے معنی ہیں ... ، سلطان باہو خود فرماتے ہیں) flow without a new fault. Across the article, "روایت ہے" also opens sentences in later paragraphs, but those paragraphs are far enough apart that this is acceptable.
+4. The r2 taste notes (two کے in "وہاں کے بیابان کے", the agent missing in paragraph 17) are untouched and remain optional.

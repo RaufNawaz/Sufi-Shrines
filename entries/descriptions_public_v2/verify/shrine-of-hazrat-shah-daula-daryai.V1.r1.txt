@@ -1,0 +1,20 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [attribution wording] "and he is said to have received the full measure of *faiz*, spiritual grace, from the Chishti order as well." The team version has "from the Chishti family" (The Spiritual Chain) and "from the Chishti line" (Where the Sources Disagree); v1 had "from the Chishtis". "Order" is a fair reading of a Sufi "family", and the sentence still presents the grace as received in addition, not as a rival order, so it is not an issue. If you want the closest wording: "from the Chishtis as well" (v1's, already passed).
+2. [framing] "One modern sketch of his life catches in a single line both how far his name reached and what he would not take for himself." The quotation is correctly from Malik's sketch (the team version's "Malik, from his sources") and verbatim: "Muslims as well as Hindus, became famous for his miracles and received large gifts" and "but refused to accept land grants". Brief rule 2 lets a quoted person stand unnamed. "Catches in a single line" is the writer's introduction, not a fact, and "how far his name reached" reads fairly as "popular among Muslims as well as Hindus". Acceptable. A plainer option: "One modern sketch of his life records both how far his name reached and what he would not take for himself."
+3. [continuity after a cut] "In the legend as colonial writers told it, the miracle continued in a changed form after the saint's death." The first half of the colonial legend (in his lifetime the first child born through his intercession would be a *chuha*) is cut, so "the miracle" points back to the folk belief in the paragraph before. That belief, that the first child would be born with the small head, does supply the referent, so the sentence does not mislead. Optional: "In the legend as colonial writers told it, this miracle continued in a changed form after the saint's death."
+4. [chronogram placement] "His death is marked by a chronogram ... *Khuda Dost*, Friend of God." This comes right after "in 1675". The chronogram encodes Lahori's 1075 AH, a rival year, but no year is given for it, which follows v1's recorded choice, so nothing false is stated. v1 had "also marked"; either wording passes.
+5. [gloss] "It honours a saint of the Mughal period, a Sufi or Muslim mystic, ..." The "or" is meant as a gloss, but a reader could take it as offering two alternatives. A suggested rewording: "a Sufi, a Muslim mystic, of the Mughal period". This is not a fidelity issue.
+6. Checked and supported: every other statement has support in the team version, including these:
+   - The twelve years at his master's feet (v1 judgement call 4).
+   - The deathbed glance, told as tradition and not given as the reason he left Sialkot.
+   - The Nala Dek bridge "by tradition" and the Deg bridge "above all", neither identified with the other.
+   - The rebuilding in 1898.
+   - The Auqaf takeover "since the middle of the twentieth century", and that it "could not wholly change".
+   - January 1839, with "Accounts differ".
+   - "In some periods" joined to the *faqir* begging passage, as v1 joined it.
+   - The verdict on 'Bain', given as one scholar's reading.
+   The consensus choices (1675, around 1581, Shah Saidan Sarmast, no settled order, a chain not given link by link) are kept. No source narration, archive talk, uncertain readings (Sayyidnam, Shahr Allah, the Raich, 1087 AH) or em or en dashes appear in the prose. The dropped verse chronogram and the dropped Setting, literature and later Legacy material are intended cuts. The spiritual heart and core identity are intact: a Sufi saint of Gujrat, a builder and benefactor whose shrine draws devotees and keeps a *langar* and an *ʿurs*.

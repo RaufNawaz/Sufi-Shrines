@@ -1,0 +1,42 @@
+OLD: Before Partition, Saidpur
+NEW: Before Partition in 1947, Saidpur
+
+OLD: After 1947 the temple ceased
+NEW: After Partition the temple ceased
+
+OLD: The local Hindu community has not been permitted to resume regular rituals there: in 2020 regular Hindu worship was still barred, and Hindu representatives continue to appeal. Rama himself, to whom the temple is dedicated, is honoured far beyond Saidpur: in the festivals of the Hindu year, on the pilgrimage to the goddess Hinglaj, and in the verse of Sufi poets, the mystics of Islam, who took up Ram as a name of God.
+
+## Rama and the Ramayana
+
+Ram is also a Hindu name of God. Sita, the wife
+NEW: The local Hindu community has not been permitted to resume regular rituals there: in 2020 such worship was still barred, and Hindu representatives continue to appeal.
+
+## Rama and the Ramayana
+
+Rama himself, to whom the temple is dedicated, is honoured far beyond Saidpur: in the festivals of the Hindu year, on the pilgrimage to the goddess Hinglaj, and in the verse of Sufi poets, the mystics of Islam, who took up Ram as a name of God.
+
+In the *Ramayana*, Sita, the wife
+
+OLD: Rama's name also runs through Sufi poetry, where Ram can stand as a name of God. The Sufi poet Bulleh Shah calls on Ram as one with himself:
+
+*When I realized this, I appealed to Ram: you and I are one, there is no one else in this house in the city of love* (translated by Christopher Shackle)
+
+Bulleh Shah sets the appeal to Ram beside the *tilak*, the mark Hindus wear on the forehead:
+
+*Sometimes you utter appeals to Ram, sometimes you put the tilak on your forehead.* (translated by Christopher Shackle)
+NEW: In Hindu usage Ram is also a name of God, and the name runs through Sufi poetry too, where Ram can stand for God. The Sufi poet Bulleh Shah sets the appeal to Ram beside the *tilak*, the mark Hindus wear on the forehead:
+
+*Sometimes you utter appeals to Ram, sometimes you put the tilak on your forehead.* (translated by Christopher Shackle)
+
+Elsewhere he calls on Ram as one with himself:
+
+*When I realized this, I appealed to Ram: you and I are one, there is no one else in this house in the city of love* (translated by Christopher Shackle)
+
+OLD: One *kafi* addresses him directly, *The whole world begs your favours, O Ram*. The name crosses
+NEW: One *kafi* addresses Ram directly: *The whole world begs your favours, O Ram*.
+
+The name crosses
+
+REJECTED: V4 r2 issue 7 (moving the Guru Nanak gloss forward): it makes the Zauqi Shah sentence a catalogue of eight commas (checker R5); the gloss stays at the second mention.
+
+Coordinator note: V4 r2 issues 1 to 6 applied in V4's wording (issue 2 with 'such worship' as given). V1 r2 PASS notes not applied (taste).

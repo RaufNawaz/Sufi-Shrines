@@ -1,0 +1,44 @@
+Urdu round 1 changes, shrine-of-pir-sher-muhammad (after V2 r1 FAIL, 1 issue; V3 r1 FAIL, 7 issues)
+Backup: /home/claude/bin/shrine-of-pir-sher-muhammad.ur.before.r1.md
+
+1. V2 issue 1 (omission: the invocation's praise of Baba Farid lost), verifier's wording.
+OLD: جس میں بابا فرید کو شکر گنج کہہ کر یاد کیا گیا ہے:
+NEW: جس میں بابا فرید کی مدح کی گئی ہے اور انہیں شکر گنج کہا گیا ہے:
+
+2. V3 issue 1 (calque, names cut off by یعنی), verifier's wording.
+OLD: پیر شیر محمد دو صوفی سلسلوں سے وابستہ تھے، یعنی قادری اور چشتی۔
+NEW: پیر شیر محمد قادری اور چشتی، دونوں صوفی سلسلوں سے وابستہ تھے۔
+
+3. V3 issue 2 (tangled appositive), verifier's wording.
+OLD: اور صوفی سلسلوں کے باطنی سلوک کی تربیت بھی پائی، وہی سلسلے جن کے ذریعے مرشد کی تعلیم مریدوں تک پہنچتی ہے۔
+NEW: اور ان صوفی سلسلوں میں باطنی سلوک کی تربیت بھی پائی جن کے ذریعے مرشد کی تعلیم مریدوں تک پہنچتی ہے۔
+
+4. V3 issue 3 (ambiguity: scholars "of" the order read as adherents), verifier's wording.
+OLD: اس سلسلے کے دو محققین کے بقول
+NEW: چشتی سلسلے پر تحقیق کرنے والے دو محققین کے بقول
+
+5. V3 issue 4 (calque "decades around his life"), verifier's wording. Checked against the English: the paragraph runs from the 1840s to printing "within his lifetime", so "during and somewhat before his time" keeps the meaning; no fact added.
+OLD: پیر شیر محمد کی زندگی کے آس پاس کی دہائیوں میں پنجاب کی صوفی روایت بدل رہی تھی۔
+NEW: پیر شیر محمد کے زمانے میں اور اس سے کچھ پہلے کی دہائیوں میں پنجاب کی صوفی روایت بدل رہی تھی۔
+
+6. V3 issue 5 (nonsensical "outside Sharaqpur too" + repetition of پنجاب کے مزارات), verifier's wording for the first sentence. Departure: the next sentence also began "پنجاب کے دوسرے مزارات", so V3's wording would have made the repetition worse; it now reads "صوبے کے دیگر مزارات" (same meaning, "other shrines in the Punjab").
+OLD: شرقپور سے باہر بھی پنجاب کے مزارات کے اپنے دستور ہیں۔ پنجاب کے دوسرے مزارات کے گدی نشینوں کی طرح
+NEW: پنجاب کے دوسرے مزارات کے بھی اپنے اپنے دستور ہیں۔ صوبے کے دیگر مزارات کے گدی نشینوں کی طرح
+
+7. V3 issue 6 (name repeated in consecutive sentences), verifier's wording.
+OLD: شیخ عبدالقادر جیلانی اسی سلسلۂ قادریہ کے بانی ہیں جس سے پیر شیر محمد وابستہ تھے۔
+NEW: یہ وہی بزرگ ہیں جن کے قائم کردہ سلسلۂ قادریہ سے پیر شیر محمد وابستہ تھے۔
+
+8. V3 issue 7 (calqued indefinite article; unclear یہاں), verifier's wording.
+OLD: پنجاب کے ایک شاعر وارث شاہ نے بھی یہاں کے اولیاء کی تعریف کی ہے۔
+NEW: پنجاب کے شاعر وارث شاہ نے بھی اس خطے کے اولیاء کی تعریف کی ہے۔
+
+9. V3 note (عقیدت repeated in one sentence). Departure: V3 suggested زائرین for عقیدت مند, but the English says "devotees", not visitors; kept عقیدت مند and replaced خراجِ عقیدت instead.
+OLD: جہاں عقیدت مند صاحبِ مزار کو خراجِ عقیدت پیش کرنے
+NEW: جہاں عقیدت مند صاحبِ مزار کو سلام پیش کرنے
+
+10. V3 note (بڑی تعداد میں امڈ آتے redundant), V3's first option.
+OLD: جس میں عقیدت مند بڑی تعداد میں امڈ آتے ہیں۔
+NEW: جس میں عقیدت مند جوق در جوق آتے ہیں۔
+
+Not applied (taste, or would lose a name): V3 note on شاخ twice ("فخری ذیلی شاخ" would drop the name "Nizami Fakhri" as the English gives it); شکر گنج کے لقب سے (superseded by V2 issue 1); قصہ for نظم (English says "poem"); the faint-English notes V3 itself calls within current usage; V2 notes (style, none a fault).

@@ -1,0 +1,15 @@
+VERDICT: PASS
+This is the round 2 confirming round (V2, Urdu fidelity), on the sentences changed after round 1 only.
+ISSUES: none
+NOTES:
+- Step 1 (diff): the backup verify/gurdwara-dera-sahib.ur.md.r1.backup and the current gurdwara-dera-sahib.ur.md differ in exactly 12 paragraphs (lines 3, 9, 15, 33, 35, 39, 41, 45, 47, 49, 51, 55, 57 of 61; line count unchanged). Every difference is a sentence listed in verify/gurdwara-dera-sahib.ur.r1.changes.txt (issues 1, 2, 3, 4+17, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16a, 16b, 17a, 17b), and each NEW text matches the file exactly. Nothing else moved; headings and both verse lines are untouched. Issue 10 (rejected) left سمادھ unchanged, as the change list says.
+- Issue 3, Overview: "For Sikhs it is a place of profound solemnity, marking an event ..." is now "سکھ یہاں نہایت ادب اور سنجیدگی سے حاضری دیتے ہیں، کیونکہ یہ مقام اس واقعے کی یاد دلاتا ہے". This moves the claim from what the place means to Sikhs to how Sikhs behave when they come, and ادب (like the earlier احترام, which round 1 passed) is the translator's addition. No new fact results: the same English sentence says pilgrims come to the place, and the کیونکہ clause ties the solemnity to the event as the English does. So this is not an issue, but a version closer to the English is available if wanted: "سکھ اس مقام کو نہایت سنجیدگی اور احترام کی نظر سے دیکھتے ہیں، کیونکہ یہ اس واقعے کی یاد دلاتا ہے ..."
+- Issue 7: "is disputed, as are the name and office" is now "اس بارے میں اختلاف ہے؛ ... کے بارے میں بھی روایتیں متفق نہیں". The second clause says the traditions disagree, where the English says only "disputed". The content (the name and office are not settled) is the same, and Sikh tradition is the subject of the next sentence, so this is acceptable.
+- Issue 8: "has his own place in this part of the story" is now "کا ذکر بھی آتا ہے" (is also mentioned). This is slightly weaker than "his own place" but loses no fact, and the next sentence gives his role.
+- Issue 4+17: "اپنی جگہ گدی پر بٹھا دیا" keeps "to stand in his own place", with اپنی referring to Ram Das, the subject, as in the English. بیان کیا جاتا ہے keeps the "It is told" hedge over both the stanza and the seating.
+- Issue 5: the "It is said" hedge still governs both the journey and the kafi. "then being compiled" is kept as تدوین کے دنوں میں, and "for inclusion" as اس غرض سے.
+- Issue 9: the hedge روایت ہے still covers both the river and the lost body. رخصت ہوئے is a death euphemism consistent with "his end ... came in the River Ravi".
+- Issue 13: ہر کسی کے لیے کھلا نہیں تھا renders "closed to others"; the next sentence names who could pass, so the scope is the same.
+- Issue 14: the police, the barbed wire, the barricade and the single road are all kept.
+- Issue 16b: ذرا سا ابھار ("a slight bulge") for "a small bulge" is within range. A small size is kept, not lost.
+- Issues 1, 2, 6, 11, 12, 15, 17a, 17b: same facts, names, numbers and hedges as the English. Issue 12 now correctly reads "from India and other parts of Pakistan".

@@ -1,0 +1,36 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [1/3 encyclopedic digression] "Gorakhnath's name reaches well beyond this hill. One tradition tells that he sent an invisible army to help Goga Pir against Rai Pithora. Another holds that the goddess Hinglaj ... though historically Gorakhnath lived and preached long before Nanak's time." -> A whole paragraph about places and people far from this hill. Goga Pir, Rai Pithora, Hinglaj, Thatta and two Sanskrit text titles are named and never explained, and the paragraph breaks the line from "His followers, the Naths" to "Tilla Jogian became their principal seat". -> CUT the whole paragraph.
+
+2. [4 term used before it is explained] "He was the head of the *Kanphata* yogis, and he is believed to be an avatar" -> "Kanphata" appears here unexplained and is only glossed two paragraphs later ("Its *Kanphata*, or 'split-eared', ascetics..."). -> Replace with: "He is believed to be an avatar"
+
+3. [1 repetition] "It was the most important place of pilgrimage for jogis in the Punjab." -> Repeats what the opening already says ("the foremost centre of Hindu yogis in the whole of the Punjab"). -> CUT
+
+4. [4/7 unexplained name, confusing] "The hill enters Guru Nanak's story by another road as well. It is told that Tripta came with her husband to Tilla Jogian, and that there the couple paid for the jogis' food for one day, as a result of which the jogis prayed all night to bless the young couple." -> The reader is never told who Tripta is, so "the young couple" means nothing. The aside also stalls the move into the Ranjha story. -> CUT both sentences.
+
+5. [1 trivia] "Tradition counts Bal Nath as the fourth guru of the hill, which it also calls Tilla Guruan, the mound of the gurus." -> A catalogue detail that does nothing for the arrival scene. -> CUT
+
+6. [4/7 unexplained titles, tense break] "When Ranjha arrives, "They were all engaged in religious contemplation and prayers. They were reading Gayan Gita Bhagvat and Bharat."" -> The scripture titles are unexplained and garbled for a general reader, and the past tense jars against the present-tense narration. -> Replace with: "When Ranjha arrives they are all engaged, in the poem's words, "in religious contemplation and prayers.""
+
+7. [1 list of names] "and go on long pilgrimages to Jagannath, Godavari, Ganges and Jamna." -> A list of four places that a reader cannot place. -> Replace with: "and go on long pilgrimages."
+
+8. [5 quotation not introduced; typos] "*God has made his abode in this body of dust He is in every thing as a thread runs through the beads.*" -> The second verse follows the first with no introduction, so the reader cannot tell why it is there. It is also missing a full stop, and the first verse has "ones" where it needs "one's". -> Put the line "The same verses find God within the body:" before the second verse, and change the verse to "*God has made his abode in this body of dust. He is in every thing as a thread runs through the beads.*" In the first verse, change "using ones meagre body" to "using one's meagre body".
+
+9. [3 paragraph does not follow from the one before] "The chelas turn on their guru, piercing him with shameless taunts" -> The reason they turn on him (they have waited eighteen years for what Ranjha has just been given) was set out four paragraphs earlier, so here their anger seems to come from nowhere. -> Replace with: "The chelas, still waiting after eighteen years, turn on their guru, piercing him with shameless taunts"
+
+10. [3 order] "A popular belief of the Punjab countryside holds that fakirs, the wandering mystics, and jogis can, by the force of their piety, make the Moving Finger of Destiny cancel what it has written. At last Ranjha makes haste to leave Tilla" -> The belief explains the answered prayer in the paragraph before, but it comes after that prayer and is joined to Ranjha's departure, where it makes no sense. -> Move it so it opens the prayer paragraph: "A popular belief of the Punjab countryside holds that fakirs, the wandering mystics, and jogis can, by the force of their piety, make the Moving Finger of Destiny cancel what it has written. At the hill, a prayer is answered aloud. Bal Nath prays, ..." The last paragraph then begins "At last Ranjha makes haste to leave Tilla".
+
+11. [5 introduction obscures the quotation] "The lyric then names the authority a *pir*, a Sufi spiritual guide, must satisfy:" -> The wording is abstract, and the reader has not been told that "guru Gorakh" is the Gorakhnath of the hill. -> Replace with: "The lyric then ties the Sufi's own guide, his *pir*, to the yogis' master, Gorakhnath:"
+
+12. [1/2 glossary catalogue near the end] "Its vocabulary is theirs too. The 'unstruck music' is the mystical sound ... transcending the three *gunas*, the qualities that govern worldly existence." -> This glosses four terms that appear in none of the quoted lines. It reads as a glossary and drags just as the article should be closing. -> Replace the whole paragraph with: "Bulleh Shah's verse draws on the yogis' own world, with its ochre dress, matted hair and ashes."
+
+13. [7 typo] "by the early twenty first century" -> Replace with: "by the early twenty-first century"
+
+NOTES:
+- The opening works. It says what the place is, whose it was and why people came. "Some 975 metres above sea level" could go, but one figure does no harm.
+- "Renunciants" in the opening is a little stiff for a general reader. "Ascetics", which the title already uses, would read more easily.
+- "Put on displays" (Aurangzeb paragraph) is vague, but no fix is possible without adding fact.
+- The quotations are about right in number for the material: two from Waris Shah, two from Bulleh Shah, and four short lines of prose. The "dead while alive" verse and "Hir has captivated my heart" carry the heart of the piece well.
+- The close is short and right. "Erotic passion" may startle some readers, but it is the team's wording.
+- Ranjha's initiation is told twice, once in summary and then in full. With the cuts above, the repeat feels deliberate rather than accidental.

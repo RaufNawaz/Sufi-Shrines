@@ -1,0 +1,16 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble, opening] "Pilgrims honour her tomb as the resting place of a holy woman, and, with the tombs around it, draws lovers of architecture and history as much as pilgrims." -> the r3 rewording dropped the subject of "draws", so the sentence now says that pilgrims "draws" lovers of architecture; it is ungrammatical in the one paragraph every reader reads. It also sets up a near word-for-word echo with the closing paragraph ("honour it as the resting place of a holy woman of the Bukhari line") -> exact fix: "Pilgrims revere her as a holy woman, and her tomb, with those around it, draws lovers of architecture and history as much as pilgrims." (her tomb stays inside the group, as V1 r1 note 1 requires; length unchanged within a word or two)
+
+2. [stumble, ending] "Pilgrims who come to Uch to visit the shrines of the sayyids honour it as the resting place of a holy woman of the Bukhari line," -> this paragraph follows directly on the photograph story, whose last nouns are "the photograph" and "the shaykh", so "it" reads first as the photograph; the reader has to go back to find that the tomb is meant -> exact fix: "Pilgrims who come to Uch to visit the shrines of the sayyids honour the tomb as the resting place of a holy woman of the Bukhari line,"
+
+NOTES:
+- All six r3 changes were applied; the shaykh/Sufi gloss, the Allahabad sentence and the shortened close now read cleanly. "A day's journey" in place of "excursion" is fine. The r3 "group of tombs" wording was rejected for accuracy and is not raised again; fix 1 above keeps her tomb in the group.
+- Length: both fixes are rephrasings and leave the length essentially unchanged, so the 0.55 floor is not touched.
+- Still unresolved: "Jalaluddin Makhdum-i Jahaniyan" (town section) and "Makhdoom Jahaniyan Jahangasht" (her ancestor) read as two men, or one man under two spellings; I cannot join them without asserting a fact. If they are the same man, the team should use one name and spelling in both places.
+- Taste: the closing paragraph sits under "A Meeting at the Tomb" though it closes the whole article; with fix 2 it reads well enough there, and a new heading would be an addition.
+- Taste: "Allahabad" will make many readers think of the Indian city; the text gives nothing to place it, so I leave it.
+- Taste: the Indus Water Treaty sentence is a slight detour, but it sets up the Sutlej and Chenab of the 1996 quotation; keep.
+- Quotations: two, both from the 1996 visit, neither in her own voice; the material gives no more. Both are well introduced and not paraphrased beforehand. Keep them.
+- Spiritual heart: the article can say little of Bibi Jawindi's own spirit because the material gives little; it carries the place's holiness through the family, the founding legend and the photograph story, which is as much as can be done. Once the two fixes are made, what remains is taste.

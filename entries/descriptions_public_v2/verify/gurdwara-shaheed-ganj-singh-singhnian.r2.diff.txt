@@ -1,0 +1,11 @@
+--- /home/claude/backup/gurdwara-shaheed-ganj-singh-singhnian.en.r2.md	2026-11-10 15:15:27.877439884 +0000
++++ entries/descriptions_public_v2/gurdwara-shaheed-ganj-singh-singhnian.md	2026-11-10 15:15:39.747111434 +0000
+@@ -24,7 +24,7 @@
+ 
+ ## A Contested Ground
+ 
+-In the colonial period and after it, the Naulakha martyrdom sites became focal points of Sikh commemoration and, at times, of communal contest over ownership. Here, in the telling of the historian Iqbal Qaiser, the quarrel goes back to a small mosque that stood on a vacant plot, from which the *qazi*, the judge under Islamic law, would announce punishment to criminals. "The mosque was small and was never used as a place of worship", he says. Under Maharaja Ranjit Singh, he goes on, the Sikhs "placed the Guru Granth Sahib inside it, converting it into a gurdwara. The Muslims could not do anything then".
++In the colonial period and after it, the Naulakha martyrdom sites became focal points of Sikh commemoration and, at times, of communal contest over ownership. Here, in the telling of the historian Iqbal Qaiser, the quarrel goes back to a small mosque that stood on a vacant plot, from which the *qazi*, the judge under Islamic law, would announce punishment to criminals. "The mosque was small and was never used as a place of worship", he says. Under Maharaja Ranjit Singh, sovereign of the Punjab, he goes on, the Sikhs "placed the Guru Granth Sahib inside it, converting it into a gurdwara. The Muslims could not do anything then".
+ 
+ Under British rule, Qaiser relates, the Muslims applied to the courts for the building's return. The Lahore High Court asked for a living witness who had seen it used as a mosque, found none, and decided in favour of the Sikhs, who then razed the building. Rioting between Muslims and Sikhs followed, which Qaiser lays at the door of the British policy of divide and rule. Muhammad Ali Jinnah and Allama Iqbal, he says, became involved. In the end, in his words, "the gurdwara remained a gurdwara".
+ 

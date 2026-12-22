@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff of /tmp/langer.ur.bak against the current Urdu shows changes only on lines 3, 7, 11, 21, 25, 27, 29 and 31, and each one is exactly one of the nine listed OLD/NEW pairs. Nothing else changed.
+2. A House of Teaching, paragraph 3: "He was set to study and to cooking for the household" | "انہیں علم حاصل کرنے کے ساتھ ساتھ گھر کا کھانا پکانے کی ذمہ داری بھی سونپی گئی". In the English he was set to both study and cooking. In the Urdu, only the cooking is assigned and the study becomes something he did alongside it. This is a small shift of emphasis, and no fact is lost, since the sentence before says he studied with his murshid. If wanted, "انہیں علم حاصل کرنے اور گھر کا کھانا پکانے کی ذمہ داری سونپی گئی" keeps both as assigned.
+3. A House of Teaching, paragraph 3: "Later, it is said," | "روایت ہے کہ بعد میں". The hedge still governs the whole claim: both the sighting and what he was told. "روایت ہے" and "it is said" carry the same level of certainty.
+4. Introduction: "and of the Makhdoom, a title of honour for a Sufi master" | "اسی نام میں لفظ مخدوم بھی شامل ہے، جو صوفی شیخ کے لیے ایک تعظیمی لقب ہے". This is faithful. The English image of the name "keeping the memory" now applies only to langar in the Urdu. That is acceptable.
+5. Life and Teaching, paragraph 1: "there his grave is said to lie, in a burial ground near ... Changranwala, in the Lalian area" | "بتایا جاتا ہے کہ ان کی قبر اسی جگہ ہے، جو ... ایک قبرستان میں واقع ہے". The relative clause sits inside the "بتایا جاتا ہے کہ" clause, so the hedge covers the location too. This is faithful.
+6. Poetry: "in Punjabi verse, in his invocation to Hir and Ranjha" | "اپنی پنجابی تصنیف "ہیر رانجھا" کے دعائیہ اشعار میں". "Punjabi" now describes the work, not the verse. The verse is still clearly Punjabi, so nothing is lost.
+7. The remaining NEW sentences match the English with no omission, addition or change of certainty. They are the mosque sentence (line 25), the "شادی" sentence with the r1 gloss removed (line 27), "کی طرف اشارہ کرتا ہے" for "suggests" (line 29) and "stands for a whole class ... the resting places of" (line 31).

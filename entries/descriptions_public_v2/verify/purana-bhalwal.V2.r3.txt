@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Diff check: the .bak and the current .ur.md differ only on line 25. The only change there is the OLD/NEW pair listed in purana-bhalwal.ur.r2.changes.txt. Nothing else changed.
+2. The changed sentence matches the English. "ڈھول تال کی ضربوں کو اتر پردیش کی نسبت زیادہ نمایاں کرتا ہے" means "the drum accents the beats of the metre more strongly than in Uttar Pradesh". تال brings back "the beats of the metre", so V2 r2 issue 1 is resolved. The wording is exactly the correction V2 r2 proposed.
+3. The grammar is sound. ڈھول (masculine) is the subject and agrees with کرتا ہے, and کو correctly marks ضربوں as the object. No new fault has been introduced.

@@ -1,0 +1,18 @@
+VERDICT: FAIL
+This is the round 2 confirming round (V3, Urdu fluency), run on the round 1 changes only.
+ISSUES:
+1. [ambiguous referent, introduced by r1 issue 1] "بلھے شاہ ان کے ہم عصر اور عمر میں ان سے بڑے تھے، اور انہوں نے بھی ہیر رانجھا کی داستان کو پنجابی میں نظم کیا۔" -> Within this same clause, ان کے and ان سے both refer to Waris Shah, and Waris Shah is the paragraph's topic. So the bare انہوں نے بھی is naturally read as Waris Shah too, which would give "he (Waris Shah) too put Heer into verse". The English means that Bulleh Shah also did. The old text was clear because it repeated the name. The fix below gives the subject once and puts the age clause in a relative clause, so the meaning is clear without the repetition. -> "بلھے شاہ نے بھی، جو ان کے ہم عصر اور عمر میں ان سے بڑے تھے، ہیر رانجھا کی داستان کو پنجابی میں نظم کیا۔"
+NOTES:
+1. Step 1 found no change outside the change list (see V2 r2 note 1).
+2. The previous V3 issues are resolved as follows.
+   - Issues 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14 and 16 are resolved as the reviewer worded them.
+   - Issue 1 is fixed for the calque (شاعر was dropped and اپنایا became نظم کیا), but it introduced the referent problem above.
+   - Issue 5 was MODIFIED with a recorded meaning reason (ایسے ہی keeps "one of them"). That reason stands, and the sentence now gives یہ مصرع its antecedent.
+   - Issue 12 is resolved: نئے سرے سے is gone (replaced by ازسرِنو and دوبارہ). The repetition of روایت is removed in the first sentence (قصے کہانیوں), and روایت ہے is kept for "Tradition holds". The recorded reason stands.
+   - Issue 15 was MODIFIED: تعمیر و توسیع is kept, with a recorded reason, and that reason stands. The sentence now reads cleanly: "... کی وقت کے ساتھ ساتھ تعمیر و توسیع ہوتی رہی ہے، اور اب یہ ایک باوقار احاطہ ہے ...".
+3. In issue 2, "انہوں نے ... حاصل کی، اور ... وسیع نظر رکھتے تھے" drops وہ across an ergative subject. This is standard in educated Urdu (compare اس نے کھانا کھایا اور چلا گیا), so it is not an error.
+4. In issue 4, the new two-sentence form is natural. "سب سے بڑھ کر اسی شہر کی اور اپنے ایمان و ضمیر کی فکر ہے" is correct, and the izafat ایمان و ضمیر is fine.
+5. Issue 9 brings in a mild echo: "تمثیلی کلید میں ... ملتی ہے۔ اس کلید میں ہماری روح کو ...". It is an anaphoric reference, which is acceptable. If the writer wants to vary it, the second sentence could open with "اس میں". This is a matter of taste.
+6. In issue 8, صوفیانہ معنوں follows صوفیانہ فکر in the previous sentence. The repetition is light and the meaning needs it, so it is acceptable.
+7. شاہکار now appears in line 15 (شاہکار تصنیف) and in line 60 (کلاسیکی شاہکار). The two are far apart, so this is not a repetition problem.
+8. Issue 10: "1970 کی دہائی تک ... ضرور مل جاتا" and "1980 کی دہائی کے اوائل تک بھی ... گایا جاتا" read naturally, and the doubled frame is gone.

@@ -1,0 +1,14 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: All three round 2 corrections are in the text exactly as listed, and none of them introduced a new fault.
+- "بیسویں صدی کے اوائل میں انہوں نے گولڑہ ہی میں اپنا ممتاز مقام بنایا۔" reads cleanly. The tense and aspect now fit the time phrase.
+- In "اس فن پر ایک تحریر کے مطابق ..."، "اس فن" clearly refers to قوالی in the sentence before. "پیش کیا جاتا ہے" removes the echo of "گایا جاتا ہے". قوالی/قوال now appears three times across the two sentences, which is acceptable.
+- In "... مہر علی شاہ کے ہاتھ پر بیعت ہوئے، جنہوں نے آگے چل کر انہیں خلافت سے بھی نوازا۔" the agreement is correct. "جنہوں نے" points to مہر علی شاہ, which comes right before it, and "انہیں" points to حسن نظامی. There is no doubled phrase. Taste only: the full sentence now chains two relative clauses with different antecedents ("حسن نظامی بھی تھے، جو ... جنہوں نے ..."), with a long quotation in between, so it is heavy. A split would be lighter, for example: "... بیعت ہوئے۔ مہر علی شاہ نے آگے چل کر انہیں خلافت سے بھی نوازا۔" That would bring back one repetition of the name, so the current version is defensible.
+- Earlier taste points still stand and are optional:
+  - "جن کا انتقال 1937 میں ہوا" sits far from the name it refers to, and the death year is repeated in "آج کا مزار".
+  - "ممتاز" appears twice in the biography.
+  - "براہِ راست" in "براہِ راست پیر و مرشد" is unnecessary.
+  - "ان کے بعد آنے والے متولی" is slightly ambiguous: it could mean after Babuji or after Mehr Ali Shah.
+  - The final paragraph opens two sentences in a row with "مہر علی شاہ".
+  - "سیف چشتیائی" could be put in quotation marks.
+- The quotation marks and the Urdu punctuation ، and ۔ are used consistently. There are no dashes, no Latin letters and no asterisks, and the text uses Western digits throughout.

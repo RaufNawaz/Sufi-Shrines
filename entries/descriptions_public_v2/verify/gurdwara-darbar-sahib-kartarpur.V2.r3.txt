@@ -1,0 +1,7 @@
+VERDICT: PASS
+This is the round 3 confirming round (V2 Urdu fidelity). It checks only the sentences changed after round 2, comparing verify/gurdwara-darbar-sahib-kartarpur.ur.md.r2.backup with gurdwara-darbar-sahib-kartarpur.ur.md against the English gurdwara-darbar-sahib-kartarpur.md (Bibliography ignored).
+ISSUES: none
+NOTES:
+1. Step 1, the diff. The file has 28 paragraphs both before and after. Only one paragraph changed (blank-line index 25, file line 53, the لنگر کا دار و مدار paragraph), and within it only the single edit listed in verify/gurdwara-darbar-sahib-kartarpur.ur.r2.changes.txt: اس کی لکڑی became اسے پکانے کی لکڑی. A line diff of the whole file shows no other change. Verse, headings and every other sentence are byte-identical.
+2. The changed sentence. English: "Rich Muslim families of the neighbouring villages gave money to cook it, as their offering to the shrine, and the wood for its cooking was provided by the Rangers, the paramilitary force." اسے پکانے کی لکڑی = "the wood for its cooking" exactly, and اسے can only be the langar (a shrine is not cooked), so the referent now matches the English. No fact, name, number, qualifier or hedge is added or lost by the edit; the rest of the sentence is unchanged.
+3. Not part of this round's edit: the English gloss "the paramilitary force" after Rangers is not rendered in the Urdu (unchanged since earlier rounds and passed then). رینجرز is a familiar word to Pakistani Urdu readers, so dropping the gloss is the same allowed treatment as ڈیرا in round 2. Recorded for information only.

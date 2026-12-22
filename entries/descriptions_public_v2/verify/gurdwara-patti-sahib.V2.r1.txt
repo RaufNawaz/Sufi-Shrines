@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only. Verse paragraphs (both Gurmukhi passages) are byte-identical to the English and their italic meaning lines render the English correctly. All hedges are carried (distance from the Janam Asthan, who lives in the rooms, Qutbuddin "in some tellings", birth day, the dervish's name, the marriage, the count of udasis, the death date, the gurdwara's care). In the Golden Alphabets sentence the English gloss "alphabet poems of their own" is folded into اپنی سبق آموز "سنہری الف بے"; the sense survives through the preceding الف بے کی نظم, so this is acceptable. "Legend tells" (Mecca) is rendered روایت ہے, and the Kaaba episode stays framed as a tale (قصے کے مطابق، معجزانہ طور پر), so the legend remains a legend.

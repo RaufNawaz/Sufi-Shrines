@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: style only.
+1. The Guru's Spring, para 2: English "Beside him on the road went Bhai Mardana" | Urdu "اس سفر میں بھائی مردانہ گرو کے ہم راہ تھے". "اس سفر میں" ties Mardana to the fourth journey just described; the English sentence follows that journey and the Rohtas legend has Mardana present, so the reading is defensible. A wording closer to the English's general sense would be "سفر میں بھائی مردانہ گرو کے ہم راہ رہتے تھے".
+2. Neglect and Return, para 3: English "From 2020 a Sikh organisation of the diaspora undertook its rehabilitation and restoration" | Urdu "2020 میں ... اپنے ذمے لے لیا". The meaning is the same (the work was taken on in 2020). "2020 سے ... گوردوارے کی بحالی اور مرمت کا کام کر رہی ہے" would keep the English sense that the work continued from that year, if preferred.
+3. Guru Nanak and His Message, para 3: "حالانکہ یہ دونوں مذاہب ایک دوسرے کے مخالف تھے" adds a slight concessive tone to "two mutually hostile religions". The fact is unchanged, so this is acceptable.
+4. All three verse passages are identical to the English in Gurmukhi. Dropped glosses (langar) and the split of glosses into their own sentences (udasi, janamsakhi, aarti, bani, ghumaon, Kattak Suddi) follow the brief. Headings correspond one to one, and every number (1947, 2019, 1469 to 1539, 1834, 1801, 27, 260, 15, 72, 550, 2020) and every hedge (it is told, is said, accounts differ, most often, is held, it has been said, believed, it has been asked) is kept.

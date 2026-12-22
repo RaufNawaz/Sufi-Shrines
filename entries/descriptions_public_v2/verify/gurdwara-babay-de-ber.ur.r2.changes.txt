@@ -1,0 +1,4 @@
+Urdu round 2 change, applied by the coordinator in V3 r2's wording (issue 1):
+
+OLD: تزئین کے بعد گوردوارے کو باقاعدہ طور پر عبادت کے لیے دوبارہ کھول دیا گیا
+NEW: اس کے بعد اسے باقاعدہ طور پر عبادت کے لیے دوبارہ کھول دیا گیا

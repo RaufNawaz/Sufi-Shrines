@@ -1,0 +1,99 @@
+# Round 1 changes: gurdwara-sri-kiara-sahib (V1 r1 FAIL, V4 r1 FAIL)
+
+## V4 1 (modified)
+OLD: Accounts of his birth differ in their details, but he is generally held to have been born at Talwandi in 1469. The village was then called Rai Bhoi di Talwandi, and it was later renamed Nankana Sahib in his honour. Tradition tells that his mother, Mata Tripta, would regularly visit an ancient Hindu temple on top of a mound not far from the village to pray for a child; accounts of how his birth came about differ. In the janamsakhi telling his father was Kalyan Chand Das Bedi, or Mehta Kalu as he was affectionately called, who kept the accounts of the Bhatti family under Rai Bular, the local landlord.
+NEW: He is generally held to have been born in 1469 at Talwandi, then called Rai Bhoi di Talwandi and later renamed Nankana Sahib in his honour, though accounts of his birth differ in their details. Tradition tells that his mother, Mata Tripta, would regularly visit an ancient Hindu temple on top of a mound not far from the village to pray for a child, though accounts of how his birth came about differ. In the janamsakhi telling his father, Kalyan Chand Das Bedi, known affectionately as Mehta Kalu, kept the accounts of the Bhatti family under Rai Bular, the local landlord.
+
+## V4 3 (modified)
+OLD: he became well acquainted with the dervish Sayyad Hussain and gained an intimate knowledge of the Sufi line of thought.
+NEW: he became well acquainted with Sayyad Hussain, a dervish, or Muslim holy man, and gained an intimate knowledge of the Sufi line of thought, the mystical path of Islam.
+
+## V1 note (frame, optional)
+OLD: Talwandi lay in the path of numerous mendicants,
+NEW: Talwandi, the janamsakhis tell, lay in the path of numerous mendicants,
+
+## V4 4 (modified)
+OLD: Legend tells that when he turned eighteen his father asked him to take up a trade and gave him twenty rupees, and that Nanak left the town with Bhai Mardana; so begins the story of the *Sacha Sauda*, the true bargain.
+NEW: Legend tells that when he turned eighteen his father gave him twenty rupees and asked him to take up a trade, and that Nanak left the town with Mardana, a singer.
+
+## V4 5 (modified)
+OLD: At Sultanpur, the janamsakhis tell, he vanished into the stream for a week,
+NEW: It was at Sultanpur, the janamsakhis tell, that he vanished into a stream for a week,
+
+## V4 6 (modified)
+OLD: and in his own day a singer named Mardana sang his verses and drew people into the snare of devotion.
+NEW: and in his own day Mardana sang his verses and drew people to devotion.
+
+## V4 7 (applied)
+OLD: Accounts of how many journeys he made differ, but his *udasis*, the Guru's journeys, are most often counted as four.
+NEW: His *udasis*, the Guru's journeys, are most often counted as four, though accounts of how many he made differ.
+
+## V1 note (applied)
+OLD: and his followers counted service of the traveller, of all who come and go, as the highest worship. Whoever arrived
+NEW: and in Aurangzeb's reign his followers counted service of the traveller, of all who come and go, as the highest worship. Whoever arrived
+
+## V4 8 (applied)
+OLD: his spiritual successor: a Khatri named Lehna, to whom
+NEW: his spiritual successor, Lehna, to whom
+
+## V1 1 and V4 9 (V1 wording for Pak Pattan; V4 reorder)
+OLD: In the janamsakhi telling, the landlord belonged to the family that had rebuilt the village: Talwandi's last rebuilding took place under the supervision of Rai Bhoe, a Bhatti Rajput who had converted to Islam, and Rai Bular was his son. The same stories return to them in the Guru's later life. When Nanak came back to Talwandi with Mardana from the first of his journeys, they tell, he spent time every day with Rai Bhoe, who looked upon him as his Guru, and Mehta Kalu was a little in awe of his son. On a later return, after Pak Pattan, Talwandi was no longer an obscure little village but had become a place of pilgrimage, and Nanak sat by Rai Bular, who was sick and dying. Pak Pattan was the home of the Sufi saint Baba Farid, of whom Nanak is held to have been a spiritual follower; there, it is said, he met the saint's spiritual descendants and collected his poetry.
+NEW: The landlord's family, in the janamsakhi telling, had rebuilt the village: its last rebuilding took place under the supervision of Rai Bhoe, a Bhatti Rajput who had converted to Islam, and Rai Bular was his son. The stories return to father and son in the Guru's later life. When Nanak came back to Talwandi with Mardana from the first of his journeys, they tell, he spent time every day with Rai Bhoe, who looked upon him as his Guru, while Mehta Kalu was a little in awe of his son. Nanak is held to have been a spiritual follower of the Sufi saint Baba Farid, and at Pak Pattan, it is said, he met the saint's spiritual descendants and collected his poetry. Later, after Pak Pattan, Nanak came back to Talwandi, which was no longer an obscure little village but had become a place of pilgrimage, and he sat by Rai Bular, who was sick and dying.
+
+## V4 10 (modified: plain dictionary glosses; 'the shrine at its heart' not used)
+OLD: where he performed the Hajj, and slept with his feet towards the Kaaba;
+NEW: where he performed the Hajj, the Muslim pilgrimage, and slept with his feet towards the Kaaba, the house of worship there towards which Muslims turn in prayer;
+
+## V4 11 (applied)
+OLD: when Karori calls his cure a miracle,
+NEW: when a man named Karori calls a cure a miracle,
+
+## V4 12 (modified: no gloss for Giani; v1's Kartar descriptor kept)
+OLD: cared for by the bodies responsible for Sikh heritage in Pakistan, though accounts of the care of the town's gurdwaras in the years after Partition differ. Kartar, who spoke of the town's gurdwaras as his own, remembered that after Partition no Sikh was left there, and that the gurdwaras became barren and fell into a bad state. Giani Pratap, Kartar recalled, came with a pilgrimage party from India sometime in the 1960s, and when he saw the dilapidated condition of the shrines he decided to stay and look after these holy buildings.
+NEW: cared for by the bodies responsible for Sikh heritage in Pakistan. Accounts of the care of the town's gurdwaras in the years after Partition differ. Kartar, who spoke of the town's gurdwaras as his own, remembered that after Partition no Sikh was left there, and that the gurdwaras became barren and fell into a bad state. Then, Kartar recalled, Giani Pratap came with a pilgrimage party from India sometime in the 1960s, and when he saw the dilapidated condition of the shrines he decided to stay and look after these holy buildings.
+
+## V1 2 (applied)
+OLD: The Sikhs of the town were mostly recent migrants from Khyber Pakhtunkhwa, housed within the gurdwaras in rooms generally reserved for pilgrims.
+NEW: The Sikhs of the town were mostly recent migrants from Khyber Pakhtunkhwa, and most of the newcomers were housed within the gurdwaras, in rooms generally reserved for pilgrims.
+
+## V4 13 (modified: anchor is the team version's year, 2011; sentence moved to the next paragraph)
+OLD:  Richer pilgrims from Britain, America and Canada came by chartered plane and hired buses, and travel companies' posters promised them "all" the gurdwaras in Pakistan.
+NEW: (removed)
+
+## V4 13 (cont.)
+OLD: The pilgrims from India came by train from Delhi, Gujarat and Amritsar and crossed at Wagah, where they were received and a *langar* was laid on, and they stayed three days at Nankana.
+NEW: At the festival of 2011, the pilgrims from India came by train from Delhi, Gujarat and Amritsar and crossed at Wagah, where they were received and a *langar* was laid on, and they stayed three days at Nankana. Richer pilgrims from Britain, America and Canada came by chartered plane and hired buses, and travel companies' posters promised them all the gurdwaras in Pakistan.
+
+## Reorder (paragraph lengths after V4 13)
+OLD:  Devotion to the Guru reaches beyond the Sikhs, too: many Muslims acquainted with his teachings are devoted to him and visit his shrine.
+NEW: (removed)
+
+## V4 14 (applied; Muslim devotion sentence moved here)
+OLD: Guru Nanak was born in the city now called Nankana Sahib and died in a small village called Kartarpur, both in present day Pakistan, and the gurdwaras built there later by his devotees still stand tall. Kiara Sahib
+NEW: Devotion to the Guru reaches beyond the Sikhs, too: many Muslims acquainted with his teachings are devoted to him and visit his shrine. Kiara Sahib
+
+## R5 fix (framing kept, fewer commas)
+OLD: Talwandi, the janamsakhis tell, lay in the path
+NEW: The janamsakhis tell that Talwandi lay in the path
+
+## R4 fix (sentence moved to Devotion and Festivals)
+OLD:  Most of the town's gurdwaras were kept locked all year round and opened only at the time of the festival.
+NEW: (removed)
+
+## R4 fix (cont.)
+OLD: and the pilgrims visit all of them.
+NEW: and the pilgrims visit all of them. Most of the town's gurdwaras were kept locked all year round and opened only at the time of the festival.
+
+## Rejected or modified, with reasons
+- V4 1 modified: reordered as asked; "used to climb" not used (colour; the team version says "visit"); v1's hedge wording "accounts of how his birth came about differ" kept rather than "told in different ways".
+- V4 2 rejected: "spiritual unveiling" is the team version's term (Bhandari); "spiritual insight" changes its meaning. Kept as in v1.
+- V4 3 modified: glosses added as plain dictionary senses ("a dervish, or Muslim holy man"; "the Sufi line of thought, the mystical path of Islam"); the team version's phrase "the Sufi line of thought" kept rather than "Sufism".
+- V4 4 modified: the Sacha Sauda clause cut as asked; "his companion" not used (the team version calls him "a singer named Mardana"), so "Mardana, a singer"; "Bhai" dropped with it.
+- V4 5 modified: the date 24 September 1487 KEPT, since v1 records it as a consensus choice (the Guru's wife and sons); "There he married" not used (the team version does not place the marriage at Sultanpur); "a stream" and "It was at Sultanpur ... that" applied.
+- V4 6 modified: "his companion" not used (as V4 4); "drew people to devotion" for "the snare of devotion".
+- V4 9 modified: V1 issue 1's wording used for Pak Pattan ("the home of" unsupported); V4's reordering otherwise applied, with "Later, after Pak Pattan, Nanak came back to Talwandi" (the team version's order) and every subject named.
+- V4 10 modified: plain dictionary glosses ("the Muslim pilgrimage", V4's own wording; "the house of worship there towards which Muslims turn in prayer"); "the shrine at its heart" not used (colour).
+- V4 12 modified: split as asked and the hedge set as its own sentence; "a Sikh scholar" gloss for Giani dropped (the team version does not say it); "One man of the town" not used, v1's "who spoke of the town's gurdwaras as his own" kept.
+- V4 13 modified: the anchor is "At the festival of 2011" (the team version's year for these observations) rather than "At one such festival"; quotation marks round "all" dropped as asked.
+- V4 15 rejected: neither the team version nor v1 names a translator for *My Master is One*, so no credit can be given; left as v1 has it.
+- V4 2 aside, applied in full: V4 7, 8, 11, 14. V1 1, V1 2 and V1's Aurangzeb note applied; V1's optional framing note for Talwandi and the mendicants applied.

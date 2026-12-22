@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: (style only) 1. Saint para 4: "225 صفحات میں سے ایک تہائی سے زیادہ صفحات ... وقف کیا" -> plural agreement: وقف کیے. 2. Poetry para 1: "جنوبی پنجاب کے شیریں ترین لوک بولی سے" -> بولی is feminine: جنوبی پنجاب کی شیریں ترین لوک بولی سے. All 11 round-1 changes checked against the English: meaning, certainty and scope preserved (ان کی شہرت کا ایک سبب correctly restores "famous for"; 1893 to 1901 and "gathered into a book" both kept; 225 not made the introduction's length; "can be" and the question kept in the quotation; تصنیف and the holy-places honorific kept; no added words in the crowds and Surraiya sentences). Rest of text faithful; verse identical.

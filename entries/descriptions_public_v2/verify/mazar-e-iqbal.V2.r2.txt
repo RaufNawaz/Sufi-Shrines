@@ -1,0 +1,19 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope check: diff of verify/mazar-e-iqbal.ur.r1.backup.md against mazar-e-iqbal.ur.md changes exactly 10 lines (3, 7, 19, 29, 41, 57, 72, 78, 86, 90), and every changed span is one of the 14 OLD -> NEW entries in mazar-e-iqbal.ur.r1.changes.txt; nothing else moved (line count 90 in both; headings and all five couplets untouched).
+2. Change 1: "honoured across Pakistan as its ideological father" | "پورے ملک میں قوم کے فکری باپ" -> same fact; "ملک" is resolved by "مفکرِ پاکستان" in the same clause.
+3. Change 2: location facts (old city, Hazuri Bagh, walled, between Badshahi Mosque and Lahore Fort, Minar-e-Pakistan in sight) all kept; only split into two sentences.
+4. Change 3: "remembered for his piety" | "... مشہور ہے" -> now matches (intensifier removed).
+5. Change 4: "estrangement of his first marriage" | "پہلی بیوی سے دوریاں بڑھ جانے" -> same fact.
+6. Change 5: "Iqbal is, before all else, one of the supreme poets" | "اقبال کا شمار ... عظیم ترین شعرا میں ہوتا ہے، اور ان کی شہرت کی اصل بنیاد ان کی شاعری ہی ہے" -> "before all else" is no longer explicit; its sense (poet first) is carried by "اصل بنیاد ... ہی". Acceptable; if the writer wants it explicit: "اقبال سب سے پہلے ایک شاعر ہیں اور ان کا شمار اردو اور فارسی کے عظیم ترین شعرا میں ہوتا ہے؛ ان کی شہرت کی اصل بنیاد ان کی شاعری ہی ہے۔" Not required.
+7. Change 6: "calling the community to make itself worthy" | "ملت کو جھنجھوڑتی ہے کہ وہ ... لائق بنے" -> slightly stronger verb, same referent and content.
+8. Change 7: "he turned the same searching gaze on the poverty and bondage of his age" | "اقبال کی کھوجتی ہوئی نظر ... پر بھی پڑی" -> "the same" carried by "بھی"; but "نظر پڑنا" reads as a chance glance where the English has a deliberate act ("turned"). Not a change of fact; V3 r2 raises it as a fluency issue, and its correction ("... پر بھی اسی طرح کھوجتی ہوئی نگاہ ڈالی") also restores the deliberate sense and "the same".
+9. Change 8: "the forging of the mard-e-momin, the complete believer who unites..." | "مردِ مومن کی تشکیل ... جو باطنی ایمان کو ظاہری قوت سے ہم آہنگ کر دے" -> dropped gloss of a familiar term, allowed by the brief; "who unites inward faith with outward power" kept.
+10. Change 9: "as he had seen him through hundreds of Persian, Urdu and Panjabi poems" | "اسی روپ میں ... جس میں انہوں نے ... دیکھا تھا" -> manner now matches; three languages and "hundreds" kept.
+11. Change 10: "the paragon of the spirituality of the Chishtis, the Sufi order prominent in South Asia" | "برصغیر کے نمایاں چشتی سلسلے کی روحانیت کے پیکرِ کامل ہیں" -> epithet moved to its own clause, same content; "for all his reservations about the legacy of institutional Sufism", "his poet's heart" (اقبال کے اندر کے شاعر), ghazal title and "in praise of" all kept; "ان" refers unambiguously to Nizam ad-Din.
+12. Change 11: "at the ceremonial heart of Mughal Lahore" | "مغلیہ لاہور کے اس مرکز ... جہاں تقریبات منعقد ہوا کرتی تھیں" -> same fact; past habitual fits "Mughal".
+13. Change 12: "has gathered a quiet devotional aura" | "ایک خاموش روحانی فضا چھائی رہتی ہے" -> the gradual sense of "has gathered" is a little weaker than in r1, but the fact (a quiet devotional aura like the older shrines) is unchanged.
+14. Change 13: "Far beyond the tomb" | "مزار سے باہر بھی" -> same sense.
+15. Change 14: "ceremonies, seminars and recitations of his verse" | "تقریبات، سیمیناروں اور کلامِ اقبال پڑھنے کی محفلوں" -> all three kept.
+16. Rejection of V3 r1 issue 8 is sound: the English says "one of the most dangerous aspects of Islam"; "اسلامی معاشرے" would change the claim.

@@ -1,0 +1,30 @@
+# shrine-of-mian-mir English, round 3 changes (V4 r3 issues 1 to 7). Backup: verify/shrine-of-mian-mir.en.r3.backup.md
+
+1. [V4 1]
+OLD: his guide's guide. He devoted a whole book,
+NEW: his guide's guide. The prince devoted a whole book,
+
+2. [V4 2]
+OLD: entrusted the governorship of the Punjab to the prince, he raised many buildings,
+NEW: entrusted the governorship of the Punjab to the prince, Dara Shikoh raised many buildings,
+
+3. [V4 3]
+OLD: only on a petition to Aurangzeb was it taken up again and finished, though not to the finish Dara Shikoh had intended.
+NEW: only on a petition to Aurangzeb was it taken up again and completed, though not as Dara Shikoh had intended.
+
+4. [V4 4 (modified)]
+OLD: it was then restored, and extended and renovated as a mosque with Friday congregational prayer.
+NEW: it was then restored, and extended and renovated so that it also serves as a mosque with Friday congregational prayer.
+
+5. [V4 5]
+OLD: The whole labour of the spiritual traveller is to bring these into balance: to submit to the religious law, to walk the Sufi way in search of the inner knowledge of God, and so to reach *haqiqat*, the Truth.
+NEW: The whole labour of the spiritual traveller is to bring these into balance, and the road to it runs through submitting to the religious law and walking the Sufi way in search of the inner knowledge of God, and so reaching *haqiqat*, the Truth.
+
+6. [V4 7]
+OLD: and the shrine holds that the prince himself was laid to rest close to the saint.
+NEW: and at the shrine it is held that the prince himself was laid to rest close to the saint.
+
+7. [V4 6]
+OLD: [the paragraph 'A wonder is told of the tomb itself. ...' after the ʿurs paragraph]
+NEW: [the same paragraph moved to follow '... is given out to visitors, sometimes twice a day.', before the ʿurs paragraph]
+

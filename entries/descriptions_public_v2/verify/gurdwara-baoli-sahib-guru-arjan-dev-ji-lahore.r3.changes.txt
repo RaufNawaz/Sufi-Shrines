@@ -1,0 +1,5 @@
+Round 3 changes (coordinator, late round, V4 r3 issue 1 applied in the verifier's exact wording)
+
+V4 r3 issue 1
+OLD: The enclosure itself served the bazaar as a warehouse: the people of the bazaar rented its small rooms for their goods, cattle were kept within, and many kept their goods there under lock and paid rent.
+NEW: The enclosure itself served the bazaar as a warehouse: the people of the bazaar rented its small rooms for their goods, many of them kept those goods under lock, and cattle were kept within.

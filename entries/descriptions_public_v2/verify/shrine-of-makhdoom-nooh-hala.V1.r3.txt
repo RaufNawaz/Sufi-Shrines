@@ -1,0 +1,18 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Both round 2 changes are supported and add no fact. First, "Beyond the yearly *ʿurs*, the town around the mausoleum has long been associated with Sufi devotional music." This rests on the team version's "Hala, a town long associated with ... Sufi devotional music". The ʿurs it points back to is in the Overview, and the reference is now sound. Second, "His lasting fame, though, rests above all on his scholarship: he is remembered as the first of the region's religious scholars to render the Holy Quran into Persian." This keeps the team version's "remembered as" framing and drops nothing.
+- The moved caveat is consistent with the v1 consensus. The passage reads: "...twice compelled the relocation of his remains. Accounts of where his shrine stands differ. His remains were carried first to Mula Sanwani, about 1601, and then, in 1777, to the site of new Hala, where his mausoleum now stands." It still gives the established position (new Hala, basis (a)) in one clause and lists no rival. "A major place of pilgrimage" stays out, which is correct. The caveat now sits just before the account of the removals. A reader could take it to mean the removals themselves are disputed, though the next sentence ends on the settled answer. The meaning is not wrong. If the coordinator wants it tighter, "Accounts of where his shrine stands differ, but" could open the final clause instead ("..., and then, in 1777, to the site of new Hala; accounts of where his shrine stands differ, but it is there that his mausoleum now stands."). This is optional and is a reader point, not a fidelity fault.
+- The dates and century follow the v1 consensus: "Tradition places his birth around 1500 to 1505", "generally dated to the sixteenth century, though accounts of the century differ", "Tradition places his death about 1590", "said to have died at the age of 87". The seventeenth century is not listed, and the Lutfullah variant is dropped silently.
+- There is one quotation, "the great Suhrawardi leader of Sind". It is verbatim from the team version and attributed impersonally ("He has been called"), as v1 judgement call 6 allows. The pearl line is paraphrased without quotation marks and names no work, which is correct. "Among them his is the best known name" is the team version's own phrase (Legacy).
+- The connective phrases add no fact or cause and rest on the team version: "After his death, his resting place moved with the river", "Yet alongside the scholar stood the mystic", "Beyond the order" and "Scholar and mystic both, he is counted in Sindh among the most revered saints and scholars of the province, and his shrine remains the spiritual heart of Hala".
+- The glosses are acceptable as definitions: Sufi ("Muslim mystic"), *Makhdoom*, the Suhrawardi order, Uwaisi, *dhikr* and *ʿurs*.
+- There are no citations, no source narration and no process language. Nothing rests on an uncertain reading: the [OCR?] index form and the Samej name are absent. There are no em or en dashes in the prose. The Bibliography is identical to the team version's (checked by diff). The checker (--english-only) reports ok, 0.58 of v1, with 1 quotation.
+- The core identity and spiritual heart are intact:
+  - who: Lutufullah, Makhdoom Nooh
+  - where: Hala, Sindh, the mausoleum at new Hala
+  - tradition: Suhrawardi order, Sarwari branch, Uwaisi lineage
+  - why people come: devotees all year, the yearly ʿurs, the spiritual heart of Hala
+  - central achievement and practice: the Persian Quran, and the *dhikr* as a high priced pearl

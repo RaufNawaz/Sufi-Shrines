@@ -1,0 +1,16 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] "The board may bear on this saint; the link rests on the name and on what the board says." -> the sentence before has just said that the board names Moosa Pak Shaheed, so a reader cannot see why the board only "may bear" on him. "the link rests on" reads as an archivist's note, not prose. The hedge is a recorded choice and stays; only its wording changes. The replacement is the same length, so the length floor is not touched. -> exact fix: "It is only the name, and what the board says, that ties that grave at Uch to this saint."
+
+2. [term/title unexplained] "he was given the title Jamal al-Din Abu al-Hasan" -> the cut was rejected for the length floor, and no gloss of its meaning is available. Still, "title" next to an Arabic name leaves the reader unsure whether this is an office, a rank or a name. Calling it a name tells them what kind of thing it is without adding a fact, and the fix adds characters rather than cutting them. -> exact fix: "he was given the honorific name Jamal al-Din Abu al-Hasan"
+
+3. [stumble] "he was a shaykh of the Qadiri order" -> everywhere else the article spells it "shaikh" (Shaikh Abd al-Qadir Jilani, the great shaikhs, Shaikh Abdul Haq, the shaikh gave him special attention). A reader who meets the one other spelling may take it for a different word. -> exact fix: "he was a shaikh of the Qadiri order"
+
+NOTES:
+- Ghaus al-Azam is still left unidentified, so a reader new to the subject will take him for a new figure. The fix was rejected on sound grounds and no cut or reorder solves it. I note it and do not ask for it again.
+- The chronogram is still unreadable to this reader, and its caption says again what the sentence before has just said. The reasons for keeping it are recorded and they hold. If the caption could carry only the credit ("*Shaikh Abdul Haq Muhaddith Dehlvi.*"), the echo would go, but that costs length.
+- The years "998 and 1001 of the Islamic calendar" give a general reader no sense of when these were. The opening's "sixteenth century" carries the reader through well enough.
+- "In the 1870s" reads oddly without a reason for that decade. It is a recorded choice and does no harm.
+- The Overview's "one of Multan's most eminent religious families" and the end of The Saint's "one of the leading religious and landed houses of the region" say much the same thing. This is taste.
+- Round 1 fixed the shape. The order history, the disciple's later career and the building detail are gone. The Uch story now sits by the burial, and the ending is short and stops where it should. The martyrdom and the inner life are still thin, but that is the material, not the telling.

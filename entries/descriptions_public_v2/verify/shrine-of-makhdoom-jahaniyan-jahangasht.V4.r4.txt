@@ -1,0 +1,17 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble] Counsel to Sultans, para 2: "Muhammad's successor, Sultan Firuz Shah Tughluq, was his devotee and obedient to him." -> in an article that names the Prophet Muhammad again and again, "Muhammad's successor" first reads as the Prophet's successor, a caliph; the reader has to look back to see that the Sultan is meant. -> exact fix: "Muhammad bin Tughluq's successor, Sultan Firuz Shah Tughluq, was his devotee and obedient to him."
+
+2. [stumble / connection] Teaching and Prayer, first sentence: "Dervishes, however, should never let such people visit them at their *khanqahs*, he taught," -> the section opens straight after a heading with "however" and "such people", whose referent (rulers, officials and the rich) sits in the previous section; a reader on a phone meets a new heading and cannot tell who "such people" are. -> exact fix: "Dervishes, however, should never let rulers, officials and the rich visit them at their *khanqahs*, he taught,"
+
+(Net change across both fixes: about 40 characters added, no cuts.)
+
+NOTES:
+- "the seal of the saints, just as the Prophet Muhammad was the seal of the prophets": "seal" (the last and crowning one) is not glossed, and the reader needs it to see why the saint took the words as a profession of faith; it cannot be fixed without adding.
+- "Whenever he took a *murid*, he would say that he was only a *wakil*, an agent" leaves "agent of whom" open; fidelity wording, taste.
+- The paragraph beginning "One saying of his shows how little he claimed for himself" moves from the cap, to drawing in others' gifts by an embrace, to his writings; three loosely linked items, but it holds.
+- "returned home in 752 AH" is the only Hijri date left unconverted; minor.
+- Raju Qattal is first met in The Making of a Saint without his gloss, which comes only in the succession paragraph; minor.
+- A precise date of death followed at once by "accounts of the year of his death differ" reads a little oddly; fidelity wording.
+- Earlier taste notes stand: "On one visit to the town", "I am not a man", the execution of Nawahun told without comment, and the Teaching section as the driest stretch.

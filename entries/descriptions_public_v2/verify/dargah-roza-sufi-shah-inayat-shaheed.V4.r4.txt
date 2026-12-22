@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Diff of the article against dargah-roza-sufi-shah-inayat-shaheed.md.bak_coord shows exactly the one listed change (paragraph "Jhok was a place of initiation for many", third sentence) and nothing else.
+2. "One disciple, in the poetry of his own Sufi path, is said to have had visions ..." -> the disciple now comes before "his", so the pronoun no longer reaches back to Rakhiyyal Shah at the end of the sentence before; this is exactly the smoothing suggested in r3 note 2 and it reads clearly. The neighbours are unaffected: the sentence before still closes on "his master", and the next paragraph's "The bond between Jhok and its Hindu followers" still follows on naturally.
+3. Taste only, not a fault: after two named disciples, "One disciple" may leave a reader wondering for a moment whether it is one of those two or a third. "Another disciple" would settle it if the house wants, though it would imply a third person, which a reader cannot check here; leaving it as it stands is safe.

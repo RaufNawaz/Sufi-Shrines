@@ -1,0 +1,19 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [calque / word order] "ان کی درگاہ پر آس پاس کے دیہات سے عقیدت مند حاضری دینے آتے ہیں، اور سب سے بڑھ کر ان کے عرس کے موقع پر۔" -> the clause tacked on after the comma follows English order ("and above all at his urs") and reads unfinished in Urdu; "ان کے" comes back again needlessly -> "ان کی درگاہ پر آس پاس کے دیہات سے عقیدت مند حاضری دینے آتے ہیں، خصوصاً عرس کے موقع پر۔"
+2. [calque] "یوں شاہ سلیمان پنجاب کے صوفی سلسلوں کی تاریخ کے ایک موڑ پر کھڑے ہیں، کیونکہ وہی شاہ معروف چشتی اور نوشہ گنج بخش کے درمیان کی کڑی ہیں۔" -> "کسی موڑ پر کھڑے ہیں" is a literal rendering of "stands at a turning point", and "کے درمیان کی کڑی" is clumsy -> "یوں پنجاب کے صوفی سلسلوں کی تاریخ میں شاہ سلیمان ایک اہم موڑ کی حیثیت رکھتے ہیں، کیونکہ وہی شاہ معروف چشتی اور نوشہ گنج بخش کے درمیان واسطہ ہیں۔"
+3. [unidiomatic collocation] "قوالی کے دو بڑے مراکز پنجاب اور اتر پردیش ہیں، اور پنجاب میں اس کا ڈھول اتر پردیش کے مقابلے میں تال کی ضربوں کو زیادہ ابھارتا ہے۔" -> "اس کا ڈھول ... ضربوں کو ابھارتا ہے" is a translation of "its drumming accentuates the beat" and is not natural Urdu; "اس کا" is also loose -> "قوالی کے دو بڑے مراکز پنجاب اور اتر پردیش ہیں، اور پنجاب کی قوالی میں ڈھول کی ضربیں اتر پردیش کی نسبت زیادہ نمایاں ہوتی ہیں۔"
+4. [ambiguous pronoun / calque] "اس اجتماع میں پنجاب کی عقیدت کی روایات جھلکتی ہیں، جہاں منقبتوں میں صوفی سلسلوں کے بڑے مشائخ کی شان بیان کی جاتی ہے۔" -> "پنجاب کی عقیدت کی روایات" stacks two کی (a calque of "Punjab's devotional traditions"), and it is unclear what "جہاں" refers to (the gathering? Punjab?) -> "اس اجتماع میں پنجاب کی عقیدتی روایات جھلکتی ہیں، جن میں منقبتوں کے ذریعے صوفی سلسلوں کے بڑے مشائخ کی شان بیان کی جاتی ہے۔"
+5. [ambiguous pronoun] "تصوف کے ایک محقق کے الفاظ میں ان کی تشبیہیں ایسی ہیں ..." -> the sentence before ends on شیخ عبدالقادر جیلانی and شاہ سلیمان, so "ان کی تشبیہیں" reads as if it means the saints' own similes rather than the manqabats' -> "تصوف کے ایک محقق کے الفاظ میں ان منقبتوں کی تشبیہیں ایسی ہیں "جنہیں گاؤں کا ہر آدمی آسانی سے سمجھ سکتا تھا"۔"
+6. [repetition] "روایت ہے کہ شاہ معروف چشتی نے شاہ سلیمان کو بچپن ہی میں دوسروں سے ممتاز جان لیا تھا۔ شاہ سلیمان کو شاہ معروف چشتی کا خلیفہ شمار کیا جاتا ہے۔" -> the full name شاہ معروف چشتی comes four times in three sentences, and شاہ سلیمان is repeated back to back -> "روایت ہے کہ انہوں نے شاہ سلیمان کو بچپن ہی میں دوسروں سے ممتاز جان لیا تھا، اور شاہ سلیمان ان کے خلیفہ شمار ہوتے ہیں۔"
+
+NOTES:
+- "انہیں پیار سے "سخی بادشاہ" کے لقب سے پکارتے ہیں" puts two سے close together; "پیار سے "سخی بادشاہ" کہہ کر پکارتے ہیں" would read more lightly.
+- In paragraph 2, "ان کے والد" opens two sentences in a row; the second could start "یہ بھی منقول ہے کہ وہ بھلوال نامی گاؤں میں رہتے تھے۔"
+- "لمبی عمر پائی" and then "پیرانہ سالی میں" in the same paragraph say the same thing twice; this is mild.
+- In "قوال قوالی پیش کرتے ہیں", the root repeats; "قوالی ہوتی ہے" would be smoother.
+- "اب بھی" and then "آج بھی" come in back-to-back sentences in the last paragraph.
+- "چھوٹی برادریوں کو برکت اور تسلسل کا اپنا مرکز ملا" reads a little translated; "... کا ایک اپنا مرکز میسر آیا" is an option.
+- Inside the quotation, "ہیں" and "تھا" do not match in tense. It is a quotation, so I left it alone.
+- Punctuation, Western digits and spellings are consistent throughout. There are no dashes, no Latin letters, no verse and no asterisks.

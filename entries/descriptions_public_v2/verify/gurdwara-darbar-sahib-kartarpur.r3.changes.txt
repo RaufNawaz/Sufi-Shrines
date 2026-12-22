@@ -1,0 +1,3 @@
+Round 3 fix applied by the coordinator (late rounds), in the confirming verifiers' own wording (V1.r3 issue 1 = V4.r3 issue 1).
+OLD: to Jwalamukhi when he reached it,
+NEW: to Jwalamukhi when he reached Kartarpur,

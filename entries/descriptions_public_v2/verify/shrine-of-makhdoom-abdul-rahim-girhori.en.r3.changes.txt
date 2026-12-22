@@ -1,0 +1,6 @@
+V4 r3 issue 1 (REORDER, no wording change)
+MOVED: the paragraph beginning "Even so, Girhori was not a typical exponent of Sindhi Sufism." now sits directly after the death paragraph (ending "...the origin of his status as a *shaheed*."), and the paragraph beginning "At Girhor Sharif he had established his *khanqah*" is now the closing paragraph.
+
+V4 r3 issue 2
+OLD: his rhymed commentary on Surat al-Kauthar, the favourite theme of mystical veneration of the Prophet.
+NEW: his rhymed commentary on Surat al-Kauthar, a chapter of the Qur'an that was the favourite theme of mystical veneration of the Prophet.

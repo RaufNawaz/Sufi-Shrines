@@ -1,0 +1,11 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES: All eleven round 2 fixes are in, and they work. The Overview's key sentence now reads cleanly. The birth paragraph moves straight from the astrologer to the childhood signs to the thread. The herding paragraph now sets the scene before the meeting with the dervish. The Sultanpur stream, the successor sentence, the Partition sentence and the Lohri openings no longer catch, and "their procession" now comes before the fire, where it belongs. The article reads as one story: the place and its name, the schoolboy who taught his teacher, the life told through "one God, no Hindu, no Mussalman", the house that became a schoolroom again for refugee children, and the Lohri night. The five quotations are well chosen and well introduced, and the coda is short. Matters of taste only, none of them a fault:
+(a) In "The Guru", after "Later, in Aurangzeb's reign, his followers ...", the next sentence ("He preached through his *bani* ...") steps back to the Guru's own lifetime. A reorder would keep the time order: put "He preached through his *bani*, devotional verses of supplication, entreaty, humility and reverence, which a singer named Mardana sang." straight after the equality sentence, before the *langar* sentence. This is optional, and it changes no length.
+(b) "the sacred thread, the *janeu*" does not tell the reader that this is a Hindu rite of initiation. The context (a Hindu household, and his father's courtyard) carries enough of it, and a gloss would add a fact, so leave it.
+(c) "the second Lohri fire of the town" may make a reader wonder where the first one was. It is a small puzzle, not a stumble.
+(d) The pilgrims paragraph calls Nankana Sahib a "city" where the rest of the article says "town". Saying "town" both times would be smoother, and the change costs nothing.
+(e) As round 2 noted, "dervish", "Sufi", "Partition", "Karori" and "the wars of 1965 and 1971" stay thin for a newcomer. Their glosses were ruled out for fidelity, and the context carries them well enough.

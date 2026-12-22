@@ -1,0 +1,7 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- The one change is supported. It deletes "in the thirteenth century," from "from Sabzwar, in the Persian lands, ... as a preacher". That removes the repeated date the round 3 notes flagged as a matter of taste. The date itself is not lost: "Tradition sets him in the thirteenth century" (resting on the team version's "the age that tradition gives Shah Shams") stays two sentences later, and the Overview still says "He was a saint of the thirteenth century" (team version line 3). The certainty is unchanged or slightly more careful, because the century in The Saint section is now stated only through "Tradition sets him". Nothing new is claimed and the core identity is intact. The sentence still reads correctly, and the arrival is still framed by "is said to have".
+- The rest of the text matches the version round 3 passed. The quotation is still verbatim from Abbas, and no new claims, citations or dashes appear in the prose.

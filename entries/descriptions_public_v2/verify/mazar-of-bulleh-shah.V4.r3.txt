@@ -1,0 +1,31 @@
+VERDICT: PASS
+
+ISSUES:
+None.
+
+NOTES:
+- **Round 2 fixes:** all eight have landed.
+  - The "one letter" quotation is no longer paraphrased in advance.
+  - The caste sentence now leads straight into the scandal.
+  - The triple "love" and the green field are gone.
+  - "With it goes the story" signals the horseman link before the tale begins.
+  - The dancing-girl return is told only once.
+  - The tangas are dated to the early 2000s, so the shrine section runs from past to present.
+  - The *qawwali* remark now speaks of this shrine.
+- **What works:**
+  - The opening says plainly what the place is, whose it is and why people come.
+  - The life has a clear arc: the orthodox schooling, the dream of the milk bowl, the Arain master and the family scandal, the quarrel and the dance, and the contested burial.
+  - Seven verse quotations suit a poet saint. Each is introduced and carried on, and each shows his spirit.
+  - The 1980s scene and the spring evening give the shrine section life.
+  - The close stops where it should.
+- **Shrine section (taste):** at ten paragraphs it is the longest section. The shops paragraph (marigolds, divas, incense, prayer beads, bangles, sweets) leans towards a list. Cutting it would breach the length floor, but "They sold sweets too, which devotees buy to distribute in the shrine." could go if any room opens up.
+- **Horseman legend (taste):** a careful reader may still ask who the young man was. The link to the price, and Shah Inayat's smile, are enough to let the reader infer the test.
+- **Unresolved burial (taste):** the clerics' dispute is left open until the shrine section mentions the cemetery. This is acceptable, because a legend may end on its image.
+- **Repeated taste points from r2:** none is an issue.
+  - Three "proverb" phrases come close together.
+  - "and was a poet too" undersells the poet.
+  - "The poet lay" appears twice, two sentences apart.
+  - Karam Bakhsh is named once and never returns.
+  - "Beyond Kasur" uses sing, sung and sings several times.
+- **Echo (taste):** "in the heart of Kasur" in the Overview is echoed by "in the heart of the town" in the shrine section.
+- **Inconsistency (taste):** Muhammad Bakhsh's quotation writes "urs" without the italics and the ʿ used elsewhere. It is verbatim, so it can stay as it is.

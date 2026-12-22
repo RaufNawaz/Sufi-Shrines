@@ -1,0 +1,54 @@
+ranmal-sharif: round 1 fixes (V4 r1 FAIL, V1 r1 PASS notes 1 and 2). Prose without verse 7393 -> 6807 chars (0.66 -> 0.61 of v1).
+
+[V4 1] OLD: His mother, Bibi Jiwani, was also a great worshipper and ascetic, and he had a brother, Shaikh Ismail. A story is told, too, of the marriage of his own daughter, at which the bride's side demanded a hundred rupees of *lagan*, customary wedding dues, after the custom of the Muslims of the Punjab.
+[V4 1] NEW: His mother, Bibi Jiwani, was also a great worshipper and ascetic.
+
+[V1 note 1] OLD: Wonders are told of his birth.
+[V1 note 1] NEW: Stories are told of his birth.
+
+[V4 2] OLD: By the age of seventeen he had completed the outward sciences.
+[V4 2] NEW: By the age of seventeen he had finished his formal learning, the outward sciences.
+
+[V4 3] OLD: His parents would not leave him there.
+[V4 3] NEW: His parents would not let him stay there.
+(The preceding clause "in a reed bed of the Sandal Bar or the Gondal Bar, for accounts differ over which" is unchanged.)
+
+[V4 4] OLD: At his hands the young man took *bai'at*, the oath by which a disciple pledges himself to a *pir*, a spiritual guide, and within a few years he had reached completion on the path.
+[V4 4] NEW: At his hands the young man took *bai'at*, the oath by which a disciple pledges himself to a *pir*, a spiritual guide, and within a few years he had completed the path.
+
+[V4 6] OLD: Two of the deputies he raised were renowned, Abdul Rahman, called Pak Rahman, and Pir Muhammad Sachyar. Pak Rahman was his great *khalifa*, and it is said that his master showed him a favour shown to no one else.
+[V4 6] NEW: Among the renowned deputies he raised was Abdul Rahman, called Pak Rahman, his great *khalifa*; it is said that his master showed him a favour shown to no one else.
+
+[V4 5] OLD: Four of his disciples were *majzubs*, men absorbed in divine love, and each of them bore the name Naushahi.
+[V4 5] NEW: Four of the saint's own disciples were *majzubs*, men absorbed in divine love, and each of them bore the name Naushahi.
+
+[V4 7] OLD: Another was Nanu, whose real name was Namak, though among the people he became known as Nanu.
+[V4 7] NEW: Another was Nanu, whose real name was Namak.
+
+[V4 7] OLD: He is buried in a village of the Gujrat district.
+[V4 7] NEW: (cut)
+
+[V4 8] OLD: Then the saint called the stranger by name, telling Hafiz Tahir to come to him, for his share was with the saint.
+[V4 8] NEW: Then the saint called him by name: Hafiz Tahir was to come to him, for his share was with the saint.
+(The next sentence keeps "break the sacred thread at his neck" unchanged.)
+
+[V1 note 2] OLD: The saint's answer shows what he asked of those he guided.
+[V1 note 2] NEW: The saint's answer was a teaching.
+
+[V4 9] OLD: He told his disciple that "to remain detached amid attachments is the work of men", and that becoming a *majzub* is easy.
+[V4 9] NEW: He told his disciple that becoming a *majzub* is easy, but that "to remain detached amid attachments is the work of men".
+
+[V4 10] OLD: Accounts of the year of his death differ, as do accounts of where he lies.
+[V4 10] NEW: Accounts of the year of the saint's own death differ, as do accounts of where he lies.
+
+[V4 11] OLD: (verse paragraph) حضرت حاجی محمد پیر نوشہ گنج بخش / آنکہ شد مشہور در اہل جہاں اجلال او / کرد چوں آخر عروج از فرش بر عرش بریں / پیر فیاض است ہم اہل سخاوت سال او
+[V4 11] NEW: (cut; the sentence introducing the chronogram and *pir-e fayyaz* is kept unchanged)
+
+[V4 12] OLD: In the nineteenth century, too, the Naushahi followers had their *qawwali* and their *hal*, the state of ecstasy.
+[V4 12] NEW: (cut)
+
+[V4 13, 14] OLD: The saint was also a poet, and his Urdu and Punjabi verse was gathered as *Ganj-e Sharif* and published at Lahore in 1975. His order kept its own chronicle, the *Tazkira-e Naushahi*, which sets out his miracles in detail; they have no end, it is said. In the 1870s the *faqirs* of his path in the Punjab numbered in the thousands.
+[V4 13, 14] NEW: In the 1870s the *faqirs* of his path in the Punjab numbered in the thousands. The saint was also a poet, and his Urdu and Punjabi verse was gathered as *Ganj-e Sharif*. His order kept its own chronicle, the *Tazkira-e Naushahi*, which sets out his miracles in detail; they have no end, it is said.
+
+[V4 14] OLD: The Naushahia remain active across the Punjab and among the Punjabi diaspora. His shrine at Ranmal Sharif stands at the head of that living and widespread spiritual family, and it remains a major centre of Qadiri devotion in the region.
+[V4 14] NEW: The Naushahia remain active across the Punjab and among the Punjabi diaspora, and his shrine at Ranmal Sharif stands at the head of that living and widespread spiritual family.

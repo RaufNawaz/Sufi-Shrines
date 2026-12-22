@@ -1,0 +1,33 @@
+madho-lal-hussain, round 3 changes (V1 r3 PASS; V4 r3 FAIL, 7 issues)
+Backup: verify/madho-lal-hussain.r3.backup.md.
+
+V4 1
+OLD: Beneath the scandal lay a teaching, and his sayings on *faqr*, spiritual poverty, were kept letter by letter.
+NEW: Beneath the scandal lay a teaching, kept in his sayings on *faqr*, spiritual poverty, which take the word apart letter by letter.
+
+V4 2 (reorder; 'also' dropped as V4 worded)
+OLD: The song has travelled far beyond Lahore. The singer Pathana Khan sings it in Siraiki, the language of the southern Punjab, and at a shrine in Jhang a lone musician was heard singing it on his harmonium. The poem also carries a reference to the love legend of Hir and Ranjha, the folk heroes of the Punjab: the girl who roamed everywhere in search of her Ranjha finds that he was with her all along.
+NEW: The poem carries a reference to the love legend of Hir and Ranjha, the folk heroes of the Punjab: the girl who roamed everywhere in search of her Ranjha finds that he was with her all along. The song has travelled far beyond Lahore. The singer Pathana Khan sings it in Siraiki, the language of the southern Punjab, and at a shrine in Jhang a lone musician was heard singing it on his harmonium.
+
+V4 3 (reorder)
+OLD: His poems were sung long before they were written down, and it was a Sikh scholar of Punjabi, Dr Mohan Singh Diwana, who collected them from the bards and published them in the 1940s, without whom they would have been lost. It is even said that Shah Hussain travelled to Amritsar to have his poetry included in the Granth Sahib, the Sikh scripture then being compiled by Guru Arjun Dev, and that he offered one of his *kafis* for it.
+NEW: It is even said that Shah Hussain travelled to Amritsar to have his poetry included in the Granth Sahib, the Sikh scripture then being compiled by Guru Arjun Dev, and that he offered one of his *kafis* for it. His poems were sung long before they were written down, and it was a Sikh scholar of Punjabi, Dr Mohan Singh Diwana, who collected them from the bards and published them in the 1940s, without whom they would have been lost.
+
+V4 5
+OLD: So closely were their names woven together that, when Madho worried that the world knew only Lal Hussain, the saint is said to have told him
+NEW: Their names, too, were woven together. When Madho worried that the world knew only Lal Hussain, the saint is said to have told him
+
+V4 6
+OLD: whose father had been a companion of Shah Hussain. He wrote a Persian poem on the saint's life
+NEW: whose father had been a companion of Shah Hussain. Pir Muhammad wrote a Persian poem on the saint's life
+
+V4 taste note (dross)
+OLD: by which he removed the dross of unbelief from Madho's heart, and that so he made Madho a complete and perfected saint
+NEW: by which he removed the dross of unbelief from Madho's heart and made him a complete and perfected saint
+
+V4 7 (paragraph moved)
+OLD: MOVED: paragraph 'The devotion here draws on everything the saint was ... the Qalandars are still associated with him.' from after 'The shrine took shape ...' to directly after the first shrine paragraph ('... space within it is hard to come by.')
+
+Not applied:
+- V4 4 ("in the lover who becomes the beloved"): the team version (Khalid) says only that through his poetry he introduced *wahdat al-wujud*, or monism, into the story of Hir and Ranjha; it does not tie the idea to Hir becoming Ranjha. The sentence is left as it is.
+Referents after the moves: V4 2, 'it' in 'Pathana Khan sings it' still points to the song; V4 3, 'them' in 'collected them' still points to 'His poems'; V4 7, 'The devotion here' follows the devotees at the twin graves, 'its' and 'he' in the moved paragraph resolve to the darbar and Hussain, and 'The shrine took shape ...' now runs into 'The shrine's crowning event ...'.

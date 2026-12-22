@@ -1,0 +1,33 @@
+V1 r2 note (neutral wording)
+OLD: In the histories of the Sufi orders, his line
+NEW: In the history of the Sufi orders, his line
+
+V4 r2 issue 8
+OLD: the fertile tract between the Jhelum and the Chenab,
+NEW: the fertile tract between the Jhelum and Chenab rivers,
+
+V4 r2 issue 1
+OLD: and to have reached high degrees.
+NEW: and to have advanced far on the path.
+
+V4 r2 issue 2
+OLD: Haji Muhammad Naushah Ganj Bakhsh was brought to him, and with Naushah Ganj Bakhsh the Naushahi way began.
+NEW: Haji Muhammad Naushah Ganj Bakhsh was brought to him, and it was with him that the Naushahi way began.
+
+V4 r2 issue 5
+OLD: Then *qawwals*, the singers of *qawwali*, the devotional music of the Sufis, perform, and
+NEW: Then *qawwals* perform *qawwali*, the devotional music of the Sufis, and
+
+V4 r2 issue 4
+OLD: In the Punjab this music's tunes tend to be shaped by stress, and its drum accents the beats of the metre more strongly
+NEW: In the Punjab its drum accents the beats of the metre more strongly
+
+V4 r2 issue 6
+OLD: the devotional traditions of the Punjab, where, as in Sind, hymns praise
+NEW: the devotional traditions of the Punjab, where hymns praise
+
+V4 r2 issues 3 and 7 (paragraphs joined; one example of a famous saint)
+OLD: The shrine is in active use today, cared for by the descendants and devotees of the saint.
+
+Shah Sulaiman never won the wide fame of saints such as Data Ganj Bakhsh or Baba Farid, who are
+NEW: The shrine is in active use today, cared for by the descendants and devotees of the saint. Shah Sulaiman never won the wide fame of saints such as Baba Farid, who are

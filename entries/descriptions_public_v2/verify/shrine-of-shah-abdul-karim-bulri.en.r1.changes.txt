@@ -1,0 +1,37 @@
+Round 1 English changes, shrine-of-shah-abdul-karim-bulri (V1 r1 note 2; V4 r1 issues 1 to 8)
+
+1. V1 note 2 and V4 2 (OM anecdote moved into the life paragraph)
+OLD: Before he settled and preached there, he was himself a *murid*, a disciple pledged to a Sufi master, of Makhdoom Nooh of Hala. In time he became a noted spiritual teacher in his own right, and he died in 1623.
+NEW: Before he settled and preached there, he was himself a *murid*, a disciple pledged to a Sufi master, of Makhdoom Nooh of Hala. One story takes him far from Bulri: an ascetic in Ahmadabad is said to have taught him 'the one crooked word', OM, the sacred syllable of the Hindus. He was a noted spiritual teacher in his own right, and he died in 1623.
+
+2. V4 1
+OLD: Accounts differ over how many generations separated the two, but by tradition Shah Abdul Latif was his descendant in the fourth generation. Shah Abdul Latif's father, Shah Habib, was himself a descendant of Shah Abdul Karim, one of the first noted poets in the Sindhi language. In the generations just before Shah Abdul Latif's birth, the family went back to the neighbourhood of Matiari; how it had come to Bulri in the first place, and why it returned, is not known.
+NEW: Accounts differ over how many generations separated the two, but by tradition Shah Abdul Latif was his descendant in the fourth generation, and Shah Abdul Latif's father, Shah Habib, came of Shah Abdul Karim's line. In the generations just before Shah Abdul Latif's birth, the family moved back to the neighbourhood of Matiari, for reasons that are not known.
+
+3. V4 2 (third sentence cut; the anecdote itself now sits in the first paragraph of The Saint)
+OLD: One story takes him far from Bulri. An anecdote relates that he was taught 'the one crooked word', OM, the sacred syllable of the Hindus, by an ascetic in Ahmadabad. The anecdote is told in connection with a Hindu reading of the Arabic letters *alif* and *mim* in Shah Abdul Latif's verse, a reading that has been set aside as too far fetched, with no parallels in his descendant's poetry.
+NEW: (cut)
+
+4. V4 3
+OLD: He is said to have laid the foundation of the tomb and of its mosque of three domes about 1741, the year 1154 of the Islamic calendar. By 1940 the saint was spoken of as the famous Sayid Abdul Karim, and his name was still held in reverence in Lower Sind, the south of the province. His *dargah* at Bulri was still a great place of yearly pilgrimage, and the gathering had its own Sindhi name: the Shah Karim fair, or *mero*, held on the day of the saint's *ʿurs*. It remains so today: the *dargah* is a vibrant place of devotion, and thousands of pilgrims come to its annual *ʿurs*.
+NEW: He is said to have laid the foundation of the tomb and of its mosque of three domes about 1741. By 1940 the saint's name was still held in reverence in the south of Sindh, and his *dargah* was still a great place of yearly pilgrimage. The gathering had its own Sindhi name, the Shah Karim *mero*, or fair, held on the day of his *ʿurs*, and the *ʿurs* still draws thousands of pilgrims today.
+
+5. V4 4
+OLD: It seems that in Sindh, as in other parts of the Muslim world, the Sufis were responsible for the development of the spoken language into a literary one. Shah Abdul Karim stands at the head of that tradition, and he composed some of the pioneering Sufi poems in Sindhi. His sayings and verses were gathered by a disciple, Mir Daryai Tharawi, in a lengthy Persian memoir, the *Bayan al-Arifin*, completed in 1630, seven years after his death. This book of his *malfuzat*, the recorded sayings of a Sufi master, preserves 93 verses in Sindhi.
+NEW: In Sindh, as in other parts of the Muslim world, it seems to have been the Sufis who turned the spoken language into a literary one, and Shah Abdul Karim stands at the head of that tradition. A disciple, Mir Daryai Tharawi, gathered his sayings and verses in a Persian memoir, the *Bayan al-Arifin*, completed seven years after his death. This book of his *malfuzat*, the recorded sayings of a Sufi master, preserves 93 of his Sindhi verses.
+
+6. V4 5
+OLD: Early allusions to such tales appear, veiled, in the verse of Qadi Qadan; they become more obvious in Shah Abdul Karim's short verses and reach full bloom in the *Risalo*, the collected poetry of Shah Abdul Latif. His verses allude to Sasui, and one of them names Bhambhore:
+NEW: Early allusions to such tales appear, veiled, in the verse of the poet Qadi Qadan; they become more obvious in Shah Abdul Karim's short verses and reach full bloom in the *Risalo*, the collected poetry of Shah Abdul Latif. His verses allude to Sasui, and one that names Bhambhore sets love for the beloved against attachment to the world:
+
+7. V4 6
+OLD: A line of his on the same theme survives inside a verse of Shah Abdul Latif's. The second line of that verse is a quotation from Shah Abdul Karim, whose own verse then continues:
+NEW: Shah Abdul Latif later set a line of his on the same theme inside one of his own verses. Shah Abdul Karim's original continues:
+
+8. V4 7
+OLD: The figure of the *jogi*, the Hindu ascetic, can be found in his poetry, and so can the motif of the thief.
+NEW: The figure of the *jogi*, the Hindu ascetic, can be found in his poetry too.
+
+9. V4 8
+OLD: At Bulri, the town that bears his name, the shrine that tradition says his descendant raised still draws pilgrims to his yearly *ʿurs*.
+NEW: And at Bulri, the shrine his descendant is said to have raised still draws pilgrims to his yearly *ʿurs*.

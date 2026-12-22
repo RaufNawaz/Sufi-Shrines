@@ -1,0 +1,9 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- "اس گوردوارے سے وابستہ دوسری ہستی گرو نانک کے ساتھی ہیں۔" The section heading and the introduction make it clear who is meant, but naming him here would read more smoothly: "اس گوردوارے سے وابستہ دوسری ہستی گرو نانک کے ساتھی بھائی مردانہ ہیں۔"
+- "انہوں نے اینٹوں کے استعمال سے لکڑی کی کندہ کاری کا سا اثر پیدا کیا۔" Now that the sentence stands alone, it has lost its link to the gate. "اس دروازے میں انہوں نے ..." would bring it back.
+- "اپنے گرو کا کلام راگ اور سُر میں گا کر پڑھتے تھے" is a little redundant ("گا کر پڑھتے"). "... راگ اور سُر میں گاتے تھے" would be lighter, if the coordinator thinks that keeps the meaning.
+- "نام سے پہلے آنے والا لفظ بھائی ایک اعزازی لقب ہے۔" would read more cleanly with the word marked: "نام سے پہلے آنے والا لفظ "بھائی" ایک اعزازی لقب ہے۔"

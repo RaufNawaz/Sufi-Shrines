@@ -1,0 +1,16 @@
+V1 English fidelity, round 3 (confirming): entries/descriptions_public_v2/bibi-pak-daman.md
+
+Diff check: the round 2 backup (verify/bibi-pak-daman.r2.backup.md) against the current file shows exactly five changed lines (paragraphs at lines 9, 15, 25, 49, 53), and each matches an OLD/NEW pair in verify/bibi-pak-daman.r2.changes.txt. Nothing else moved.
+
+VERDICT: FAIL
+
+ISSUES:
+1. [referent] "In the popular telling, the story begins in the aftermath of Karbala, where Imam Hussain was martyred with his companions. The women's ordeal had begun even before that day. Her husband, Muslim ibn Aqeel, was the emissary whom Imam Hussain had sent ahead to the city of Kufa" (The Journey from Karbala) -> The change from "Sayyida Ruqayya's husband" to "Her husband" leaves the pronoun without a singular antecedent. The section opens fresh, the only person named before "Her" is Imam Hussain, and the sentence just before it is about "the women" (plural). Sayyida Ruqayya was last named in "Who the Bibis Were", two paragraphs and a section heading earlier. Read literally, "Her" points to no one, or loosely to one of "the women". -> Restore the name and keep the rest of the round 2 change: "Sayyida Ruqayya's husband, Muslim ibn Aqeel, was the emissary whom Imam Hussain had sent ahead to the city of Kufa, and he was betrayed and martyred there together with his young sons."
+
+NOTES:
+- Change 1 ("wife of Imam Hussain's cousin, Muslim ibn Aqeel"): supported. The team version calls Muslim ibn Aqeel "the cousin and emissary whom Imam Hussain had sent ahead to Kufa". Imam Hussain is already introduced and glossed in the Overview. No new fact.
+- Change 2 (dropping "the cousin and" from the Kufa sentence): fidelity fine. The cousin relation now sits in the first mention, and nothing is lost. Its only fault is the pronoun (issue 1).
+- Change 3 (glosses in brackets): the glosses are unchanged from round 2. "the free communal kitchen" for *langar* comes from the glossary (the team version has "free food"). The *qawwali* and *dhamal* glosses are definitional. The list (langar, qawwali, dhamal, prayer) matches the team version. Fine.
+- Change 4 (Hujwiri named first): supported. The team version has "Data Ganj Bakhsh, the eleventh-century saint Ali Hujwiri ... the patron saint of Lahore", and Abbas has "Ali ibn Usman Data Ganj Bakhsh Hujwiri". "Known as" is a fair rendering of a title and adds no fact. The later "Data Darbar, the shrine of Data Ganj Bakhsh" now refers back correctly to the name just given.
+- Change 5 ("The earth, it is told, opened"): this is better framing of the legend. The team version uses "it is told" in the same telling. Fine.
+- Not applied (minor): "known as Data Ganj Bakhsh and the patron saint of Lahore" could be read as "known as ... the patron saint". This is harmless and is not a fidelity issue.

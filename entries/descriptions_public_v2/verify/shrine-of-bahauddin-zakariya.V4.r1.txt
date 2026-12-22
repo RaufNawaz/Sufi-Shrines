@@ -1,0 +1,50 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [6/7] Overview ¶2: "He lived from around 1170 to 1267. He moved among sultans and was himself extremely rich," -> the paragraph opens on a bare pair of dates before reaching the idea that matters. -> "Living from around 1170 to 1267, he moved among sultans and was himself extremely rich,"
+
+2. [1] The Saint ¶1: "His grandfather, Kamal al-Din Ali Shah Qureshi, a dervish by nature, left Mecca and lived in Khwarazm, and from there he came to Multan, then a centre of the Islamic sciences and arts, where he settled for good. His father was Shaikh Wajih al-Din Muhammad and his mother Bibi Fatima, whose father is most often named Maulana Husam al-Din Tirmizi." -> a family tree of four names that the story never uses again. -> "His grandfather, a dervish by nature, left Mecca and lived in Khwarazm, and from there he came to Multan, then a centre of the Islamic sciences and arts, where he settled for good."
+
+3. [7] The Saint ¶2: "His father died when he was twelve. As a boy he memorised the Quran." -> this ends on an anticlimax, and the father's death no longer sits next to the next paragraph, which opens "After his father's death". -> "As a boy he memorised the Quran. His father died when he was twelve."
+
+4. [1] The Saint ¶3: "On his travels he met the dervishes of Khurasan, Bukhara, Mecca, Medina and Bait al-Muqaddas, Jerusalem." -> a list of places that repeats places the paragraph has already named. -> CUT
+
+5. [4] The Saint ¶5 (the dream): "the Prophet told Umar to clothe" -> the reader has met this master as "Shaikh Shihab-ud-Din Abu Hafs Umar al-Suhrawardi" and will not recognise him as "Umar". -> "the Prophet told his master, Umar, to clothe"
+
+6. [7] The Saint ¶6: "Bahauddin had the qalandar's garment taken off him" -> the reader cannot tell that the garment marks the qalandar's way of life, so the gesture means nothing. -> "Bahauddin had him put off the qalandar's garment"
+
+7. [3/7] The Saint ¶7: "Coming from Baghdad, he took up permanent residence in Multan" -> this repeats a journey the reader has just finished, at Nishapur. -> "At Multan he took up permanent residence, and many became his disciples."
+
+8. [4] The Master of Multan ¶2: "Unlike the Chishtis, who embraced absolute poverty" -> the Chishtis are named without any explanation. -> "Unlike the Chishtis, the order of his friend Baba Farid, who embraced absolute poverty"
+
+9. [1/2] The Master of Multan ¶3: "and forbearance and patience, ardour and longing, rapture and absorption were his marked qualities" and "In his early life he fasted much, but in his last years he did not fast daily." -> a list of virtues, and a closing sentence that falls flat. -> First phrase becomes: "and he was known for his patience, his longing and his absorption in God"; CUT the fasting sentence.
+
+10. [3/7] The Master of Multan, the trial (¶¶ "At Delhi..." and "The Sultan said..."): the reader learns only afterwards what a *mahzar* is, and "the woman in the case" appears from nowhere. -> Move "Such an assembly, a *mahzar*, was a gathering of *ulama* and Sufis called to decide an important dispute." so that it follows "At Delhi he once sat in judgement at a trial." Rephrase "questioned the woman in the case" as "questioned the woman at the centre of the charge".
+
+11. [3] Wealth sequence: the trial comes in between "managed considerable resources" (¶2) and "His wealth was enough to make him the target of accusations", which breaks up the section's main argument. -> Reorder: ¶2 (Suhrawardi temper and wealth), then "His wealth was enough..." (the letters), then the trial, then "When the two men met at Delhi..." Once the letters come first, the bridging sentence "At this one Bahauddin met a man who had questioned his riches in letters." can stay as it is.
+
+12. [5] "His own sayings on wealth were remembered too. However much worldly wealth there is, he said, it is still little, and the company of a snake harms the one who does not know its charm." -> this paraphrases the serpent quotation printed just above it, and the poverty line after it repeats the Overview. -> "His own sayings on wealth were remembered too. However much worldly wealth there is, he said, it is still little."
+
+13. [5/4] Manqabat ¶: "Another couplet opens with a plea to the Shah of Jilan for help:" followed by the original-script line -> the line is paraphrased just before it appears, the original then stands with no rendering after it, and Jilani himself is never explained. -> Reorder as: "...a stone of the threshold of Jilani. Another couplet opens:" / [original line] / "It is a plea to the Shah of Jilan for help." Also rephrase "in honour of Ghaus al-Azam Shaikh Abd al-Qadir Jilani" as "in honour of the saint Shaikh Abd al-Qadir Jilani".
+
+14. [4] Samaʿ ¶: "One of them, Abu Bakr, who came from Multan to visit Nizam ad-Din's teacher, recalled" -> the reader stumbles over Nizam ad-Din and his teacher, both unexplained. -> "One of them, Abu Bakr of Multan, recalled"
+
+15. [1/4] Contemporaries ¶: "In the same period Bahauddin and Muin al-Din Chishti were both preaching divine love and union." -> a name the reader does not know, in a sentence that tells them nothing new. -> CUT
+
+16. [1] Disciples ¶1: "Besides his son, he had five eminent *khalifas*. Among them were Sayyid Jalal al-Din Surkh Bukhari, Lal Shahbaz, Shaikh Hasan Afghan and the Persian poet Fakhr-ud-Din Iraqi." -> "five" is followed by four names, read as a roll call. -> "Besides his son, he had five eminent *khalifas*, and the stories of four of them follow."
+
+17. [4] "where he met Sadruddin Qonawi and perhaps Jalaluddin Rumi" -> Qonawi is an unexplained name. -> "where he perhaps met Jalaluddin Rumi"
+
+18. [1/4/7] Death ¶: "accounts of the year of his death differ. The day of his death was the seventh of Safar, the second month of the Islamic year." and "by Aurangzeb's reign" -> the date clutter weakens the death, and Aurangzeb is never introduced. -> "He died at Multan in 1267, by most accounts, on the seventh of Safar, full of years and honour." Rephrase the last clause as "and centuries later many wondrous and astonishing stories of the saint were on the tongues of small and great alike."
+
+19. [7] Shrine ¶1: "In Aurangzeb's reign the resting place lay inside the fort, and over the tomb, where divine lights were held to be made manifest, a lofty dome of brick and lime had been raised." -> repeats the fort and the dome from the sentences before it, and Aurangzeb is again unexplained. -> "Over the tomb, where divine lights were held to be made manifest, the dome is of brick and lime." (Or CUT, if words are needed for the budget.)
+
+20. [7] Shrine ¶2: "Thousands of devotees visited the shrine every day." -> the sudden past tense in a present-tense paragraph makes the reader wonder whether the crowds have stopped. -> "Thousands of devotees have visited the shrine every day."
+
+21. [2/3] Shrine ¶4: "The tomb has had its keepers and its petitioners. When the Khan-e Khanan reached Multan... and there he would be buried." -> the Khan-e Khanan is an unexplained title, and the Hussam al-Din anecdote is about Sadr al-Din's insight, not about the shrine. This is where the ending drags most. -> CUT the whole paragraph.
+
+22. [1/4] Shrine ¶5: "One saint, it is told, spent the night of Eid there in the remembrance of God." and "the emperor went on the ninth of Muharram... in the pursuit of Dara Shikoh" -> an unnamed saint and an unnamed emperor, with Dara Shikoh never explained. -> CUT the Eid sentence. Rephrase the rest: "When the imperial camp lay near Multan during a war of succession, the emperor went to visit the tomb, and there sought the help of the saint's spiritual power and the outpouring of his lights."
+
+23. [2/3] The last section runs to nine paragraphs, well past the four-paragraph guide (by the cuts above it becomes seven). -> Reorder it so that the living place comes first and the reach of his name follows: the mausoleum ¶; the temple ¶ ("It is one of the most popular Muslim shrines..."); the pilgrims ¶ (which ends on Iraqi's songs at the door); travelling saints and rulers ¶; the Punjabi poets ¶ with the Hir quotation; the Five Pirs and Sindh ¶; the closing ¶. Also rephrase "one of the Muslim mystics drawn to the holy mound" as "one of the Muslim mystics drawn to the place", because "the holy mound" is unexplained.
+
+NOTES: The cuts above come to roughly 300 words, inside the 10 per cent budget. The best material is very good: the cup of milk and the flower, the serpent saying, the hail of Multan, Iraqi's ghazal in the taverns and his couplet "Zakariyya", and Farid's "love, and no play". All of these should stay. As a matter of taste, the Farid exchange is the most moving thing in the piece, and it could close the Master section rather than sit in its middle. The Master of Multan section remains long at about twelve paragraphs; once it is reordered it reads as one argument about holding wealth without being held by it, which carries it. The ship story and the sayings on *zuhd* both serve that thread. If more has to go, the *Kitab al-Awrad*/*Malfuzat* sentence is the softest catalogue left. The closing paragraph is a good, short stop.

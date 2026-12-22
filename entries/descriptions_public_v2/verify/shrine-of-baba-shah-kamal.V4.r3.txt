@@ -1,0 +1,12 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES:
+- All five round 2 fixes read well. The ʿurs now clearly belongs to Shah Kamal. The ancestry sentence is untangled and keeps its hedge. The closing is one paragraph and stops cleanly. The official paragraph in "The Tomb" no longer reads as a fact sheet: "Today the city that once lay three miles away surrounds the tomb" turns it into the end of the tomb's story.
+- The arc works for a short piece: the brothers, the rapture and the miracles, the uncertain order, the tomb as it stood in the 1880s, the tomb now, then the Thursday drumming. The spiritual heart rests on *jazb* and the drumming and qawwali. With no words of the saint surviving, that is as far as the material goes, and they sit in the right places.
+- Taste, order paragraph: "the same overlapping Sufi orders associated with his brother's shrine" uses "the same" for orders the reader has not been told about. Dropping "the same" ("suggests an affiliation with overlapping Sufi orders also associated with his brother's shrine nearby") would read a little more smoothly and keeps the hedge.
+- Taste, terms: "Sufi order" and "the Qadiri order" are not glossed. A general reader can probably follow "order" by analogy with religious orders, and "chain of spiritual descent" already does some of the explaining. "Baba", Uch Sharif and Jalaluddin Surkh-Posh Bukhari are bare names, but each is placed well enough in its sentence.
+- Taste, "The Tomb", second paragraph: the octagons, the second platform and the four doors are the closest the piece comes to a catalogue. They are short, though, and they set up the best details in the article, the kikar tree and Nihal Shah with his lamps.
+- The quotation "had it been a tomb among the city's buildings, it would have been pulled down" only makes sense if the reader remembers that the tomb "lay outside the city" two paragraphs earlier. It works, but only just.

@@ -1,0 +1,7 @@
+OLD: Lahore in 575 AH, around 1178 CE
+NEW: Lahore in 575 AH of the Islamic calendar, around 1178 CE
+
+OLD: The story fits loosely with the dates,
+NEW: The story fits only loosely with the dates,
+
+Coordinator note: V4 r2 issue 2 rephrased, not taken as given: 'sits uneasily' would drop the team version's 'fits loosely' (V1 r1 note 2 asked for that echo); 'fits only loosely' makes the clause agree with the century gap that follows. V4 r2 taste notes not applied.

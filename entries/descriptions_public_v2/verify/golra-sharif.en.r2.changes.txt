@@ -1,0 +1,36 @@
+golra-sharif English changes after V1 r2 PASS and V4 r2 FAIL; 10 November 2026, sched-rev-2026-11-10a. All three V4 issues applied in V4's wording, and V1 r2's punctuation note (the missing comma). V1 r2's other notes ("Chishti saints", "devotional poetry and music") not applied: taste, and the first undoes V4 r1 issue 1.
+
+[V4 r2 issue 2: reorder of "Teacher, Poet and Defender of Belief"]
+OLD SECTION:
+## Teacher, Poet and Defender of Belief
+
+His teaching held firmly to the union of the Sharia, the religious law of Islam, and the Sufi path. Mystical devotion, he insisted, must rest on sound belief and on the example of the Prophet. He wrote in defence of Sunni doctrine and on the love of the Prophet. He drew to himself a vast following, and the guidance he gave, sober, learned and centred on the love of God and His Messenger, shaped the religious life of the region.
+
+The same love of the Prophet fills his own verse. His Punjabi and Persian *naat*, poems in praise of the Prophet, are cherished by his followers and remain among the loved poetry of the tradition. His Punjabi verse is sung by *qawwals*, the singers of *qawwali*, the devotional music of the Sufis. As one account of their art puts it, "Qawwals move fluidly between linguistic registers", from the Persian verses of Rumi, among others, to the Punjabi poetry of Meher Ali Shah.
+
+He is especially remembered for his part in the religious controversies of his time, above all his stand against the claims of Mirza Ghulam Ahmad of Qadian. He opposed them in debate and in writing, most famously in his work *Saif-e-Chishtiyai*.
+
+Among his disciples was Hasan Nizami. Hasan Nizami was 24 when, "of his own will and believing he had a spiritual sign from Baba Farid", he became a *murid*, a disciple pledged to a Sufi master, of Meher Ali Shah. Meher Ali Shah initiated him and in time made him a *khalifa*, one of his successors.
+
+
+NEW SECTION:
+## Teacher, Poet and Defender of Belief
+
+His teaching held firmly to the union of the Sharia, the religious law of Islam, and the Sufi path. Mystical devotion, he insisted, must rest on sound belief and on the example of the Prophet. He wrote in defence of Sunni doctrine and on the love of the Prophet. He drew to himself a vast following, and the guidance he gave, sober, learned and centred on the love of God and His Messenger, shaped the religious life of the region. One who came to him was Hasan Nizami, who was 24 when, "of his own will and believing he had a spiritual sign from Baba Farid", he became a *murid*, a disciple pledged to a Sufi master, of Meher Ali Shah. Meher Ali Shah initiated him and in time made him a *khalifa*, one of his successors.
+
+Meher Ali Shah is also remembered for his part in the religious controversies of his time, above all his stand against the claims of Mirza Ghulam Ahmad of Qadian. He opposed them in debate and in writing, most famously in his work *Saif-e-Chishtiyai*.
+
+His love of the Prophet also fills his own verse. His Punjabi and Persian *naat*, poems in praise of the Prophet, are cherished by his followers and remain among the loved poetry of the tradition. His Punjabi verse is sung by *qawwals*, the singers of *qawwali*, the devotional music of the Sufis. As one account of their art puts it, "Qawwals move fluidly between linguistic registers", from the Persian verses of Rumi, among others, to the Punjabi poetry of Meher Ali Shah.
+
+
+[V4 r2 issue 1]
+OLD: draws great crowds from across the Pothohar and beyond
+NEW: draws great crowds from across the region and beyond
+
+[V4 r2 issue 3]
+OLD: It was here at Golra, in the early twentieth century, that he established his prominence.
+NEW: It was at Golra, in the early twentieth century, that he rose to prominence.
+
+[V1 r2 note, punctuation]
+OLD: the living line of his successors his influence endures
+NEW: the living line of his successors, his influence endures

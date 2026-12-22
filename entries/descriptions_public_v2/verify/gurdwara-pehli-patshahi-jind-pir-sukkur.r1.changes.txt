@@ -1,0 +1,85 @@
+Round 1 changes, gurdwara-pehli-patshahi-jind-pir-sukkur (backup of the r1 English: /home/claude/backup/gurdwara-pehli-patshahi-jind-pir-sukkur.r1.md)
+
+V4 1 (applied)
+OLD: Guru Nanak, the first Guru, or *Pehli Patshahi*,
+NEW: Guru Nanak, the first Guru of the Sikhs, or *Pehli Patshahi*,
+
+V4 2 (modified: 'among whom Hindu and Sikh devotion meet' not added; the Hindus and Sikhs together come in The Gurdwara with v1's accounts differ clause)
+OLD: The gurdwara is a characteristic monument of Sindh's syncretic Nanakpanthi tradition, the tradition of the followers of the path of Nanak.
+NEW: The gurdwara is a characteristic monument of the Nanakpanthis of Sindh, the followers of the path of Nanak.
+
+V4 4 (applied)
+OLD: Guru Nanak, the first Guru, is believed to be the founder of Sikhism.
+NEW: Guru Nanak is believed to be the founder of Sikhism.
+
+V4 3 (modified: rephrased rather than cut; the employer and Rai Bular dropped, the father kept)
+OLD: His father was Kalyan Chand Das Bedi, affectionately called Mehta Kalu, accountant to the Bhatti family under Rai Bular.
+NEW: His father, Kalyan Chand Das Bedi, affectionately called Mehta Kalu, was an accountant.
+
+V1 1 (applied in V1's wording)
+OLD: His own verse on the thread he refused names the only thread he would wear:
+NEW: His own verse speaks of the thread he refused:
+
+V4 5 (applied; 'a Muslim holy man' and 'or Muslim mystical' are definitional glosses)
+OLD: he became well acquainted with the dervish Sayyad Hussain and gained an intimate knowledge of the Sufi line of thought.
+NEW: he became well acquainted with a Muslim holy man, the dervish Sayyad Hussain, and gained an intimate knowledge of the Sufi, or Muslim mystical, line of thought.
+
+V4 6 (modified: 'his birthplace' rejected, since the team version does not identify Talwandi with Nankana Sahib and v1 makes no identification; the distance is cut instead)
+OLD: he moved to Sultanpur, around 60 kilometres from Talwandi, as keeper
+NEW: he moved to Sultanpur as keeper
+
+V4 7 and 8 (8 applied as a reorder; 7 modified: 'often' rejected as unsupported, Kabir kept as 'the poet Kabir', the metre's definition shortened from the team version's)
+OLD: Baba Nanak, as the Guru was also called, composed verses in Hindi on the truth of God, and in them he set out the unity of God. The word *bani* means devotional verses such as his: verses of supplication, entreaty, humility and reverence. Like Kabir, he used the *doha*, an old popular Prakrit and Hindi metre in which a couplet is put together where the two verses rhyme. On the oneness of God he sang:
+NEW: Baba Nanak, as the Guru was also called, composed verses in Hindi on the truth of God. Such devotional verses are called *bani*: verses of supplication, entreaty, humility and reverence. In them he set out the unity of God, and like the poet Kabir he used the *doha*, an old popular metre in which the two verses of a couplet rhyme. On the oneness of God he sang:
+
+V4 9 (applied)
+OLD: Accounts of how many journeys he made differ, but they lasted more than twenty years.
+NEW: Accounts of how many journeys Guru Nanak made differ, but together they lasted more than twenty years.
+
+V4 10 (applied)
+OLD: drew people into the snare of devotion.
+NEW: drew people into devotion.
+
+V1 2 and 3 (applied in V1's wording); V4 11 (applied: the Kolachi sentence cut)
+OLD: Here on the bank of the Indus, the tradition holds, the Guru graced the spot where the gurdwara stands. From here he crossed to the islet of Sadh Belo, which lies in the Indus at Sukkur and is a *tirtha*, or Hindu place of pilgrimage. Sikh tradition also records that he came to the village of Kolachi and visited the temple of a sea god, for which he had to take a boat to an island neighbouring Kolachi.
+NEW: Here, the tradition holds, the Guru graced the spot where the gurdwara stands, and from here he crossed to the islet of Sadh Belo, which lies in the Indus at Sukkur and is a *tirtha*, or Hindu place of pilgrimage.
+
+V4 13 (rejected: the Kaaba gloss adds a fact the team version does not give; the sentence and its accounts differ clause kept). V4 12 (applied). V1 note on the deathbed and Sri Chand (applied: the succession now closes the miracles paragraph, and the Udasis move to The Gurdwara after the custodian, as v1 had them). V4 14 (applied)
+OLD: In Baghdad, they go on, he sang the *azaan*, the Muslim call to prayer, until his hearers knelt to pray. Nanak himself is held to have abhorred the association of miracles with religious personalities, yet the stories of his life are full of them. In one, when Karori called his cure a miracle, the Guru answered that "there is no such thing as a miracle".
+
+On his deathbed he appointed not his son but his most loyal student as his spiritual successor. This was Lahna, a Khatri, whom he gave the title Guru Angad and who is remembered as Guru Angad Dev. The Udasis follow the tradition of Sri Chand, the eldest son of Guru Nanak, who was not recognised as Guru by the mainstream Sikh community, and the Udasi sect is believed to have been founded by him. In Aurangzeb's reign the Udasis were counted as a fourth class among the dervishes of Hind: devotees of Baba Nanak who worshipped the Creator in the way of their master.
+NEW: In Baghdad, they go on, he sang the *azaan*, the Muslim call to prayer, until his hearers knelt to pray.
+
+Nanak himself is held to have abhorred the association of miracles with religious personalities, yet the stories of his life are full of them. In one, when a man called Karori named his cure a miracle, the Guru answered that "there is no such thing as a miracle". On his deathbed he appointed not his son but his most loyal student as his spiritual successor. This was Lahna, whom he gave the title Guru Angad and who is remembered as Guru Angad Dev.
+
+V4 15 (modified: 'an order of ascetics' and 'not to be confused' not used; the name's link to the journeys stated from the article's own term), V4 16 (rejected: the team version does not call Aurangzeb a Mughal emperor), V4 17 (applied, Thakurs dropped), V4 18 (applied), V4 19 (applied as a move, with a plain opener in place of 'a tangled story')
+OLD: It is to that line that the gurdwara's first custodian is said to have belonged: an Udasi *sadhu*, a Hindu ascetic, of the devotion to Jhulelal. Jhulelal was worshipped by some of the Hindus of Sindh, and his priests, the Thakurs, ran the Daryapanth, a cult based on the deification of the Indus River; offerings to the Indus are still made in the wider region of Sindh. The shrine passed into the keeping of the Nanakpanthi community of Sindh, Hindus and Sikhs together, who honour Guru Nanak without a firm confessional boundary; accounts differ on whether Sindh's followers of Nanak are to be counted as Sikhs. Much of its detailed history survives only in oral and community tradition.
+NEW: The gurdwara's first custodian is said to have been an Udasi *sadhu*, a Hindu ascetic, of the devotion to Jhulelal. The Udasi sect, which shares its name with the Guru's journeys, is believed to have been founded by Sri Chand, the eldest son of Guru Nanak, who was not recognised as Guru by the mainstream Sikh community; the Udasis follow his tradition. In Aurangzeb's reign the Udasis were counted as a fourth class among the dervishes of Hind: devotees of Baba Nanak who worshipped the Creator in the way of their master. Jhulelal was worshipped by some of the Hindus of Sindh, and his priests ran the Daryapanth, the worship of the Indus River as divine; offerings to the Indus are still made in the wider region of Sindh.
+
+The shrine passed into the keeping of the Nanakpanthi community of Sindh, Hindus and Sikhs together, who honour Guru Nanak without drawing a firm line between the two faiths; accounts differ on whether Sindh's followers of Nanak are to be counted as Sikhs. Much of its detailed history survives only in oral and community tradition.
+
+A name close to the gurdwara's own, Zinda Pir or Jinda Pir, also belongs to an older shrine by the river at Sukkur, where Hindus and Muslims worshipped together until the late nineteenth century. At that time the Hindu congregation abandoned their claim and set up a shrine of their own to Jinda Pir on the Sukkur bank. Whether that shrine and this gurdwara are the same structure, two structures sharing one name, or otherwise related remains an open question.
+
+V4 19 (the paragraph's old place removed)
+OLD: The name Zinda Pir, or Jinda Pir, also belongs to an older shrine by the river at Sukkur, where Hindus and Muslims worshipped together until the late nineteenth century. At that time the Hindu congregation abandoned their claim and set up a shrine of their own to Jinda Pir on the Sukkur bank. Whether that shrine and this gurdwara are the same structure, two structures sharing one name, or otherwise related remains an open question.
+NEW: (removed; moved above)
+
+V4 20 (rejected: the team version does not say what the images at this gurdwara are, and v1 point 4 keeps the Sindh temples' portraits apart from the site). V4 note on the repeated lamp (applied)
+OLD: The lamp said to have been kindled by the Guru is kept burning day and night, and pilgrims bow before it.
+NEW: That lamp, said to have been kindled by the Guru himself, is kept burning day and night.
+
+V4 21 (applied, worded to the team version's 'the sum of this group's worship')
+OLD: In Aurangzeb's reign the sum of the worship of Baba Nanak's followers was
+NEW: Verse was at the heart of his followers' worship too. In Aurangzeb's reign the sum of the worship of Baba Nanak's followers was
+
+V4 22 (modified: 'upper caste' and the Lohana community kept, since dropping them widens the claim; the *tikana* gloss kept in the team version's words; saffron clothes kept as a general statement, not tied to the portraits; spelling made Nanakpanthis)
+OLD: Inside the temples of the Nanak Panthis in Sindh and Southern Punjab hang portraits of Guru Nanak, along with Krishna, Kali Mata and other Hindu deities.
+NEW: Inside the temples of the Nanakpanthis in Sindh and Southern Punjab, portraits of Guru Nanak hang beside Krishna, Kali Mata and other Hindu deities.
+
+V4 23 (applied, with 'among them' for 'one of them', as v1 places Sain Vasan Shah among the Hindu Sufis); V1 note on gaddi nashins (applied)
+OLD: Among those Hindu Sufis a *jai*, a formula of praise, named among the gods Guru Nanak, Jhulelal and Mast Qalandar, and Sain Vasan Shah became famous for reciting the *banis* of Shri Guru Nanak and the *kalams*, the poems, of the Sufis. After Partition the *darbars* that the Hindus left behind in Sindh were most of the time preserved, often with followers in India paying the keepers.
+NEW: Among them a *jai*, a formula of praise, named Guru Nanak among the gods beside Jhulelal and Mast Qalandar, and Sain Vasan Shah became famous for reciting the *banis* of Guru Nanak and the *kalams*, the poems, of the Sufis. After Partition the *darbars* that the Hindus left behind in Sindh were most of the time preserved, often with the heads of the shrines or followers in India paying the keepers.
+
+V4 24 (applied as a reorder)
+OLD: It is said that, asked which religion to adopt, he told his Hindu and Muslim companions to be true Muslims or honest Hindus: "That would be Nanak's religion." Many Muslims acquainted with his teachings are devoted to him too, and one Muslim painter likened him to a Muslim Sufi saint.
+NEW: Many Muslims acquainted with his teachings are devoted to him too, and one Muslim painter likened him to a Muslim Sufi saint. It is said that, asked which religion to adopt, he told his Hindu and Muslim companions to be true Muslims or honest Hindus: "That would be Nanak's religion."

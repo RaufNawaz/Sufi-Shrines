@@ -1,0 +1,58 @@
+Round 2 changes: gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore
+Backup of the r2 English: /home/claude/bak/gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore.r2.md
+V1 r2 PASS (notes optional); V4 r2 FAIL (11 issues).
+
+V4 1 APPLIED.
+OLD: Gurdwara Baoli Sahib stands in the crowded Dabbi Bazaar at the very heart of the walled city of Lahore.
+NEW: The site of Gurdwara Baoli Sahib lies in the crowded Dabbi Bazaar at the very heart of the walled city of Lahore.
+
+V4 2 APPLIED. The conflict over the succession was between Prithi Chand and Arjan.
+OLD: Sikh tradition finds the root of the conflict in Arjan's journey to Lahore and the machinations of Prithi Chand.
+NEW: Sikh tradition finds the root of the conflict between the brothers in Arjan's journey to Lahore and the machinations of Prithi Chand.
+
+V4 3 APPLIED. Baba Nanak and Guru Nanak are the same man: this is a definitional identification, the name by which the founder is also called. The emperor stays unnamed.
+OLD: ... the Guru, the successor of Baba Nanak, had halted. ... the Hindi verses that Baba Nanak had composed on the knowledge of God.
+NEW: ... the Guru, the successor of Guru Nanak, had halted. ... the Hindi verses that Guru Nanak had composed on the knowledge of God.
+
+V4 4 APPLIED. The Sufi paragraph moved to the end of The Guru section, after the two founding paragraphs. Its last sentence uses V1 note 1's wording (see below). The founding now follows the emperor paragraph.
+OLD: Accounts of how and when the well at Baoli Sahib came to be made differ.
+NEW: In Lahore itself, accounts of how and when the well at Baoli Sahib came to be made differ.
+(v1's founding clause is kept whole.)
+
+V4 5 APPLIED.
+OLD: Immediately to the south, in a building of the bazaar that was as it were part of the house of the baoli itself, Guru Arjan's *langar*, the free communal kitchen, used to be held.
+NEW: Immediately to the south, in a bazaar building that was almost part of the baoli itself, Guru Arjan's *langar*, the free communal kitchen, used to be held.
+
+V4 6 APPLIED. The team version's order (summons, appointment, death) is kept, and "was then martyred" is cut.
+OLD: Jahangir summoned the Guru to Lahore over his role during the rebellion; the Guru appointed Hargobind as the sixth Guru, and was then martyred.
+NEW: Jahangir summoned the Guru to Lahore over his role during the rebellion, and the Guru appointed Hargobind as the sixth Guru.
+
+V4 7 MODIFIED. The team version places this well near the Rang Mahal and names it for a red well (the name is damaged in print), so it is a separate named well, not the baoli of Dabbi Bazaar. The team version does not discuss the two together, so "another well" is as far as the text goes, and it keeps the reader from taking it for the baoli. The Rang Mahal is left unexplained because the team version does not explain it. The sentence has six commas.
+OLD: In the walled city, near the Rang Mahal, there is a place with a well. It is believed that Arjan was kept in a room next to this well, in what was the *haveli*, the mansion, of the Mughal *diwan*, or chief official, of Lahore, and that he was immersed in a cauldron.
+NEW: It is believed that Arjan was kept in a room beside another well near the Rang Mahal in the walled city, in what was the *haveli*, the mansion, of the Mughal *diwan*, or chief official, of Lahore, and that he was immersed in a cauldron.
+
+V4 8 MODIFIED. The reorder was applied as proposed: "Accounts of his end differ." now follows the miracle and comes before the *samadhi*, and the section ends on the meaning of the death. "a common purpose" was NOT used, because "purpose" is not the team version's "motivation". "cohesive motivation" became "a motivation that held it together", which keeps both "motivation" and "cohesive".
+OLD: ... passed onto the other world". Near Lahore Fort ... lost his life there. Accounts of his end differ. His death is held to have given the Sikh community a cohesive motivation and to have precipitated the development of the Khalsa, the order of initiated Sikhs. In Lahore the principal commemoration ... Gurdwara Dera Sahib by the Fort.
+NEW: ... passed onto the other world". Accounts of his end differ. Near Lahore Fort a small yellow structure is now called his *samadhi*, a memorial shrine, and it is believed that the Guru lost his life there. In Lahore the principal commemoration of his martyrdom is held at his other shrine in the city, Gurdwara Dera Sahib by the Fort. His death is held to have given the Sikh community a motivation that held it together and to have precipitated the development of the Khalsa, the order of initiated Sikhs.
+
+V4 9 APPLIED, with length restored. The two cuts took the prose to about 0.56, so devotion and life of the shrine material was restored from v1 and the team version (each kept the prose at or above 0.57):
+OLD: ... appointed to its service and care. (Bhai Khazan Singh sentence) / In 1927 the gurdwara passed under the management of the Shiromani Gurdwara Parbandhak Committee.
+NEW: (both cut)
+OLD: ... the people of the bazaar rented its small rooms for their goods, and cattle were kept within.
+NEW: ... the people of the bazaar rented its small rooms for their goods, cattle were kept within, and many kept their goods there under lock and paid rent.
+ADDED (v1): What a raja or a *sardar*, a chief, offered was taken by Bhai Jawahar Singh, and the servants got nothing of it; but the sugar drops, sweets and coppers offered to the scripture were the right of the priests who served there. (This replaces "but the sugar drops, sweets and coppers offered to it were the right ...", now one sentence in v1's order.)
+
+V4 10 APPLIED. The pothi paragraph moved unchanged into The Baoli Lost and Found, after the 1834 paragraph and before the custodians.
+
+V4 11 APPLIED. The close was split: the 2015 and 2018 sentences form one paragraph, and "Guru Arjan has been called ..." with "What remains ..." forms the final paragraph.
+
+V4 note on Jawahar Singh's debts APPLIED (the same meaning).
+OLD: When Jawahar Singh's debts sank the income, the state released ...
+NEW: When the income was lost to Jawahar Singh's debts, the state released ...
+
+V1 note 1 APPLIED in V1's wording (the team version does not place the friendship in Lahore).
+OLD: In Lahore his friend was the Sufi Mian Mir of the Qadiri order, a Sufi brotherhood; Mian Mir had come to the city from Sind, and their friendship is the subject of several folk tales.
+NEW: The Sufi Mian Mir of the Qadiri order, a Sufi brotherhood, had come to Lahore from Sind, and his friendship with Guru Arjan is the subject of several folk tales.
+V1 notes 2 to 5: confirmations; nothing to apply. Note 3 (the present tense "stands" beside the demolition) is resolved by V4 1.
+
+Checker: ok    gurdwara-baoli-sahib-guru-arjan-dev-ji-lahore  v1 17981 -> v2 10337 prose chars without verse (0.57), 3 quotations

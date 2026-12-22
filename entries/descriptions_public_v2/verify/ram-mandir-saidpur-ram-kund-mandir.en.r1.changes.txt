@@ -1,0 +1,73 @@
+Round 1 changes (V1 r1 PASS, notes 1, 2 and 3 applied; V4 r1 FAIL, 15 issues)
+
+OLD: It is a Hindu temple dedicated to Lord Rama, traditionally dated to the sixteenth century and attributed by some to Raja Man Singh I, the Rajput general of the Mughal emperor Akbar. Its sanctity is bound to the belief that Rama passed through this country during his exile. No longer
+NEW: It is a Hindu temple dedicated to Lord Rama, whom Hindus revere as the seventh incarnation of the god Vishnu and as the divine hero of the *Ramayana*, the epic of his life, who killed the demon king Ravana. It is traditionally dated to the sixteenth century and attributed by some to Raja Man Singh I, the Rajput general of the Mughal emperor Akbar. No longer
+
+OLD: Tradition holds that Rama, with Sita and Lakshmana, passed through this country during the years of exile told in the *Ramayana*, the epic of his life. The natural springs of the village, fed by the hill streams, were revered as sacred pools, and four of them are traditionally named for Rama, Sita, Lakshmana and Hanuman.
+NEW: Its sanctity is bound to the belief, held by tradition, that Rama, with his wife Sita and his brother Lakshmana, passed through this country during the years of exile told in the *Ramayana*. The natural springs of the village, fed by the hill streams, were revered as sacred pools, and four of them are traditionally named for Rama, Sita, Lakshmana and his follower Hanuman.
+
+OLD: conserving the temple's fabric while its idols were removed and its images painted over. In 2006 it had the temple,
+NEW: conserving the temple's building while its idols were removed and its images painted over. In 2006 the Authority had the temple,
+
+OLD: The building survives as a protected monument, but the local Hindu community has not been permitted to resume regular rituals there, a matter on which Hindu representatives continue to appeal. In 2020 regular Hindu worship there was still barred.
+NEW: The local Hindu community has not been permitted to resume regular rituals there: in 2020 regular Hindu worship was still barred, and Hindu representatives continue to appeal.
+
+OLD: Hindus revere Rama as the seventh incarnation of the god Vishnu and as the divine hero of the *Ramayana*, who killed the demon king Ravana. Ram is also a Hindu name of God. In the epic, Sita, the wife of Rama and the daughter of Raja Janak, is held to be the perfect woman. Ravana, the demon king of Lanka with ten heads, abducted her,
+NEW: Ram is also a Hindu name of God. Sita, the wife of Rama and the daughter of Raja Janak, is held to be the perfect woman. Ravana, the ten headed king of Lanka, abducted her,
+
+OLD: Rama's brother Lakshmana shared his exile, and Lanka came under attack by Rama and Lakshmana. Hanuman, a follower of Rama, played a central role in the battle between Rama and Ravana. Rama banished Sita, and at the *ashram*, the hermitage, of Valmiki she bore his twin sons, Luv and Kush.
+NEW: Lakshmana shared Rama's exile and his attack on Lanka, and Hanuman played a central role in the battle with Ravana.
+
+OLD: the burning at Dussehra, on the tenth day, is a remembrance of that victory. It is said, too, that when Rama set out with his army for Lanka, he worshipped a little tree called the *cheonkul*, which stood near his capital of Ayodhya, and at Dussehra a procession of more than seventy thousand people was once seen attending their prince to worship the tree.
+NEW: the burning at Dussehra, on that tenth day, is a remembrance of that victory.
+
+OLD: No figure was ever as present in the representations of the traditional pilgrimage
+NEW: No figure was ever as present in accounts of the traditional pilgrimage
+
+OLD: In the legend he was defeated by the goddess's army at the pass of Ungakhera Bherum Luk and fought a battle of twelve years, and a condition
+NEW: In the legend the goddess's army defeated him at a mountain pass, he fought a battle of twelve years, and a condition
+
+OLD: Along the route he has his places of *pūjā*
+NEW: Along the route are his places of *pūjā*
+
+OLD: Of the journey of Rama and his entourage, part myth and part history, much has now been destroyed by the growth of Karachi.
+NEW: Much of what marks the journey of Rama and his entourage, part myth and part history, has now been destroyed by the growth of Karachi.
+
+OLD: The Sufi poet Bulleh Shah calls on Ram when he speaks of the seeker's oneness with God:
+NEW: The Sufi poet Bulleh Shah calls on Ram as one with himself:
+
+OLD: Elsewhere the lyrics speak of the *tilak*, the mark Hindus wear on the forehead:
+NEW: Bulleh Shah sets the appeal to Ram beside the *tilak*, the mark Hindus wear on the forehead:
+
+OLD: The Sufi poet Madho Lal Hussein uses Ram, with Sain, Rab and Maula, in place of Allah, and he uses it often.
+NEW: The Sufi poet Madho Lal Hussein often uses Ram, among other names, in place of Allah.
+
+OLD: The name crosses between faiths at Sehwan too, where the memory of the saint is said to span "Muhammad, Ali, or Ram". Mai Dhadli's Urdu song, sung at a dwelling of *fakirs*, wandering Sufis, in Sehwan, runs:
+NEW: The name crosses between faiths at Sehwan too. Mai Dhadli's Urdu song, sung there at a dwelling of *fakirs*, wandering Sufis, runs:
+
+OLD: Other Sufis took up Rama's story too. Sachal mentions Hindu gods such as Ram, Hanuman, Sita and especially Krishna, and he refers to Ram's return to Ayodhya. Qutub Ali Shah names Lakshmana and Sita, Ram and Krishna, and the *jogis*, the ascetics, are said to be fascinated by Rama. The story of Rama and Sita has been read as one in which Ravana and Hanuman figure as two poles of mystical knowledge.
+NEW: Rama's story runs through other Sufi writing too. The poet Sachal refers to Ram's return to Ayodhya, and names Hanuman, Sita and especially Krishna; Qutub Ali Shah names Lakshmana and Sita. The story of Rama and Sita has been read as one in which Ravana and Hanuman figure as two poles of mystical knowledge. Beyond the Sufis, the *jogis*, the ascetics, are said to be fascinated by Rama.
+
+OLD: Rahim, the Merciful, is a Muslim name of God, and some held that "Ram and Rahim were the same Being". Rama was among the traditional names by which Hindus and Muslims invoked God, with Allah, Khuda, Sahib and Hari, and in the usage of Guru Nanak, the founder of the Sikh faith, Hari and Rama are names for a single formless God. In certain lectures the Sufi *shaykh*, or master, Zauqi Shah described Krishna, Rama, Sita, Lakshmana and Guru Nanak as believers in the one true God and religious leaders with a Divine connection, or *nisbat*.
+NEW: In certain lectures the Sufi *shaykh*, or master, Zauqi Shah described Krishna, Rama, Sita, Lakshmana and Guru Nanak as believers in the one true God and religious leaders with a Divine connection, or *nisbat*. Rama was among the traditional names by which Hindus and Muslims invoked God, with Allah, Khuda, Sahib and Hari, and in the usage of Guru Nanak, the founder of the Sikh faith, Hari and Rama are names for a single formless God. Rahim, the Merciful, is a Muslim name of God, and some held that "Ram and Rahim were the same Being".
+
+Follow ups by the writer after the first pass (length margin and smoothing; the NEW text above is superseded where these touch it):
+
+OLD: Lakshmana shared Rama's exile and his attack on Lanka, and Hanuman played a central role in the battle with Ravana.
+NEW: Lakshmana shared Rama's exile and his attack on Lanka, and Hanuman played a central role in the battle with Ravana. Rama banished Sita, and at the hermitage of Valmiki she bore his twin sons, Luv and Kush.
+
+OLD: Its sanctity is bound to the belief, held by tradition, that Rama,
+NEW: The temple's sanctity is bound to the belief that Rama,
+
+OLD: the divine hero of the *Ramayana*, the epic of his life, who killed the demon king Ravana.
+NEW: the divine hero of the *Ramayana*, the epic of his life and of his victory over the demon king Ravana.
+
+OLD: the burning at Dussehra, on that tenth day, is a remembrance of that victory.
+NEW: the burning at Dussehra, on the tenth day, is a remembrance of that victory.
+
+REJECTED: V4 issue 3, in part: the 2006 clearing is not moved before the restoration of the 2000s, and the conservation is not moved into the 2006 sentence; the team version gives the conservation, removal of idols and overpainting with the 2000s restoration, and does not say the clearing preceded it. "fabric" made "building" and "it" made "the Authority" as asked.
+REJECTED: V4 issue 6, in part: the twins sentence kept, tightened ("the *ashram*, the hermitage," made "the hermitage"), because cutting it with the cheonkul sentence put the prose at 0.581, on the 0.58 margin; it is the v1 consensus choice on Rama's sons.
+REJECTED: V4 issue 7, in part: "falls on that tenth day" not used; it drops the team version's point that the burning is a remembrance of the victory. The cheonkul sentence is cut as asked.
+REJECTED: V4 issue 8, in part: "looms larger" and "fought ... for twelve years and was defeated" not used; the first drops "accounts of" (the team version speaks of representations), the second reverses the team version's order (defeated at the pass, then the battle). Rephrased as "No figure was ever as present in accounts of ..." and "the goddess's army defeated him at a mountain pass, he fought a battle of twelve years"; the place name cut as asked.
+REJECTED: V4 issue 9, in part: *ṭīkā* not renamed *tilak*; the team version does not identify the two marks, and equating them would add an identification. Diacritics kept (the team version's and v1's spelling). Tense fixed ("Along the route are his places").
+REJECTED: V4 issue 15, in part: the Zauqi Shah sentence kept and the paragraph reordered to end on "Ram and Rahim were the same Being", so the ending lands on the heart without cutting; cutting it too would take the prose under the 0.58 margin.

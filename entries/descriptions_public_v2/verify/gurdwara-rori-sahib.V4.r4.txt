@@ -1,0 +1,10 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. Diff of the r3 backup against the current text shows exactly two changed lines, the two listed in gurdwara-rori-sahib.r3.changes.txt. Nothing else changed.
+2. Round 3 V4 issue 1 is resolved. "His followers treated whoever arrived at midnight speaking Baba Nanak's name as a brother and a friend and served them, even a stranger, a thief, a highwayman or an evildoer." now reads straight through with subject first; the garden path at "Baba Nanak's name his followers" is gone, and the list of the thief and highwayman lands at the end, where it carries the paragraph. "His" after the *langar* sentence points naturally to Guru Nanak.
+3. "In the stories, Mardana and Nanak spent a lifetime on the road, ..." reads cleanly and softens the sudden step from the *aarti* verse that round 3 noted as taste; the comma after the frame helps. No new stumble.
+4. [taste] "In the stories" now opens two paragraphs of the Mardana section (the *rubab* paragraph and this one); a small echo a reader may notice, not worth another round.
+5. Length unchanged in effect (about +20 characters); the article stays at about 0.61 of v1.

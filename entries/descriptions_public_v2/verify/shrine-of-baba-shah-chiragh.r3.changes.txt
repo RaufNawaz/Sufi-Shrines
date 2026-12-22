@@ -1,0 +1,8 @@
+OLD: the twenty second of Dhu al-Qa'da, the eleventh month of the Islamic year, in 1068 AH, a year of the Islamic calendar.
+NEW: the twenty second of Dhu al-Qa'da, the eleventh month, in the Islamic year 1068 AH.
+
+OLD: little of it was left. Under British rule the complex was split in two.
+NEW: little of it was left. The complex was then split in two.
+
+OLD: The name of Shah Chiragh is also tied to a disciple. Shah Dargahi Qadri, a man given to visions and miracles, to sincerity and purity, to abstinence and discipline, was the *murid*, the pledged disciple, of a master called Shah Chiragh Gilani of Lahore, though it is not settled that this master was the saint of this shrine.
+NEW: One disciple's name is also tied to his, though it is not settled that the master was the saint of this shrine. Shah Dargahi Qadri, a man given to visions and miracles, to sincerity and purity, to abstinence and discipline, was the *murid*, the pledged disciple, of a master called Shah Chiragh Gilani of Lahore.

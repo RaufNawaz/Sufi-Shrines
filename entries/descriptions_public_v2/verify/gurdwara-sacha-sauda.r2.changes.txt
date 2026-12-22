@@ -1,0 +1,14 @@
+OLD: In Aurangzeb's reign the worship of his followers centred on reading their master's verses, which they recited in song and melody.
+NEW: In Aurangzeb's reign the worship of Guru Nanak's followers centred on reading their master's verses, which they recited in song and melody.
+
+OLD: On the oneness of God he sang:
+NEW: On the oneness of God Guru Nanak sang:
+
+OLD: At sixteen he herded cattle, and he became well acquainted with Sayyad Hussain, a dervish or Sufi ascetic, and gained an intimate knowledge of the Sufi line of thought.
+NEW: At sixteen he herded cattle; he also came to know Sayyad Hussain, a dervish or Sufi ascetic, and gained an intimate knowledge of Sufi thought.
+
+OLD: In the janamsakhis the boy buys from the biggest wholesale grocer in Chuharkana enough food to feed fifty starving holy men. He hires two cooks and two porters and feeds the holy men at a grove of trees. He holds to his choice: "Any dilution of my bargain will be a dilution of the truth", he says, and feeding them is "a truly selfless service".
+NEW: In the janamsakhi telling he bought from the biggest wholesale grocer in Chuharkana enough food to feed fifty starving holy men, hired two cooks and two porters, and fed the holy men at a grove of trees. "Any dilution of my bargain will be a dilution of the truth", he said, and feeding them was "a truly selfless service".
+
+OLD: In the reign of Aurangzeb, the followers of Baba Nanak,
+NEW: Later, in the reign of the emperor Aurangzeb, the followers of Baba Nanak,

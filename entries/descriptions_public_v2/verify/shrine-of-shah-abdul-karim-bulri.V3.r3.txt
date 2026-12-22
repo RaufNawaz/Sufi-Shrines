@@ -1,0 +1,7 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope confirmed: reversing .ur.r2.diff.txt on the current file and re-diffing gives exactly the one hunk in .ur.r2.diff.txt (paragraph line 7) with the one listed change; nothing else moved. Asterisks balanced (8), no Latin letters, Urdu punctuation intact.
+2. The change, "ایک روایت کا تعلق شاہ عبدالکریم کی زندگی کے ایک ایسے واقعے سے ہے جو بلڑی سے بہت دور پیش آیا۔": the V3 r2 issue is fixed. The sentence is correct and natural: two clauses, ایک ایسے ... جو is idiomatic, the relative agrees with واقعہ (masculine, پیش آیا), postpositions correct. The following انہیں now resolves clearly to شاہ عبدالکریم rather than to مخدوم نوح, as the brief requires.
+3. In context: شاہ عبدالکریم is now named in this sentence and again two sentences later ("شاہ عبدالکریم اپنی جگہ ..."). That second naming is needed, because the intervening sentence introduces ایک تارکِ دنیا and a plain وہ would be ambiguous, so it is not a repetition fault. The paragraph now has ایک five times in three sentences (ایک روایت، ایک ایسے واقعے، ایک تارکِ دنیا، "ایک ٹیڑھا لفظ"، ایک نامور); each is grammatical and the quoted one is fixed, so this is not an issue, only a slight heaviness the coordinator may leave.
+4. Whole article re-read: no other fault created by the change. The earlier style points left by the coordinator (noted in V3 r2 note 4) are unchanged and not new.

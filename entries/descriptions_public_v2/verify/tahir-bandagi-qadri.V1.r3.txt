@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: 1. "he was a man extremely strict in keeping the *shariah*" stays a supported restatement of the editor's note in the team version (line 15: "*khalifa* of the Mujaddid, extremely strict in the *shariah*"). The semicolon makes clear the description is about Tahir, not the Mujaddid.
+2. "thousands reached high stations through him" now matches the team version (Lahori, line 15) word for word.
+3. "He taught *fiqh*, or Islamic law, as well as hadith and *tafsir*, to students free of charge" is supported by Kanhaiya Lal (line 43). The "or" now attaches the gloss only to *fiqh*, which removes the earlier ambiguity in the list.
+4. "Two other Sufi saints, one a Chishti and one a Naqshbandi Suhrawardi, were laid to rest beside him too" is supported by the Legacy sentence (line 137) and by Lahori's appendix and entry (line 55: Haji Ramzan Lahori Chishti and Sayyid Munawwar Ali Shah Naqshbandi Suhrawardi). Calling them "Sufi" is safe because both men are named by Sufi orders. "Him" still clearly means Tahir Bandagi. "Two other ... too" is slightly redundant, a matter of taste only.
+5. "visitors come to pray, to recite the *Fatiha* ... and to make their own supplications" keeps the meaning of the team version's line 67. The gloss "the opening chapter of the Qur'an" was already in round 2 and is a plain dictionary sense.
+6. No legend framing, consensus hedge or quotation was touched by these changes, and none of them adds talk about sources.

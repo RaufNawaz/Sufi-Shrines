@@ -1,0 +1,18 @@
+Round 2 changes applied by the coordinator in the verifiers' own wording (late round edits)
+
+OLD: a daughter of Ali, the Prophet's son in law, and wife of Muslim ibn Aqeel.
+NEW: a daughter of Ali, the Prophet's son in law, and wife of Imam Hussain's cousin, Muslim ibn Aqeel.
+
+OLD: Sayyida Ruqayya's husband, Muslim ibn Aqeel, was the cousin and emissary whom Imam Hussain
+NEW: Her husband, Muslim ibn Aqeel, was the emissary whom Imam Hussain
+
+OLD: with *langar*, the free communal kitchen, *qawwali*, the devotional music of the Sufi shrines, *dhamal*, ecstatic devotional dancing to the beat of the drum, and prayer.
+NEW: with *langar* (the free communal kitchen), *qawwali* (the devotional music of the Sufi shrines), *dhamal* (ecstatic devotional dancing to the beat of the drum) and prayer.
+
+OLD: when Data Ganj Bakhsh, the eleventh century saint Ali ibn Usman Hujwiri and patron saint of Lahore, first came
+NEW: when Ali ibn Usman Hujwiri, the eleventh century saint known as Data Ganj Bakhsh and the patron saint of Lahore, first came
+
+OLD: The earth opened and drew them into itself,
+NEW: The earth, it is told, opened and drew them into itself,
+
+Sources: V4 r2 issues 1 to 3; V1 r2 optional framing note ("it is told"). Other V1 r2 optional notes judged acceptable as they stand. Fidelity: "Imam Hussain's cousin" is the team version's "the cousin and emissary".

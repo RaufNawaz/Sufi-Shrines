@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Overview: "آس پاس کے دیہات" adds "nearby", which the English does not say ("the villages of the Chaj Doab"). The next sentence places those villages in the Chaj Doab, so the meaning holds. "ان کی درگاہ پر چاج دوآب کے دیہات سے عقیدت مند ..." would be closer.
+2. The Shrine and Its Devotion, paragraph 3: "ان کی تشبیہیں" could be read as Gilani's imagery rather than the imagery of the hymns. "ان منقبتوں کی تشبیہیں" would make the reference clear.
+3. The Saint, paragraph 2: "عام طور پر" for "most often" keeps the hedge. "زیادہ تر" would be a little closer.

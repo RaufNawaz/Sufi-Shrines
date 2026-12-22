@@ -1,0 +1,23 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [repetition / drags at the close] "He also inserted some of his ancestor's lines into his own poetry." (Legacy) -> the Poet section has just said this ("Shah Abdul Latif later set a line of his on the same theme inside one of his own verses"); said again in a three-sentence closing section, it slows the ending and blunts the strong image of the three books -> CUT.
+
+2. [repetition] "The gathering had its own Sindhi name, the Shah Karim *mero*, or fair, held on the day of his *ʿurs*, and the *ʿurs* still draws thousands of pilgrims today." -> the thousands of pilgrims at the *ʿurs* are in the Overview, here, and again in the last sentence of Legacy; three times in a short piece, with "*ʿurs*" twice in this one sentence -> replace with: "The gathering had its own Sindhi name, the Shah Karim *mero*, or fair, held on the day of his *ʿurs*, and it still draws thousands of pilgrims today."
+
+3. [stumble] "Shah Abdul Latif later set a line of his on the same theme inside one of his own verses. Shah Abdul Karim's original continues: \"The beloved is not separated from you, turn only your face inside.\"" -> "continues" reads as if it continues the verse just quoted (the water-carrier), but it continues a line the reader has never seen; the best line in the piece is muddied at the moment it should land -> replace with: "Shah Abdul Latif later set a line of his on the same theme inside one of his own verses. In Shah Abdul Karim's original, that line is followed by: \"The beloved is not separated from you, turn only your face inside.\""
+
+4. [stumble] "He spent most of his life at Bulri, the place from which he takes his epithet." -> the Overview has said the town takes its name from him (Bulri Shah Karim); here he takes an "epithet" from the town, and the epithet is never given, so the reader is left wondering which way round it is and what the epithet is -> replace with: "He spent most of his life at Bulri."
+
+5. [catalogue] "The phrase *tuhnjo Allah hekro*, 'Your God is One', appears first in his verses and then in his descendant's. The figure of the *jogi*, the Hindu ascetic, can be found in his poetry too. He used the image of the swan that dives deep for pearls more than a century before Shah Abdul Latif took it up. It was probably he, too, who invented a type of verse that mocks the curriculum of the *madrasa*, the school of religious learning, a type that became very popular in later times." -> four motifs in four flat, parallel sentences read as a checklist at the end of the longest section -> replace the second and third sentences with one: "The figure of the *jogi*, the Hindu ascetic, is in his poetry too, and so is the image of the swan that dives deep for pearls, more than a century before Shah Abdul Latif took it up."
+
+6. [repetition, opening] "It honours one of the earliest and most influential of the Sindhi Sufi poets, a mystic of simple, laborious life and a pioneer of devotional verse in Sindhi." -> "earliest ... Sindhi Sufi poets" and "pioneer of devotional verse in Sindhi" say the same thing in one sentence -> replace with: "It honours one of the earliest and most influential of the Sindhi Sufi poets, a mystic of simple, laborious life."
+
+NOTES:
+- Round 1 fixes read well: the OM legend now sits inside the life, the genealogy is one clean paragraph, and the Bhambhore verse is introduced by what it means rather than where it is set.
+- The life is still thin on what he taught and how he lived; nothing in the text can be moved to fix that, and the verses carry the spiritual heart instead, adequately.
+- "By 1940" still reads slightly like a source being narrated; taste, since the softer phrasing was rejected for accuracy.
+- The English of the water-carrier verse ("Like a jar poised on woman-water-carrier") is awkward, but it is the translation and must stand. The two verses still have no original-script paragraph or translator's credit; the coordinator should check v1 for them.
+- "the poet of Bhit" still tells a newcomer little about why Shah Abdul Latif matters; the three-books sentence in Legacy partly makes up for it.
+- Quotation count (two verses and one prose line) is right for the material; all three show longing and the nearness of the beloved.
+- The fixes above are one cut of a sentence, one cut of a clause and four rephrasings; together they shorten the text only slightly.

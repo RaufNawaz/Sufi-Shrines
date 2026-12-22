@@ -1,0 +1,14 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [stumble / closing] "In its best known legend the saint answered an emperor's sister with *dhamal*, danced on the topmost floor of his own tower." -> This sentence sits in the closing paragraph, where every word counts. As written, "danced" seems to describe the *dhamal* rather than the saint, so a reader has to go back over it just before the final line. -> "In its best known legend the saint answered an emperor's sister by dancing *dhamal* on the topmost floor of his own tower."
+2. [stumble] "The manner of his death is remembered as one with his devotions." -> "As one with" is unclear to a general reader, and this sentence introduces the death scene. A new reader cannot tell what it claims until the next sentence makes it clear. -> "His death, too, is remembered as part of his devotions."
+
+NOTES: Both round 3 fixes were applied and they work. Starting with "Shah Jamal is remembered..." brings the story clearly back to him after the brother, and the keepers' sentence now reads in one pass. The opening says plainly what the place is, whose it is and why people come. The Akbar's sister legend and the death in the collapsing cell carry the story. The close links the sinking *Damdama* to Thursday's *dhamal*, which gives the piece a real arc. Once the two wording fixes above are made, I would pass it.
+
+These points are taste:
+- The order paragraph uses "most often" twice. Changing the second to "and his Suhrawardi line is usually traced back to Bahauddin Zakariya of Multan" would remove the echo at no cost in length. The two unexplained names next to each other are bearable because the sentence itself tells the reader they are links in a spiritual chain.
+- Two paragraphs in a row lean on "Today": the keepers' paragraph ends with it and the Thursday Nights section opens with it. If one were changed, "Now the shrine is known not for quiet contemplation..." would vary the rhythm.
+- The paragraph just before the close ends on noise and drug use. The close lifts the mood again, so this is a shading only.
+- I am not raising these tensions as issues, because the text cannot settle them without adding material: the "Qadiri" inscription and the Suhrawardi attribution; the reformer of orthodox practice who is also the dancer of *dhamal*; and a Shaikh family as keepers in the nineteenth century, with a descendant of the saint as keeper today.
+- The three quotations are thin on the saint's own voice, but nothing better can be used without adding material.

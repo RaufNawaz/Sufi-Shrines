@@ -1,0 +1,37 @@
+Coordinator edits after V4 r2 (and V1 r2 optional precision notes), applied once each:
+
+OLD: The founding of Sadh Belo is attributed to the *Udasi* saint Baba Bankhandi Maharaj, born Balchand Sharma, whose origins are variously traced to Kero Khetar near Delhi or to Nepal.
+NEW: Baba Bankhandi was born Balchand Sharma, and his origins are variously traced to Kero Khetar near Delhi or to Nepal.
+
+OLD: What Baba Bankhandi built there shows the spirit of his path.
+NEW: What Baba Bankhandi is credited with establishing there shows the spirit of his path.
+
+OLD: The temple is also counted among the works of princely patrons.
+NEW: Princely patrons played their part too.
+
+OLD: as Sindhi calls the temple containing the *Guru Granth Sahib*
+NEW: the Sindhi word for a temple that holds the *Guru Granth Sahib*
+
+OLD: Amid palms and greenery, its white temples
+NEW: Amid palms and greenery, the complex's white temples
+
+OLD: At the time of the riots at Sukkur, when a site in the harbour there was to be rehabilitated, the local Hindus opposed it, since it lay in the harbour on the Indus "from which
+NEW: When a site in Sukkur's harbour was to be rehabilitated, local Hindus opposed it, for this was the harbour "from which
+
+OLD: the *mahant*, the superior of the monastery, its abbot,
+NEW: the *mahant*, the abbot of the monastery,
+
+OLD: a monument to the syncretic devotion of Baba Bankhandi and his successors,
+NEW: a monument to the devotion of Baba Bankhandi, who had the *Guru Granth Sahib* and the *Bhagavad Gita* venerated side by side, and of his successors,
+
+OLD: 'communal meals.\n\nThe river crossing was already'
+NEW: 'communal meals. The river crossing was already'
+
+OLD: 'Reached by boat across the Indus, the complex is a sacred world'
+NEW: 'Reached by boat across the Indus, it is a sacred world'
+
+OLD: 'shows the spirit of his path. He is credited with establishing places of worship dedicated to Hindu deities including Annapurna'
+NEW: 'shows the spirit of his path. It includes places of worship dedicated to Hindu deities such as Annapurna'
+
+OLD: 'Shiv Shankar. He also provided for the *Guru Granth Sahib*'
+NEW: 'Shiv Shankar. He is also credited with providing for the *Guru Granth Sahib*'

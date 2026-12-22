@@ -1,0 +1,74 @@
+Round 2 changes to entries/descriptions_public_v2/shrine-of-bahauddin-zakariya.md (backup: verify/shrine-of-bahauddin-zakariya.r2.backup.md)
+
+1. [V4 1 applied]
+OLD: he claimed to remember the primordial covenant: he remembered, he said, all that had happened from the moment God said *Am I not your Lord?* until that day.
+NEW: he claimed to remember the primordial covenant, the moment God said *Am I not your Lord?*: he remembered, he said, all that had happened from that moment until that day.
+
+2. [V4 2 applied (reorder within the paragraph)]
+OLD: to *suluk*, the ordered journey of the Sufi path. The way he carried to India was marked by strict adherence to the Sharia, the religious law, by sober devotion and by learning. Shaikh Jalal al-Din Tabrizi travelled with him as far as Nishapur, where the two parted; accounts of why they parted differ.
+NEW: to *suluk*, the ordered journey of the Sufi path. Shaikh Jalal al-Din Tabrizi travelled with him as far as Nishapur, where the two parted; accounts of why they parted differ. The way he carried to India was marked by strict adherence to the Sharia, the religious law, by sober devotion and by learning.
+
+3. [length restored (team version: he supported Iltutmish against Sultan Qabacha; v1 had it)]
+OLD: He was on good terms with Sultan Shams al-Din Iltutmish, and under Iltutmish
+NEW: He was on good terms with Sultan Shams al-Din Iltutmish and supported him against Sultan Qabacha, and under Iltutmish
+
+4. [V4 3 applied]
+OLD: where the children of the local Nawab and other important officials were taught.
+NEW: where the children of important officials were taught.
+
+5. [V4 4 applied]
+OLD: By the teaching of the Shaikhs, the Quran and the *hadith*, his first letter said,
+NEW: By the teaching of the Shaikhs, the Quran and the *hadith*, Hamid ad-Din's first letter said,
+
+6. [V4 5 adapted (the team version: Shaikh Jalal served his own pir; the pir is not named there, so the sentence is recast with Shaikh Jalal as subject)]
+OLD: because for seven years Shaikh Jalal had stayed in the service of his own *pir*.
+NEW: because Shaikh Jalal had spent seven years in the service of his own *pir*.
+
+7. [V1 note 2 applied]
+OLD: One of them, Abu Bakr of Multan, recalled
+NEW: One of them, Abu Bakr, a singer from Multan, recalled
+
+8. [V4 6 applied]
+OLD: He went on to praise the Shaikh's hospice,
+NEW: He went on to praise the Shaikh's *khanqah*,
+
+9. [V4 7 applied]
+OLD:  The Chishti Khwaja Qutb al-Din Bakhtiyar Kaki, coming from Baghdad through Khurasan, reached Multan and formed a friendship with him there.
+NEW: CUT
+
+10. [length restored (team version: Makhdum Jahaniyan wore his khirqa, from his father Sayyid Ahmad Kabir); name for 'he' in the next sentence]
+OLD: the deputies he appointed. Besides his son, he had five eminent *khalifas*.
+NEW: the deputies he appointed. His own *khirqa* was later worn by Makhdum Jahaniyan, who received it from his father, Sayyid Ahmad Kabir. Besides his son, Bahauddin had five eminent *khalifas*.
+
+11. [V1 issue 2 applied]
+OLD: Another, Sayyid Jalal al-Din Surkh Bukhari, came to Multan
+NEW: Another of his *khalifas*, Sayyid Jalal al-Din Surkh Bukhari, came to Multan
+
+12. [V1 note 1 applied (the v1 consensus: the day in its own sentence, joined to no year)]
+OLD: Bahauddin Zakariya died at Multan in 1267, full of years and honour, on the seventh of Safar, the second month of the Islamic year; accounts of the year of his death differ.
+NEW: Bahauddin Zakariya died at Multan in 1267, full of years and honour; accounts of the year of his death differ. He died on the seventh of Safar, the second month of the Islamic year.
+
+13. [V4 10 adapted ('rose' implies a building the team version does not describe; its 'came to be situated' kept in plainer form)]
+OLD: The saint, one of the Muslim mystics drawn to the place, came and settled next to the temple, and his shrine came to be situated beside it.
+NEW: The saint was one of the Muslim mystics drawn to the place; he settled next to the temple, and his shrine came to stand there.
+
+14. [V1 issue 1 and V4 9 resolved together: Jamali cut (V4), so no 'travelling saints'; 'rulers' dropped (V1), one emperor only]
+OLD: The tomb drew travelling saints and rulers. Shaikh Jamali, on a journey that ran from the Haramain, the holy cities of Mecca and Medina, as far as Khurasan, presented himself at the tomb. An emperor came too: with the imperial camp near Multan, he went to visit the tomb and there sought the help of the saint's spiritual power and the outpouring of his lights.
+NEW: An emperor once came to the tomb to ask for help. With the imperial camp near Multan, he went to visit it and there sought the saint's spiritual power and the outpouring of his lights.
+
+15. [V4 8 adapted (the team version does not call the lyric drawn from the romance; Waris Shah's romance and the Five Pirs moved before the lyric, so Hir and Ranjha are introduced first)]
+OLD: The Punjabi poets remembered him too. Bulleh Shah often refers
+NEW: The Punjabi poets remembered him too. In Waris Shah's romance of Hir and Ranjha, the Five Pirs, five great saints who are believed collectively to possess special powers, come to Ranjha; he is one of them, and among their gifts his is a thick blanket. Bulleh Shah often refers
+
+16. [V4 8 adapted (MOVED: the Five Pirs sentences now open the poets paragraph)]
+OLD: In that poetry he is counted among the Five Pirs, five great saints who are believed collectively to possess special powers. Waris Shah's romance of Hir and Ranjha also brings the Five Pirs to Ranjha, and among their gifts his is a thick blanket. His name reaches into Sindh as well.
+NEW: Bulleh Shah's lyrics invoke the Five Pirs too. The saint's name reaches into Sindh as well.
+
+17. [fidelity after V4 9 ('the help of' restored, as the team version has it)]
+OLD: An emperor once came to the tomb to ask for help. With the imperial camp near Multan, he went to visit it and there sought the saint's spiritual power
+NEW: An emperor once came to the tomb. With the imperial camp near Multan, he went to visit it and there sought the help of the saint's spiritual power
+
+18. [referent after V4 8 ('he' could be read as Ranjha; Waris Shah's own phrase for him)]
+OLD: come to Ranjha; he is one of them,
+NEW: come to Ranjha; the saint of Multan is one of them,
+

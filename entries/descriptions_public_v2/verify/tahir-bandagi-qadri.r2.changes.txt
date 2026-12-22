@@ -1,0 +1,27 @@
+tahir-bandagi-qadri: round 2 changes (V1 r2 PASS with notes; V4 r2 FAIL, 4 issues). Backup: /home/claude/bak/tahir-bandagi-qadri.md.r2
+
+V1 5: applied (the team version's "high stations")
+OLD: and thousands reached high spiritual stations through him.
+NEW: and thousands reached high stations through him.
+
+V1 1 to 4, 6 to 8: confirmations, no change.
+
+V4 1: applied (V4's exact wording; the team version names one Chishti and one Naqshbandi Suhrawardi saint beside him)
+OLD: A Chishti saint and a Naqshbandi Suhrawardi saint were laid to rest beside him too.
+NEW: Two other Sufi saints, one a Chishti and one a Naqshbandi Suhrawardi, were laid to rest beside him too.
+
+V4 2: applied (V4's exact wording)
+OLD: He taught *fiqh*, Islamic law, hadith and *tafsir* to students free of charge,
+NEW: He taught *fiqh*, or Islamic law, as well as hadith and *tafsir*, to students free of charge,
+
+V4 3: applied (V4's exact wording)
+OLD: He gained great benefits from the Mujaddid and is counted among his *khalifas*, a man extremely strict in keeping the *shariah*, the religious law.
+NEW: He gained great benefits from the Mujaddid and is counted among his *khalifas*; he was a man extremely strict in keeping the *shariah*, the religious law.
+
+V4 4: applied (V4's exact wording)
+OLD: visitors come both to pray and to recite the *Fatiha*, the opening chapter of the Qur'an, and to make their own supplications.
+NEW: visitors come to pray, to recite the *Fatiha*, the opening chapter of the Qur'an, and to make their own supplications.
+
+V4 NOTES: taste, not applied.
+
+Checker after: ok    tahir-bandagi-qadri  v1 14858 -> v2 8802 prose chars without verse (0.59), 1 quotations, exit 0.

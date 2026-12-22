@@ -1,0 +1,39 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- V1 r1 issue 1 is resolved. The Chothanbi clause is gone, and the Legacy sentence now ends on Schimmel's quotation, with no relative clause left that could point at the wrong person. Leaving the fact out is intended in v2, and Kasmani's note is not part of the spiritual heart or the core identity.
+- I checked each changed sentence against the team version:
+  - Genealogy: "the family of the Bukhari sayyids descends from one of the two sons of his seventh ancestor, Sayyid Ali Asghar". This is supported by Lahori's two sons, with the Bukhari sayyids descending from Abd Allah. The sentence names neither son, so the uncertain name of Ismail's branch is still left out.
+  - Zakariya's death year and tomb: cut. Nothing is left misleading, because "of Multan" and "the great Multan line" still carry the consensus on where Zakariya's seat was.
+  - Sons sentence: moved unchanged to open The Bukhari Line. Its "his" and "he" refer to the saint, the subject of the paragraph before it. The next sentence, "The family he founded at Uch", still refers to the saint.
+  - Death paragraph: the 19 Jumada al-Awwal, 690 AH = 1291 wording and "accounts of the year of his death differ" both survive. The burial sentence keeps the consensus "most accounts place his grave" at Uch. The site's account ("He died at Uch in 1291 ... and was buried there") supports "He was buried at Uch".
+  - "Uch, near Bahawalpur, was the base of the order's second period": cut. Nothing is lost.
+  - Shrine section reorder: the mosque, madrassa and devotion paragraphs now come first. The visit begins with its own anchor ("On one visit"), and "On the same visit" still follows it directly, so every anchor still points at the right visit.
+  - "As the traveller who made that visit put it": correctly attributes Khalid's line to the visitor the paragraph describes, without naming him.
+  - Banyan and poster sentences: the split is a style change only. "In the market at the Gilani shrine a poster of the saint was on sale" is supported (Khalid, the Gilani shrine market).
+  - "women, it seemed, were not allowed, and looked on from the boundary": now matches the clean sentence in the team version ("Women it seemed were not allowed as they looked on from the boundary") and does not draw on the damaged interior passage.
+- I rechecked the unchanged sentences and they are still supported, including:
+  - the Overview's Uch, confluence, Suhrawardi, Bukhari sayyids, pilgrims and blessing
+  - birth year 1192, with the hedge per the consensus
+  - the ten links to Imam Muhammad Taqi, and the deference shown to him in Hindustan
+  - the Mongol context, told as the history of the age and not making him a settler
+  - the route through Bhakkar, where local jealousy forced him on, to Uch, kept as the site's and Rizvi's single route
+  - disciple and khalifa of Zakariya; Surkh-Posh and Surkh; Lahori's heading name
+  - the grandson: 1308, the bay'a from a son of the saint, Uch the centre "for a while", the spread to Gujarat, the Punjab, Kashmir and Firuz Shah's Delhi, "said to have written in almost every religious field"
+  - Abd al-Wahhab Dehlvi, Mauj Darya as sajjada-nashin, Bibi Jawindi hedged per the consensus
+  - the darbar, mosque, madrassa board, prayer, qawwali, langar and ʿurs
+  - the wall, banner, rooms, shawl, water, donations and green box
+  - the Nanak tradition, framed as tradition and doubted per the consensus
+  - the well and the gurdwara mound
+  - the authority of the sayyids of Uch, anchored to the nineteenth century, which is correct for Chishti's unconfirmed date
+- Quotations: the three runs of six or more words are verbatim from the team version and correctly attributed: Schimmel's "whom all the inhabitants of the world serve" as the meaning of the grandson's title, Khalid's line about the visitors, and Schimmel's "the forefather ...". "of Uch" and "of Delhi" are glosses, not quotations.
+- Nothing rests on a reading the team version marks uncertain:
+  - the damaged interior, Khalid's "before the end of the century", Iqbal Qaiser's descendant, Ismail's branch name, Bibi Fatima, Pir Surkh and Haidar Surkh are all absent
+  - Sher Shah appears from Lahori's notice heading and table of contents, which are clean; only the index reading is marked uncertain
+- No citations, source narration, signposting, or archive or process language.
+- The spiritual heart and core identity are intact: who he was, Uch, the Suhrawardi order, the Bukhari line, why pilgrims come, and the shrine's devotions.
+- Two small points, neither of which fails the text:
+  - "stands a mosque, itself a historical building" uses the present tense for something only seen on a dated visit. The building is a fixed fact and r1 accepted it, so no change is needed.
+  - "He died at Uch" and "He was buried at Uch" give the site's account as fact, and "most accounts" in the same sentence covers the dissent recorded by the Usborne annotator. This is acceptable under the recorded consensus.

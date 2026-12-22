@@ -1,0 +1,6 @@
+VERDICT: PASS
+
+ISSUES:
+(none)
+
+NOTES: The r3 change works as intended. "a son of Raja Ramchandar. Raja Ram Chand and Raja Ramchandar are both Rama under other forms of his name." now reads cleanly: the false three-father list is gone, the new sentence is short and plain, and it leads naturally into "Not every account of the city's name agrees". It adds no new stumble and no new claim. Taken as a whole, the piece reads as a clear, short story for a newcomer: the legend of Lava, his brother and the hermitage, the names he has gone by, the modest hexagonal building, the open questions about who built it and when, the restoration, and a quiet close by the Alamgiri Gate that brings the names back together. The last section is two paragraphs and does not drag. Remaining matters of taste, already accepted in r3 because of the length floor: the Lahna Singh sentence is a slight detour into Ranjit Singh's arrival; the Lohana caste aside wanders a little beyond Lahore; "and the temple commemorates the son of Rama who, it is said, founded the city" in the Overview restates the clause before it; and the "Lava, Son of Rama" third paragraph now has three name variants in quick succession, which is dense but still clear. None of these needs changing.

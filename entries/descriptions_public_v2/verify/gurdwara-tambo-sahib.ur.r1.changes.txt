@@ -1,0 +1,48 @@
+V3 1: applied in V3's wording
+OLD: لوگ آگ کے اوپر ہاتھ رکھتے اور پھر اسے اپنے چہرے پر ملتے۔
+NEW: لوگ آگ کے اوپر ہاتھ رکھتے اور پھر انہیں اپنے چہرے پر پھیرتے۔
+
+V3 2: applied in V3's wording; the English 'was once found' is narrative framing, the fact (he was arbitrating while guests were served) is kept
+OLD: ایک بار جتھا سنگھ مسلمانوں کے دو باہم جھگڑتے خاندانوں میں ثالثی کرتے ہوئے ملے، اور اس دوران مہمانوں کو لنگر میں سبزی اور دال پیش کی جا رہی تھی۔
+NEW: ایک موقع پر جتھا سنگھ مسلمانوں کے دو جھگڑتے ہوئے خاندانوں کے درمیان ثالثی کر رہے تھے، اور اسی دوران مہمانوں کو لنگر میں سبزی اور دال پیش کی جا رہی تھی۔
+
+V3 3: applied in V3's wording; the cloths are tied on the branches throughout the article, so 'under the tent tree' is kept in sense
+OLD: اس خیمہ نما درخت تلے سکھ بھی اور مسلمان بھی اپنے کپڑے باندھتے آئے ہیں،
+NEW: اس خیمہ نما درخت کی شاخوں پر سکھ بھی اور مسلمان بھی کپڑے کی دھجیاں باندھتے آئے ہیں،
+
+V3 4: applied with changed wording: the English keeps the image 'drew people into the snare of devotion', which V3's عقیدت کی طرف drops; عقیدت کا اسیر بنا لیتے keeps the captivation without the sense of a trap (the wording that passed V3 on Choa Sahib)
+OLD: جو گرو کے اشعار گا کر لوگوں کو عقیدت کے دام میں کھینچ لاتے تھے۔
+NEW: جو گرو کے اشعار گا کر لوگوں کو عقیدت کا اسیر بنا لیتے تھے۔
+
+V3 5: applied with changed wording: the split is V3's, but اتنے میں ('meanwhile') is dropped, since the English joins the two only with 'and' and gives no timing
+OLD: نذر کیا، اور کمرہ تقریباً پچاس لوگوں سے بھر گیا،
+NEW: نذر کیا۔ کمرہ تقریباً پچاس لوگوں سے بھر گیا،
+
+V3 6: applied in V3's wording
+OLD: اکیسویں صدی کے اوائل میں تقریباً دس برس کے اندر شہر میں سکھوں کے گھر صرف تیس چالیس سے بڑھ کر لگ بھگ دو سو ہو گئے۔
+NEW: اکیسویں صدی کے اوائل میں تقریباً دس برس کے اندر شہر میں سکھ گھرانوں کی تعداد محض تیس چالیس سے بڑھ کر لگ بھگ دو سو ہو گئی۔
+
+V3 7: applied in V3's wording
+OLD: اور اس کے برابر پانچ منزلہ عمارت شہید ہال کھڑی تھی۔
+NEW: اور اس کے برابر شہید ہال کی پانچ منزلہ عمارت کھڑی تھی۔
+
+V3 8: applied in V3's wording
+OLD: گرو نے خدا کی حقیقت اور اس کی وحدانیت کے موضوع پر اشعار کہے، اور خدا کی یکتائی پر انہوں نے گایا:
+NEW: گرو نے خدا کی حقیقت اور وحدانیت کے موضوع پر اشعار کہے؛ اس کی یکتائی کے بارے میں انہوں نے گایا:
+
+V2 note 2: applied: restores the English 'the emperor'
+OLD: آگے چل کر اورنگزیب کے عہد میں
+NEW: آگے چل کر شہنشاہ اورنگزیب کے عہد میں
+
+V2 note 3: applied: 'close to', not 'very close to'
+OLD: مالجی صاحب اس کے بالکل قریب ہے،
+NEW: مالجی صاحب اس کے قریب ہے،
+
+V2 note 4: applied with changed wording: 'one of the best loved of them' as ان میں سے ایک نہایت پیارا قصہ
+OLD: سچے سودے کا نہایت پیارا قصہ بھی انہی واقعات میں سے ہے، اور اس کی یاد اسی مقام سے وابستہ ہے۔
+NEW: انہی واقعات میں سے ایک نہایت پیارا قصہ سچے سودے کا ہے، اور اس کی یاد اسی مقام سے وابستہ ہے۔
+
+Not applied:
+V2 notes 1, 5, 6: no change asked (they confirm the drops and the Mardana reading).
+V3 note on "باقی تینوں دروازے": the English has the same "the other three doors" with no referent; adding "کمرے کے" would add a fact, so left as is.
+V3 notes on the second آرتی, the present لنگر چلتا ہے beside کھڑی تھی (the English mixes tenses the same way), the hedges and repeated شہر and کرتار, italics of جنیو and جینتی, تاہم یہ بھی کہا جاتا ہے, and بڑے یادگاری دنوں: taste, or they would change the English hedge or meaning ("the great anniversaries"); not applied.

@@ -1,0 +1,15 @@
+V4 r2 issue 1
+OLD: He belonged to the Mangrio tribe. He trained under Khwaja Muhammad Zaman of Luari Sharif, the celebrated *Sultan al-Aulia*, the king of the saints, of the Sindhi Naqshbandis, and he became
+NEW: A man of the Mangrio tribe, he trained under Khwaja Muhammad Zaman of Luari Sharif, whom the Sindhi Naqshbandis celebrated as *Sultan al-Aulia*, the king of the saints, and he became
+
+V4 r2 issue 2
+OLD: Abdul Rahim was of quite a different formation.
+NEW: Abdul Rahim was a Naqshbandi of quite a different kind.
+
+V4 r2 issue 3
+OLD: His commentary takes up many earlier elements, and in it God speaks, saying among other things:
+NEW: In his commentary God speaks, saying among other things:
+
+V4 r2 issue 4 (in V1 r2's wording: V4's 'Girhori's militancy' would change what is said to be untypical)
+OLD: Yet Girhori was not a typical exponent of Sindhi Sufism.
+NEW: Even so, Girhori was not a typical exponent of Sindhi Sufism.

@@ -1,0 +1,9 @@
+Confirming round (round 3), V2 Urdu fidelity. Diff against verify/shrine-of-bahauddin-zakariya.ur.r2.backup.md (python difflib): one line moved (line 77), and within it only the last sentence (the 1970s singers), exactly as listed in ur.r2.changes.txt. The first two sentences of that paragraph and every other line are unchanged. The file has 87 lines, no Latin letters, no en or em dashes, and 8 balanced asterisks. Verse is untouched.
+VERDICT: PASS
+ISSUES: none
+NOTES:
+- English: "In the 1970s the love poems of Fakhr-ud-Din Iraqi were still being sung by Pakistani musicians at the door of his master's tomb." Urdu: "1970 کی دہائی میں بھی فخر الدین عراقی کا عشقیہ کلام ان کے مرشد حضرت بہاؤالدین کے مزار کے دروازے پر پاکستانی گلوکار گا رہے تھے۔"
+  - The edit only moves پاکستانی گلوکار, so the meaning is the same as the r2 text, which V2 r2 passed. The date (1970s), "still" (بھی), "love poems" (عشقیہ کلام), "Pakistani musicians" (پاکستانی گلوکار), the continuous "were being sung" (گا رہے تھے) and the place (the door of his master's tomb) are all present.
+  - ان still refers to Iraqi, as "his" does in the English.
+  - Naming the master as Bahauddin adds no fact, because the article has already made Iraqi his disciple. Nothing is added or lost.
+- Style only: the English passive becomes an active clause. This is natural in Urdu and changes no fact.

@@ -1,0 +1,5 @@
+Round 2 coordinator edits to mithankot-kot-mithan.md (late round, applied in the verifier wording or adjusted to the team version)
+
+V1 r2 issue 1, as written (restores the team version's wording).
+OLD: and he gave more than a third of his long introduction to explaining and defending
+NEW: and in his long introduction he gave more than a third of 225 pages to explaining and defending

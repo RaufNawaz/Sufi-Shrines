@@ -1,0 +1,11 @@
+VERDICT: PASS
+Confirming round 3 on the changes in verify/shrine-of-mauj-darya-bukhari.r3.changes.txt; diff against verify/shrine-of-mauj-darya-bukhari.r3.backup.md checked.
+ISSUES: none
+NOTES:
+- Round 2 issue 1 (ber tree) resolved with the fallback wording: the split sentence reads cleanly, "then" ties the saint's position to the tree story, and "he" removes the apparent second person. "this bounty" now follows the tree in the sentence before, so it no longer points back to nothing.
+- Round 2 issue 2 (no close) resolved: the article now ends on the living langar under his descendants, after the books line, and this ties back to his open kitchen. His Household ends neatly on the burial refusal, which completes "The division in the household outlived the saint." No broken transition.
+- Round 2 issue 3 (chronogram cut) rejected for fidelity under Rauf's 30 October 2026 ruling; reasonably answered, not raised again.
+- Round 2 issue 4 resolved: "came of the Sadaat, the *sayyids* or descendants of the Prophet, of Uch Sharif" reads in one pass.
+- Minor: "Hundreds of the poor and destitute ate at his *langars*" follows a sentence about one *langar* at the house, so a reader may briefly wonder where the others were. It is the V1 precision fix and needs no change; acceptable.
+- Minor: the last paragraph now uses "*langar*" twice ("and *langar* throughout" and "The saint's *langar*"); the repeat reads as a deliberate echo, not a stumble.
+- No net cuts in this round; length unchanged apart from the gloss reorder and the pluralised word.

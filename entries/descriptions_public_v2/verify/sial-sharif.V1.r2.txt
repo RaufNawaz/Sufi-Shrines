@@ -1,0 +1,21 @@
+VERDICT: FAIL
+ISSUES:
+1. [unsupported / misattribution, changed sentence] "Taunsvi's branch of the order had come to prominence in the eighteenth century, and in the nineteenth it spread through the upper Punjab by way of his disciples." -> The team version says "The Nizami Chishtis came to prominence in the eighteenth century, principally in Delhi, the Deccan, and Punjab, through masters who were related to but in tension with local political leaders". It does not credit that rise to Taunsvi. Calling the branch "Taunsvi's" makes it read as his own line, and puts its rise in the eighteenth century. Taunsvi was born in 1184 AH and died in 1267 AH (the team version's dates; it also gives "d. 1850"), so this is a period largely before his own work. The round 1 wording ("His branch of the order, the Nizami Chishtis") named the branch, which kept it clear that he belonged to it. The editor's rephrase dropped the name and created the fault. The second half is supported: "the expansion of the Nizami branch of Chishti Sufism through disciples of Shaykh Sulayman Taunsawi in the upper Punjab" in the nineteenth century. -> Exact fix: "The Nizami branch of the order, to which Taunsvi belonged, had come to prominence in the eighteenth century, and in the nineteenth it spread through the upper Punjab by way of his disciples." (This rests on "the Chishti Nizami Fakhri line ... came through Hazrat Khwaja Sulaiman Taunsvi" and "the Chishti Nizami Sulaymaniyya lineage". It adds a few words, so it cannot breach the R1 floor.)
+NOTES:
+1. The other changed sentences all hold:
+   - "pursued religious learning" fairly renders "pursued the religious sciences".
+   - "Through Taunsvi, Shamsuddin inherited the great Chishti revival that flowed from Taunsa Sharif" is acceptable. It rests on "Heir to the great Chishti revival that flowed from Taunsa Sharif" and on his place as "a spiritual heir within the line of Khwaja Sulaiman Taunsvi". It does not make him Taunsvi's disciple. If a tighter wording is wanted: "Through Taunsvi's line, Shamsuddin inherited ...".
+   - "That revival carried the Chishti order across the Punjab" is a fair summary.
+   - "His institutions included an academy at Taunsa, on the upper Indus, and other religious schools throughout the Punjab" is supported.
+   - "The master whose line Shamsuddin inherited also urged his followers to take part in resistance against Sikh aggression in the Punjab, yet he worked to keep cordial relations with Punjabi Hindus" is supported. It keeps the "line" framing (no merged chain), and dropping "even while he opposed their Sikh neighbours" loses nothing that matters. "Sikh aggression" is the source's phrase, used outside quotation marks. It passed in round 1 and is left as is.
+   - "His shrine at Sial Sharif is now a large complex, kept by his successors, the *sajjada-nashins* ..., who have themselves remained prominent religious figures" matches "kept by his successors, who have continued as its sajjada-nashins and as prominent religious figures".
+2. The two cuts are not issues. Removing the general qawwali paragraph ("More widely, ...") loses no core identity, and devotion at the shrine is still covered by the naat and qawwali gatherings, the daily prayers, the langar and the urs in the Overview. The Overview sentence kept by the coordinator (rejected issue 6) is still supported by "The Chishtiyya is usually considered to be one of the most powerful Sufi orders in Northern India and Punjab".
+3. The consensus choices still hold:
+   - 1883 appears only with the hedge "though accounts of the year of his death differ".
+   - 1799 is stated plainly.
+   - The site's name forms are used.
+   - There is no chain drawn from Taunsvi to Sialvi to Golra.
+   - Meher Ali Shah is called Shamsuddin's "direct *pir*".
+4. The one quotation, "consolidated the order by stressing learning through establishment of institutions", is verbatim from the team version. It is correctly given to the two historians, without surnames.
+5. No uncertain readings, citations, source narration or archive talk appear. The Bibliography matches the team version word for word and in the same order.
+6. For the reader editor (V4), not a V1 matter: the Living Shrine section now has two paragraphs of a single sentence each, and the urs appears only in the Overview.

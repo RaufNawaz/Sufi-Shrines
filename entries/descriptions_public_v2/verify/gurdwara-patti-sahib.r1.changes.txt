@@ -1,0 +1,94 @@
+MOVED: the paragraph "On the night of Lohri in January 2011, an arch led in ... a Sikh of the town." from The Gurdwara and Its People into the Lohri night paragraph of Devotion and Festivals (V4 13a), merged as below.
+MOVED: the janamsakhi brilliance sentence from the teachers paragraph to the end of the first paragraph of The Guru's First Lessons (V4 4).
+MOVED: the Jasdeep sentence before "So the house remembered..." (V4 13d).
+
+OLD: Sikh families have made their homes in its rooms, though accounts of who lives there differ.
+NEW: Sikh families have made their homes in its rooms, though not every account agrees on who lives there.
+
+OLD: In the Punjab of the fifteenth century, a *patti* was the smooth wooden board on which a pupil, with a reed pen and ink made at home, practised the letters of the alphabet under the eye of a teacher.
+NEW: In the Punjab of the fifteenth century, a pupil practised the letters of the alphabet on the smooth wooden *patti* with a reed pen and ink made at home, under the eye of a teacher.
+
+OLD: the master confessed the boy had nothing more to learn from him.
+NEW: the master confessed the boy had nothing more to learn from him. The janamsakhis, the cycles of tales told of the Guru's life, say that at school the boy showed a brilliance never before seen in any child of his village.
+
+OLD: At school, the janamsakhis, the cycles of tales told of the Guru's life, relate, the boy showed a brilliance never before seen in any child in Talwandi.
+NEW: (deleted)
+
+OLD: It is to this acrostic that the gurdwara's name ultimately refers, and it is told that it was the first poem Nanak wrote, and that he wrote it here.
+NEW: So the gurdwara's name points both to the tablet and to the acrostic, and it is told that this was the first poem Nanak wrote, and that he wrote it here.
+
+OLD: Nanak was born into a Hindu household and educated in a Muslim milieu, and he was neither a practising Muslim nor a Hindu. The alphabet poem was a form that the Muslim poets of the Punjab knew too: in the plains of Sind and the Punjab, the Muslim poets of the countryside wrote instructive Golden Alphabets to instil love for the Prophet into the souls of the villagers.
+NEW: Nanak was born into a Hindu household and educated in a Muslim milieu, yet he was neither a practising Muslim nor a Hindu. Muslim poets knew the alphabet poem too: in the plains of Sind and the Punjab, the poets of the countryside wrote instructive Golden Alphabets, alphabet poems of their own, to instil love for the Prophet into the souls of the villagers.
+
+OLD: in 1469; accounts of the exact day differ.
+NEW: in 1469, though the tellings differ over the exact day.
+
+OLD: In the janamsakhi telling his father was Kalyan Chand Das Bedi, or Mehta Kalu as he was affectionately called, accountant to the Bhatti family under Rai Bular, and the village astrologer, Pandit Hardyal, foretold the child's greatness.
+NEW: In the janamsakhi telling his father was Mehta Kalu, an accountant, and the village astrologer foretold the child's greatness.
+
+OLD: gained an intimate knowledge of the Sufi line of thought; accounts of the dervish's name differ.
+NEW: gained an intimate knowledge of the Sufi line of thought, though the dervish's name is given differently in other tellings.
+
+OLD: It is believed that in the six or seven years between the episode of the *Sacha Sauda*, the "true bargain", and his move to Sultanpur, the young Nanak began to frequent the abandoned mound on the outskirts of the town.
+NEW: (deleted)
+
+OLD: He married Sulakhini, daughter of Mul Chand and Chando Rani of the town of Batala, on 24 September 1487, though accounts of the marriage differ, and his sons were Sri Chand and Lakhmi Das.
+NEW: He married Sulakhini of the town of Batala on 24 September 1487, though accounts of the marriage differ, and his sons were Sri Chand and Lakhmi Das.
+
+OLD: On the oneness of God he sang:
+NEW: The same conviction runs through his hymns:
+
+OLD: Accounts of how many journeys he made differ, but his *udasis*, his long journeys, lasted more than twenty years.
+NEW: His *udasis*, his long journeys, are counted differently, but together they lasted more than twenty years.
+
+OLD: to become his disciples, whole multitudes from the far parts of the realm.
+NEW: to become his disciples.
+
+OLD: and his followers counted the service
+NEW: and in Aurangzeb's reign his followers counted the service
+
+OLD: His *bani* was compiled as part of the Adi Granth by Guru Arjan Dev, the fifth Guru, in 1604.
+NEW: (deleted)
+
+OLD: Lakhmi Das, it was said, was a worthy son, but spiritual fortune was not his lot, and the Guru passed him over. On his deathbed he appointed not his son but his most loyal student as his spiritual successor, a Khatri named Lehna, to whom he gave the title of Guru Angad.
+NEW: Lakhmi Das, it was said, was a worthy son, but spiritual fortune was not his lot: on his deathbed the Guru appointed not his son but his most loyal student as his spiritual successor, Lehna, to whom he gave the title of Guru Angad.
+
+OLD: Legend tells that he once travelled to Mecca and slept with his feet towards the Kaaba, and was rebuked;
+NEW: Legend tells that he once travelled to Mecca and performed the Hajj, and that he slept with his feet towards the Kaaba and was rebuked;
+
+OLD: In one story he tells Karori, who calls his cure a miracle, that "there is no such thing as a miracle".
+NEW: In one story, when Karori calls his cure a miracle, the Guru tells him that "there is no such thing as a miracle".
+
+OLD: maintained by the authorities charged with the care of Sikh heritage in Pakistan, though accounts of its care differ.
+NEW: maintained by the authorities charged with the care of Sikh heritage in Pakistan, though not every account agrees on its care.
+
+OLD: On the night of Lohri in January 2011, an arch led in to a yellow building of two storeys with a white dome, raised on a platform, and a *Nishan Sahib*, the Sikh flagstaff, stood with candles, lamps and incense. The rooms of the gurdwara had been taken over by local Sikhs, among them the family of Kartar, a Sikh of the town.
+NEW: (deleted)
+
+OLD: and Kartar remembered that the gurdwaras of the town became barren and fell into a bad state.
+NEW: and Kartar, a Sikh of the town, remembered that its gurdwaras became barren and fell into a bad state.
+
+OLD: So the house remembered for the boy's first lessons became a schoolroom again, where the children of refugee families learnt the script of the Guru's hymns. Jasdeep, a young Pathan Sikh, lived at the gurdwara and had been educated there in Sikh precepts.
+NEW: Jasdeep, a young Pathan Sikh, lived at the gurdwara and had been taught Sikh precepts there. So the house remembered for the boy's first lessons became a schoolroom again, where the children of refugee families learnt the script of the Guru's hymns.
+
+OLD: In 2011 pilgrims from India crossed at Wagah
+NEW: In 2011 pilgrims from India crossed the border at Wagah
+
+OLD: Lohri, like Vaisakhi or Basant, is an ancient festival
+NEW: Lohri is an ancient festival
+
+OLD: On the night of Lohri in January 2011 the second Lohri fire of the town was lit in the courtyard of Patti Sahib, where Kartar lived. Kartar broke
+NEW: On the night of Lohri in January 2011, an arch led in to a yellow building of two storeys with a white dome, raised on a platform, and a *Nishan Sahib*, the Sikh flagstaff, stood with candles, lamps and incense. The rooms of the gurdwara had been taken over by local Sikhs, Kartar's family among them, and that night the second Lohri fire of the town was lit in its courtyard. Kartar broke
+
+OLD: Afterwards the older boys went round the homes of the community for more *kheer*, while Muslims in the shops
+NEW: Afterwards the older boys went round the homes of the community for more *kheer*. Muslims in the shops
+
+Length restorations (from v1 and the team version, life and Partition):
+OLD: of marvels beyond the ordinary appeared in him.
+NEW: of marvels beyond the ordinary appeared in him. A Muslim tradition, which Sikhs do not accept, holds that he was born by the blessing of Baba Naulakh Hazari.
+
+OLD: remembered that its gurdwaras became barren and fell into a bad state.
+NEW: remembered that no Sikh was left in the town after Partition, and that its gurdwaras became barren and fell into a bad state.
+
+OLD: and that its gurdwaras became barren
+NEW: and that the town's gurdwaras became barren

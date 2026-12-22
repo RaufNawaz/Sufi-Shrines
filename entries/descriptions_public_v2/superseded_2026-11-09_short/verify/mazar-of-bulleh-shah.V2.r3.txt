@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: The diff shows only line 48 changed, and within it only the listed sentence. The new wording "کہا جاتا ہے کہ بلھے شاہ، شاہ عنایت کے موسیقی اور رقص کے شوق سے واقف تھے، اسی لیے انہوں نے" now puts "is said" over his knowing as well, which matches the English "Knowing Shah Inayat's fondness for music and dancing, he is said to have taken lessons…". The facts are unchanged: his fondness for music and dance, lessons with a dancing girl, Lahore, dressing as a dancing girl, dancing and singing, being taken back into favour. "اسی لیے" (that is why) is a fair reading of the English participle "Knowing…". The comma after "بلھے شاہ" usefully separates the two names that sit next to each other.

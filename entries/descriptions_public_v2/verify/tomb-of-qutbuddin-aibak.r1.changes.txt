@@ -1,0 +1,47 @@
+Round 1 changes, tomb-of-qutbuddin-aibak (V1 r1, V4 r1)
+
+OLD: Accounts differ over where Aibak was first posted, whether at the head of the forces in Delhi itself or as viceroy at the small town of Kuhram. As deputy he took the fort of Meerut in the shortest time. In the second year he took the fort of Kol, and then Gwalior, Budaun and other forts.
+NEW: As deputy he took fort after fort: Meerut first, then Kol in the second year, then Gwalior, Budaun and others.
+
+OLD: When Ghori made his tenth campaign, against the Khokhars near Lahore, Aibak came from Delhi to join him, and together they chastised the tribe.
+NEW: When Ghori campaigned against the Khokhars, a tribe near Lahore, Aibak came from Delhi to join him, and together they chastised them.
+
+OLD: Delhi was his seat, and he lived in the fort of Rai Pithora. He is remembered as the patron of the famous Qutb Minar there.
+NEW: Delhi was Aibak's own seat.
+
+OLD: He took a fancy to the young Iltutmish during a visit to Ghazni after his expedition to Anhilwara in 1196, and was able to buy him in Delhi.
+NEW: He took a fancy to Iltutmish during a visit to Ghazni, and was able to buy him in Delhi.
+
+OLD: After the conquest of Gwalior he gave Iltutmish its command, and then, step by step, a district with its region and Budaun, until Iltutmish rose ...
+NEW: After the conquest of Gwalior he gave Iltutmish its command, and then a district and the lands around it and, step by step, Budaun, until Iltutmish rose ...
+
+OLD: Aibak then established independent rule based in Lahore, though accounts differ over whether his reign began there or at Delhi. Coming out of Delhi, he reached Lahore, took the throne in his own right, and on the eleventh of Rabiʿ al-Awwal, a month of the Islamic calendar, had coins struck and the *khutba* read in his own name.
+NEW: Coming out of Delhi, Aibak reached Lahore and took the throne in his own right, though accounts differ over whether his reign began there or at Delhi. On the eleventh of Rabiʿ al-Awwal, a month of the Islamic calendar, he had coins struck and the *khutba* read in his own name.
+
+OLD: Accounts differ over what followed, but for a time Aibak's power reached as far as Ghazni itself, and after his victory he gave himself to rule in complete independence.
+NEW: Accounts differ over what followed, but for a time Aibak's power reached as far as Ghazni itself.
+
+OLD: He ruled with great ability. In all he governed Hindustan for twenty years, and he reigned as sultan from 1206 until his death in 1210. Because he gave lakhs, hundreds of thousands, to the needy, he was called in Hind Lakh Bakhsh, the giver of lakhs.
+NEW: In all he governed Hindustan for twenty years, and he reigned as sultan from 1206 until his death in 1210. He ruled with great ability, and because he gave lakhs, hundreds of thousands, to the needy, he was called in Hind Lakh Bakhsh, the giver of lakhs.
+
+OLD: That praise closes with a couplet in his honour:
+NEW: That praise closes with a Persian couplet in his honour, given here as it was written:
+
+MOVED: "Aibak is also said to have wanted Lahore's dead buried together, setting aside land south of the village of Mozang as a graveyard for at least 150,000 dead, the origin of the present Miani Sahib graveyard." (unchanged) from the end of The Tomb to its own paragraph after the Persian couplet, closing Sultan in His Own Right.
+
+OLD: Under Aram Shah the affairs of state did not prosper, and after a year Iltutmish deposed him. When Iltutmish came, Aram Shah moved from Lahore towards Delhi, drew up his ranks and fled after little fighting, and Iltutmish went on to rule from Delhi.
+NEW: Under Aram Shah the affairs of state did not prosper. After a year Iltutmish came against him; Aram Shah moved from Lahore towards Delhi, drew up his ranks and fled after little fighting, and Iltutmish went on to rule from Delhi.
+
+OLD: Accounts differ over what stood over the grave in the centuries after Aibak's death, and historians dispute whether a substantial mausoleum ever stood there in the medieval period.
+NEW: Accounts differ over what stood over the grave after Aibak's death, and historians dispute whether a substantial mausoleum ever stood there in the medieval period.
+
+OLD: Later a marble tomb stood there, until it was pulled down by Ranjit Singh.
+NEW: (cut)
+
+OLD: Under Sikh rule lofty buildings of stone had stood there, until the Maharaja demolished them all and sent them off to Amritsar, and only a single grave on a raised platform remained.
+NEW: Under Sikh rule lofty buildings of stone had stood there, until they were all demolished and sent off to Amritsar, and only a single grave on a raised platform remained.
+
+OLD: The tomb visitors see today is essentially a reconstruction of the 1970s by Pakistan's Department of Archaeology and Museums, though accounts of its date differ. It was built in 1972 at the order of Prime Minister Zulfiqar Ali Bhutto, given after the Bangladesh war, and the design was led by the architect Kamil Khan Mumtaz.
+NEW: The tomb visitors see today is essentially a reconstruction by Pakistan's Department of Archaeology and Museums. Accounts of its date differ, but it is said to have been built in 1972, at the order of Prime Minister Zulfiqar Ali Bhutto after the Bangladesh war, and the design was led by the architect Kamil Khan Mumtaz.
+
+MOVED: "Deliberately evoking the style of the early Sultanate period, the tomb stands within a small walled garden and is maintained purely as a protected historical monument." (unchanged) now follows the Kamil Khan Mumtaz sentence, and "Bhutto's own words for the Sultan stand beside the older memory of the Lakh Bakhsh: Aibak, he remarked, "was a great and kind ruler and deserved the respect of the poor"." (unchanged) is now the article's last paragraph.

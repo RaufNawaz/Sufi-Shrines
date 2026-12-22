@@ -1,0 +1,10 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Scope: diff of mazar-e-iqbal.ur.r2.backup.md against the current mazar-e-iqbal.ur.md shows exactly one changed line (line 41, the Shikwa / Khizr-e-Rah paragraph), and within it only the one sentence listed in mazar-e-iqbal.ur.r2.changes.txt. All other lines are byte-identical. Nothing else moved.
+2. Changed sentence vs English ("In poems such as Khizr-e-Rah he turned the same searching gaze on the poverty and bondage of his age, insisting that the message of faith was also a demand for justice in the world of men."):
+   - Referent: "he" = Iqbal; the Urdu makes this explicit ("اقبال نے"), and the following "اور اس بات پر زور دیا" keeps Iqbal as subject of "insisting". Correct. The old r2 wording had "اقبال کی نظر" as subject of the first clause and switched to "انہوں نے"; that subject split is gone.
+   - "turned the same searching gaze on": "اسی طرح کھوجتی ہوئی نگاہ ڈالی" renders the deliberate act ("turned ... on" = نگاہ ڈالنا), "searching" (کھوجتی ہوئی), and "the same" (اسی طرح, i.e. the same probing look he had turned on the Muslims' state in Shikwa / Jawab-e-Shikwa). "اسی طرح" ("in the same way") is a slight shift from "the same gaze" but carries the identical meaning; acceptable.
+   - "بھی" ("also") is implied by "the same" in the English; not an addition of content.
+   - "poverty and bondage of his age" = "اپنے عہد کی غربت اور غلامی"; "insisting that ... justice in the world of men" unchanged from r2 and still faithful.
+   Nothing added or lost.

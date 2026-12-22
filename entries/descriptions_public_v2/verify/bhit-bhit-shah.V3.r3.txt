@@ -1,0 +1,15 @@
+Confirming round (round 3), V3 Urdu fluency. Diff result: I diffed bhit-bhit-shah.ur.md against verify/bhit-bhit-shah.ur.r2.backup.md with python difflib. Both files have 107 lines, and only line 87 changed. In the backup the OLD string "اسی برس بھٹ میں شاعر کے کئی تبرکات محفوظ تھے:" occurs exactly once. Replacing it with the NEW string from verify/bhit-bhit-shah.ur.r2.changes.txt reproduces the current file byte for byte, so only the listed edit moved.
+
+VERDICT: PASS
+
+ISSUES: none
+
+Checks on the changed sentence: "1940 میں شاعر کے کئی تبرکات ابھی تک بھٹ میں محفوظ تھے:"
+- Grammar: the plural "تبرکات" agrees with the plural "محفوظ تھے", "کے کئی" is correct, and the postpositions are right.
+- Round 2's issue (the ambiguous "اسی برس") is resolved. The year is now explicit, so the reader no longer takes it to be in the 1970s, as the sentence just before ("1970 کی دہائی تک ...") had suggested.
+- Neighbours: the sentence before ends "... دیکھ بھال کرتی تھی۔" and the move to a dated new sentence is clean. The colon and the list that follows are unchanged, and the list still reads naturally with the new opening.
+- Repetition: "1940" now opens the first and last sentences of the paragraph. They are three sentences apart, and the two phrases differ ("1940 میں بھی" against "1940 میں ... ابھی تک"), so it does not read as a stutter. The English repeats the year in the same places. This is not a fault.
+
+NOTES:
+- Taste only: with a past-tense verb, "ابھی تک ... محفوظ تھے" is acceptable and common in narrative Urdu. "اس وقت بھی" would mark the past-time reference a little more explicitly, but no change is needed.
+- Mechanical checks on the whole file: no Latin letters, no en or em dashes, 12 asterisks (balanced), and Western digits only.

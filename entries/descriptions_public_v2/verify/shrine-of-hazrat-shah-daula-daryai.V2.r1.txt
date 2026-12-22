@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. The Shrine and Its Devotion, para 1: "by the 1870s it was a place of pilgrimage" | "1870 کی دہائی تک یہاں باقاعدہ زائرین آنے لگے تھے" -> "باقاعدہ" and "آنے لگے" lean slightly towards "regular pilgrims had begun to come", which is close but a little more than the English says. Plainer: "اور 1870 کی دہائی تک یہ ایک زیارت گاہ بن چکا تھا" (or vary the noun to avoid repeating زیارت گاہ from the previous clause, e.g. "یہ مقام زائرین کا مرکز بن چکا تھا").
+2. The Saint, para 6: in the English, "in kind" stands outside the quotation marks ("received large gifts" in kind, "but refused..."); the Urdu puts "جنس کی صورت میں" inside the quoted words. Meaning is unchanged; if the quotation boundary matters, close the quote after "بڑے بڑے تحفے ملے" and resume it for "لیکن انہوں نے ...".
+3. The Chuhas of Shah Daula, para 4: "European medical and ethnographic attention" | "یورپی طبیبوں اور نسلیات کے ماہرین" -> نسلیات can read as race studies; "بشریات" or "نسلی و سماجی مطالعے کے ماہرین" may sit closer to "ethnographic". Style only.

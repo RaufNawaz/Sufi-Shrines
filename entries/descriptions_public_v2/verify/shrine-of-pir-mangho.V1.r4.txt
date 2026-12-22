@@ -1,0 +1,8 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+1. [checked] "The shrine keeps an annual *ʿurs*, the yearly commemoration of his death." (now closing The Saint) -> supported by the team version's "The site's account also speaks of an annual *ʿurs*. The books consulted here give no date for it." It is undated, which keeps the v1 consensus ("The *ʿurs* is given without a date"). The gloss keeps the data/glossary.csv sense ("annual commemoration of a saint's death anniversary"). "his" refers back cleanly to the saint just named, so it is no less exact than the old "the saint's death". There is no embellishment or source talk.
+2. [surroundings] The Saint: the sentence follows the full-name sentence and does not reopen the dedication question, since it names no rival saint. The Sheedi Festival: the second paragraph now ends "... binding the shrine to a living community and its heritage.", and "spoke of how far the festival reaches" again points to the Sheedi fair, as both quotations in the team version (Qalandar Shah's congregation at Manghopir in April) do. No new fault. The three quotations are unchanged and verbatim, and the v1 consensus choices all stand.
+3. [record only] The v2 notes file's "Shape" section still places the ʿurs (and the women's ritual music, cut in Round 1) in The Sheedi Festival. Updating it is a bookkeeping matter for the notes and has no effect on the public text.

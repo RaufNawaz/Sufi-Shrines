@@ -1,0 +1,99 @@
+shrine-of-pir-sher-muhammad: English changes after round 1 (V1 r1 FAIL, V4 r1 FAIL)
+Backup of the text before these changes: /home/claude/bin/shrine-of-pir-sher-muhammad.before.r1.md
+Ratio after: v1 8569 -> v2 5014 prose chars without verse (0.5851). Checker --english-only: exit 0.
+
+## Overview
+
+1. [V4 issue 10]
+OLD: At Sharaqpur Sharif, northwest of Lahore, stands the shrine of Mian Pir Sher Muhammad Sharaqpuri (1865 to 1928), a widely revered Sufi master and one of the notable saints of the Punjab in the late nineteenth and early twentieth centuries.
+NEW: At Sharaqpur Sharif, northwest of Lahore, stands the shrine of Mian Pir Sher Muhammad Sharaqpuri (1865 to 1928), one of the notable Sufi saints of the Punjab in the late nineteenth and early twentieth centuries.
+
+2. [V4 issue 11, reorder; reason from the team version's ʿurs sentence]
+OLD (last sentence of the paragraph): His darbar, or shrine, remains an important place of pilgrimage in central Punjab.
+NEW (second sentence): His darbar, or shrine, remains an important place of pilgrimage in central Punjab, where devotees come to honour the saint and seek his blessing.
+
+3. [V1 note: "two Sufi orders"]
+OLD: A Sufi is a Muslim mystic, and a *pir* is a Sufi spiritual guide; he stood in two of the great Sufi orders, the Qadiri and the Chishti.
+NEW: A Sufi is a Muslim mystic, and a *pir* is a Sufi spiritual guide; he stood in two Sufi orders, the Qadiri and the Chishti.
+
+(Unchanged, now last: "Known for his piety, his learning and the great number of disciples he guided, he made Sharaqpur a centre of devotion and religious teaching.")
+
+## The Saint
+
+4. [V4 issue 1, tightened not cut; stated of the province, V1 issue 1]
+OLD: Both of these orders had spread in the Punjab before his time. The Muslim conquest of northern India had carried the Persianate world there, and Persian remained the dominant literary language of the ruling elite through the Mughal period and beyond. A strong Sufi presence was quickly established there with the coming of figures of the main Sufi orders.
+NEW: Both of these orders had spread in the Punjab as a whole before his time. After the Muslim conquest of northern India, a strong Sufi presence was quickly established in the province with the coming of figures of the main Sufi orders.
+
+5. [V4 issue 2, tightened: Baghdad, Hulagu Khan, Khurasan, Multan cut]
+OLD: The first of his two orders was the Qadiri, founded by ʿAbd al-Qadir Gilani. Its first master to come to the Punjab was Sayyid Muhammad Ghaus of Uch, whose ancestors had left Baghdad in the time of Hulagu Khan; he came by way of Khurasan to Multan and settled at Uch.
+NEW: The first of his two orders was the Qadiri, founded by ʿAbd al-Qadir Gilani. Its first master to come to the Punjab was Sayyid Muhammad Ghaus, who settled at Uch.
+(Unchanged: "In the time of Guru Nanak, the founder of the Sikh faith, the Qadiris had made the Punjab the main centre of their activities.")
+
+6. [V4 issue 3: "Hind" dropped]
+OLD: The second was the Chishti order, which spread in Hind and the Punjab from Khwaja Muin al-Din Hasan Sijzi and is usually considered one of the most powerful Sufi orders in Northern India and the Punjab.
+NEW: The second was the Chishti order, which spread in the Punjab from Khwaja Muin al-Din Hasan Sijzi and is usually considered one of the most powerful Sufi orders in Northern India and the Punjab.
+
+7. [V4 issue 3: Nizami explained as a branch]
+OLD: Its Nizami branch came to prominence in the eighteenth century, principally in Delhi, the Deccan and the Punjab.
+NEW: One of its branches, the Nizami, came to prominence in the eighteenth century, principally in Delhi, the Deccan and the Punjab.
+(Unchanged: "The Nizami Fakhri branch spread ..." now begins "Its Nizami Fakhri branch spread in the Punjab chiefly through Khwaja Sulaiman Taunsvi." The Taunsvi quotation sentence is unchanged.)
+
+8. [V1 issue 2, exactly]
+OLD: In the nineteenth century, the century of Pir Sher Muhammad's birth, the Nizami branch of Chishti Sufism expanded in the upper Punjab through Taunsvi's disciples.
+NEW: In the nineteenth century the Nizami branch of Chishti Sufism expanded in the upper Punjab through Taunsvi's disciples.
+
+9. [V1 note, softened framing sentence, V1's wording; answers V4 issue 4]
+OLD: Pir Sher Muhammad's own lifetime was a time of change for the Sufi tradition of the Punjab.
+NEW: The Sufi tradition of the Punjab was changing in the decades around his life.
+
+10. [V4 issue 4, tightened and joined]
+OLD: Only with the British conquest of the Punjab in the 1840s did its literary culture come to be overlaid by new patterns of modernity. Persian gave way to Urdu and English, and publishers in Lahore brought the older Sufi poetry into print.
+NEW: With the British conquest of the Punjab in the 1840s, its literary culture came to be overlaid by new patterns of modernity: Persian gave way to Urdu and English, and publishers in Lahore brought the older Sufi poetry into print.
+
+11. [V4 issue 4 / V1 issue 1: stated of the province]
+OLD: The lyrics of the Punjab's Sufi poets were for the most part collected in printed form only in the late nineteenth century, within his lifetime.
+NEW: The lyrics of the province's Sufi poets were for the most part collected in printed form only in the late nineteenth century, within his lifetime.
+
+12. [V4 issue 5: two paragraphs joined, "remembered" from four to two, the repeat of "great number of disciples" cut]
+OLD: Pir Sher Muhammad drew disciples of his own from across the Punjab and beyond, and he was among the teachers whose light shaped the next generation of Punjabi Sufis. The saint Abul Faiz Qalandar Ali Suhrawardi of Lahore, for instance, is remembered as having received knowledge from him. Pir Sher Muhammad is remembered as a guide of many thousands, whose disciples carried his influence onward.
+NEW: Pir Sher Muhammad drew disciples from across the Punjab and beyond, and they carried his influence onward. He was among the teachers whose light shaped the next generation of Punjabi Sufis: the Lahore saint Abul Faiz Qalandar Ali Suhrawardi, for instance, is remembered as having received knowledge from him.
+
+13. [V4 issue 5]
+OLD: What he stood for is remembered too: a life of prayer, austerity and service, and the reforming, sober devotion he taught.
+NEW: He is remembered for a life of prayer, austerity and service, and for the reforming, sober devotion he taught.
+(Unchanged: "He died in 1928 and was buried at Sharaqpur, the town where he had been born.")
+
+## The Shrine and Its Devotion
+
+14. [V4 issue 12, rephrased]
+OLD: It maintains the five daily prayers and the free kitchen. It holds gatherings of *naat*, poetry in praise of the Prophet, and of *qawwali*, Sufi devotional music.
+NEW: Here the five daily prayers are offered and a free kitchen is kept. The shrine holds gatherings of *naat*, poetry in praise of the Prophet, and of *qawwali*, Sufi devotional music.
+
+15. [V1 issue 1, exactly]
+OLD: Some customs are shared with shrines across the Punjab.
+NEW: Beyond Sharaqpur, the shrines of the Punjab keep customs of their own.
+
+16. [V1 note: "his assistants"]
+OLD: The successors of Baba Farid and their assistants, in common with those of other shrines in the Punjab, write *taʿwidh*, amulets, for the people, a practice that has not changed since the thirteenth century.
+NEW: The successors of Baba Farid and his assistants, in common with those of other shrines in the Punjab, write *taʿwidh*, amulets, for the people, a practice that has not changed since the thirteenth century.
+
+17. [V4 issue 6: Uttar Pradesh comparison and the unexplained Qalandar sentence cut]
+OLD: The Punjab's *qawwali* has a character of its own: its tunes are distinguished from those of Uttar Pradesh by their rhythm, since they tend to be organised according to stress. The name Qalandar continues to be intoned in its popular lyrics.
+NEW: The Punjab's *qawwali* has a character of its own, since its tunes tend to be organised by their rhythm according to stress.
+
+18. [V1 note: "particularly"; V4 issue 7, tightened]
+OLD: As one scholar of Sufism put it, the Punjab and Sind "have also produced hymns extolling the great masters of the mystical orders". Above all they praise ʿAbd al-Qadir Gilani, the founder of the Qadiri order in which Pir Sher Muhammad stood.
+NEW: The Punjab and Sind, as one scholar of Sufism put it, "have also produced hymns extolling the great masters of the mystical orders", particularly ʿAbd al-Qadir Gilani, the founder of the Qadiri order in which Pir Sher Muhammad stood.
+
+19. [V1 note: "One of the Punjab's poets"]
+OLD: The Punjab's poets have praised its saints as well. The Punjabi poet Waris Shah opens his *Hir and Ranjha* with an invocation that praises Baba Farid of Pakpattan, whom it calls Shakarganj:
+NEW: One of the Punjab's poets praised its saints as well. Waris Shah opens his *Hir and Ranjha* with an invocation that praises Baba Farid of Pakpattan, whom it calls Shakarganj:
+(Verse unchanged.)
+
+20. [V4 issue 8, cut]
+OLD: Sharaqpur Sharif, for its part, takes its very identity from the darbar of Pir Sher Muhammad. He was not the town's first saint. Sharaqpur is also the burial place of Shaikh Muhammad Saeed Chishti Sabri Sharaqpuri, a Chishti Sabiri who died in 1214 AH, by the Islamic calendar, so that the two men's deaths fall more than a century apart.
+NEW: (cut; the identity sentence moves into the closing paragraph, change 21)
+
+21. [V4 issue 9, closing; team version: "The town of Sharaqpur Sharif takes its very identity from the darbar, and the saint's line has continued as its custodians and as respected religious figures."]
+OLD: The saint's line has continued as the custodians of his shrine and as respected religious figures. Pir Sher Muhammad is remembered as one of the influential Sufi masters of modern Punjab, whose teaching joined the Qadiri and Chishti ways. His shrine at Sharaqpur Sharif remains a centre of the devotion he inspired, and his memory endures among the notable saints of the Lahore region.
+NEW: Sharaqpur Sharif itself takes its very identity from the darbar of Pir Sher Muhammad, and his line has continued as the custodians of his shrine and as respected religious figures. The shrine remains a centre of the devotion he inspired.

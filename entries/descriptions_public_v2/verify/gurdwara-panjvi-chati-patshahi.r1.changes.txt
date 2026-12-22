@@ -1,0 +1,72 @@
+Round 1 changes, gurdwara-panjvi-chati-patshahi (backup of the pre-fix English: /home/claude/bak/gurdwara-panjvi-chati-patshahi.md.r1)
+
+V1 1: applied, in V1's wording, placed as the first sentence of the closing paragraph of The Gurdwara Today (Kartar's lament it answered is cut under V4 18).
+OLD: (none)
+NEW: In the early twenty first century the town's Sikh community numbered about two hundred households, most of them recent migrants from Khyber Pakhtunkhwa, where there is a considerable Sikh population.
+
+V1 note 1: applied (the sentence now reads "it is cared for", subject the gurdwara, inside the building paragraph).
+OLD: The site is cared for by the bodies charged with Sikh heritage in Pakistan.
+NEW: The gurdwara also has a single storey block of rooms set aside for pilgrims, and it is cared for by the bodies charged with Sikh heritage in Pakistan.
+
+V4 1: applied with change. The Tambu Sahib location moved into the relic paragraph. V4's "the 'Kings' of its name" not used (the name says Kingships, not Kings); the link is made as "the fifth and sixth Gurus of its name".
+OLD: ... stands in Nankana Sahib, the town of Guru Nanak's birth, near Gurdwara Tambu Sahib on the road leading to the central shrine of Janam Asthan. ... this gurdwara honours two of his successors: the fifth Guru, Arjan Dev, and the sixth Guru, Hargobind, whose visits ...
+NEW: ... stands in Nankana Sahib, the town where Guru Nanak Dev Ji, the founder of the Sikh faith, was born. ... this gurdwara honours two of his successors, the fifth and sixth Gurus of its name: Arjan Dev and his son Hargobind, whose visits ... / The gurdwara stands near Gurdwara Tambu Sahib, on the road leading to Janam Asthan, the central shrine of the town, and it keeps a relic.
+
+V4 2: applied. Order now: Overview (with the relic and the walk as its second paragraph), Guru Arjan, Gatherer and Martyr, The Sixth Guru (ending on the 1613 visit), The Gurdwara Today (two shrines, devotions, festival, close).
+
+V4 3: applied with change. Cut in the visit sentence; the gloss "the union of temporal and spiritual authority" moved to the one explanation in The Sixth Guru, so the term is still glossed once.
+OLD: This is *miri* and *piri*: one sword for temporal power, the other for spiritual prowess.
+NEW: This is *miri* and *piri*, the union of temporal and spiritual authority: one sword for temporal power, the other for spiritual prowess.
+
+V4 4: applied.
+OLD: in the month of *Har* in the year 1670 of the Samvat reckoning, corresponding to 1613, while returning
+NEW: in 1613, while returning
+
+V4 5: rejected. "Accounts of the Gurus' visits differ in their details." and "Accounts of his end differ." are v1 consensus clauses (rule 4), which stay as v1 worded them; the first is needed more now that the Waan tree telling comes first.
+
+V4 6: applied with change. "outside flies" not used (the source has the Nishan Sahib beside the main shrine); fly whisk dropped. "Their modest architecture ..." kept (it is the team version's own sentence) and the pilgrims' rooms kept, both for length (cuts would take the article under 0.58).
+OLD: it rests on a *Thara Sahib*, a raised platform, with a fly whisk. The gurdwara has a *Nishan Sahib*, the Sikh flag on its tall pole, and a single storey block of rooms set aside for pilgrims.
+NEW: it rests on a raised platform, the *Thara Sahib*, and beside the shrine stands the *Nishan Sahib*, the Sikh flag on its tall pole. The gurdwara also has a single storey block of rooms set aside for pilgrims, and it is cared for by the bodies charged with Sikh heritage in Pakistan.
+
+V4 7: applied (the old Sikh's name on the platform cut).
+
+V4 8: applied with change. V4's "Like most of the gurdwaras ..., it has been kept locked" rejected: the source says most of the town's gurdwaras, not this one, and in the past (v1's time anchor), so v1's sentence stays. "at Wagah" cut. The jathas sentence moved to open the paragraph.
+OLD: Pilgrims from India came by train across the border at Wagah
+NEW: Pilgrims from India came by train across the border
+
+V4 9: applied with change. "youngest" not used (the source has "younger son"); the order is now cause before choice; the letters kept for length; "born in 1563" kept as a short opening sentence.
+OLD: Guru Arjan was the fifth Sikh Guru and the son of the fourth, Guru Ram Das. He was born in 1563 and was Guru from 1581 until his death in 1606, a span of twenty five years. His succession was contested. Guru Ram Das chose his younger son, and Arjan's elder brother, Prithi Chand, is said to have hidden the letters Arjan sent from Lahore to their father; Ram Das then disowned Prithi Chand and, a few days later, appointed Arjan as the next Guru.
+NEW: Guru Arjan was born in 1563. He was the fifth Sikh Guru, Guru from 1581 until his death in 1606, and the younger son of the fourth, Guru Ram Das. His succession was contested. His elder brother, Prithi Chand, is said to have hidden the letters Arjan sent from Lahore to their father, and Ram Das disowned Prithi Chand and, a few days later, appointed Arjan as the next Guru.
+
+V4 10: rejected. "the Golden Temple" is not in the team version, and "sacred pool" for "tank of nectar" changes the source's gloss; the *daswandh* and Ramdaspur kept for length.
+
+V4 11: rejected. "the Adi Granth, the first form of that scripture" equates the Adi Granth with a first form of the Guru Granth Sahib, which the team version does not state; the sentence stands as v1.
+
+V4 12: rejected. "An earlier emperor" dates the emperor, which the team version does not; ", the successor of Baba Nanak," is v1 judgement call 5 (the Guru's name in that passage is printed uncertainly). The paragraph now sits before Jahangir's, joined to the scripture paragraph.
+
+V4 13: applied in V4's wording ("His friend Mian Mir, it is told, ..."), moved after the cauldron; the Ravi miracle follows, then v1's consensus clause.
+OLD: Mian Mir, whose friendship with Guru Arjan is the subject of several folk tales, asked the Guru's leave, the tradition continues, to bury his oppressors alive, and the Guru refused.
+NEW: His friend Mian Mir, it is told, asked the Guru's leave to bury his oppressors alive, and the Guru refused.
+
+V4 14: applied with change. "When he first gave" not used ("first" is not in the source); the date kept; the *churidar* pyjama cut, the gown, aigrette and necklace kept for length.
+OLD: He came dressed as a royal, in a saffron gown and the close fitting trousers called *churidar* pyjama, with an aigrette, a necklace and two swords,
+NEW: He came dressed as a royal, in a saffron gown, with an aigrette, a necklace and two swords,
+
+V4 15: rejected in part for length. The court and the *Masands* kept (now joined to the force: "He kept a court, with a saffron flag facing the Akal Takht, the Eternal Throne, and he had a force of *Sant Sipahi* ..."); V4's merged sentence would take the article under 0.58.
+
+V4 16: applied with change. The battle sites cut; "decided to settle" kept (the source's verb). The 1613 visit now closes the section, opening "Guru Hargobind is remembered to have visited Nankana Sahib in 1613". Har Rai's succession and the passing of the sword kept for length.
+OLD: Under Shahjahan three battles were fought, at Amritsar, Lahira and Kartarpur, and all of them were won by the Sikhs, after which he decided to settle at Kartarpur.
+NEW: Under Shahjahan three battles were fought, and all of them were won by the Sikhs, after which he decided to settle at Kartarpur.
+
+V4 17: applied. The town paragraph (old name, Partition, Giani Pratap) cut; the relic repeat cut; the close is one sentence ending The Gurdwara Today.
+NEW: In Nanak's town, the gurdwara is a shrine to the Guru who gathered the scripture and the Guru who first bore the sword.
+
+V4 18: applied (Kartar's quotation cut).
+
+V4 19: applied in V4's wording.
+OLD: In his memoirs Jahangir wrote: "In Goindwal which is on the river Beas, there was a Hindu named Arjan"; he called the Guru "this insignificant fellow" and ordered that he be put to death.
+NEW: In his memoirs Jahangir called the Guru "this insignificant fellow" and ordered that he be put to death.
+
+V4 note (end on the foundations): applied with change. "Hargobind remains one of the most controversial" cut; Tegh Bahadur's hymns kept beside the hymn point for length.
+OLD: Hargobind remains one of the most controversial of the Sikh Gurus, and he laid the foundations of the contemporary face of Sikhism.
+NEW: ...; Tegh Bahadur was the first Guru since Guru Arjan to compose hymns. Yet he laid the foundations of the contemporary face of Sikhism.

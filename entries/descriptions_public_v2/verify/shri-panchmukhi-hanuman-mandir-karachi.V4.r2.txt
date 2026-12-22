@@ -1,0 +1,12 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [7] "Hanuman's stories are told in many places beyond Karachi. In two legends set beyond the city, he makes water flow. In one," -> The paragraph says "beyond" the city twice in two sentences, and the opening stalls before the story starts. -> Hanuman's stories are told in many places beyond Karachi, and in two legends he makes water flow. In one,
+
+2. [4 / 7] "on the wall of a Valmiki temple, he was painted" -> "Valmiki" is never explained. A reader who doesn't know the term can't tell whether it names a poet, a community or a place, and the sentence only needs a temple wall. -> on a temple wall, he was painted
+
+3. [7] "By early November 1947, 246,000 Hindus had already left Sindh, and the Hindu Sindhis left especially after the Karachi riots of January 1948;" -> Switching from "Hindus" to "the Hindu Sindhis" makes the reader wonder whether these are two different groups. -> By early November 1947, 246,000 Hindus had already left Sindh, and the departures came above all after the Karachi riots of January 1948;
+
+4. [3] "Karachi has also known violence against Hindus. By the census of 1998 the Hindus were the largest minority in the country." -> The violence sentence stands on its own. The riots just mentioned already make the point, and the paragraph ends as a list of statements. -> CUT "Karachi has also known violence against Hindus."
+
+NOTES: Round 1's reordering works. The temple's image, legend and festivals now come first, and the close is short and stops. "Karachi and Its Hindus" is still the weakest section and reads like background rather than story, but the length floor rules out cutting it further. Taste points: "Abu Hanifa" and "Turk" are unexplained, but the line's meaning (a Muslim name set beside Hanuman) survives. The Sachal and Qutub Ali Shah paragraph is still a short list of names. "you killed him" in the Bulleh Shah verse was rejected for fidelity in round 1 and is not raised again. None of these fixes adds text, and together they cut only about thirty words, so the length stays near 0.60.

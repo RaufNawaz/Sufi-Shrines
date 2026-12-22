@@ -1,0 +1,8 @@
+VERDICT: PASS
+ISSUES: none
+NOTES:
+1. Heading "Guru Arjan, Gatherer and Martyr" | "گرو ارجن: صحیفے کے جامع اور شہید": adding "صحیفے کے" narrows "Gatherer" to the scripture. The body supports this reading, and he also gathered by building, so this is acceptable. If you want the closer form, use "گرو ارجن: جامع اور شہید".
+2. "the mark of blessing was counted treason" | "گرو نے دعا کے طور پر جو نشان لگایا": this says outright that the Guru made the mark, which the English only implies. It stays inside "اسی روایت کے مطابق", so the legend is still framed as a legend. A closer form would be "دعا کا نشان بادشاہ نے غداری شمار کیا".
+3. "He kept a court, with a saffron flag facing the Akal Takht, the Eternal Throne" | the Urdu gives the gloss as a sentence first ("اکال تخت کے معنی ہیں ابدی تخت، اور دربار میں اس کے سامنے...") and reads awkwardly. A smoother form: "گرو ہرگوبند دربار لگاتے تھے، جہاں اکال تخت (ابدی تخت) کے سامنے ایک زعفرانی پرچم نصب تھا". This is a style point only.
+4. "Akhand Path, the unbroken reading of the scripture" | "شروع سے آخر تک بلا توقف پڑھا گیا": "شروع سے آخر تک" adds a little, but it is in line with what an Akhand Path is. Optional: "صحیفے کی مسلسل، بلا توقف تلاوت".
+5. "waited at Nankana for three days" | "تین دن ننکانہ میں ٹھہرے": "stayed" for "waited" is fine.

@@ -1,0 +1,8 @@
+Round 2 fixes (coordinator, V4 r2; V1 r2 PASS)
+1. applied: sections reordered, text unchanged: Overview, The Saint, Sindh in His Time, Luari Sharif and the Naqshbandis of Sindh, A Master of the Same Name, The Shrine and Its Devotion.
+2. applied in part: "These scholars, finding that the Muslims of Sindh did not know the Quran, wrote paraphrases of it ..." makes it their finding and fixes the pronoun; V4's "held" was not used, since it weakens the team version's "showed".
+3. applied: "Sayyids, descendants of the Prophet Muhammad," (the gloss of data/glossary.csv, not V4's "families claiming descent").
+4. applied: "The shrine, or *darbar*, was the sacred ground ...".
+5. applied: "... all belong to this school, not to the Naqshbandis." (team version: "thus the Naqshbandis are excluded").
+6. applied: "in the same generation as the poet Shah Abdul Latif of Bhit, though he was the younger man." and "turned the image round" (team version: "contradicts the use of this image").
+7. applied in part: the repeated clause cut ("form the shrine complex. Access ..."); V4's "the focus of his annual ʿurs" not used, since the team version says the books describe no ritual at Luari and give no place for the ʿurs.

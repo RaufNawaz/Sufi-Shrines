@@ -1,0 +1,19 @@
+VERDICT: PASS
+
+ISSUES: none
+
+NOTES:
+- Round 1 issue applied correctly. "In the Punjab this music's tunes tend to be shaped by stress, and its drum accents the beats of the metre more strongly than in Uttar Pradesh, the other principal home of *qawwali*." It keeps the hedge in Qureshi's "Panjabi tunes tend to be rhythmically organized according to 'quality' or stress". "accents the beats of the metre more strongly" fairly renders "more strongly accentual than in Uttar Pradesh", and "the other principal home" matches "its two principal regions, Uttar Pradesh and a Panjab". It is stated of the Punjab in general, not of this shrine.
+- I checked every changed sentence against entries/descriptions/purana-bhalwal.md:
+  - "Shah Sulaiman Nuri" without "Hazrat" is fine.
+  - The father is "Shaikh Abdullah, known as Mian Mangu" (the editor's form, still under "is remembered" and "is said to have lived").
+  - The reordered Shah Maruf Chishti paragraph is fine: "most often traced from", the double Qadiri and Chishti authority, marking him out as a child, *khalifa*. It is followed by the shrine's pir, Shah Maroof Khushabi, and the story of being sent to Purana Bhalwal stays with him. The two stories are not swapped between the masters, and the text never says whether the two names are one man or two (v1 consensus kept).
+  - The death paragraph keeps the consensus: "Tradition gives him a long life ... until 1604. That is the year the shrine keeps for his death, though accounts of the year differ". Dropping "remarkably" removes colour the revision brief names, and 1065 AH is still not mentioned.
+  - The Naushah paragraph is fine. Mulla Karim al-Din is dropped, the passive "was brought to him" is true, and "In the 1870s" rests on the firm 1875 date.
+  - The Schimmel recast is fine: "where, as in Sind, hymns praise the great masters of the mystical orders. Above all they praise ʿAbd al-Qadir Gilani ...". "Above all" stands for "particularly", as v1 had it. The one remaining quotation, "could easily be understood by everybody in the village", is verbatim and correctly given to "one scholar of Sufism" (Schimmel), with no surname or source narration.
+  - The keepers sentence without Auqaf is fine.
+  - "never won the wide fame of saints such as Data Ganj Bakhsh or Baba Farid, who are known far beyond their own regions" glosses "the trans-regional fame of a Data Ganj Bakhsh or a Baba Farid". The round 1 "great" is gone. "far beyond" is a slight intensifier of "trans-regional", within the gloss.
+- The unchanged sentences still match the team version: the overview and glosses, the devotees' account of the scholar and ascetic, the hospitality behind *Sakhi Badshah*, *sama* and *wajd* with "it is said", the thousands initiated "are said", the night of the 27th of Ramadan, the turning and link sentence, the building and rituals, the urs as the soul's union with the Divine, *langar*, intercession, and the closing sentence ("shows" for "illustrates"). The Bibliography is verbatim and in the same order.
+- Cuts allowed by the revision brief: the caste clause (a v1 consensus line), the name "Qadri", the Hijri year 1012 and the railway sentence. None of these leaves a sentence misleading, and none touches the core identity: who he was, Purana Bhalwal, Qadiri, the urs and intercession, and his hospitality, sama and guidance of disciples.
+- Nothing rests on an uncertain reading. Bhelowal, the pedigree linking word, the doab name and the wells phrase are all absent. There are no dashes and no citations.
+- Minor wording: "In the histories of the Sufi orders" (round 1 had "history") leans a little more towards written sources. It names no author or book, so it is not source narration. "In the history of the Sufi orders" would be a shade more neutral. This is optional.

@@ -1,0 +1,18 @@
+VERDICT: FAIL
+
+ISSUES:
+1. [unexplained] "Mehta Kalu kept the accounts of the Bhatti family under its chief, Rai Bular, whose father, Rai Bhoe, a Bhatti Rajput, had become a Muslim." -> "Rajput" is the one term in the life story left unexplained. It also repeats "Bhatti" from the same sentence and does nothing for the story. -> CUT ", a Bhatti Rajput," so the sentence reads: "Mehta Kalu kept the accounts of the Bhatti family under its chief, Rai Bular, whose father, Rai Bhoe, had become a Muslim."
+
+2. [stumble] "There, the Janamsakhis tell, he vanished in the stream for a week" -> no stream has been mentioned, so "the stream" makes the reader look back for one at the turning point of the whole life story. -> "There, the Janamsakhis tell, he vanished in a stream for a week"
+
+NOTES: The previous round's reorders work. The mound paragraph now runs cleanly from the yogis to the old settlement to the departure for Sultanpur. The keepers' story moves from Partition through Kartar, Rajbir and the migration to Lalit Singh as one thread. The article closes on Jeeta Singh's "from Nankana Sahib" rather than on a list of poets. The opening says what, whose and why. The life has a clear turning point ("no Hindu, no Mussalman") and a spiritual heart: the One God, the scorn of miracles answered by the Babur hymn, and service to "those who come and go". The festival year is alive, and Nadeem at the gate remains the high point. There are four verse quotations plus spoken lines, each introduced and none paraphrased first; that is the right number.
+
+Matters of taste, all constrained by what the sources allow:
+- Mardana appears as "Bhai Mardana, later his companion", then as "a singer named Mardana", then as "Nanak and Mardana" on the first journey. "Named" reads as if a new person is being introduced. "A singer, Mardana," would jar less.
+- The *Sacha Sauda* is named but never told. The reader gets by because it serves only as a marker of time.
+- "Mughal" and "Emperor" in the Babur hymn have not been prepared, and "Bhai", "Giani" and the Nanakshahi calendar are left to context. Each survives.
+- In the keepers' section, "gave a boost of confidence to the Sikhs" would read more cleanly as "to the Sikhs already in the town".
+- The dead weight from the last round remains. "As was customary in his profession, Mehta Kalu supplemented his income through agriculture" and "cusped arches, fluted domes and gilded finials" could go.
+- The Sikh New Year paragraph is the densest in the piece and is near the length limit.
+- The Gurpurab runs to five paragraphs. The *langar* paragraph (tubs and tents) is the one that reads most like an inventory, but the sequence earns its place by leading to Nadeem.
+- Jeeta Singh "insisted" without the reader knowing against whom. It is still a fitting last line.

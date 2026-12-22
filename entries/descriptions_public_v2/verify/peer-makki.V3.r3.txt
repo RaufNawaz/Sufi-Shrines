@@ -1,0 +1,6 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: taste only.
+- V3.r2 issue 1 is fixed in the wording proposed there: "داتا دربار جانے سے پہلے یہاں رکنے والے زائرین پیر مکی کو دونوں درگاہوں کی اس مشترک مقدس سرزمین میں ایک روحانی پیش رو مان کر ان کی تعظیم کرتے ہیں۔" The odd collocation "سرزمین کا پیش رو" is gone. "X کو ... ایک روحانی پیش رو مان کر" is natural Urdu, "میں" correctly locates him in the place, and there is no new agreement or postposition slip. "ان کی" clearly refers to پیر مکی.
+- The diff against /home/claude/scratch_peer-makki_ur_r2.md shows that only this span changed. The rest of the paragraph and the article are as passed in round 2.
+- The noun phrase before "میں" is still fairly long. A lighter version would be "... پیر مکی کو اسی مقدس سرزمین میں ایک روحانی پیش رو مان کر ...", but the current wording is correct, and "دونوں درگاہوں کی مشترک" was kept deliberately to render "the same", so this is taste only.

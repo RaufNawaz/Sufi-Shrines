@@ -1,0 +1,3 @@
+VERDICT: PASS
+ISSUES: none
+NOTES: 1. Diff against the round-2 backup shows only line 7 changed, and the changes there are exactly the two listed OLD/NEW pairs; nothing else was touched. 2. In "کے روحانی سلسلے کے وارث بنے", "spiritual" now goes with the line ("روحانی سلسلے") rather than with the heir. The meaning is the same as "a spiritual heir in the line of", so this is recorded, not applied. 3. In "چشتی سلسلے کا ایک عظیم احیا ہوا اور یہ سلسلہ پورے پنجاب میں پھیل گیا", the English single clause is split into two coordinated clauses. Revival, spread and the Punjab are all kept, so this is a style point only.

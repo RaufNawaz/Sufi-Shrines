@@ -1,0 +1,8 @@
+Round 2 coordinator fixes (V1 PASS r2, V4 FAIL r2).
+V4 1 applied: the Sagala and 322 BC sentence cut.
+V4 2 applied: "and Ahmad Sirhindi studied there" cut.
+V4 3 applied: "and a gathering place of scholars" cut.
+V4 4 applied: "is dated to the year 1071 of the Islamic calendar."
+V4 5 applied: "Then the surrounding lanes fill with pilgrims".
+V4 taste note (join the two death sentences) and V1 taste note ("Of all the city's holy men and scholars") not applied: taste, and the hedges are kept on purpose.
+Checker: ok, 0.56 of v1 (floor 0.55), 1 quotation.
