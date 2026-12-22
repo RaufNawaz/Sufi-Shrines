@@ -1,0 +1,11 @@
+shrine_id,tehsil_code,district_code,h3_id,rwi_popw,rwi_popw_unit,literacy,literacy_unit,electricity,electricity_unit,wb_poverty_rate,wb_poverty_rate_unit
+PB-DGK-02,PK62902,PK629,864242107ffffff,0.4531,hex,40.06,tehsil,63.16,tehsil,45.87,district
+PB-DGK-14,PK62303,PK623,864245687ffffff,-0.1163,hex,47.99,district,91.09,district,34.77,district
+PB-GUJ-14,PK63404,PK634,863d363b7ffffff,1.3409,hex,79.42,tehsil,98.44,tehsil,18.17,district
+PB-LHR-49,PK63304,PK633,86424d027ffffff,0.5892,hex,65.05,tehsil,98.59,tehsil,10.35,district
+SD-03,PK71502,PK715,8642e505fffffff,-0.0504,hex,39.64,tehsil,63.16,tehsil,37.11,district
+SD-21,PK71902,PK719,8642e5b4fffffff,-0.3873,hex,50.86,district,67.6,district,41.4,district
+SD-27,PK70803,PK708,86420b247ffffff,0.6036,hex,41.91,tehsil,65.67,tehsil,29.11,district
+SD-28,PK72305,PK723,864250937ffffff,0.7501,hex,58.26,district,68.65,district,22.4,district
+SD-34,PK71102,PK711,864256b4fffffff,0.1834,hex,50.14,district,52.61,district,26.24,district
+SD-37,PK72203,PK722,8642e0147ffffff,-0.5489,hex,32.01,tehsil,34.63,tehsil,49.22,district

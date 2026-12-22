@@ -1,0 +1,20 @@
+place,source,ref,lat,lon,retrieved,notes
+sehwan_shrine,archive data/shrines.csv,lal-shahbaz-qalandar,26.428390,67.862471,2026-11-07,pin moved 31 Oct 2026 after a satellite check to the point of osm:relation/12152063 and doam:sites/5179
+sehwan_shrine,archive data/shrines.csv (before 31 Oct 2026),lal-shahbaz-qalandar qa_note,26.42669,67.87132,2026-11-07,the superseded pin recorded in qa_note
+sehwan_cloud_point,cloud session 7 Nov 2026,brief,26.4247,67.8611,2026-11-07,the point the cloud export's Sehwan rings are centred on; reproduced exactly by research/urs_shock/ee_extract.py
+sehwan_town,GeoNames,1165789,26.42495,67.86126,2026-11-01,pipeline/gis/sources/shrine_dbs/refetch_2026-11-01/PK.txt
+sehwan_town,OpenStreetMap (Nominatim),way/76449423,26.4255959,67.8625638,2026-11-07,place=city area centroid
+sehwan_town,Wikidata,Q3308397,26.419313888,67.859372222,2026-11-07,P625
+dadu,GeoNames,1180809,26.73033,67.7769,2026-11-01,PK.txt
+dadu,OpenStreetMap (Nominatim),node/1970511970,26.7274836,67.7804974,2026-11-07,place=city
+dadu,Wikidata,Q1081635,26.731944444,67.775,2026-11-07,P625
+moro,GeoNames,1170013,26.66317,68.00016,2026-11-01,PK.txt
+moro,OpenStreetMap (Nominatim),node/89400760,26.6636199,68.0024421,2026-11-07,place=city
+moro,Wikidata,Q2977109,26.666666666,68.0,2026-11-07,P625 (rounded to the minute)
+mehar,GeoNames,1170584,27.18027,67.82051,2026-11-01,PK.txt
+mehar,Wikidata,Q6809222,27.178333333,67.823611111,2026-11-07,P625 (first of two values)
+mehar,Wikidata,Q6809222,27.18067,67.82288,2026-11-07,P625 (second of two values)
+mehar,OpenStreetMap (Nominatim),none,,,2026-11-07,no place node for the town; Nominatim returns only the taluka relation and unrelated villages
+thatta,GeoNames,1163582,24.74745,67.92353,2026-11-01,PK.txt
+thatta,OpenStreetMap (Nominatim),node/290232392,24.7469,67.9240283,2026-11-07,place=city
+thatta,Wikidata,Q27212,24.746116666,67.924336111,2026-11-07,P625

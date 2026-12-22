@@ -1,0 +1,47 @@
+shrine_id,name,place,province,lat,lon,month,day_start,day_end,n_days,stratum,nearest_city,nearest_city_km
+PB-DGK-02,Darbar Hazrat Khawaja Ghulam Fareed,Khawaja Ghulam Farid Tomb,Punjab,28.963889,70.375,4,5,7,3,town,Multan,173.71040318853534
+PB-DGK-14,Darbar Hazrat Abd-ul- Wahab Bukhari,Shrine of Abdul Wahab Bukhari,Punjab,30.571971,70.942134,8,3,4,2,town,Multan,66.21849756139696
+PB-GUJ-14,Darbar Hazrat Imam Ali-al-Haq,Shrine of Imam Ali-ul-Haq Sahib,Punjab,32.488115,74.53807,1,5,8,4,town,Gujranwala,49.54232746187464
+PB-LHR-49,Darbar Hazrat Mian Sher Muhammad,Shrine of Pir Sher Muhammad,Punjab,31.45717,74.0925,3,1,1,1,town,Lahore,26.924206497249575
+SD-03,Dargah Hazrat Shah Abdul Latif Bhitai,Bhit (Bhit Shah),Sindh,25.80649,68.49105,2,14,16,3,town,Hyderabad,46.95505903225281
+SD-21,Dargah Hazrat Asghar Ali Shah Jam Datar,Sakhi Jam Datar Asgher Ali Shrine,Sindh,26.293056,68.502778,7,2,5,4,town,Hyderabad,100.43877017251191
+SD-27,Dargah Hazrat Lal Shahbaz Qalander,Lal Shahbaz Qalandar,Sindh,26.42839,67.862471,8,18,20,3,town,Hyderabad,125.72003432597697
+SD-28,Dargah Hazrat Masoom Shah Minaro,Mir Masum`s Minar and Tomb,Sindh,27.694631,68.866564,8,14,14,1,town,Hyderabad,260.0926469065045
+SD-34,Dargah Sachal Sarmast,Shrine of Sachal Sarmast,Sindh,27.305874,68.512516,9,13,15,3,town,Hyderabad,212.69746250758718
+SD-37,Dargah Hazrat Shah Abdul Karim Bulri,Shrine of Shah Abdul Karim Bulri,Sindh,24.878,68.252,11,14,16,3,town,Hyderabad,59.05799851522148
+PB-DD-01,Hazrat Data Gunj Bukhsh (RA),Data Durbar Complex,Punjab,31.579,74.3047,2,18,20,3,city,Lahore,4.945037112895214
+PB-LHR-01,Darbar Hazrat Pir Makki (R),Shrine of Peer Makki,Punjab,31.58286,74.30479,3,9,10,2,city,Lahore,5.154326162392615
+PB-LHR-03,Darbar Hazarat Malik Ayaz,Darbar Malik Ahmad Ayaz,Punjab,31.582455,74.318469,8,18,19,2,city,Lahore,4.089514992148567
+PB-LHR-04,Darbar Harat Shah Abu Al-ma'ali,Darbar Abul Muali Qadri,Punjab,31.569969,74.326019,8,15,17,3,city,Lahore,2.6914248762127113
+PB-LHR-08,Darbar Hazrat Shah Chiragh,Shrine of Baba Shah Chiragh,Punjab,31.564,74.3146,4,16,17,2,city,Lahore,3.485774827735239
+PB-LHR-09,Darbar Hazrat Moj Daria Bukhari,Shrine of Mauj Darya Bukhari,Punjab,31.565,74.31,4,16,18,3,city,Lahore,3.9349019916546033
+PB-LHR-10,Darbar Hazrat Inayat Shah Qadri,Shrine of Shah Inayat Qadiri,Punjab,31.5425,74.309,6,25,27,3,city,Lahore,4.311819230107225
+PB-LHR-12,Darbar Hazrat Turt Murad,Tomb of Sakhi Turt Murad Shah,Punjab,31.555238,74.327485,6,16,17,2,city,Lahore,2.2219413811441435
+PB-LHR-13,Darbar Hazrat Bibi Pak Daman,Shrine of Bibi Pak Daman,Punjab,31.564283,74.339948,6,6,8,3,city,Lahore,1.2360520512583377
+PB-LHR-14,Darbar Hazrat Miran Hussain Zanjani,Shrine of Miran Hussain Zanjani (Zanjani Sahib),Punjab,31.586364,74.344531,4,24,25,2,city,Lahore,3.2078004147719894
+PB-LHR-15,Darbar Hazrat Shah Gada,Shrine of Shah Gada,Punjab,31.56804,74.345132,10,12,14,3,city,Lahore,1.2351710554697006
+PB-LHR-27,Darbar Hazarat Shah Muhammad Goas,Shrine of Shah Muhammad Ghous,Punjab,31.580285,74.326206,3,15,17,3,city,Lahore,3.395542730496342
+PB-LHR-29,Darbar Hazrat Mian Mir,Shrine of Mian Mir,Punjab,31.548375,74.360031,3,7,8,2,city,Lahore,1.3876274328440819
+PB-LHR-30,Darbar Dars Baray Mian,Tomb of Bara Mian Sahib,Punjab,31.570621,74.377689,10,24,24,1,city,Lahore,2.9160191190866245
+PB-LHR-32,Darbar Hazrat Ghoray Shah,Shrine of Ghoray Shah,Punjab,31.583524,74.349638,7,12,12,1,city,Lahore,2.839959708333983
+PB-LHR-33,Darbar Hazrat Eshan,Shrine of Hazrat Aishan Sahib,Punjab,31.583536,74.35439,12,12,12,1,city,Lahore,2.860800355916219
+PB-LHR-36,Darbar Hazrat Pir Abd-ul- Ghani,Shah Abdul Ghani,Punjab,31.584798,74.37749,12,22,22,1,city,Lahore,3.9135518908787703
+PB-LHR-41,Darbar Hazrat Shah Jamal,Shrine of Shah Jamal,Punjab,31.52822,74.329,3,3,4,2,city,Lahore,3.8984663160160977
+PB-MUL-02,Darbar Hazrat Musa Pak Shaheed,Shrine of Syed Musa Pak,Punjab,30.19025,71.47156,1,21,23,3,city,Multan,0.9700623586927873
+PB-MUL-03,Darbar Hazrat Hafiz jamal Allah,Shrine of Hafiz Muhammad Jamal Multani,Punjab,30.195406,71.485303,5,3,5,3,city,Multan,0.6960294989776111
+PB-MUL-04,Darbar Hazrat Shahdana Shaeed,Tomb of Shah Dana Shaheed,Punjab,30.192873,71.477242,10,12,14,3,city,Multan,0.44598727870228755
+PB-MUL-08,Darbar Hazrat Baha-ul-Din Zakria,Shrine of Bahauddin Zakariya,Punjab,30.20061,71.47652,2,5,7,3,city,Multan,0.4557953637280246
+PB-MUL-09,Darbar Hazrat Shah Rukan-e- Alam,Shrine of Shah Rukn-e-Alam,Punjab,30.19913,71.47181,5,5,7,3,city,Multan,0.6705009718748316
+PB-MUL-10,Darbar Hazrat Bibi Pakdamana,Tomb Complex of Bibi Pak Daman,Punjab,30.178661,71.464151,11,4,4,1,city,Multan,2.428464098210021
+SD-08,Dargah Hazrat Noor Shah Ghazi,Shrine of Syed Noor Shah Ghazi,Sindh,24.853735,67.001189,3,10,12,3,city,Karachi,1.2168873520875731
+SD-10,Dargah Bibi Miran Pir,Shrine of Syeda Meeran PIr,Sindh,24.858862,66.998531,4,10,13,4,city,Karachi,1.216718331510097
+SD-13,Dargah Hazrat Muhammad Shah Doola Subzwari,Mazaar Muhammad Shah Dulha Sabzwari Baba,Sindh,24.852689,66.994019,4,15,17,3,city,Karachi,1.8828176510831036
+SD-14,Dargah Hazrat Alam Shah Bukhari,Shah Alam Bukhari Dargah,Sindh,24.859238,67.01452,4,25,28,4,city,Karachi,0.45050085506836995
+SD-15,Dargah Hazrat Sakhi Abdul Wahab Shah Jillani,Shrine of Abdul Wahab Shah Jilani,Sindh,25.384696,68.370952,4,26,29,4,city,Hyderabad,1.4932883615355963
+SD-24,Dargah Hazrat Ali Shah Sarmast,Dargah Ali Shah Sakhi sarmast,Sindh,24.872203,66.973997,7,12,14,3,city,Karachi,3.8852814528012702
+SD-31,Dargah Hazrat Gaib Shah,Ghayab Shah Tomb,Sindh,24.8225,66.9839,8,5,8,4,city,Karachi,5.028670193466456
+SD-33,Dargah Hazrat Pir Jumman Shah,Shrine of Juman Shah Bukhari,Sindh,24.879857,67.0237,8,22,24,3,city,Karachi,2.5081126629020343
+SD-38,Dargah Hazrat Abdullah Shah Ghazi,Shrine of Abdullah Shah Ghazi,Sindh,24.8107,67.03023,12,20,22,3,city,Karachi,5.919367725608121
+SD-40,Dargah Hazrat Muhammad Shah Makki,Dargah of Makki Shah at Katcha Qila,Sindh,25.378578,68.36335,12,7,9,3,city,Hyderabad,2.4650203625679983
+SD-43,Dargah Hazrat Sakhi Sultan Shah,Shrine of Pir Mangho,Sindh,24.980369,67.034959,12,7,9,3,city,Karachi,13.524176437796394
+SD-44,Dargah Hazrat Misri Shah,Shrine of Misri Shah Ghazi,Sindh,24.799217,67.069692,12,25,27,3,city,Karachi,9.093609079558908

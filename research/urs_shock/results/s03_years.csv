@@ -1,0 +1,766 @@
+spec,zone,year,stat
+baseline (cloud export),core 0 to 1 km,2012,
+baseline (cloud export),core 0 to 1 km,2013,0.3615514378863434
+baseline (cloud export),core 0 to 1 km,2014,0.7036987789443855
+baseline (cloud export),core 0 to 1 km,2015,1.1000040514149982
+baseline (cloud export),core 0 to 1 km,2016,1.246364640478105
+baseline (cloud export),core 0 to 1 km,2017,0.8822960749608946
+baseline (cloud export),core 0 to 1 km,2018,0.9036549222419156
+baseline (cloud export),core 0 to 1 km,2019,1.2056566223643588
+baseline (cloud export),core 0 to 1 km,2020,0.3380966082634683
+baseline (cloud export),core 0 to 1 km,2021,0.14939394262828753
+baseline (cloud export),core 0 to 1 km,2022,0.9213122442581467
+baseline (cloud export),core 0 to 1 km,2023,1.3382883266082806
+baseline (cloud export),core 0 to 1 km,2024,1.6379808992664322
+baseline (cloud export),core 0 to 1 km,2025,1.5550407980806105
+baseline (cloud export),core 0 to 1 km,2026,0.985400872653457
+baseline (cloud export),ring 1 to 3 km,2012,0.45820911622842553
+baseline (cloud export),ring 1 to 3 km,2013,0.5115437280983809
+baseline (cloud export),ring 1 to 3 km,2014,1.0298400753418402
+baseline (cloud export),ring 1 to 3 km,2015,0.9957553008793083
+baseline (cloud export),ring 1 to 3 km,2016,1.078490108328804
+baseline (cloud export),ring 1 to 3 km,2017,0.5759229062047976
+baseline (cloud export),ring 1 to 3 km,2018,0.4654033922944527
+baseline (cloud export),ring 1 to 3 km,2019,0.981627798434273
+baseline (cloud export),ring 1 to 3 km,2020,0.3291613943355415
+baseline (cloud export),ring 1 to 3 km,2021,-0.04627173875960461
+baseline (cloud export),ring 1 to 3 km,2022,0.7435568444270889
+baseline (cloud export),ring 1 to 3 km,2023,1.3309214005461971
+baseline (cloud export),ring 1 to 3 km,2024,1.2956996449221052
+baseline (cloud export),ring 1 to 3 km,2025,2.148021259621167
+baseline (cloud export),ring 1 to 3 km,2026,1.627646184803627
+baseline (cloud export),ring 3 to 8 km,2012,0.4907578507803171
+baseline (cloud export),ring 3 to 8 km,2013,0.44341992017657744
+baseline (cloud export),ring 3 to 8 km,2014,0.932100904537119
+baseline (cloud export),ring 3 to 8 km,2015,-0.060638050906106425
+baseline (cloud export),ring 3 to 8 km,2016,0.21818466680569684
+baseline (cloud export),ring 3 to 8 km,2017,-0.3928736470228031
+baseline (cloud export),ring 3 to 8 km,2018,0.05219266277040932
+baseline (cloud export),ring 3 to 8 km,2019,0.4013144015338391
+baseline (cloud export),ring 3 to 8 km,2020,-0.008573562130180568
+baseline (cloud export),ring 3 to 8 km,2021,-0.575597565391552
+baseline (cloud export),ring 3 to 8 km,2022,0.044660119956024064
+baseline (cloud export),ring 3 to 8 km,2023,-0.09354794583133696
+baseline (cloud export),ring 3 to 8 km,2024,0.43537679569957666
+baseline (cloud export),ring 3 to 8 km,2025,0.7877072260223806
+baseline (cloud export),ring 3 to 8 km,2026,0.8269905178067649
+day 0 shifted -1,core 0 to 1 km,2012,
+day 0 shifted -1,core 0 to 1 km,2013,0.6219709324589323
+day 0 shifted -1,core 0 to 1 km,2014,0.8868232609735189
+day 0 shifted -1,core 0 to 1 km,2015,0.9350285385957062
+day 0 shifted -1,core 0 to 1 km,2016,1.4845464799228945
+day 0 shifted -1,core 0 to 1 km,2017,0.7552808625460773
+day 0 shifted -1,core 0 to 1 km,2018,0.7003866740809783
+day 0 shifted -1,core 0 to 1 km,2019,1.300837675388979
+day 0 shifted -1,core 0 to 1 km,2020,-0.22423304494752366
+day 0 shifted -1,core 0 to 1 km,2021,0.1099786321280049
+day 0 shifted -1,core 0 to 1 km,2022,0.8748021545979894
+day 0 shifted -1,core 0 to 1 km,2023,1.0757949601211196
+day 0 shifted -1,core 0 to 1 km,2024,1.466762171913674
+day 0 shifted -1,core 0 to 1 km,2025,1.4865367939172067
+day 0 shifted -1,core 0 to 1 km,2026,1.1705336976830254
+day 0 shifted -1,ring 1 to 3 km,2012,-0.13852444700882155
+day 0 shifted -1,ring 1 to 3 km,2013,0.6383436129099032
+day 0 shifted -1,ring 1 to 3 km,2014,0.9748739027594767
+day 0 shifted -1,ring 1 to 3 km,2015,1.0889018167008193
+day 0 shifted -1,ring 1 to 3 km,2016,1.2763686461280168
+day 0 shifted -1,ring 1 to 3 km,2017,0.5335829837910594
+day 0 shifted -1,ring 1 to 3 km,2018,0.43774085341514407
+day 0 shifted -1,ring 1 to 3 km,2019,0.9363887733034655
+day 0 shifted -1,ring 1 to 3 km,2020,-0.1622855961070665
+day 0 shifted -1,ring 1 to 3 km,2021,-0.1128605064734082
+day 0 shifted -1,ring 1 to 3 km,2022,0.7792052931114353
+day 0 shifted -1,ring 1 to 3 km,2023,0.7871970594300468
+day 0 shifted -1,ring 1 to 3 km,2024,1.27476572782198
+day 0 shifted -1,ring 1 to 3 km,2025,1.955513054902387
+day 0 shifted -1,ring 1 to 3 km,2026,1.581288721195186
+day 0 shifted -1,ring 3 to 8 km,2012,0.14072119480632683
+day 0 shifted -1,ring 3 to 8 km,2013,-0.17500735866482234
+day 0 shifted -1,ring 3 to 8 km,2014,0.6497253836047236
+day 0 shifted -1,ring 3 to 8 km,2015,0.18842872943928218
+day 0 shifted -1,ring 3 to 8 km,2016,0.006460410245453059
+day 0 shifted -1,ring 3 to 8 km,2017,-0.7357213101325499
+day 0 shifted -1,ring 3 to 8 km,2018,-0.7100945977029951
+day 0 shifted -1,ring 3 to 8 km,2019,0.24428321099657746
+day 0 shifted -1,ring 3 to 8 km,2020,-0.6852443613984787
+day 0 shifted -1,ring 3 to 8 km,2021,-0.9472912790283343
+day 0 shifted -1,ring 3 to 8 km,2022,-0.03373748586735864
+day 0 shifted -1,ring 3 to 8 km,2023,-0.4280478416218475
+day 0 shifted -1,ring 3 to 8 km,2024,-0.08289281728263242
+day 0 shifted -1,ring 3 to 8 km,2025,0.385972258437064
+day 0 shifted -1,ring 3 to 8 km,2026,0.266152121289464
+day 0 shifted +1,core 0 to 1 km,2012,
+day 0 shifted +1,core 0 to 1 km,2013,0.10318874062996085
+day 0 shifted +1,core 0 to 1 km,2014,0.7469650071225655
+day 0 shifted +1,core 0 to 1 km,2015,1.6916916940159306
+day 0 shifted +1,core 0 to 1 km,2016,1.225493091086172
+day 0 shifted +1,core 0 to 1 km,2017,0.9203320971379301
+day 0 shifted +1,core 0 to 1 km,2018,0.9162418480737988
+day 0 shifted +1,core 0 to 1 km,2019,1.2056975086649455
+day 0 shifted +1,core 0 to 1 km,2020,
+day 0 shifted +1,core 0 to 1 km,2021,0.16138163164399003
+day 0 shifted +1,core 0 to 1 km,2022,0.7481335755705715
+day 0 shifted +1,core 0 to 1 km,2023,1.0910935462135347
+day 0 shifted +1,core 0 to 1 km,2024,1.3477259197865104
+day 0 shifted +1,core 0 to 1 km,2025,1.1349124342855355
+day 0 shifted +1,core 0 to 1 km,2026,0.9818516410240523
+day 0 shifted +1,ring 1 to 3 km,2012,
+day 0 shifted +1,ring 1 to 3 km,2013,0.1890025038829714
+day 0 shifted +1,ring 1 to 3 km,2014,0.9959432501578751
+day 0 shifted +1,ring 1 to 3 km,2015,1.6094951978898153
+day 0 shifted +1,ring 1 to 3 km,2016,1.084273425109416
+day 0 shifted +1,ring 1 to 3 km,2017,0.6774335083991635
+day 0 shifted +1,ring 1 to 3 km,2018,0.6784167564569386
+day 0 shifted +1,ring 1 to 3 km,2019,1.0121260621496804
+day 0 shifted +1,ring 1 to 3 km,2020,
+day 0 shifted +1,ring 1 to 3 km,2021,0.05353226864226296
+day 0 shifted +1,ring 1 to 3 km,2022,0.7130142822467036
+day 0 shifted +1,ring 1 to 3 km,2023,1.2358438462146935
+day 0 shifted +1,ring 1 to 3 km,2024,1.0593028485622307
+day 0 shifted +1,ring 1 to 3 km,2025,1.1281631205517182
+day 0 shifted +1,ring 1 to 3 km,2026,1.627646184803627
+day 0 shifted +1,ring 3 to 8 km,2012,
+day 0 shifted +1,ring 3 to 8 km,2013,0.7019904555243475
+day 0 shifted +1,ring 3 to 8 km,2014,1.0277655869079614
+day 0 shifted +1,ring 3 to 8 km,2015,0.6719842286465039
+day 0 shifted +1,ring 3 to 8 km,2016,0.3946229570564553
+day 0 shifted +1,ring 3 to 8 km,2017,-0.03428655967692473
+day 0 shifted +1,ring 3 to 8 km,2018,0.37626603564972416
+day 0 shifted +1,ring 3 to 8 km,2019,0.5549095058585292
+day 0 shifted +1,ring 3 to 8 km,2020,1.2249907256327617
+day 0 shifted +1,ring 3 to 8 km,2021,-0.22969484727633888
+day 0 shifted +1,ring 3 to 8 km,2022,0.30546865568217324
+day 0 shifted +1,ring 3 to 8 km,2023,0.10649559972647718
+day 0 shifted +1,ring 3 to 8 km,2024,0.8269422227943714
+day 0 shifted +1,ring 3 to 8 km,2025,0.6735446837726354
+day 0 shifted +1,ring 3 to 8 km,2026,0.8984309070531046
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2012,
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2013,0.36461915146772444
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2014,0.6965152262557119
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2015,1.1009881020132342
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2016,1.2507425791684246
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2017,0.8868988010776241
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2018,0.8962901732576993
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2019,1.205254082598765
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2020,0.3352264236096767
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2021,0.16490860396550733
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2022,0.9208832314959935
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2023,1.3588086592755926
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2024,1.645731327110092
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2025,1.54621966652422
+"fresh extraction, flags 0 and 1",core 0 to 1 km,2026,0.9866882950405568
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2012,0.45678913015952094
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2013,0.5146114416797622
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2014,1.0226565226531665
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2015,0.9967393514775442
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2016,1.0828680470191239
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2017,0.5805256323215271
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2018,0.45803864331023664
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2019,0.9812252586686794
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2020,0.32629120968175007
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2021,-0.03075707742238515
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2022,0.7431278316649357
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2023,1.3514417332135096
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2024,1.3034500727657645
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2025,2.1392001280647768
+"fresh extraction, flags 0 and 1",ring 1 to 3 km,2026,1.6289336071907266
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2012,0.4893378647114128
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2013,0.4464876337579583
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2014,0.9249173518484448
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2015,-0.059654000307871845
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2016,0.2225626054960145
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2017,-0.388270920906076
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2018,0.04482791378619222
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2019,0.40091186176824345
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2020,-0.01144374678397242
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2021,-0.5600829040543353
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2022,0.04423110719386958
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2023,-0.07302761316402673
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2024,0.4431272235432346
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2025,0.7788860944659891
+"fresh extraction, flags 0 and 1",ring 3 to 8 km,2026,0.8282779401938618
+"fresh extraction, flag 0 only",core 0 to 1 km,2012,
+"fresh extraction, flag 0 only",core 0 to 1 km,2013,0.1815056496180613
+"fresh extraction, flag 0 only",core 0 to 1 km,2014,0.6004659957676837
+"fresh extraction, flag 0 only",core 0 to 1 km,2015,1.1355441844222338
+"fresh extraction, flag 0 only",core 0 to 1 km,2016,1.2383692575320207
+"fresh extraction, flag 0 only",core 0 to 1 km,2017,0.7483197085730361
+"fresh extraction, flag 0 only",core 0 to 1 km,2018,0.7508473533113383
+"fresh extraction, flag 0 only",core 0 to 1 km,2019,0.46460463657833434
+"fresh extraction, flag 0 only",core 0 to 1 km,2020,0.4765359777228123
+"fresh extraction, flag 0 only",core 0 to 1 km,2021,0.26356339393074524
+"fresh extraction, flag 0 only",core 0 to 1 km,2022,0.9153278698386853
+"fresh extraction, flag 0 only",core 0 to 1 km,2023,1.4938160828212668
+"fresh extraction, flag 0 only",core 0 to 1 km,2024,1.7080489113159916
+"fresh extraction, flag 0 only",core 0 to 1 km,2025,1.6395219380433539
+"fresh extraction, flag 0 only",core 0 to 1 km,2026,1.0810935288239867
+"fresh extraction, flag 0 only",ring 1 to 3 km,2012,0.1064709130042264
+"fresh extraction, flag 0 only",ring 1 to 3 km,2013,0.2974565592184715
+"fresh extraction, flag 0 only",ring 1 to 3 km,2014,1.2988428324463328
+"fresh extraction, flag 0 only",ring 1 to 3 km,2015,0.7506311260060773
+"fresh extraction, flag 0 only",ring 1 to 3 km,2016,0.7693601360323338
+"fresh extraction, flag 0 only",ring 1 to 3 km,2017,-0.15566688042205135
+"fresh extraction, flag 0 only",ring 1 to 3 km,2018,0.002558079481394082
+"fresh extraction, flag 0 only",ring 1 to 3 km,2019,-0.1980828726098588
+"fresh extraction, flag 0 only",ring 1 to 3 km,2020,0.39314522414143654
+"fresh extraction, flag 0 only",ring 1 to 3 km,2021,-0.20250366149984228
+"fresh extraction, flag 0 only",ring 1 to 3 km,2022,0.22304127317902192
+"fresh extraction, flag 0 only",ring 1 to 3 km,2023,0.3649912232367252
+"fresh extraction, flag 0 only",ring 1 to 3 km,2024,0.9035324219710017
+"fresh extraction, flag 0 only",ring 1 to 3 km,2025,2.6275641146779964
+"fresh extraction, flag 0 only",ring 1 to 3 km,2026,1.6263063688512582
+"fresh extraction, flag 0 only",ring 3 to 8 km,2012,0.0661672833933526
+"fresh extraction, flag 0 only",ring 3 to 8 km,2013,0.09497507933426888
+"fresh extraction, flag 0 only",ring 3 to 8 km,2014,0.4113639022191227
+"fresh extraction, flag 0 only",ring 3 to 8 km,2015,-0.37814286298162825
+"fresh extraction, flag 0 only",ring 3 to 8 km,2016,-0.1374190601053661
+"fresh extraction, flag 0 only",ring 3 to 8 km,2017,-0.6555699864177089
+"fresh extraction, flag 0 only",ring 3 to 8 km,2018,-0.5564957161197559
+"fresh extraction, flag 0 only",ring 3 to 8 km,2019,-0.281908912653161
+"fresh extraction, flag 0 only",ring 3 to 8 km,2020,0.015540051524578713
+"fresh extraction, flag 0 only",ring 3 to 8 km,2021,-0.5940547348449712
+"fresh extraction, flag 0 only",ring 3 to 8 km,2022,-0.09249977840523516
+"fresh extraction, flag 0 only",ring 3 to 8 km,2023,-0.746576267281478
+"fresh extraction, flag 0 only",ring 3 to 8 km,2024,0.20727255253634239
+"fresh extraction, flag 0 only",ring 3 to 8 km,2025,0.36134779431698655
+"fresh extraction, flag 0 only",ring 3 to 8 km,2026,0.5996368349963881
+gap filled ntl_gf,core 0 to 1 km,2012,-0.07944598307151463
+gap filled ntl_gf,core 0 to 1 km,2013,0.19388630749062405
+gap filled ntl_gf,core 0 to 1 km,2014,0.4875591173905802
+gap filled ntl_gf,core 0 to 1 km,2015,1.0332851722974024
+gap filled ntl_gf,core 0 to 1 km,2016,1.1399642977400988
+gap filled ntl_gf,core 0 to 1 km,2017,0.8038032774408508
+gap filled ntl_gf,core 0 to 1 km,2018,0.8579406349723863
+gap filled ntl_gf,core 0 to 1 km,2019,0.3744524042206302
+gap filled ntl_gf,core 0 to 1 km,2020,-0.14094385392231873
+gap filled ntl_gf,core 0 to 1 km,2021,0.46001254492029164
+gap filled ntl_gf,core 0 to 1 km,2022,0.6539328503385384
+gap filled ntl_gf,core 0 to 1 km,2023,0.3323410095372434
+gap filled ntl_gf,core 0 to 1 km,2024,1.242457147531401
+gap filled ntl_gf,core 0 to 1 km,2025,0.7318142046802432
+gap filled ntl_gf,core 0 to 1 km,2026,0.4917003206578889
+gap filled ntl_gf,ring 1 to 3 km,2012,-0.22174186654972078
+gap filled ntl_gf,ring 1 to 3 km,2013,0.07584192843352279
+gap filled ntl_gf,ring 1 to 3 km,2014,0.41635414105106516
+gap filled ntl_gf,ring 1 to 3 km,2015,0.7344285974091638
+gap filled ntl_gf,ring 1 to 3 km,2016,0.6437226093244066
+gap filled ntl_gf,ring 1 to 3 km,2017,0.2846004074184056
+gap filled ntl_gf,ring 1 to 3 km,2018,0.07579183970152753
+gap filled ntl_gf,ring 1 to 3 km,2019,0.25506157474319624
+gap filled ntl_gf,ring 1 to 3 km,2020,-0.08542450584053636
+gap filled ntl_gf,ring 1 to 3 km,2021,0.09982929833812917
+gap filled ntl_gf,ring 1 to 3 km,2022,0.1561763082854724
+gap filled ntl_gf,ring 1 to 3 km,2023,0.005759569932881903
+gap filled ntl_gf,ring 1 to 3 km,2024,0.4789432205187253
+gap filled ntl_gf,ring 1 to 3 km,2025,0.30153988741257914
+gap filled ntl_gf,ring 1 to 3 km,2026,0.40903491585033946
+gap filled ntl_gf,ring 3 to 8 km,2012,-0.3166406104029633
+gap filled ntl_gf,ring 3 to 8 km,2013,0.34393524824764043
+gap filled ntl_gf,ring 3 to 8 km,2014,0.4424133939221305
+gap filled ntl_gf,ring 3 to 8 km,2015,0.14336442772522384
+gap filled ntl_gf,ring 3 to 8 km,2016,0.21305708555392505
+gap filled ntl_gf,ring 3 to 8 km,2017,-0.14849916596192386
+gap filled ntl_gf,ring 3 to 8 km,2018,0.07950266766459896
+gap filled ntl_gf,ring 3 to 8 km,2019,0.31912371575119014
+gap filled ntl_gf,ring 3 to 8 km,2020,-0.2585204078397023
+gap filled ntl_gf,ring 3 to 8 km,2021,-0.1624482568403328
+gap filled ntl_gf,ring 3 to 8 km,2022,-0.038860934490976315
+gap filled ntl_gf,ring 3 to 8 km,2023,-0.22749664553340493
+gap filled ntl_gf,ring 3 to 8 km,2024,0.3110129103603467
+gap filled ntl_gf,ring 3 to 8 km,2025,-0.15414305542674608
+gap filled ntl_gf,ring 3 to 8 km,2026,0.015192304743875111
+median of days 0..2,core 0 to 1 km,2012,
+median of days 0..2,core 0 to 1 km,2013,0.3615514378863427
+median of days 0..2,core 0 to 1 km,2014,0.8946416340323884
+median of days 0..2,core 0 to 1 km,2015,1.228283007201812
+median of days 0..2,core 0 to 1 km,2016,1.3980634294525416
+median of days 0..2,core 0 to 1 km,2017,0.9375145426461126
+median of days 0..2,core 0 to 1 km,2018,0.6784175219799535
+median of days 0..2,core 0 to 1 km,2019,1.266305093965635
+median of days 0..2,core 0 to 1 km,2020,0.3380966082634731
+median of days 0..2,core 0 to 1 km,2021,0.1688822835561137
+median of days 0..2,core 0 to 1 km,2022,0.9845761584533861
+median of days 0..2,core 0 to 1 km,2023,1.104127112862209
+median of days 0..2,core 0 to 1 km,2024,1.6357147564048047
+median of days 0..2,core 0 to 1 km,2025,1.4873119554362229
+median of days 0..2,core 0 to 1 km,2026,0.9854008726534602
+median of days 0..2,ring 1 to 3 km,2012,0.45820911622842553
+median of days 0..2,ring 1 to 3 km,2013,0.5115437280983811
+median of days 0..2,ring 1 to 3 km,2014,1.0265812600301254
+median of days 0..2,ring 1 to 3 km,2015,1.124034256666123
+median of days 0..2,ring 1 to 3 km,2016,1.0489515292115326
+median of days 0..2,ring 1 to 3 km,2017,0.579337612808601
+median of days 0..2,ring 1 to 3 km,2018,0.44379425808837314
+median of days 0..2,ring 1 to 3 km,2019,0.9592142478285401
+median of days 0..2,ring 1 to 3 km,2020,0.32916139433554625
+median of days 0..2,ring 1 to 3 km,2021,0.08689037483747461
+median of days 0..2,ring 1 to 3 km,2022,0.8432717689094265
+median of days 0..2,ring 1 to 3 km,2023,1.0967601868001255
+median of days 0..2,ring 1 to 3 km,2024,1.2934335020604784
+median of days 0..2,ring 1 to 3 km,2025,1.4474581457672675
+median of days 0..2,ring 1 to 3 km,2026,1.6276461848036305
+median of days 0..2,ring 3 to 8 km,2012,0.4907578507803171
+median of days 0..2,ring 3 to 8 km,2013,0.4434199201765775
+median of days 0..2,ring 3 to 8 km,2014,0.9446691064367443
+median of days 0..2,ring 3 to 8 km,2015,-0.011787439352096932
+median of days 0..2,ring 3 to 8 km,2016,-9.227028590921837e-06
+median of days 0..2,ring 3 to 8 km,2017,-0.40965611558822707
+median of days 0..2,ring 3 to 8 km,2018,-0.364212312829371
+median of days 0..2,ring 3 to 8 km,2019,0.46506337508868195
+median of days 0..2,ring 3 to 8 km,2020,-0.008573562130175794
+median of days 0..2,ring 3 to 8 km,2021,-0.7365012598789487
+median of days 0..2,ring 3 to 8 km,2022,-0.0316238310035131
+median of days 0..2,ring 3 to 8 km,2023,-0.3277091595774074
+median of days 0..2,ring 3 to 8 km,2024,0.4331106528379461
+median of days 0..2,ring 3 to 8 km,2025,0.5305755382715871
+median of days 0..2,ring 3 to 8 km,2026,0.826990517806765
+years with >= 2 valid nights,core 0 to 1 km,2012,
+years with >= 2 valid nights,core 0 to 1 km,2013,0.3615514378863434
+years with >= 2 valid nights,core 0 to 1 km,2014,0.7036987789443855
+years with >= 2 valid nights,core 0 to 1 km,2015,1.1000040514149982
+years with >= 2 valid nights,core 0 to 1 km,2016,1.246364640478105
+years with >= 2 valid nights,core 0 to 1 km,2017,0.8822960749608946
+years with >= 2 valid nights,core 0 to 1 km,2018,0.9036549222419156
+years with >= 2 valid nights,core 0 to 1 km,2019,1.2056566223643588
+years with >= 2 valid nights,core 0 to 1 km,2020,
+years with >= 2 valid nights,core 0 to 1 km,2021,0.14939394262828753
+years with >= 2 valid nights,core 0 to 1 km,2022,0.9213122442581467
+years with >= 2 valid nights,core 0 to 1 km,2023,
+years with >= 2 valid nights,core 0 to 1 km,2024,1.6379808992664322
+years with >= 2 valid nights,core 0 to 1 km,2025,1.5550407980806105
+years with >= 2 valid nights,core 0 to 1 km,2026,0.985400872653457
+years with >= 2 valid nights,ring 1 to 3 km,2012,
+years with >= 2 valid nights,ring 1 to 3 km,2013,0.5115437280983809
+years with >= 2 valid nights,ring 1 to 3 km,2014,1.0298400753418402
+years with >= 2 valid nights,ring 1 to 3 km,2015,0.9957553008793083
+years with >= 2 valid nights,ring 1 to 3 km,2016,1.078490108328804
+years with >= 2 valid nights,ring 1 to 3 km,2017,0.5759229062047976
+years with >= 2 valid nights,ring 1 to 3 km,2018,0.4654033922944527
+years with >= 2 valid nights,ring 1 to 3 km,2019,0.981627798434273
+years with >= 2 valid nights,ring 1 to 3 km,2020,
+years with >= 2 valid nights,ring 1 to 3 km,2021,-0.04627173875960461
+years with >= 2 valid nights,ring 1 to 3 km,2022,0.7435568444270889
+years with >= 2 valid nights,ring 1 to 3 km,2023,
+years with >= 2 valid nights,ring 1 to 3 km,2024,1.2956996449221052
+years with >= 2 valid nights,ring 1 to 3 km,2025,2.148021259621167
+years with >= 2 valid nights,ring 1 to 3 km,2026,1.627646184803627
+years with >= 2 valid nights,ring 3 to 8 km,2012,
+years with >= 2 valid nights,ring 3 to 8 km,2013,0.44341992017657744
+years with >= 2 valid nights,ring 3 to 8 km,2014,0.932100904537119
+years with >= 2 valid nights,ring 3 to 8 km,2015,-0.060638050906106425
+years with >= 2 valid nights,ring 3 to 8 km,2016,0.21818466680569684
+years with >= 2 valid nights,ring 3 to 8 km,2017,-0.3928736470228031
+years with >= 2 valid nights,ring 3 to 8 km,2018,0.05219266277040932
+years with >= 2 valid nights,ring 3 to 8 km,2019,0.4013144015338391
+years with >= 2 valid nights,ring 3 to 8 km,2020,
+years with >= 2 valid nights,ring 3 to 8 km,2021,-0.575597565391552
+years with >= 2 valid nights,ring 3 to 8 km,2022,0.044660119956024064
+years with >= 2 valid nights,ring 3 to 8 km,2023,-0.09354794583133696
+years with >= 2 valid nights,ring 3 to 8 km,2024,0.43537679569957666
+years with >= 2 valid nights,ring 3 to 8 km,2025,0.7877072260223806
+years with >= 2 valid nights,ring 3 to 8 km,2026,0.8269905178067649
+rings on archive pin,core 0 to 1 km,2012,
+rings on archive pin,core 0 to 1 km,2013,0.2493640917124465
+rings on archive pin,core 0 to 1 km,2014,0.602793446191624
+rings on archive pin,core 0 to 1 km,2015,1.2331197152120255
+rings on archive pin,core 0 to 1 km,2016,1.1935139676773285
+rings on archive pin,core 0 to 1 km,2017,0.8530374079085872
+rings on archive pin,core 0 to 1 km,2018,0.9260457849478343
+rings on archive pin,core 0 to 1 km,2019,1.1686191767675846
+rings on archive pin,core 0 to 1 km,2020,0.3831336482769015
+rings on archive pin,core 0 to 1 km,2021,0.1308300589574996
+rings on archive pin,core 0 to 1 km,2022,0.8093053158200259
+rings on archive pin,core 0 to 1 km,2023,1.2288949928522537
+rings on archive pin,core 0 to 1 km,2024,1.5643240094651316
+rings on archive pin,core 0 to 1 km,2025,1.455101075567715
+rings on archive pin,core 0 to 1 km,2026,0.9595888940300457
+rings on archive pin,ring 1 to 3 km,2012,0.45803128292619405
+rings on archive pin,ring 1 to 3 km,2013,0.5431500650526466
+rings on archive pin,ring 1 to 3 km,2014,0.9215697126412938
+rings on archive pin,ring 1 to 3 km,2015,0.9778839375961912
+rings on archive pin,ring 1 to 3 km,2016,1.043178386485982
+rings on archive pin,ring 1 to 3 km,2017,0.5882533983244077
+rings on archive pin,ring 1 to 3 km,2018,0.41959963598047006
+rings on archive pin,ring 1 to 3 km,2019,0.9948119448822765
+rings on archive pin,ring 1 to 3 km,2020,0.25578714404865044
+rings on archive pin,ring 1 to 3 km,2021,-0.0255315167142538
+rings on archive pin,ring 1 to 3 km,2022,0.8256589103007859
+rings on archive pin,ring 1 to 3 km,2023,1.4094995994757433
+rings on archive pin,ring 1 to 3 km,2024,1.2941393487510462
+rings on archive pin,ring 1 to 3 km,2025,2.084362676445612
+rings on archive pin,ring 1 to 3 km,2026,1.446244421710198
+rings on archive pin,ring 3 to 8 km,2012,0.647472270046249
+rings on archive pin,ring 3 to 8 km,2013,0.40323776672474365
+rings on archive pin,ring 3 to 8 km,2014,0.9390962598611833
+rings on archive pin,ring 3 to 8 km,2015,0.06029084525446491
+rings on archive pin,ring 3 to 8 km,2016,0.24594370584288358
+rings on archive pin,ring 3 to 8 km,2017,-0.29867313685454544
+rings on archive pin,ring 3 to 8 km,2018,0.04427572240199046
+rings on archive pin,ring 3 to 8 km,2019,0.4351967970840194
+rings on archive pin,ring 3 to 8 km,2020,0.035285554351849324
+rings on archive pin,ring 3 to 8 km,2021,-0.5208952092199278
+rings on archive pin,ring 3 to 8 km,2022,0.07548662652341008
+rings on archive pin,ring 3 to 8 km,2023,0.0036412565162534105
+rings on archive pin,ring 3 to 8 km,2024,0.5251188673008328
+rings on archive pin,ring 3 to 8 km,2025,0.8937488631238084
+rings on archive pin,ring 3 to 8 km,2026,0.8855037967538586
+"rings on archive pin, flag 0 only",core 0 to 1 km,2012,
+"rings on archive pin, flag 0 only",core 0 to 1 km,2013,0.0935395571733704
+"rings on archive pin, flag 0 only",core 0 to 1 km,2014,0.5060129257781061
+"rings on archive pin, flag 0 only",core 0 to 1 km,2015,1.2928486762223939
+"rings on archive pin, flag 0 only",core 0 to 1 km,2016,1.2292859044126676
+"rings on archive pin, flag 0 only",core 0 to 1 km,2017,0.6356926264503127
+"rings on archive pin, flag 0 only",core 0 to 1 km,2018,0.7695084509512823
+"rings on archive pin, flag 0 only",core 0 to 1 km,2019,0.3924519851652429
+"rings on archive pin, flag 0 only",core 0 to 1 km,2020,0.6391953347803847
+"rings on archive pin, flag 0 only",core 0 to 1 km,2021,0.25959930305526313
+"rings on archive pin, flag 0 only",core 0 to 1 km,2022,0.8635345841237404
+"rings on archive pin, flag 0 only",core 0 to 1 km,2023,1.3812694006194992
+"rings on archive pin, flag 0 only",core 0 to 1 km,2024,1.718127866510571
+"rings on archive pin, flag 0 only",core 0 to 1 km,2025,1.6100552161317623
+"rings on archive pin, flag 0 only",core 0 to 1 km,2026,0.7230154403708517
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2012,0.32910543992465663
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2013,0.3649995395334208
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2014,1.1318013582818747
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2015,0.6802399135476904
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2016,0.7737922402772262
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2017,-0.19088859133122804
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2018,0.05103692692140527
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2019,-0.21781715849371283
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2020,0.3905968505099435
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2021,-0.12275066491278323
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2022,0.18938043041394748
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2023,0.44501621230053984
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2024,0.8903419048895684
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2025,2.270971511030945
+"rings on archive pin, flag 0 only",ring 1 to 3 km,2026,1.4123955879701369
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2012,0.18299856480430637
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2013,0.030850699639049156
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2014,0.4196458170375776
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2015,-0.3721545561250301
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2016,-0.17273021281563045
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2017,-0.6565039015915172
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2018,-0.5791795816149287
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2019,-0.3027712937051802
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2020,0.04620511877285871
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2021,-0.5565790945380844
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2022,-0.09603639714171339
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2023,-0.7130799197860263
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2024,0.21602986898162135
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2025,0.35016498685271924
+"rings on archive pin, flag 0 only",ring 3 to 8 km,2026,0.5922259173853085
+drop dadu,core 0 to 1 km,2012,
+drop dadu,core 0 to 1 km,2013,0.22154954422059303
+drop dadu,core 0 to 1 km,2014,0.6189637089339003
+drop dadu,core 0 to 1 km,2015,0.9099060737876371
+drop dadu,core 0 to 1 km,2016,1.3483329161636057
+drop dadu,core 0 to 1 km,2017,0.9517148101167224
+drop dadu,core 0 to 1 km,2018,0.8238259899348408
+drop dadu,core 0 to 1 km,2019,1.1544648418060366
+drop dadu,core 0 to 1 km,2020,0.325968559275862
+drop dadu,core 0 to 1 km,2021,0.12181877497750321
+drop dadu,core 0 to 1 km,2022,0.8478357437192156
+drop dadu,core 0 to 1 km,2023,1.4416222576596935
+drop dadu,core 0 to 1 km,2024,1.5800037482591045
+drop dadu,core 0 to 1 km,2025,1.2804827309430975
+drop dadu,core 0 to 1 km,2026,0.9197542266043282
+drop dadu,ring 1 to 3 km,2012,0.4929369408877369
+drop dadu,ring 1 to 3 km,2013,0.37154183443263056
+drop dadu,ring 1 to 3 km,2014,0.945105005331355
+drop dadu,ring 1 to 3 km,2015,0.8056573232519472
+drop dadu,ring 1 to 3 km,2016,1.1804583840143048
+drop dadu,ring 1 to 3 km,2017,0.6453416413606254
+drop dadu,ring 1 to 3 km,2018,0.385574459987378
+drop dadu,ring 1 to 3 km,2019,0.9304360178759508
+drop dadu,ring 1 to 3 km,2020,0.31703334534793515
+drop dadu,ring 1 to 3 km,2021,-0.07384690641038893
+drop dadu,ring 1 to 3 km,2022,0.6700803438881577
+drop dadu,ring 1 to 3 km,2023,1.43425533159761
+drop dadu,ring 1 to 3 km,2024,1.2377224939147775
+drop dadu,ring 1 to 3 km,2025,1.8734631924836542
+drop dadu,ring 1 to 3 km,2026,1.5619995387544983
+drop dadu,ring 3 to 8 km,2012,0.5254856754396284
+drop dadu,ring 3 to 8 km,2013,0.30341802651082705
+drop dadu,ring 3 to 8 km,2014,0.8473658345266338
+drop dadu,ring 3 to 8 km,2015,-0.25073602853346755
+drop dadu,ring 3 to 8 km,2016,0.3201529424911974
+drop dadu,ring 3 to 8 km,2017,-0.32345491186697517
+drop dadu,ring 3 to 8 km,2018,-0.02763626953666537
+drop dadu,ring 3 to 8 km,2019,0.3501226209755169
+drop dadu,ring 3 to 8 km,2020,-0.0207016111177869
+drop dadu,ring 3 to 8 km,2021,-0.6031727330423364
+drop dadu,ring 3 to 8 km,2022,-0.028816380582907156
+drop dadu,ring 3 to 8 km,2023,0.009785985220075899
+drop dadu,ring 3 to 8 km,2024,0.37739964469224907
+drop dadu,ring 3 to 8 km,2025,0.5131491588848676
+drop dadu,ring 3 to 8 km,2026,0.7613438717576361
+drop moro,core 0 to 1 km,2012,
+drop moro,core 0 to 1 km,2013,0.602727061466825
+drop moro,core 0 to 1 km,2014,0.644334107080141
+drop moro,core 0 to 1 km,2015,0.9052278059064652
+drop moro,core 0 to 1 km,2016,1.2546576473090685
+drop moro,core 0 to 1 km,2017,0.7805047780523326
+drop moro,core 0 to 1 km,2018,0.8816480780160797
+drop moro,core 0 to 1 km,2019,1.0512308071980365
+drop moro,core 0 to 1 km,2020,0.31932348111464137
+drop moro,core 0 to 1 km,2021,0.204509177507968
+drop moro,core 0 to 1 km,2022,0.924231018900953
+drop moro,core 0 to 1 km,2023,1.3798328950431364
+drop moro,core 0 to 1 km,2024,1.532378610970281
+drop moro,core 0 to 1 km,2025,1.4894874205208644
+drop moro,core 0 to 1 km,2026,0.8131942505917182
+drop moro,ring 1 to 3 km,2012,0.4284786853237834
+drop moro,ring 1 to 3 km,2013,0.7527193516788624
+drop moro,ring 1 to 3 km,2014,0.9704754034775958
+drop moro,ring 1 to 3 km,2015,0.8009790553707753
+drop moro,ring 1 to 3 km,2016,1.0867831151597676
+drop moro,ring 1 to 3 km,2017,0.4741316092962357
+drop moro,ring 1 to 3 km,2018,0.44339654806861684
+drop moro,ring 1 to 3 km,2019,0.8272019832679507
+drop moro,ring 1 to 3 km,2020,0.31038826718671453
+drop moro,ring 1 to 3 km,2021,0.008843496120075844
+drop moro,ring 1 to 3 km,2022,0.7464756190698952
+drop moro,ring 1 to 3 km,2023,1.3724659689810528
+drop moro,ring 1 to 3 km,2024,1.190097356625954
+drop moro,ring 1 to 3 km,2025,2.082467882061421
+drop moro,ring 1 to 3 km,2026,1.4554395627418883
+drop moro,ring 3 to 8 km,2012,0.46102741987567497
+drop moro,ring 3 to 8 km,2013,0.684595543757059
+drop moro,ring 3 to 8 km,2014,0.8727362326728746
+drop moro,ring 3 to 8 km,2015,-0.25541429641463936
+drop moro,ring 3 to 8 km,2016,0.22647767363666033
+drop moro,ring 3 to 8 km,2017,-0.4946649439313649
+drop moro,ring 3 to 8 km,2018,0.030185818544573445
+drop moro,ring 3 to 8 km,2019,0.24688858636751684
+drop moro,ring 3 to 8 km,2020,-0.02734668927900752
+drop moro,ring 3 to 8 km,2021,-0.5204823305118715
+drop moro,ring 3 to 8 km,2022,0.047578894598830385
+drop moro,ring 3 to 8 km,2023,-0.052003377396481254
+drop moro,ring 3 to 8 km,2024,0.32977450740342557
+drop moro,ring 3 to 8 km,2025,0.7221538484626344
+drop moro,ring 3 to 8 km,2026,0.6547838957450262
+drop mehar,core 0 to 1 km,2012,
+drop mehar,core 0 to 1 km,2013,0.36049280362308306
+drop mehar,core 0 to 1 km,2014,0.7950072544122166
+drop mehar,core 0 to 1 km,2015,1.5069453648247662
+drop mehar,core 0 to 1 km,2016,1.2161665814425453
+drop mehar,core 0 to 1 km,2017,0.9751197809799241
+drop mehar,core 0 to 1 km,2018,1.0280141644083591
+drop mehar,core 0 to 1 km,2019,1.1972740237493027
+drop mehar,core 0 to 1 km,2020,0.34749970186901924
+drop mehar,core 0 to 1 km,2021,0.14941762562528482
+drop mehar,core 0 to 1 km,2022,0.9063421387913971
+drop mehar,core 0 to 1 km,2023,1.1837300869986347
+drop mehar,core 0 to 1 km,2024,1.631900910585567
+drop mehar,core 0 to 1 km,2025,1.4906955529035197
+drop mehar,core 0 to 1 km,2026,1.0097686827571815
+drop mehar,ring 1 to 3 km,2012,0.6990173435493268
+drop mehar,ring 1 to 3 km,2013,0.5104850938351206
+drop mehar,ring 1 to 3 km,2014,1.1211485508096715
+drop mehar,ring 1 to 3 km,2015,1.4026966142890762
+drop mehar,ring 1 to 3 km,2016,1.0482920492932444
+drop mehar,ring 1 to 3 km,2017,0.6687466122238273
+drop mehar,ring 1 to 3 km,2018,0.5897626344608962
+drop mehar,ring 1 to 3 km,2019,0.973245199819217
+drop mehar,ring 1 to 3 km,2020,0.3385644879410924
+drop mehar,ring 1 to 3 km,2021,-0.04624805576260732
+drop mehar,ring 1 to 3 km,2022,0.7285867389603393
+drop mehar,ring 1 to 3 km,2023,1.1763631609365512
+drop mehar,ring 1 to 3 km,2024,1.28961965624124
+drop mehar,ring 1 to 3 km,2025,2.0836760144440767
+drop mehar,ring 1 to 3 km,2026,1.6520139949073516
+drop mehar,ring 3 to 8 km,2012,0.7315660781012183
+drop mehar,ring 3 to 8 km,2013,0.4423612859133171
+drop mehar,ring 3 to 8 km,2014,1.0234093800049502
+drop mehar,ring 3 to 8 km,2015,0.3463032625036615
+drop mehar,ring 3 to 8 km,2016,0.18798660777013698
+drop mehar,ring 3 to 8 km,2017,-0.3000499410037734
+drop mehar,ring 3 to 8 km,2018,0.1765519049368528
+drop mehar,ring 3 to 8 km,2019,0.39293180291878316
+drop mehar,ring 3 to 8 km,2020,0.0008295314753703487
+drop mehar,ring 3 to 8 km,2021,-0.5755738823945548
+drop mehar,ring 3 to 8 km,2022,0.02969001448927447
+drop mehar,ring 3 to 8 km,2023,-0.2481061854409829
+drop mehar,ring 3 to 8 km,2024,0.42929680701871153
+drop mehar,ring 3 to 8 km,2025,0.7233619808452898
+drop mehar,ring 3 to 8 km,2026,0.8513583279104894
+drop thatta,core 0 to 1 km,2012,
+drop thatta,core 0 to 1 km,2013,0.19163185183642628
+drop thatta,core 0 to 1 km,2014,0.8108227211732872
+drop thatta,core 0 to 1 km,2015,0.9273386763931784
+drop thatta,core 0 to 1 km,2016,1.3277544041358706
+drop thatta,core 0 to 1 km,2017,0.9329392651496825
+drop thatta,core 0 to 1 km,2018,0.7778793394931088
+drop thatta,core 0 to 1 km,2019,1.29483691985904
+drop thatta,core 0 to 1 km,2020,-0.11839755060610857
+drop thatta,core 0 to 1 km,2021,0.162938403196991
+drop thatta,core 0 to 1 km,2022,0.9441098065367126
+drop thatta,core 0 to 1 km,2023,1.4014702175910598
+drop thatta,core 0 to 1 km,2024,1.5178568858002237
+drop thatta,core 0 to 1 km,2025,1.6272634922193427
+drop thatta,core 0 to 1 km,2026,0.9793168849414878
+drop thatta,ring 1 to 3 km,2012,0.02212523231227939
+drop thatta,ring 1 to 3 km,2013,0.3416241420484638
+drop thatta,ring 1 to 3 km,2014,1.1369640175707418
+drop thatta,ring 1 to 3 km,2015,0.8230899258574884
+drop thatta,ring 1 to 3 km,2016,1.1598798719865697
+drop thatta,ring 1 to 3 km,2017,0.6265660963935855
+drop thatta,ring 1 to 3 km,2018,0.339627809545646
+drop thatta,ring 1 to 3 km,2019,1.070808095928954
+drop thatta,ring 1 to 3 km,2020,-0.12733276453403541
+drop thatta,ring 1 to 3 km,2021,-0.032727278190901155
+drop thatta,ring 1 to 3 km,2022,0.7663544067056548
+drop thatta,ring 1 to 3 km,2023,1.3941032915289764
+drop thatta,ring 1 to 3 km,2024,1.1755756314558967
+drop thatta,ring 1 to 3 km,2025,2.2202439537598995
+drop thatta,ring 1 to 3 km,2026,1.6215621970916578
+drop thatta,ring 3 to 8 km,2012,0.054673966864170934
+drop thatta,ring 3 to 8 km,2013,0.2735003341266603
+drop thatta,ring 3 to 8 km,2014,1.0392248467660208
+drop thatta,ring 3 to 8 km,2015,-0.2333034259279262
+drop thatta,ring 3 to 8 km,2016,0.2995744304634624
+drop thatta,ring 3 to 8 km,2017,-0.3422304568340151
+drop thatta,ring 3 to 8 km,2018,-0.07358291997839739
+drop thatta,ring 3 to 8 km,2019,0.4904946990285202
+drop thatta,ring 3 to 8 km,2020,-0.46506772099975746
+drop thatta,ring 3 to 8 km,2021,-0.5620531048228485
+drop thatta,ring 3 to 8 km,2022,0.06745768223458995
+drop thatta,ring 3 to 8 km,2023,-0.030366054848557755
+drop thatta,ring 3 to 8 km,2024,0.3152527822333682
+drop thatta,ring 3 to 8 km,2025,0.8599299201611128
+drop thatta,ring 3 to 8 km,2026,0.8209065300947957
+controls: mean of each town's log ratio,core 0 to 1 km,2012,
+controls: mean of each town's log ratio,core 0 to 1 km,2013,0.5157954614005713
+controls: mean of each town's log ratio,core 0 to 1 km,2014,0.7341633048309599
+controls: mean of each town's log ratio,core 0 to 1 km,2015,0.757678161685977
+controls: mean of each town's log ratio,core 0 to 1 km,2016,1.2193652067268452
+controls: mean of each town's log ratio,core 0 to 1 km,2017,0.9300843627983568
+controls: mean of each town's log ratio,core 0 to 1 km,2018,0.6814170397978162
+controls: mean of each town's log ratio,core 0 to 1 km,2019,1.208329938660138
+controls: mean of each town's log ratio,core 0 to 1 km,2020,-0.016787851020045652
+controls: mean of each town's log ratio,core 0 to 1 km,2021,0.17658360578619853
+controls: mean of each town's log ratio,core 0 to 1 km,2022,0.8895447366163464
+controls: mean of each town's log ratio,core 0 to 1 km,2023,1.3280418283548672
+controls: mean of each town's log ratio,core 0 to 1 km,2024,1.2898529803609482
+controls: mean of each town's log ratio,core 0 to 1 km,2025,1.2735193303883185
+controls: mean of each town's log ratio,core 0 to 1 km,2026,1.0145528878030083
+controls: mean of each town's log ratio,ring 1 to 3 km,2012,0.6827342715362924
+controls: mean of each town's log ratio,ring 1 to 3 km,2013,0.6657877516126088
+controls: mean of each town's log ratio,ring 1 to 3 km,2014,1.0603046012284147
+controls: mean of each town's log ratio,ring 1 to 3 km,2015,0.6534294111502871
+controls: mean of each town's log ratio,ring 1 to 3 km,2016,1.0514906745775443
+controls: mean of each town's log ratio,ring 1 to 3 km,2017,0.6237111940422598
+controls: mean of each town's log ratio,ring 1 to 3 km,2018,0.24316550985035335
+controls: mean of each town's log ratio,ring 1 to 3 km,2019,0.9843011147300522
+controls: mean of each town's log ratio,ring 1 to 3 km,2020,-0.025723064947972496
+controls: mean of each town's log ratio,ring 1 to 3 km,2021,-0.019082075601693615
+controls: mean of each town's log ratio,ring 1 to 3 km,2022,0.7117893367852886
+controls: mean of each town's log ratio,ring 1 to 3 km,2023,1.3206749022927837
+controls: mean of each town's log ratio,ring 1 to 3 km,2024,0.9475717260166213
+controls: mean of each town's log ratio,ring 1 to 3 km,2025,1.8664997919288753
+controls: mean of each town's log ratio,ring 1 to 3 km,2026,1.6567981999531785
+controls: mean of each town's log ratio,ring 3 to 8 km,2012,0.715283006088184
+controls: mean of each town's log ratio,ring 3 to 8 km,2013,0.5976639436908053
+controls: mean of each town's log ratio,ring 3 to 8 km,2014,0.9625654304236935
+controls: mean of each town's log ratio,ring 3 to 8 km,2015,-0.4029639406351276
+controls: mean of each town's log ratio,ring 3 to 8 km,2016,0.1911852330544369
+controls: mean of each town's log ratio,ring 3 to 8 km,2017,-0.3450853591853407
+controls: mean of each town's log ratio,ring 3 to 8 km,2018,-0.17004521967369002
+controls: mean of each town's log ratio,ring 3 to 8 km,2019,0.4039877178296184
+controls: mean of each town's log ratio,ring 3 to 8 km,2020,-0.36345802141369454
+controls: mean of each town's log ratio,ring 3 to 8 km,2021,-0.548407902233641
+controls: mean of each town's log ratio,ring 3 to 8 km,2022,0.012892612314223659
+controls: mean of each town's log ratio,ring 3 to 8 km,2023,-0.10379444408475041
+controls: mean of each town's log ratio,ring 3 to 8 km,2024,0.08724887679409278
+controls: mean of each town's log ratio,ring 3 to 8 km,2025,0.5061857583300886
+controls: mean of each town's log ratio,ring 3 to 8 km,2026,0.8561425329563163
+day 0 = press start date,core 0 to 1 km,2012,
+day 0 = press start date,core 0 to 1 km,2013,0.10318874062996085
+day 0 = press start date,core 0 to 1 km,2014,0.7469650071225655
+day 0 = press start date,core 0 to 1 km,2015,1.6916916940159306
+day 0 = press start date,core 0 to 1 km,2016,1.225493091086172
+day 0 = press start date,core 0 to 1 km,2017,0.9203320971379301
+day 0 = press start date,core 0 to 1 km,2018,0.9162418480737988
+day 0 = press start date,core 0 to 1 km,2019,1.2056975086649455
+day 0 = press start date,core 0 to 1 km,2020,
+day 0 = press start date,core 0 to 1 km,2021,0.16138163164399003
+day 0 = press start date,core 0 to 1 km,2022,0.7481335755705715
+day 0 = press start date,core 0 to 1 km,2023,1.0910935462135347
+day 0 = press start date,core 0 to 1 km,2024,1.3477259197865104
+day 0 = press start date,core 0 to 1 km,2025,1.5550407980806105
+day 0 = press start date,core 0 to 1 km,2026,0.9818516410240523
+day 0 = press start date,ring 1 to 3 km,2012,
+day 0 = press start date,ring 1 to 3 km,2013,0.1890025038829714
+day 0 = press start date,ring 1 to 3 km,2014,0.9959432501578751
+day 0 = press start date,ring 1 to 3 km,2015,1.6094951978898153
+day 0 = press start date,ring 1 to 3 km,2016,1.084273425109416
+day 0 = press start date,ring 1 to 3 km,2017,0.6774335083991635
+day 0 = press start date,ring 1 to 3 km,2018,0.6784167564569386
+day 0 = press start date,ring 1 to 3 km,2019,1.0121260621496804
+day 0 = press start date,ring 1 to 3 km,2020,
+day 0 = press start date,ring 1 to 3 km,2021,0.05353226864226296
+day 0 = press start date,ring 1 to 3 km,2022,0.7130142822467036
+day 0 = press start date,ring 1 to 3 km,2023,1.2358438462146935
+day 0 = press start date,ring 1 to 3 km,2024,1.0593028485622307
+day 0 = press start date,ring 1 to 3 km,2025,2.148021259621167
+day 0 = press start date,ring 1 to 3 km,2026,1.627646184803627
+day 0 = press start date,ring 3 to 8 km,2012,
+day 0 = press start date,ring 3 to 8 km,2013,0.7019904555243475
+day 0 = press start date,ring 3 to 8 km,2014,1.0277655869079614
+day 0 = press start date,ring 3 to 8 km,2015,0.6719842286465039
+day 0 = press start date,ring 3 to 8 km,2016,0.3946229570564553
+day 0 = press start date,ring 3 to 8 km,2017,-0.03428655967692473
+day 0 = press start date,ring 3 to 8 km,2018,0.37626603564972416
+day 0 = press start date,ring 3 to 8 km,2019,0.5549095058585292
+day 0 = press start date,ring 3 to 8 km,2020,1.2249907256327617
+day 0 = press start date,ring 3 to 8 km,2021,-0.22969484727633888
+day 0 = press start date,ring 3 to 8 km,2022,0.30546865568217324
+day 0 = press start date,ring 3 to 8 km,2023,0.10649559972647718
+day 0 = press start date,ring 3 to 8 km,2024,0.8269422227943714
+day 0 = press start date,ring 3 to 8 km,2025,0.7877072260223806
+day 0 = press start date,ring 3 to 8 km,2026,0.8984309070531046
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2012,
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2013,-0.06701179414986992
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2014,0.4789482718842418
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2015,1.5097118776379865
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2016,1.2132517315143898
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2017,0.7398946569479735
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2018,0.8970622102986353
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2019,0.7474958182507851
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2020,
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2021,0.1345664964918218
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2022,0.7587109571762922
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2023,1.208510778604916
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2024,1.4854142480753578
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2025,1.6395219380433539
+"day 0 = press start date, flag 0 only",core 0 to 1 km,2026,1.081661477212602
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2012,
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2013,0.2574641220505184
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2014,1.086467913900076
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2015,1.1468510736314046
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2016,0.8504325081769053
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2017,0.08672475305196534
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2018,0.4989366670299894
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2019,0.11531724982576019
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2020,
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2021,-0.10118029490911368
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2022,0.5114957942317175
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2023,0.5136828197083521
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2024,1.28956357707279
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2025,2.6275641146779964
+"day 0 = press start date, flag 0 only",ring 1 to 3 km,2026,1.6330959471942523
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2012,
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2013,0.3328797764086936
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2014,0.5052352977735315
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2015,0.2750760421579088
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2016,0.09958502808207421
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2017,-0.3934877301670062
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2018,-0.061187315768281125
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2019,-0.04489938653112488
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2020,1.4078887006479612
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2021,-0.3000596875911504
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2022,0.26147038586088217
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2023,-0.08117169371737476
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2024,0.680541048125372
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2025,0.36134779431698655
+"day 0 = press start date, flag 0 only",ring 3 to 8 km,2026,0.6064264133393822

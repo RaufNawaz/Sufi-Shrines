@@ -1,0 +1,7 @@
+point,"lat, lon",m to archive pin,m to cloud point
+sehwan_shrine (archive data/shrines.csv),"26.428390, 67.862471",0.0,431.10019391425055
+sehwan_shrine (archive data/shrines.csv (before 31 Oct 2026)),"26.426690, 67.871320",902.5814514344286,1043.0560622386968
+sehwan_cloud_point (cloud session 7 Nov 2026),"26.424700, 67.861100",431.10019391425055,0.0
+sehwan_town (GeoNames),"26.424950, 67.861260",399.81938091139995,31.9681222610971
+sehwan_town (OpenStreetMap (Nominatim)),"26.425596, 67.862564",309.7094903918383,176.56380989762496
+sehwan_town (Wikidata),"26.419314, 67.859372",1052.0236935087507,621.1439951001113
