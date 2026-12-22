@@ -63,6 +63,12 @@ top two.
 - **What the null means.** A two- or three-day festival averaged over a month's composite raises that month's light
   at the shrine by less than about 8%. Daily night lights (NASA Black Marble VNP46A2, behind an Earthdata login)
   would be the next test.
+- **The daily test was run (7 and 8 November 2026, `research/urs_shock/`).** The daily VIIRS data came through
+  Earth Engine, with no Earthdata login. Ten shrine towns were tested against four control towns each. The 1 km
+  core is about 0.40 log points brighter on urs nights (wild cluster bootstrap p 0.033), concentrated in five
+  shrines (`PHASE2_REPORT.md`). Phase 3 found no trace of the festival in daytime NO₂, which is too coarse to see a
+  town. Urs places also grew no faster than other shrine places of the same 1975 size (`PHASE3_REPORT.md`). So the
+  monthly null was a resolution limit, not an absence.
 
 ## 3b. The partition design for D
 

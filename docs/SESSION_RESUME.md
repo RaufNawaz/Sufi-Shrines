@@ -53,6 +53,73 @@ the reason the rest is credible.
 13. [x] Overnight: verify the one-source places with the local models and build the verified shrine database, run by a separate session from `docs/prompts/overnight_verified_shrine_database.md` (Rauf, 31 October 2026). Default tiers set there: `web_confirmed` (one source + quoted web evidence) is separate from `verified` (two sources).
 14. [x] Overnight, 31 October 2026 (Rauf: "work overnight to expand the functionality of the tool"): the research viewer gained fixed effects and clustered SEs, the shrine-records filter as a variable, a specification curve, data downloads with Stata/R loaders, a link to the view, and map export (SVG/PNG). Plan and log: `docs/planning/VIEWER_EXPANSION_2026-10-31.md`; HANDOVER §9.444.
 
+## 21 November 2026: cutover to Supabase; the redesign deployed (read HANDOVER §9.512)
+
+**Rauf ruled the cutover** ("move the editing to supabase because we already have all the data"), skipping the
+multi-night trial. Final import 11:15, Supabase equal to the sheet, 489 rows. **Supabase is the master copy
+from now on.** The parallel-run task was never registered (so it never ran at night) and is now gone from
+`install_tasks.ps1`. **The redesign is live** on `1.7`: three commits cherry-picked (`6df0cd6d`, `8f9225e9`,
+`c400458b`), without the 22 research commits under the branch.
+
+**Next, for Rauf:**
+
+1. Freeze the sheet: Share → everyone Viewer. Until that's done, the cutover is only on paper.
+2. Edit in Supabase: Table Editor → schema `archive` → `sites`. To publish: `npm run data:pull`, commit the
+   data files, push `1.7` (step 4 built the same day: the site reads `public/shrines-sheet.csv`).
+
+The v2 public-description import, if built, now goes into Supabase, not the sheet.
+
+## 19-20 November 2026: Supabase live, parallel run started (read HANDOVER §9.511, then `docs/DATABASE.md` "Status on 19 November 2026")
+
+**State.** Nothing committed. Uncommitted: `pipeline/db/` (`backup.py`, `db.py`, `import_sheet.py`, `migrate.py`,
+`setup_cluster.py`, `windows/install_tasks.ps1`, new `parallel_run.py`) and `docs/HANDOVER.md`, `docs/DATABASE.md`,
+this file, on branch `research/shrines-econometrics`, which already held other uncommitted work. Supabase
+(`shrines-archive`, Mumbai) equals the sheet cell for cell; `parallel_run.py` passed its first manual run on 19 November, 20:11.
+
+**Next, for Rauf:**
+
+1. Re-run `powershell -ExecutionPolicy Bypass -File "pipeline\db\windows\install_tasks.ps1"` so the new
+   `Shrines DB - parallel run` task (02:15) is registered; check with `Get-ScheduledTask -TaskName 'Shrines DB*'`.
+   The agent's own attempt is refused as persistence.
+2. Each morning: `Get-Content $HOME\pgbackup\backup.log -Tail 4`. Expect "parallel run ok", a dump line and a
+   "supabase … restore drill ok" line. A missed night (laptop off) runs at the next chance.
+3. During the trial, edit only in the sheet: a Table Editor edit makes the nightly reload refuse (by design).
+
+**Open decisions (asked in the chat, unanswered):** after how many clean nights to freeze the sheet (cutover);
+whether to build the v2 public-description import (`entries/descriptions_public_v2/`; the live sheet is
+still all v1, and `build_public_import.py` has no `--public-dir`) or preview it locally first; whether Adil
+has been invited to Supabase (role Developer). Not yet checked: that the Table Editor works with the Data
+API off, and that the nightly pull keeps the Free project from pausing.
+
+**Redesign:** the kashi tile visual pass is in the worktree `C:\Users\g16\Desktop\Shrines-redesign`, branch
+`redesign/visual-2026-11` (4e0943a3); its dev server serves localhost:5173 when started from there.
+
+## 8 November 2026: the Urs Shock, Phases 1 to 3 (read HANDOVER §9.471 to §9.473, then `research/urs_shock/README.md`)
+
+**State.** Branch `research/shrines-econometrics`. **Nothing from 7 to 8 November is committed:**
+`research/`, `data/urs_shock/` and `data/sehwan_viirs_eventstudy.png` are untracked, and `docs/` has uncommitted
+edits. `data/urs_shock/viirs_daily_p2.csv` is 54 MB, above GitHub's 50 MB warning.
+
+- **Phase 1** (`PHASE1_REPORT.md`): the Sehwan pilot. GO WITH CAVEATS.
+- **Phase 2** (`PHASE2_PLAN.md`, `PHASE2_REPORT.md`): ten shrine towns, daily VIIRS. The 1 km core is about
+  0.40 log points brighter on urs nights than its control towns (wild cluster bootstrap p 0.033), concentrated in
+  five shrines. The welfare characteristics show nothing at n = 10. `Mandatory_Quality_Flag` 1 is "poor quality"
+  in Collection 2, not "ephemeral".
+- **Phase 3** (`PHASE3_PLAN.md`, `PHASE3_REPORT.md`): two follow-ups, both null.
+  - Daytime NO₂ shows nothing, but it is too coarse to see a town at all.
+  - Urs places grew like other shrine places: VIIRS growth −0.015, se 0.035, within district.
+  - The remaining route to money is the Auqaf auction results for urs-period contracts and each shrine's cash-box
+    income. Neither is in the repo; the auction schedules hold no amounts (§9.472).
+
+**Waiting on Rauf (asked in the chat, unanswered):**
+
+1. **Press against Auqaf dates** at Jam Datar, Bulri, Mir Masum Shah and Daira Din Panah
+   (`research/urs_shock/inputs/p2_date_conflicts.csv`). Which governs: (a) the press (recommended), (b) the Auqaf
+   calendar, the pre-specified base under the 1 November ruling, or (c) drop the four? Every estimate is computed
+   all three ways, and no Phase 3 conclusion changes.
+2. **Commit Phases 1 to 3?** If yes, what should happen to the 54 MB daily VIIRS file: commit it, gitignore it and
+   rebuild it from `p2_extract.py`, or compress it?
+
 ## 31 October 2026, evening: Stata tool, team edition live, guides for Adil (read HANDOVER §9.458 to §9.460)
 
 **State.** All committed. `1.7` = `452a5b81` and **deployed** (the public site, plus the encrypted team
@@ -68,7 +135,7 @@ branch is one docs commit ahead of `1.7` and later ones; it was not pushed at th
 
 **Waiting on Rauf (asked in the chat, unanswered):**
 
-1. **Supabase:** create the project and invite Adil (steps in `docs/guides/ADIL_DATABASE_SETUP.md`), then
+1. ~~**Supabase:**~~ **Done 19 November 2026** (project created, archive loaded and verified, nightly pull proven; HANDOVER §9.511). Was: create the project and invite Adil (steps in `docs/guides/ADIL_DATABASE_SETUP.md`), then
    say so; the agent then migrates, imports, verifies and points the backups at it (`docs/DATABASE.md`).
 2. **Auqaf register** (`pipeline/gis/shrine_sources/registers/`): do the district pass (auction schedules
    by circle, then matching within districts, then a spot-check) so the 480-name Punjab register becomes a

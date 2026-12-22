@@ -27,6 +27,8 @@ package-lock.json
 # exports), so formatting must stay byte-stable with the generators
 src/data/*.json
 data/
+# Result tables written by the Urs Shock scripts (research/urs_shock/*.py)
+research/urs_shock/results/
 urdu-i18n/*.json
 
 # Urdu content sources + generated log — consumed/written by the Python

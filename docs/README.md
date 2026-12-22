@@ -202,6 +202,11 @@ Findings and reviews from the GIS research viewer (`pipeline/gis/viewer/index.ht
 - [`research/B1_LANDLESSNESS_2026-11-01.md`](research/B1_LANDLESSNESS_2026-11-01.md) — B1 in depth: shrines and landlessness by source, every robustness check, the effect in percentage points, weak spots, phrasing, and how to strengthen it, 1 November 2026
 - [`research/SHRINE_CORRELATIONS_ROUND1.md`](research/SHRINE_CORRELATIONS_ROUND1.md) — the round-1 exploratory list of shrine–welfare correlations and the source-concordance test
 - [`research/ECONOMETRICS_RUN_STATUS.md`](research/ECONOMETRICS_RUN_STATUS.md) — the resume file of that run
+- [`../research/urs_shock/README.md`](../research/urs_shock/README.md) — the Urs Shock, the daily night-light study of urs festivals, in three phases (7 and 8 November 2026):
+  - Phase 1: the Sehwan pilot.
+  - Phase 2: ten shrine towns, about +0.40 log points on urs nights.
+  - Phase 3: no trace in daytime NO₂ or in long-run growth.
+  - Each phase has its plan written before estimation and its report. HANDOVER §9.471 to §9.473.
 
 Elsewhere in the repo: [`../urdu-i18n/README.md`](../urdu-i18n/README.md) (Urdu dictionary +
 content pipeline) and [`../data/`](../data/) (canonical dataset, schema, provenance, exports).

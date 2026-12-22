@@ -98,6 +98,12 @@ and `shrine_entries/`. Keep claims sourced; machine translations are drafts unti
 
 ## RULE 3 — The Google Sheet is production
 
+**Superseded 21 November 2026: Supabase is production** (cutover, `docs/DATABASE.md`). The sheet is
+frozen. People edit in Supabase's Table Editor (schema `archive`); `npm run data:pull` exports it to
+`public/shrines-sheet.csv`, which both the build and the browser read, and a push to `1.7` publishes
+it. An edit no longer goes live instantly. Agents still do not write to the master: produce a patch.
+The rules below still hold for the frozen sheet and for any CSV import.
+
 The live site fetches it at runtime (`CSV_URL` in `src/lib/data/constants.ts`, URL recorded
 once in `data/csv-source.json`). A sheet edit deploys instantly, with no review step and no
 history discipline. Therefore:
@@ -503,7 +509,8 @@ npm run e2e              # playwright (build first with npm run build:e2e — ro
                          # since 25 Oct 2026: npx playwright install chromium webkit
 npm run lint / typecheck
 npm run format           # prettier --write (format:check in CI)
-npm run data:build       # fetch sheet CSV → data/shrines.json + csv + app snapshot
+npm run data:pull        # Supabase → public/shrines-sheet.csv → data/shrines.json + app snapshot
+npm run data:build       # the same rebuild from public/shrines-sheet.csv, no database
 npm run data:build:urdu  # regenerate Urdu seed files (build_dictionary.py)
 npm run data:validate    # dataset + tours + Urdu-parity (--check) + no-leak gates
 npm run data:export      # KG + JSON-LD + RDF
@@ -525,7 +532,7 @@ Commit in coherent units with a scope prefix (`data:`, `media:`, `feat:`, `docs:
 
 ## Pointers
 
-- `docs/SESSION_RESUME.md`: the standing queue. Read its newest dated section first: on 31 October 2026, the Stata tool and the encrypted team edition (both live), the guides for Adil, and five questions Rauf has not yet answered (Supabase, the Auqaf register, the 534/548 denominator, Adil's laptop, the passphrase page's Urdu).
+- `docs/SESSION_RESUME.md`: the standing queue. Read its newest dated section first: on 8 November 2026, the Urs Shock study (`research/urs_shock/`, three phases, uncommitted) and its two open questions (press against Auqaf dates; the commit and the 54 MB file). The 31 October section beneath it still holds five unanswered questions (Supabase, the Auqaf register, the 534/548 denominator, Adil's laptop, the passphrase page's Urdu).
 - `docs/README.md` — index of all reference and planning docs.
 - `docs/HANDOVER.md` — full state, trust calibration, risks. Read §1, §2, §9 first.
 - `docs/planning/URDU_IMPLEMENTATION_PLAN.md` — full phased Urdu plan.
