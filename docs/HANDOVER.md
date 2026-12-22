@@ -23972,3 +23972,19 @@ completed in jsdom:** `batch1UrduContent` rendered `ShrineArticle` with no Route
 relative URL fails at once, so the snapshot loads) did the related-shrine `Link`s render and throw. The fix was to
 give the test a Router. Under `cmd.exe` (npm's shell here) `build:e2e`'s `VITE_BASE_PATH=/ …` prefix fails, so
 run `MSYS_NO_PATHCONV=1 VITE_BASE_PATH=/ VITE_TEAM_GATE=runtime npm run build` from Git Bash.
+
+### 9.513, 22 December 2026 (interactive): the laptop's local Postgres and its scheduled tasks turned off
+
+At Rauf's request all four Windows scheduled tasks named `Shrines DB - *` are **disabled** (not deleted):
+`start` (logon trigger, `pg_ctl … -D C:\Users\g16\pgdata\17 start`, the "local server that starts every time"),
+`nightly backup` (02:30), `Supabase pull` (02:45) and `weekly base` (Sunday 03:00). The local server was not
+running at the time; nothing was stopped and no data was touched (`~/pgdata/17`, `~/pgbackup` intact).
+
+**Consequence: nothing backs up Supabase automatically any more.** `backup.py --supabase` was the only scheduled
+copy of production, and its restore drill needs the local server on `localhost:5432`, so it cannot be re-enabled
+alone. To restore any of it: `Enable-ScheduledTask -TaskName 'Shrines DB - start'` (and the others), or start the
+server once by hand with the same `pg_ctl` line.
+
+Same day, measured: the live site reads Supabase's export. The deployed bundle fetches
+`/Sufi-Shrines/shrines-sheet.csv` and carries no `docs.google.com` URL, and that served file is byte-identical to
+`public/shrines-sheet.csv` on `origin/1.7` (deploy of 21 November, 18:01 UTC, green).
